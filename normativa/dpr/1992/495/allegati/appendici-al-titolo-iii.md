@@ -206,13 +206,13 @@ dispositivo| | | dispositivo | | incidenza
 
 -----------|----|----------|---------------|-------------|-------------
 
-Rosso | 1 | Post. | 25 |(Piu' o Meno)|30 | 20 | 12
+Rosso | 1 | Post. | 25 |(Piu' o Meno)|30| 20 | 12
 
 | | | | 20' | | |
 
 | | | |-------------|-------------
 
-| | | |(Piu' o Meno)|6 | 3 | 2
+| | | |(Piu' o Meno)| 6 | 3 | 2
 
 | | | | 2 | | |
 
@@ -956,7 +956,7 @@ alle caratteristiche previste al punto 6), sub a) puo' intendersi
 
 sostitutivo di quello ivi previsto.
 
-((1-bis. Qualora intendano effettuare la revisione dei veicoli a
+1-bis. Qualora intendano effettuare la revisione dei veicoli a
 
 due ruote, le imprese e i consorzi di cui al comma 1 devono possedere, in aggiunta alle attrezzature e strumentazioni indicate al comma 1 anche la seguente apparecchiatura:
 
@@ -970,9 +970,45 @@ c) stampante dei dati misurati;
 
 d) fondo scala di misura non inferiore a 3.000 N;
 
-e) sistema di pesatura che permetta di individuare la massa su ogni singola ruota con portata di almeno 5.000 N.))
+e) sistema di pesatura che permetta di individuare la massa su ogni singola ruota con portata di almeno 5.000 N.
 
-((2. Le apparecchiature indicare alle lettere a), b), c), e), f) e g) del comma 1, nonche', quella di cui al comma 1-bis, devono rispondere altresi' alle caratteristiche tecnico-funzionali dettate dalle tabelle di unificazione a carattere definitivo, approvate dal Ministero dei trasporti e della navigazione. Dette tabelle indicano anche le modalita' di utilizzazione delle apparecchiature medesime.))
+((f) analizzatore dei gas di scarico: apparecchiatura in grado di valutare le emissioni allo scarico dei ciclomotori e motoveicoli con motore ad accensione comandata a due e quattro tempi. Tale apparecchiatura dovra' essere in grado di controllare le emissioni inquinanti del CO, CO2, HC e O2.))
+
+((1-ter. Le imprese o i consorzi abilitati alle revisioni dei
+
+veicoli a due ruote devono possedere le seguenti attrezzature e strumentazioni:
+
+a) banco prova freni: apparecchiatura che consente di eseguire la verifica delle condizioni di efficienza dei dispositivi di frenatura dei ciclomotori e motoveicoli a due ruote misurando su ogni ruota la forza di frenatura. I banchi prova freni devono avere:
+
+1) carico ammissibile per ruota non inferiore a 5.000 N;
+
+2) sistema di misurazione elettronico;
+
+3) stampante dei dati misurati;
+
+4) fondo scala di misura non inferiore a 3.000 N;
+
+5) sistema di pesatura che permetta di individuare la massa su ogni singola ruota con portata di almeno 5.000 N;
+
+b) analizzatore dei gas di scarico: apparecchiatura in grado di valutare le emissioni allo scarico dei ciclomotori e motoveicoli con motore di accensione comandata a due e quattro tempi. Tale apparecchiatura dovra' essere in grado di controllare le emissioni inquinanti del CO, CO2, HC e O2;
+
+c) fonometro: strumento di tipo omologato capace di determinare il rumore di diversi livelli, spettri e forme d'onda provenienti da una sorgente sonora;
+
+d) provafari: apparecchiatura di tipo omologato per il controllo e la determinazione dell'orientamento e della intensita' luminosa dei proiettori dei ciclomotori e dei motoveicoli sottoposti a revisione;
+
+e) ponte sollevatore: attrezzatura che permette di sollevare il ciclomotore o motoveicolo, a due ruote, ad un'altezza tale che consenta di verificare le strutture e gli organi di trasmissione dello stesso. Devono altresi' essere assicurati:
+
+1) uno spazio libero di larghezza di almeno 60 cm intorno al ponte;
+
+2) circuiti di sicurezza che permettano l'arresto del movimento discendente del ponte;
+
+3) dispositivi di sicurezza contro l'improvvisa perdita di pressione nel sistema idraulico;
+
+4) un dispositivo di sicurezza nei confronti del sovraccarico;
+
+f) contagiri: apparecchiatura che consente di misurare il numero di giri del motore del ciclomotore o motoveicolo senza procedere a smontaggi delle parti meccaniche dello stesso.))
+
+2. Le apparecchiature indicare alle lettere a), b), c), e), f) e g) del comma 1, nonche', quella di cui al comma 1-bis, devono rispondere altresi' alle caratteristiche tecnico-funzionali dettate dalle tabelle di unificazione a carattere definitivo, approvate dal Ministero dei trasporti e della navigazione. Dette tabelle indicano anche le modalita' di utilizzazione delle apparecchiature medesime.
 
 Appendice XI - articoli 255 e 256
 
@@ -1460,11 +1496,15 @@ una zona rettangolare a sinistra dove, su fondo blu, e' impressa
 
 in giallo nella parte superiore la corona di stelle simbolo della
 
-Unioneeuropea e nella parte inferiore e' impressa in bianco la lettera
+Unione europea e nella parte inferiore e' impressa in bianco la
 
-I;due caratteri alfabetici, il marchio della Repubblica italiana, tre
+lettera I;due caratteri alfabetici, il marchio della Repubblica
 
-caratteri numerici e due caratteri alfabetici; una zona rettangolare a destra, a fondo blu, destinata ad ospitare i talloncini di cui al comma 3 dell'articolo 260;
+italiana, tre caratteri numerici e due caratteri alfabetici; una zona
+
+rettangolare a destra, a fondo blu, destinata ad ospitare i
+
+talloncini di cui al comma 3 dell'articolo 260;
 
 d) targa delle macchine agricole semoventi (figura III.4/f): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, tre caratteri numerici ed un carattere alfabetico;
 
