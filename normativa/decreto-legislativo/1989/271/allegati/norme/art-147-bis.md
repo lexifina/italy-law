@@ -16,15 +16,15 @@ dell'articolo 136 del codice.
 
 secondo le modalita' previste dal comma 2 nei seguenti casi:
 
-a) quando le persone ammesse, in base alla legge, a programmi o misure di protezione sono esaminate nell'ambito di un processo per taluno dei delitti indicati dall'articolo 51, comma 3-bis, del
-
-codice;
+a) quando le persone ammesse, in base alla legge, a programmi o misure di protezione sono esaminate nell'ambito di un processo per taluno dei delitti indicati dall'articolo 51, comma 3-bis ((nonche' dall'articolo 407, comma 2, lettera a), n. 4)), del codice;
 
 b) quando nei confronti della persona sottoposta ad esame e' stato emesso il decreto di cambiamento delle generalita' di cui all'articolo 3 del decreto legislativo 29 marzo 1993, n. 119; in tale caso, nel procedere all'esame, il giudice o il presidente si uniforma a quanto previsto dall'articolo 6, comma 6, del medesimo decreto legislativo e dispone le cautele idonee ad evitare che il volto della
 
 persona sia visibile;
 
-c) quando, nell'ambito di un processo per taluno dei delitti previsti dall'articolo 51, comma 3-bis, del codice, devono essere esaminate le persone indicate nell'articolo 210 del codice nei cui confronti si procede per uno dei delitti di cui al medesimo articolo 51, comma 3-bis, anche se vi e' stata separazione dei procedimenti.
+(( c) quando nell'ambito di un processo per taluno dei delitti previsti dall'articolo 51, comma 3-bis, o dall'articolo 407, comma 2, lettera a), n. 4, del codice devono essere esaminate le persone indicate dall'articolo 210 del codice nei cui confronti si procede per uno dei delitti previsti dall'articolo 51, comma 3-bis o dall'articolo 407, comma 2, lettera a), n. 4, del codice, anche se vi
+
+e' stata separazione dei procedimenti.))
 
 4. Se la persona da esaminare deve essere assistita da un difensore si applicano le disposizioni previste dall'articolo 146-bis, commi 3,
 
@@ -32,7 +32,7 @@ c) quando, nell'ambito di un processo per taluno dei delitti previsti dall'artic
 
 5. Le modaiita' di cui al comma 2 possono essere altresi' adottate, a richiesta di parte, per l'esame della persona di cui e' stata disposta la nuova assunzione a norma dell'articolo 495, comma 1, del codice, o quando vi siano gravi difficolta' ad assicurare la
 
-comparizione della persona da sottoporre ad esame. (27) ((33))
+comparizione della persona da sottoporre ad esame. (27) (33)
 
 ----------------
 
