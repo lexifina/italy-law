@@ -2,9 +2,9 @@ Art. 96-bis.
 
 (Dividendi distribuiti da societa' non residenti)
 
-((1. Gli utili distribuiti, in occasione diversa dalla liquidazione, da societa' non residenti aventi i requisiti di cui al comma successivo, se la partecipazione diretta nel loro capitale e' non inferiore al 25 per cento ed e' detenuta ininterrottamente per almeno un anno, non concorrono alla formazione del reddito della societa' o dell'ente ricevente per il 95 per cento del loro ammontare e, tuttavia, detto importo rileva agli effetti della determinazione dell'ammontare delle imposte di cui al comma 4 dell'articolo 105, secondo i criteri previsti per i proventi di cui al numero 1 di tale comma))
+1.
 
-((80))
+Gli utili distribuiti, in occasione diversa dalla liquidazione, da societa' non residenti aventi i requisiti di cui al comma successivo, se la partecipazione diretta nel loro capitale e' non inferiore al 25 per cento ed e' detenuta ininterrottamente per almeno un anno, non concorrono alla formazione del reddito della societa' o dell'ente ricevente per il 95 per cento del loro ammontare e, tuttavia, detto importo rileva agli effetti della determinazione dell'ammontare delle imposte di cui al comma 4 dell'articolo 105, secondo i criteri previsti per i proventi di cui al numero 1 di tale comma. (80)
 
 2.
 
@@ -44,13 +44,15 @@ imposto sobre o rendimento das pessoas colectivas in Portogallo;
 
 corporation tax nel Regno Unito, o a qualsiasi altra imposta che venga a sostituire una delle imposte sopraindicate.
 
+((2-bis. A seguito dell'ingresso di nuovi Stati nella Comunita' europea, con decreto del Ministro delle finanze e' integrato l'elenco delle imposte di cui alla lettera c) del comma 2))
+
 3.
 
-((COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N.467)). ((80))
+COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N.467. (54)
 
 4.
 
-((COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N.467)). ((80))
+COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N.467. (54)
 
 5.
 
@@ -62,7 +64,7 @@ Ai fini dell'applicazione del comma 1 dell'art. 113 le disposizioni di cui ai co
 
 7.
 
-Alle societa' di cui al comma 1 che risultano controllate direttamente o indirettamente da uno o piu' soggetti non residenti in Stati della Comunita' europea le disposizioni di cui al presente articolo si applicano a condizione che dimostrino di non essere state costituite allo scopo esclusivo o principale di beneficiare del re- gime in esame. A tal fine per l'assunzione delle prove da parte dell'Amministrazione finanziaria si applicano le procedure di cui ai commi 12 e 13 dell'art. 11 della legge 30 dicembre 1991, n. 413. (40)
+Alle societa' di cui al comma 1 che risultano controllate direttamente o indirettamente da uno o piu' soggetti non residenti in Stati della Comunita' europea le disposizioni di cui al presente articolo si applicano a condizione che dimostrino di non essere state costituite allo scopo esclusivo o principale di beneficiare del re- gime in esame. A tal fine per l'assunzione delle prove da parte dell'Amministrazione finanziaria si applicano le procedure di cui ai commi 12 e 13 dell'art. 11 della legge 30 dicembre 1991, n. 413. (240)
 
 --------------
 
