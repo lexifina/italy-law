@@ -166,7 +166,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748;
 
-20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;
+20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;((62))
 
 21) fabbricati e porzioni di fabbricato di cui all'art. 13 della legge 2 luglio 1949, n. 408 e successive modifiche ed integrazioni, nonche' case rurali di cui all'art. 39 del decreto del Presidente della Repubblica 29 settembre 1973, n. 597, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici;(49)
 
@@ -210,7 +210,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) gas metano usato come combustibile per usi domestici di cottura dei cibi e per produzione di acqua calda di cui alla tariffa T1, prevista dal provvedimento del Comitato interministeriale prezzi (CIP) n. 37 del 26 giugno 1986; gas di petrolio liquefatti contenuti in bombole da 10 e 15 kg.(58)
 
-((41- bis) prestazioni di carattere socio-sanitario ed educativo rese da cooperative sociali)).
+41- bis) prestazioni di carattere socio-sanitario ed educativo rese da cooperative sociali.
 
 -------
 
@@ -569,3 +569,9 @@ Il D.L. 29 maggio 1989, n. 202, convertito con modificazioni dalla L. 28 luglio 
 AGGIORNAMENTO (58)
 
 Il D.L. 7 marzo 1991, n. 68, convertito dalla L. 29 aprile 1991, n. 139, ha disposto (con l'art. 1, comma 4) che la presente modifica, relativamente alle cessioni di gas metano, si applica a partire dalle fatturazioni emesse dalla data di entrata in vigore del presente decreto, limitatamente ai consumi attribuibili, su base giornaliera, al periodo successivo alla predetta data, considerando convenzionalmente costante il consumo nel periodo.
+
+--------------
+
+AGGIORNAMENTO (62)
+
+La L. 30 dicembre 1991, n. 413, ha disposto (con l'art. 75, comma 6) che "Con effetto dal 1° gennaio 1992, le preparazioni di alimenti utilizzati nell'alimentazione di cani e gatti, condizionate per la vendita al minuto, comunque classificate, anche se nel numero 20 della parte II della tabella A allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, sono soggette all'aliquota dell'imposta sul valore aggiunto del 12 per cento. Non si fa luogo ne' a rimborsi ne'a' a rettifiche per le cessioni e le importazioni effettuate anteriormente alla suddetta data".
