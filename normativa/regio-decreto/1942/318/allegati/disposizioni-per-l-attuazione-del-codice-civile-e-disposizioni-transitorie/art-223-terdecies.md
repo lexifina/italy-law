@@ -1,5 +1,5 @@
 Art. 223-terdecies.
 
-((Le banche di credito cooperativo che rispettino le norme delle leggi speciali sono considerate cooperative a mutualita' prevalente.
+((Alle banche popolari e alle banche di credito cooperativo si applica l'articolo 223-duodecies; il termine per l'adeguamento degli statuti alle nuove disposizioni inderogabili del codice civile e' fissato al 30 giugno 2005. Entro lo stesso termine le banche cooperative provvedono all'iscrizione presso l'Albo delle societa' cooperative.
 
-Alle banche popolari, alle banche di credito cooperativo ed ai consorzi agrari continuano ad applicarsi le norme vigenti alla data di entrata in vigore della legge n. 366 del 2001.))
+Ai consorzi agrari continuano ad applicarsi le norme vigenti alla data di entrata in vigore della legge n. 366 del 2001.))

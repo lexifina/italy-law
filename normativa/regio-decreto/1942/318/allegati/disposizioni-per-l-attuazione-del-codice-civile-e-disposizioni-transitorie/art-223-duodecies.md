@@ -1,6 +1,6 @@
 Art. 223-duodecies.
 
-Le societa' di cui al capo I del titolo VI del libro V del codice civile, iscritte nel registro delle imprese alla data del 1 gennaio 2004, devono uniformare l'atto costitutivo e lo statuto alle nuove disposizioni inderogabili entro il 31 dicembre 2004.
+Le societa' di cui al capo I del titolo VI del libro V del codice civile, iscritte nel registro delle imprese alla data del 1 gennaio 2004, devono uniformare l'atto costitutivo e lo statuto alle nuove disposizioni inderogabili entro il ((31 marzo 2005)).
 
 Le deliberazioni necessarie per l'adeguamento dell'atto costitutivo e dello statuto alle nuove disposizioni inderogabili possono essere adottate, in terza convocazione, a maggioranza semplice dei presenti.
 
@@ -12,4 +12,4 @@ Dalla data del 1 gennaio 2004 non possono essere iscritte nel registro delle imp
 
 Le disposizioni fiscali di carattere agevolativo previste dalle leggi speciali si applicano soltanto alle cooperative a mutualita' prevalente.
 
-Conservano le agevolazioni fiscali le societa' cooperative e i loro consorzi che, con le modalita' e le maggioranze previste per le deliberazioni assembleari dall'articolo 2538 del codice, adeguano i propri statuti alle disposizioni che disciplinano le societa' cooperative a mutualita' prevalente entro il ((31 dicembre 2005)).
+Conservano le agevolazioni fiscali le societa' cooperative e i loro consorzi che, con le modalita' e le maggioranze previste per le deliberazioni assembleari dall'articolo 2538 del codice, adeguano i propri statuti alle disposizioni che disciplinano le societa' cooperative a mutualita' prevalente entro il 31 dicembre 2005.
