@@ -362,9 +362,7 @@ Modello IV 4 Art. 331
 
 COMUNICAZIONE
 
-___________________________________________________________________
-
-| | | | | COMUNICAZIONE AI SENSI DELL'ART. 331 DEL D.P.R. 16 DICEMBRE | | 1992, N. 495 | | | | (DA COMPILARE A MACCHINA O A STAMPATELLO) | | | | Al Sig. .......................... ............................. | | (Cognome) (Nome) | | | | nato a ................... (........) il ..../..../...... | | (Comune) (Sigla (giorno/mese/anno)| | provincia) | | | | nazionalita'.................... codice fiscale .............. | | | | residente in ............................ (..........) | | (Comune) (Sigla provincia) | | | | via ............................. n. ........ c.a.p. ......... | | ________________________________________________________________ | | | | Con visita effettuata in data ............... | | | | E' IDONEO ALLA CONFERMA DI VALIDITA' | | | | Con le seguenti prescrizioni (1) | | _ | | |_| - NESSUNA PRESCRIZIONE (N) | | _ | | |_| - OBBLIGO LENTI (L) | | _ | | N |_| - OBBLIGO LENTI A CONTATTO (C) | | O _ | | N |_| - OBBLIGO PROTESI ACUSTICA (U) | | | | P annotazioni: ................................................ | | I | | E ............................................................. | | G | | A della patente di categoria.......... numero.................. | | R | | E rilasciata dalla | | | | Motorizzazione Civile (2) di ............... il ..../...../.... | | --------------------- (giorno/mese/anno)| | Prefettura | | generalita', qualifica, e firma del | | sanitario | | || TIMBRO ----------------------------------- |
+_____________________________________________________________________ | | | | | COMUNICAZIONE AI SENSI DELL'ART. 331 DEL D.P.R. 16 DICEMBRE | | 1992, N. 495 | | | | (DA COMPILARE A MACCHINA O A STAMPATELLO) | | | | Al Sig. .......................... ............................. | | (Cognome) (Nome) | | | | nato a ................... (........) il ..../..../...... | | (Comune) (Sigla (giorno/mese/anno)| | provincia) | | | | nazionalita'.................... codice fiscale .............. | | | | residente in ............................ (..........) | | (Comune) (Sigla provincia) | | | | via ............................. n. ........ c.a.p. ......... | | ________________________________________________________________ | | | | Con visita effettuata in data ............... | | | | E' IDONEO ALLA CONFERMA DI VALIDITA' | | | | Con le seguenti prescrizioni (1) | | _ | | |_| - NESSUNA PRESCRIZIONE (N) | | _ | | |_| - OBBLIGO LENTI (L) | | _ | | N |_| - OBBLIGO LENTI A CONTATTO (C) | | O _ | | N |_| - OBBLIGO PROTESI ACUSTICA (U) | | | | P annotazioni: ................................................ | | I | | E ............................................................. | | G | | A della patente di categoria.......... numero.................. | | R | | E rilasciata dalla | | | | Motorizzazione Civile (2) di ............... il ..../...../.... | | --------------------- (giorno/mese/anno)| | Prefettura | | generalita', qualifica, e firma del | | sanitario | | || TIMBRO ----------------------------------- |
 
 | |
 
@@ -464,67 +462,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-L. ((121.000))
+L. ((127.000))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-L. ((242.000))
+L. ((254.000))
 
 C
 
 Come al punto A per gare fuori programma
 
-L. ((242.000))
+L. ((254.000))
 
 D
 
 Come al punto B per gare fuori programma
 
-L. ((485.000))
+L. ((508.000))
 
 E
 
 Approvazione dispositivi segnaletici
 
-L. ((606.000))
+L. ((635.000))
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-L. ((303.000))
+L. ((318.000))
 
 G
 
 Omologazione dispositivi segnaletici
 
-L. ((1.500.000))
+L.((1.270.000))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-L. ((606.000))
+L. ((635.000))
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-L.((1.500.000))
+L. ((1.270.000))
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-L.((1.500.000))
+L.((1.270.000))
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-L.((1.500.000))
+L. ((1.270.000))
 
 N
 
@@ -536,15 +534,15 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-L. ((606.000))
+L. ((635.000))
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-L. 587.000
+L. ((1.905.000))
 
-(3)(7)((16))
+(3)(7)(16)((22))
 
 --------------
 
@@ -788,7 +786,7 @@ sostituita dalla seguente:
 
 "Dimensioni in mm
 
---------------------------------------------------------------------
+-------------------------------------------------------------------
 
 A B C D R
 
@@ -887,3 +885,9 @@ Parte di provvedimento in formato grafico
 AGGIORNAMENTO (16)
 
 Il Decreto 23 dicembre 1998, ha disposro (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnicoamministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 1999".
+
+---------------
+
+AGGIORNAMENTO (22)
+
+Il Decreto 5 gennaio 2001, (in G.U. 1/2/2001, n. 26) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1, si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 2001".
