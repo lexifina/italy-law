@@ -1,75 +1,11 @@
 Art. 123-bis.
 
-(Scissione di societa')
+((IL D.LGS. 12 DICEMBRE 2003, N.344 HA DISPOSTO LA TOTALE MODIFICA DEL PRESENTE PROVVEDIMENTO RIDEFINENDONE LA STRUTTURA DI TITOLI, CAPI ED ARTICOLI))
 
-1.
+((115))
 
-La scissione totale o parziale di una societa' in altre preesistenti o di nuova costituzione non da' luogo a realizzo ne' a distribuzione di plusvalenze e minusvalenze dei beni della societa' scissa, comprese quelle relative alle rimanenze e al valore di avviamento. Le plusvalenze e le minusvalenze risultanti dai progetti di scissione redatti a norma dell'art. 2504-octies del codice civile o dalle situazioni patrimoniali redatte a norma dell'art. 2504-novies dello stesso codice non si considerano iscritte in bilancio.
+-----------
 
-2.
+AGGIORNAMENTO (115)
 
-Nella determinazione del reddito delle societa' partecipanti alla scissione non si tiene conto dell'avanzo o del disavanzo conseguenti al rapporto di cambio delle azioni o quote ovvero all'annullamento di azioni o quote a norma dell'art. 2504-novies del codice civile. In quest'ultima ipotesi non concorrono a formare il reddito di ciascuna societa' beneficiaria le plusvalenze iscritte in bilancio fino a concorrenza della differenza tra il costo delle azioni o quote delle societa' scisse annullate e il valore risultante dalle scritture contabili della corrispondente quota del patrimonio netto della societa' stessa.
-
-3.
-
-Il cambio delle partecipazioni originarie non costituisce ne' realizzo ne' distribuzione di plusvalenze o di minusvalenze ne' conseguimento di ricavi per i soci della societa' scissa, fatta salva l'applicazione del comma 3 dell'art. 44 in caso di conguaglio.
-
-4.
-
-Dalla data in cui la scissione ha effetto, a norma del comma 11, le posizioni soggettive della societa' scissa, ivi compresa quella indicata nell'art. 54, comma 4 e i relativi obblighi strumentali sono attribuiti alle beneficiarie e, in caso di scissione parziale, alla stessa societa' scissa, in proporzione delle rispettive quote del patrimonio netto contabile trasferite o rimaste, salvo che trattisi di posizioni soggettive connesse specificamente o per insiemi agli elementi del patrimonio scisso, nel qual caso seguono tali elementi presso i rispettivi titolari.
-
-5.
-
-Gli obblighi di versamento degli acconti relativi sia alle imposte proprie sia alle ritenute sui redditi altrui, restano in capo alla societa' scissa, in caso di scissione parziale, ovvero si trasferiscono alle societa' beneficiarie in caso di scissione totale, in relazione alle quote di patrimonio netto imputabile proporzionalmente a ciascuna di esse.
-
-6.
-
-Il valore fiscalmente riconosciuto dei fondi di accantonamento della societa' scissa si considera gia' dedotto dalle beneficiarie, oltre che, in caso di scissione parziale, dalla suddetta societa', per importi proporzionali alle quote in cui risultano attribuiti gli elementi del patrimonio ai quali, specificamente o per insiemi, hanno riguardo le norme tributarie che disciplinano il valore stesso. Se la scissione non ha effetto retroattivo, il fondo di cui all'art. 72 si imputa in proporzione ai rischi di cambio esistenti nel giorno in cui ha effetto la scissione; la valutazione deve essere effettuata secondo i criteri ivi previsti. Qualora non sia possibile correlare il valore dei fondi ai predetti elementi, l'attribuzione proporzionale e' effettuata con riguardo alle quote di patrimonio netto attribuite alle societa' beneficiarie.
-
-7.
-
-Se gli effetti della scissione sono fatti retroagire a norma del comma 11, per i beni di cui agli articoli 59 e 61 le disposizioni del precedente comma 4 trovano applicazione sommando proporzionalmente le voci individuate per periodo di formazione in capo alla societa' scissa all'inizio del periodo d'imposta alle corrispondenti voci, ove esistano, all'inizio del periodo medesimo presso le societa' beneficiarie.
-
-8.
-
-In caso di scissione parziale e in caso di scissione non retroattiva in societa' preesistente i costi fiscalmente riconosciuti si assumono nella misura risultante alla data in cui ha effetto la scissione. In particolare:
-
-a)
-
-i beni di cui al precedente comma ricevuti da ciascuna beneficiaria si presumono, in proporzione alle quantita' rispettivamente ricevute, provenienti proporzionalmente dalle voci delle esistenze iniziali, distinte per esercizio di formazione, della societa' scissa e dalla eventuale eccedenza formatasi nel periodo d'imposta fino alla data in cui ha effetto la scissione;
-
-b)
-
-le quote di ammortamento dei beni materiali e immateriali nonche' le spese di cui all'art. 67, comma 7, relative ai beni trasferiti vanno ragguagliate alla durata dell'utilizzo dei beni medesimi da parte della societa' scissa e delle societa' beneficiarie; detto criterio e' altresi' applicabile alle spese rela- tive a piu' esercizi e agli accantonamenti.
-
-9.
-
-I fondi in sospensione d'imposta iscritti nell'ultimo bilancio della societa' scissa debbono essere ricostituiti dalle beneficiarie secondo le quote proporzionali indicate al comma 4. In caso di scissione parziale, i fondi della societa' scissa si riducono in corrispondenza. Se la sospensione d'imposta dipende da eventi che riguardano specifici elementi patrimoniali della societa' scissa, i fondi debbono essere ricostituiti dalle beneficiarie che acquisiscono tali elementi. Nei riguardi della beneficiaria che abbia omesso la ricostituzione si applicano, per le rispettive quote, le disposizioni dettate per le fusioni dal comma 4 dell'art. 123 per la societa' incorporante o risultante dalla fusione.
-
-10.
-
-Le perdite fiscali della societa' scissa sono attribuite a norma del comma 4, alle condizioni e con i limiti stabiliti dalle disposizioni del comma 5 dell'art. 123, riferendosi alla societa' scissa le disposizioni riguardanti le societa' fuse o incorporate e alle beneficiarie quelle riguardanti la societa' risultante dalla fusione o incorporante ed avendo riguardo all'ammontare del patrimonio netto quale risulta dall'ultimo bilancio o, se inferiore, dal progetto di scissione di cui all'art. 2504-octies ovvero dalla situazione patrimoniale di cui all'art. 2504-novies.
-
-11.
-
-Ai fini delle imposte sui redditi, la decorrenza degli effetti della scissione e' regolata secondo le disposizioni del comma l dell'art. 2504-decies del codice civile, ma la retrodatazione degli effetti, ai sensi dell'art. 2501- bis, numeri 5) e 6), dello stesso codice, opera limitatamente ai casi di scissione totale ed a condizione che vi sia coincidenza tra la chiusura dell'ultimo periodo di imposta della societa' scissa e delle beneficiarie e per la fase posteriore a tale periodo.
-
-12.
-
-Gli obblighi tributari della societa' scissa riferibili a periodi di imposta anteriori alla data dalla quale l'operazione ha effetto sono adempiuti in caso di scissione parziale dalla stessa societa' scissa o trasferiti, in caso di scissione totale, alla societa' beneficiaria appositamente designata nell'atto di scissione.
-
-13.
-
-I controlli, gli accertamenti e ogni altro procedimento relativo ai suddetti obblighi sono svolti nei confronti della societa' scissa o, nel caso di scissione totale, di quella appositamente designata, ferma restando la competenza dell'ufficio delle imposte dirette della societa' scissa. Se la designazione e' omessa, si considera designata la beneficiaria nominata per prima nell'atto di scissione. Le altre societa' beneficiarie sono responsabili in solido per le imposte, le sanzioni pecuniarie, gli interessi e ogni altro debito e anche nei loro confronti possono essere adottati i provvedimenti cautelari previsti dalla legge. Le societa' coobbligate hanno facolta' di partecipare ai suddetti procedimenti e di prendere cognizione dei relativi atti, senza oneri di avvisi o di altri adempimenti per l'Amministrazione.
-
-14.
-
-Ai fini dei suddetti procedimenti la societa' scissa o quella designata debbono indicare, a richiesta degli organi dell'Amministrazione finanziaria, i soggetti e i luoghi presso i quali sono conservate, qualora non le conservi presso la propria sede legale, le scritture contabili e la documentazione amministrativa e contabile relative alla gestione della societa' scissa, con riferimento a ciascuna delle parti del suo patrimonio trasferite o rimaste. In caso di conservazione presso terzi estranei alla operazione deve essere inoltre esibita l'attestazione di cui al comma 10 dell'art. 52 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633. Se la societa' scissa o quella designata non adempiono a tali obblighi o i soggetti da essa indicati si oppongono all'accesso o non esibiscono in tutto o in parte quanto ad essi richiesto, si applicano le disposizioni del comma 5 del suddetto articolo.
-
-15.
-
-Nei confronti della societa' soggetta all'IRPEG beneficiaria della scissione di una societa' non soggetta a tale imposta e nei confronti della societa' del secondo tipo beneficiaria della scissione di una societa' del primo tipo si applicano anche, in quanto possibile, rispettivamente i commi 3 e 4 dell'art. 122, considerando a tal fine la societa' scissa come trasformata per la quota di patrimonio netto trasferita alla beneficiaria.
-
-16.
-
-((COMMA SOPPRESSO DAL D. LGS. 8 OTTOBRE 1997, N.358)).
+Ai sensi di quanto disposto dall'art. 2, comma 4 del D.Lgs. 12 dicembre 2003, n. 344, il riferimento al presente articolo, da parte di norme vigenti alla data di entrata in vigore di cui al medesimo decreto, si intende alle corrispondenti disposizioni contenute nell'art. 173.

@@ -1,13 +1,11 @@
 Art. 20-bis.
 
-((
+((IL D.LGS. 12 DICEMBRE 2003, N.344 HA DISPOSTO LA TOTALE MODIFICA DEL PRESENTE PROVVEDIMENTO RIDEFINENDONE LA STRUTTURA DI TITOLI, CAPI ED ARTICOLI))
 
-1.
+((115))
 
-Il trasferimento all'estero della residenza o della sede dei soggetti che esercitano imprese commerciali, che comporti la perdita della residenza ai fini delle imposte sui redditi, costituisce realizzo, al valore normale, dei componenti dell'azienda o del complesso aziendale, salvo che non siano confluiti in una stabile organizzazione situata nel territorio dello Stato. La stessa disposizione si applica se successivamente i componenti confluiti nella stabile organizzazione situata nel territorio dello Stato ne vengano distolti. Si considerano in ogni caso realizzate, al valore normale, le plusvalenze relative alle stabili organizzazioni all'estero. Per le imprese individuali si applica l'articolo 16, comma 1, lettera g).
+-----------
 
-2.
+AGGIORNAMENTO (115)
 
-I fondi in sospensione d'imposta, inclusi quelli tassabili in caso di distribuzione, iscritti nell'ultimo bilancio prima del trasferimento della residenza o della sede, sono assoggettati a tassazione nella misura in cui non siano stati ricostituiti nel patrimonio contabile della predetta stabile organizzazione.
-
-))
+Ai sensi di quanto disposto dall'art. 2, comma 4 del D.Lgs. 12 dicembre 2003, n. 344, il riferimento al presente articolo, da parte di norme vigenti alla data di entrata in vigore di cui al medesimo decreto, si intende alle corrispondenti disposizioni contenute nell'art. 166.
