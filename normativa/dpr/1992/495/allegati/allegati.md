@@ -330,7 +330,7 @@ FIGURE
 
 Parte di provvedimento in formato grafico
 
-(6) (13) ((24))
+(6) (13) (24)
 
 TITOLO IV
 
@@ -340,9 +340,7 @@ DIPENDENTI DELLA DIREZIONE GENERALE M.C.T.C.
 
 ABILITATI AD EFFETTUARE ESAMI DI IDONEITA'
 
-___________________________________________________________________
-
-|ESAMI DI IDONEITA' RUOLO PROFILO REQUISITI | | DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita'| | |della professione | |o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida| | | | |di filoveicoli (Art.| |Architetto |Diploma di Laurea | |118 CdS, Comma 1), | |Direttore |in Architettura | |per il rilascio del | | |ed abilitazione | |certificato di | | |all'esercizio | |abilitazione al cari| | |della professione | |co ed allo scarico |_________|_________________|__________________| |delle merci pericolo| | | | |se (Art. 168 CdS, | | | | |Comma 2). | |Ingegnere |Diploma di Laurea | | | | |in Ingegneria ed | | | | |abilitazione | | | | |all'esercizio | | | | |della professione | | | VII |_________________|__________________| | | | | | | | |Architetto |Diploma di Laurea | | | | |in Architettura | | | | |ed abilitazione | | | | |all'esercizio | | | | |della professione | |____________________|_________|_________________|__________________| | | | |Diploma di Laurea | |Esami per la patente|DIRIGENTI| |o di istruzione | |di guida delle |AMM.VI | |Secondaria di | |categorie A e B | | |secondo grado. | |(Art. 116 CdS, Comma| | |Abilitazione agli | |3) e relativi esami | | |esami di idoneita'| |di revisione (Art. | | |rilasciata dalla | |128 CdS). | | |Direzione Generale| | |_________|_________________|della M.C.T.C. | | | |Direttore Amm.vo | | | | |Direttore Amm.vo | | | | |Cont. | | | | |Direttore | | | | |Statistico | | | | IX | | | | |_________|_________________| | | | |Funzionario | | | | |Amm.vo | | | | |Funzionario | | | | |Amm.vo Cont. | | | | |Funzionario | | | | VIII |Statistico | | | |_________|_________________| | | | |Collaboratore | | | | |Amm.vo | | | | |Coll. Amm.vo Cont| | | | |Collaboratore | | | | |Statistico | | | | VII |Capo Tecnico | | | | |Traduttore | | | | |Interprete | | |____________________|_________|_________________|__________________| | | |Assistente |Diploma di | |Esami per la patente| |Tecnico |istruzione | |di guida delle | |Assistente Amm.vo|Secondaria di | |categorie A e B | |Ragioniere |secondo grado. | |(Art. 116 CdS, Comma| |Assistente |Abilitazione agli | |3). | |Statistico |esami di idoneita'| | | VI |Assistente |rilasciata dalla | | | |Linguistico |Direzione Generale| | | |Programmatore |della M.C.T.C. | | | |Procedurista di | | | | |Organ. | | | | |Programmatore di | | | | |Gest. operativa | | | | |Capo Unita' | | | | |Operativa | | | | |consollista | | |____________________|_________|_________________|__________________|
+_____________________________________________________________________ |ESAMI DI IDONEITA' RUOLO PROFILO REQUISITI | | DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita'| | |della professione | |o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida| | | | |di filoveicoli (Art.| |Architetto |Diploma di Laurea | |118 CdS, Comma 1), | |Direttore |in Architettura | |per il rilascio del | | |ed abilitazione | |certificato di | | |all'esercizio | |abilitazione al cari| | |della professione | |co ed allo scarico |_________|_________________|__________________| |delle merci pericolo| | | | |se (Art. 168 CdS, | | | | |Comma 2). | |Ingegnere |Diploma di Laurea | | | | |in Ingegneria ed | | | | |abilitazione | | | | |all'esercizio | | | | |della professione | | | VII |_________________|__________________| | | | | | | | |Architetto |Diploma di Laurea | | | | |in Architettura | | | | |ed abilitazione | | | | |all'esercizio | | | | |della professione | |____________________|_________|_________________|__________________| | | | |Diploma di Laurea | |Esami per la patente|DIRIGENTI| |o di istruzione | |di guida delle |AMM.VI | |Secondaria di | |categorie A e B | | |secondo grado. | |(Art. 116 CdS, Comma| | |Abilitazione agli | |3) e relativi esami | | |esami di idoneita'| |di revisione (Art. | | |rilasciata dalla | |128 CdS). | | |Direzione Generale| | |_________|_________________|della M.C.T.C. | | | |Direttore Amm.vo | | | | |Direttore Amm.vo | | | | |Cont. | | | | |Direttore | | | | |Statistico | | | | IX | | | | |_________|_________________| | | | |Funzionario | | | | |Amm.vo | | | | |Funzionario | | | | |Amm.vo Cont. | | | | |Funzionario | | | | VIII |Statistico | | | |_________|_________________| | | | |Collaboratore | | | | |Amm.vo | | | | |Coll. Amm.vo Cont| | | | |Collaboratore | | | | |Statistico | | | | VII |Capo Tecnico | | | | |Traduttore | | | | |Interprete | | |____________________|_________|_________________|__________________| | | |Assistente |Diploma di | |Esami per la patente| |Tecnico |istruzione | |di guida delle | |Assistente Amm.vo|Secondaria di | |categorie A e B | |Ragioniere |secondo grado. | |(Art. 116 CdS, Comma| |Assistente |Abilitazione agli | |3). | |Statistico |esami di idoneita'| | | VI |Assistente |rilasciata dalla | | | |Linguistico |Direzione Generale| | | |Programmatore |della M.C.T.C. | | | |Procedurista di | | | | |Organ. | | | | |Programmatore di | | | | |Gest. operativa | | | | |Capo Unita' | | | | |Operativa | | | | |consollista | | |____________________|_________|_________________|__________________|
 
 Modello IV 1 Art. 307
 
@@ -468,67 +466,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-L. 127.000
+((€68,90))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-L. 254.000
+((€137,79))
 
 C
 
 Come al punto A per gare fuori programma
 
-L. 254.000
+((€137,79))
 
 D
 
 Come al punto B per gare fuori programma
 
-L. 508.000
+((€275,58))
 
 E
 
 Approvazione dispositivi segnaletici
 
-L. 635.000
+((€344,48))
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-L. 318.000
+((€172,24))
 
 G
 
 Omologazione dispositivi segnaletici
 
-L. 1.270.000
+((€688,95))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-L. 635.000
+((€344,48))
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-L. 1.270.000
+((€688,95))
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-L. 1.270.000
+((€688,95))
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-L. 1.270.000
+((€688,95))
 
 N
 
@@ -540,15 +538,15 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-L. 635.000
+((€344,48))
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-L. 1.905.000
+((€1.033,43))
 
-(3)(7)(16)(22)
+(3)(7)(16)(22)((25))
 
 --------------
 
@@ -903,3 +901,9 @@ Il Decreto 5 gennaio 2001, (in G.U. 1/2/2001, n. 26) ha disposto (con l'art. 1, 
 AGGIORNAMENTO (24)
 
 Il D.P.R. 24 novembre 2001, n. 474 ha disposto (con l'art. 4, comma 1, lettera b)) che dalla data di entrata in vigore del medesimo D.P.R., sono abrogate le figure III 4/o, III 4/p, III 4/q e III 4/r degli allegati relativi al titolo III.
+
+---------------
+
+AGGIORNAMENTO (25)
+
+Il Decreto 7 gennaio 2003 (in G.U. 24/03/2003, n. 69), ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata a decorrere dal 1 gennaio 2003".
