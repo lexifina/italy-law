@@ -8,7 +8,7 @@ PRODOTTI AGRICOLI E ITTICI
 
 1) Cavalli, asini, muli e bardotti, vivi (v. d. 01.01);
 
-2) animali vivi della specie bovina, compresi gli animali del genere bufalo, suina, ovina e caprina (v. d. 01.02 - 01.03 - 01.04);
+2) animali vivi della specie bovina, compresi gli animali del genere bufalo, suina, ovina e caprina (v. d. 01.02 - 01.03 - 01.04);((30))
 
 3) volatili da cortile vivi; volatili da cortile morti, commestibili, freschi e refrigerati (v. d. 01.05 - ex 02.02);
 
@@ -118,17 +118,19 @@ d. ex 14.01 - ex 14.03);
 
 55) sisal greggia (v.d. ex 57.04).
 
+((56) olio essenziale non deterpenato di mentha piperita)).((31))
+
 PARTE II
 
 ALTRI PRODOTTI
 
-1) Carni, frattaglie e parti commestibili, degli animali della specie equina, asinina, mulesca e bovina (compreso il genere bufalo), suina, ovina e caprina, fresche, refrigerate, congelate o surgelate, salate o in salamoia, secche o affumicate (v.d. 02.01 - ex 02.06);
+1) Carni, frattaglie e parti commestibili, degli animali della specie equina, asinina, mulesca e bovina (compreso il genere bufalo), suina, ovina e caprina, fresche, refrigerate, congelate o surgelate, salate o in salamoia, secche o affumicate (v.d. 02.01 - ex 02.06);((30))
 
 2) volatili da cortile morti, loro parti e frattaglie, compresi i fegati, commestibili, congelati o surgelati (v. d. ex 02.02 - ex 02.03);
 
 3) carni, frattaglie e parti, commestibili, congelate o surgelate di conigli domestici, piccioni, lepri, pernici e fagiani (v.d. ex 02.04);
 
-4) lardo, compresa la ventresca e compreso il grasso di maiale non pressato ne' fuso, fresco, refrigerato, congelato o surgelato, salato o in salamoia, secco o affumicato; grasso di volatili congelato o surgelato (v.d. ex 02.05 - ex 02.06);
+4) lardo, compresa la ventresca e compreso il grasso di maiale non pressato ne' fuso, fresco, refrigerato, congelato o surgelato, salato o in salamoia, secco o affumicato; grasso di volatili congelato o surgelato (v.d. ex 02.05 - ex 02.06);((30))
 
 5) pesci, crostacei e molluschi, compresi i testacei (anche separati dal loro guscio o dalla loro conchiglia), congelati o surgelati (v. d. ex 03.01 - ex 03.03);
 
@@ -164,7 +166,7 @@ ALTRI PRODOTTI
 
 21) farine di semi e di frutti oleosi, non disoleate, esclusa la farina di senapa (v. d. 12.02);
 
-22) succhi ed estratti vegetali di luppolo, manna (v. d. ex 13.03) 23)strutto ed altri grassi di maiale pressati o fusi; grasso di oca e di altri volatili, pressato o fuso (v.d. 15.01);
+22) succhi ed estratti vegetali di luppolo, manna (v. d. ex 13.03) 23)strutto ed altri grassi di maiale pressati o fusi; grasso di oca e di altri volatili, pressato o fuso (v.d. 15.01);((30))
 
 24) sevi (della specie bovina, ovina e caprina) greggi o fusi, compresi i sevi detti "primo sugo, destinati all'alimentazione umana od animale (v. d. ex 15.02);
 
@@ -180,7 +182,7 @@ ALTRI PRODOTTI
 
 30) margarina, imitazioni dello strutto ed altri grassi alimentari preparati (v. d. 15.13);
 
-31) salsicce, salami e simili, di carni, di frattaglie o di sangue (v. d. 16.01);
+31) salsicce, salami e simili, di carni, di frattaglie o di sangue (v. d. 16.01);((30))
 
 32) altre preparazioni e conserve di carni o di frattaglie ad esclusione di quelle di fegato d'oca o di anatra e di quelle di selvaggina (v. d. ex 16.02);
 
@@ -194,11 +196,15 @@ ALTRI PRODOTTI
 
 37) melassi destinati all'alimentazione umana od animale (v. d. ex 17.03);
 
-38) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10) (11)
+(( 38) prodotti a base di zucchero non contenenti cacao (caramelle, boli di gomma, pastigliaggi, torrone e simili) in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 17.04) ));((31))
 
-39) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10) (11)
+((39) cacao in polvere non zuccherato (v.d. 18.05);))
 
-40) preparazioni alimentari contenenti cacao in confezioni di carta, cartone, plastica, banda stagnata, alluminio o vetro (ex v.d. 18.06);(10) (11)
+((31))
+
+((40) cioccolato ed altre preparazioni alimentari contenenti cacao in confezioni non di pregio quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 18.06);))
+
+((31))
 
 41) estratti di malto (v. d. 19.01);
 
@@ -280,7 +286,9 @@ d. 23.03);
 
 78) prodotti farmaceutici per la medicina umana o veterinaria, inclusi i vaccini, nonche' prodotti la cui vendita deve essere obbligatoriamente effettuata dalle farmacie;
 
-79) libri, compresi quelli di antiquariato; edizioni musicali a stampa, carte geografiche; materiali audiovisivi per uso didattico; periodici aventi carattere prevalentemente politico o sindacale o culturale o religioso o sportivo;((30))
+((79) libri, compresi quelli di antiquariato; edizioni musicali a stampa, carte geografiche; materiali audiovisivi e strumenti musicali per uso didattico; periodici aventi carattere prevalentemente politico o sindacale o culturale o religioso o sportivo;))
+
+((31))
 
 80) materiali e prodotti dell'industria lapidea in qualsiasi forma o grado di lavorazione;
 
@@ -313,6 +321,8 @@ SERVIZI
 6) somministrazioni di alimenti e bevande effettuate nelle mense aziendali o mediante distributori automatici collocati in stabilimenti e uffici;(23)
 
 7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda.(23)
+
+((8) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico.))
 
 (1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10) (11)
 
@@ -361,3 +371,13 @@ Ha inoltre disposto (con l'art. 3, comma 4) che "Le integrazioni e correzioni ap
 AGGIORNAMENTO (30)
 
 Il D.L. 31 ottobre 1980, n. 693, convertito con modificazioni dalla L. 22 dicembre 1980, n. 891, ha disposto (con l'art. 10, comma 4) che "Per le cessioni e le importazioni di libri, esclusi quelli di antiquariato, delle edizioni musicali a stampa e delle carte geografiche indicate al n. 79 della tabella A, parte seconda, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del due per cento".
+
+Ha inoltre disposto (con l'art. 9, commi 1 e 2) che "Per le cessioni e le importazioni degli animali vivi della specie suina, indicati nella tabella A, parte prima, n. 2), allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del quindici per cento.
+
+Per le cessioni e le importazioni delle carni e parti commestibili, escluse le frattaglie, degli animali della specie suina, fresche, refrigerate, congelate o surgelate, salate o in salamoia, secche o affumicate indicate nella tabella A, parte seconda, n. 1, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, nonche' per quelle di tutti gli altri prodotti di origine anche parzialmente suina indicati ai numeri 4), 23) e 31) della stessa tabella A , parte seconda, destinati alla alimentazione umana, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del quindici per cento".
+
+---------------
+
+AGGIORNAMENTO (31)
+
+La L. 22 dicembre 1980, n. 889 ha disposto (con l'art. 15, comma 1) che le modifiche hanno effetto dal 1 gennaio 1981.
