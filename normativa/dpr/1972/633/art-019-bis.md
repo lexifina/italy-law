@@ -12,7 +12,7 @@ In caso di cessione del bene durante il quadriennio, la rettifica e' operata in 
 
 Agli effetti del presente articolo non sono considerati ammortizzabili i beni per i quali il coefficiente d'ammortamento stabilito ai sensi del decreto del Presidente della Repubblica 29 settembre 1973, n. 597, non e' inferiore al venticinque per cento.(20)
 
-((Agli effetti del presente decreto sono considerati ammortizzabili i fabbricati e le porzioni di fabbricati, destinati ad uso di civile abitazione, costruiti da imprese per la vendita, locazione o affitto)).
+((COMMA ABROGATO DAL D.L. 2 MARZO 1989, N. 69, CONVERTITO CON MODIFICAZIONI DALLA L. 27 APRILE 1989, N. 154)).
 
 ---------------
 
