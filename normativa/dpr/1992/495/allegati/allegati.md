@@ -1,8 +1,6 @@
 ALLEGATI
 
-Gli allegati richiamati nel testo del presente regolamento sono
-
-ordinati in gruppi corrispondenti ai singoli Titoli.
+Gli allegati richiamati nel testo del presente regolamento sono ordinati in gruppi corrispondenti ai singoli Titoli.
 
 Ogni gruppo e' organizzato in:
 
@@ -14,9 +12,7 @@ Ogni gruppo e' organizzato in:
 
 4) Figure
 
-N.B. - Per le misure dei simboli e delle iscrizioni contenute all'interno dei segnali stradali e non codificate nelle tabelle si dovra' procedere per ingrandimento fotografico, essendo i segnali
-
-stessi riprodotti in scala.
+N.B. - Per le misure dei simboli e delle iscrizioni contenute all'interno dei segnali stradali e non codificate nelle tabelle si dovra' procedere per ingrandimento fotografico, essendo i segnali stessi riprodotti in scala.
 
 TITOLO I
 
@@ -146,31 +142,31 @@ A
 
 Nulla osta per gare fra motoveicoli da includere nel programma annuale (per ciascuna gara)
 
-£ 100.000
+£((108.000))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-£ 200.000
+£((216.000))
 
 C
 
 Come al punto A per gare fuori programma
 
-£ 200.000
+£((216.000))
 
 D
 
 Come al punto B per gare fuori programma
 
-£ 400.000
+£((432.000))
 
 E
 
 Approvazione dispositivi segnaletici
 
-£ 500.000
+£((540.000))
 
 F
 
@@ -182,37 +178,37 @@ G
 
 Omologazione dispositivi segnaletici
 
-£ 1.000.000
+£((1.080.000))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-£ 500.000
+£((540.000))
 
 I
 
 Approvazione mezzi tecnici di controllo
 
-£ 1.000.000
+£((1.080.000))
 
 L
 
 Approvazione mezzi tecnici di regolazione del traffico
 
-£ 1.000.000
+£((1.080.000))
 
 M
 
 Approvazione mezzi per l'accertamento delle violazioni
 
-£ 1.000.000
+£((1.080.000))
 
 N
 
 Approvazione mezzi per il controllo automatico delle violazioni
 
-£ 2.000.000
+£((2.160.000))
 
 O
 
@@ -224,22 +220,30 @@ P
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-£ 1.500.000
+£((1.620.000))
 
 Q
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali orizzontali
 
-£ 1.000.000
+£((1.080.000))
 
 R
 
-Autorizzazione all~ imprese per la fabbricazione dri sfgnali stradali luminosi
+Autorizzazione alle imprese per la fabbricazione dei segnali stradali luminosi
 
-£ 2.000.000
+£((2.160.000))
 
 S
 
 Verifica biennale del ,possesso dei requisiti per ciascuna autorizzazione di cui ai punti P, Q, R.
 
 £ 500.000
+
+((3))
+
+--------------
+
+AGGIORNAMENTO (3)
+
+Il Decreto 27 dicembre 1994 (in G.U. 30/12/1994, n. 304) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 1995".
