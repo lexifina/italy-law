@@ -164,9 +164,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748; organismi considerati utili per la lotta biologica in agricoltura; (90)
 
-20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;(62)
+20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;
 
-21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota;(65)
+21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
 
 21-bis) costruzioni rurali destinate ad uso abitativo del proprietario del terreno o di altri addetti alle coltivazioni dello stesso o all'allevamento del bestiame e alle attivita' connesse, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione, sempre che ricorrano le condizioni di cui all'articolo 9, comma 3, lettere c) ed e), del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133;
 
@@ -476,7 +476,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
 
-123) spettacoli cinematografici, spettacoli sportivi per ingressi di prezzo fino a lire 25.000 nette, spettacoli teatrali elencati al n. 4 della tariffa allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, spettacoli di burattini e marionette ovunque tenuti e attivita' circensi e dello spettacolo viaggiante;
+((123) Spettacoli teatrali di qualsiasi tipo, compresi opere liriche, balletto, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali; attivita' circensi e dello spettacolo viaggiante, spettacoli di burattini e marionette ovunque tenuti;))
+
+((106))
 
 123-bis) servizi telefonici resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
 
@@ -516,9 +518,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;(69)
 
-127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto ((, nonche' prestazioni di gestione di impianti di fognatura e depurazione)); (90)
-
-127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari. (90)
+127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto, nonche' prestazioni di gestione di impianti di fognatura e depurazione; (90) 127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari. (90)
 
 (58)
 
@@ -661,3 +661,9 @@ Il D.Lgs. 2 settembre 1997, n. 313 ha disposto (con l'art. 11, comma 8) che le m
 AGGIORNAMENTO (90)
 
 Il D.L. 29 settembre 1997, n. 328, convertito con modificazioni dalla L. 29 novembre 1997, n. 410 ha disposto (con l'art. 1, comma 7) che le presenti modifiche si applicano a decorrere dal 1 ottobre 1997.
+
+---------------
+
+AGGIORNAMENTO (106)
+
+Il D.Lgs. 26 febbraio 1999, n. 60 ha disposto (con l'art. 22, comma 1) che la presente modifica si applica dal 1 gennaio 2000.
