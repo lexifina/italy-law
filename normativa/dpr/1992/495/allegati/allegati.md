@@ -292,19 +292,15 @@ TABELLA III 2 ART. 250 - CARATTERI PER I CONTRASSEGNI DEI CICLOMOTORI
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/a ART. 257 - CARATTERI PER ((TARGHE PER RIMORCHI TRAINATI DA AUTOVEICOLI)), PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, PER RIMORCHI "ESCURSIONISTI ESTERI"
+TABELLA III 3/a ART. 257 - CARATTERI PER TARGHE PER RIMORCHI TRAINATI DA AUTOVEICOLI, PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, PER RIMORCHI "ESCURSIONISTI ESTERI"
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/b ART. 257 - CARATTERI PER TARGHE ((...)) RIPETITRICI PER VEICOLI TRAINATI DA AUTOVEICOLI E PROVA AUTOVEICOLI E LORO RIMORCHI
+TABELLA III 3/b ART. 257 - CARATTERI PER TARGHE RIPETITRICI PER VEICOLI TRAINATI DA AUTOVEICOLI E PROVA AUTOVEICOLI E LORO RIMORCHI
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/c ART. 257 - CARATTERI PER TARGHE PER ((...)) MACCHINE AGRICOLE SEMOVENTI MACCHINE OPERATRICI SEMOVENTI;PER TARGHE RIPETITRICI PER RIMORCHI AGRICOLI E PER MACCHINE OPERATRICI TRAINATE;
-
-PER TARGHE PROVA PER ((...)) MACCHINE AGRICOLE, MACCHINE OPERATRICI;
-
-PER TARGHE PER MOTOVEICOLI "ESCURSIONISTI ESTERI"
+TABELLA III 3/c ART. 257 - CARATTERI PER TARGHE PER MACCHINE AGRICOLE SEMOVENTI MACCHINE OPERATRICI SEMOVENTI;PER TARGHE RIPETITRICI PER RIMORCHI AGRICOLI E PER MACCHINE OPERATRICI TRAINATE; PER TARGHE PROVA PER MACCHINE AGRICOLE, MACCHINE OPERATRICI; PER TARGHE PER MOTOVEICOLI "ESCURSIONISTI ESTERI"
 
 Parte di provvedimento in formato grafico
 
@@ -312,17 +308,17 @@ TABELLA III 3/d ART. 257 - CARATTERI PER TARGHE PER AUTOVEICOLI "ESCURSIONISTI E
 
 Parte di provvedimento in formato grafico
 
-((TABELLA III 3/e ART. 257 - CARATTERI PER
+TABELLA III 3/e ART. 257 - CARATTERI PER
 
-TARGHE POSTERIORI PER AUTOVEICOLI))
+TARGHE POSTERIORI PER AUTOVEICOLI
 
-((Parte di provvedimento in formato grafico))
+Parte di provvedimento in formato grafico
 
-((TABELLA III 3/f ART. 257 - CARATTERI PER TARGHE
+TABELLA III 3/f ART. 257 - CARATTERI PER TARGHE
 
-PER MOTOVEICOLI ED ANTERIORI PER AUTOVEICOLI))
+PER MOTOVEICOLI ED ANTERIORI PER AUTOVEICOLI
 
-((Parte di provvedimento in formato grafico))
+Parte di provvedimento in formato grafico
 
 TABELLA III 4 ART. 274/277 - DECELERAZIONE MEDIA DELLE MACCHINE AGRICOLE SEMOVENTI
 
@@ -332,7 +328,7 @@ FIGURE
 
 Parte di provvedimento in formato grafico
 
-(6) ((13))
+(6) (13)
 
 TITOLO IV
 
@@ -468,67 +464,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-L. 117.000
+L. ((121.000))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-L. 235.000
+L. ((242.000))
 
 C
 
 Come al punto A per gare fuori programma
 
-L. 235.000
+L. ((242.000))
 
 D
 
 Come al punto B per gare fuori programma
 
-L. 470.000
+L. ((485.000))
 
 E
 
 Approvazione dispositivi segnaletici
 
-L. 587.000
+L. ((606.000))
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-L. 294.000
+L. ((303.000))
 
 G
 
 Omologazione dispositivi segnaletici
 
-L. 1.175.000
+L. ((1.500.000))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-L. 587.000
+L. ((606.000))
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-L.1.762.000
+L.((1.500.000))
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-L.1.762.000
+L.((1.500.000))
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-L.1.175.000
+L.((1.500.000))
 
 N
 
@@ -540,7 +536,7 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-L.1.762.000
+L. ((606.000))
 
 P
 
@@ -548,7 +544,7 @@ Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui
 
 L. 587.000
 
-(3)(7)
+(3)(7)((16))
 
 --------------
 
@@ -885,3 +881,9 @@ AGGIORNAMENTO (13)
 Il D.P.R. 4 settembre 1998, n. 355 ha disposto (con l'art. 8, comma 1, lettera e)) che le figure III 4/a , III 4/b , III 4/c e III 4/e sono sostituite dalle seguenti:
 
 Parte di provvedimento in formato grafico
+
+---------------
+
+AGGIORNAMENTO (16)
+
+Il Decreto 23 dicembre 1998, ha disposro (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnicoamministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 1999".
