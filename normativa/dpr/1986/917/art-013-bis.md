@@ -16,9 +16,9 @@ gli interessi passivi, e relativi oneri accessori, nonche' le quote di rivalutaz
 
 c)
 
-((Le spese sanitarie, per la parte che eccede lire 250 mila.
+Le spese sanitarie, per la parte che eccede lire 250 mila.
 
-Dette spese sono costituite esclusivamente dalle spese mediche, diverse da quelle indicate nell'articolo 10, comma 1, lettera b), e dalle spese chirurgiche, per prestazioni specialistiche e per protesi dentarie e sanitarie in genere. Le spese riguardanti i mezzi necessari alla deambulazione, alla locomozione e al sollevamento di portatori di menomazioni funzionali permanenti si assumono integralmente.)) Tra i mezzi necessari per la locomozione di portatori di menomazioni funzionali permanenti si comprendono le automobili di cilindrata fino a 2000 centimetri cubici, se con motore a benzina, e fino a 2500 centimetri cubici, se con motore diesel, adattate ad invalidi, per ridotte o impedite capacita' motorie, anche se prodotte in serie. Si considerano rimaste a carico del contribuente anche le spese rimborsate per effetto di contributi o premi di assicurazione da lui versati e per i quali non spetta la detrazione d'imposta o che non sono deducibili dal suo reddito complessivo ne' dai redditi che concorrono a formarlo. Si considerano, altresi', rimaste a carico del contribuente le spese rimborsate per effetto di contributi o premi che, pur essendo versati da altri, concorrono a formare il suo reddito, salvo che il datore di lavoro ne abbia riconosciuto la detrazione in sede di ritenuta; ((65))
+Dette spese sono costituite esclusivamente dalle spese mediche, diverse da quelle indicate nell'articolo 10, comma 1, lettera b), e dalle spese chirurgiche, per prestazioni specialistiche e per protesi dentarie e sanitarie in genere. Le spese riguardanti i mezzi necessari alla deambulazione, alla locomozione e al sollevamento di portatori di menomazioni funzionali permanenti si assumono integralmente. Tra i mezzi necessari per la locomozione di portatori di menomazioni funzionali permanenti si comprendono le automobili di cilindrata fino a 2000 centimetri cubici, se con motore a benzina, e fino a 2500 centimetri cubici, se con motore diesel, adattate ad invalidi, per ridotte o impedite capacita' motorie, anche se prodotte in serie. Si considerano rimaste a carico del contribuente anche le spese rimborsate per effetto di contributi o premi di assicurazione da lui versati e per i quali non spetta la detrazione d'imposta o che non sono deducibili dal suo reddito complessivo ne' dai redditi che concorrono a formarlo. Si considerano, altresi', rimaste a carico del contribuente le spese rimborsate per effetto di contributi o premi che, pur essendo versati da altri, concorrono a formare il suo reddito, salvo che il datore di lavoro ne abbia riconosciuto la detrazione in sede di ritenuta; (65)
 
 d)
 
@@ -45,6 +45,10 @@ le erogazioni liberali in denaro a favore dello Stato, di enti o istituzioni pub
 i)
 
 le erogazioni liberali in denaro, per importo non superiore al 2 per cento del reddito complessivo dichiarato, a favore di enti o istituzioni pubbliche, fondazioni e associazioni legalmente riconosciute che senza scopo di lucro svolgono esclusivamente attivita' nello spettacolo, effettuate per la realizzazione di nuove strutture, per il restauro ed il potenziamento delle strutture esistenti, nonche' per la produzione nei vari settori dello spettacolo. Le erogazioni non utilizzate per tali finalita' dal percipiente entro il termine di due anni dalla data del ricevimento affluiscono, nella loro totalita', all'entrata dello Stato. (60)
+
+((1-bis. Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni liberali in denaro in favore dei partiti e movimenti politici per importi compresi tra 500.000 e 50 milioni di lire effettuate mediante versamento bancario o postale))
+
+((68))
 
 2.
 
@@ -83,3 +87,9 @@ Il D. Lgs. 29 giugno 1996, n. 367 ha disposto (con l'art. 25, comma 2) che "Per 
 AGGIORNAMENTO (65)
 
 La L. 23 dicembre 1996, n. 662 ha disposto (con l'art. 3, comma 3) che la presente modifica si applica a decorrere dal periodo di imposta in corso alla data del 31 dicembre 1996.
+
+---------------
+
+AGGIORNAMENTO (68)
+
+La L. 2 gennaio 1997, n. 2 ha disposto (con l'art. 5, comma 2) che "Le disposizioni di cui all'articolo 13-bis, comma 1-bis, del citato testo unico approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, introdotte dal comma 1 del presente articolo, si applicano per le erogazioni liberali effettuate a decorrere dal periodo di imposta in corso alla data di entrata in vigore della presente legge".
