@@ -6,15 +6,15 @@ di controllo dei ciclomotori
 
 Appendice II - Art. 199 Caratteristiche costruttive dei quadrici a motore
 
-Appendice III ((- Art. 219 Valore massimo della massa rimorchiabile e sua determinazione
+Appendice III - Art. 219 Valore massimo della massa rimorchiabile e sua determinazione
 
 Procedure per l'agganciamento dei
 
-rimorchi))
+rimorchi
 
-Appendice IV ((- Art. 225 Dispositivi di segnalazione visiva dei
+Appendice IV - Art. 225 Dispositivi di segnalazione visiva dei
 
-velocipedi))
+velocipedi
 
 Appendice V - Art. 227 Caratteristiche costruttive e funzionali dei veicoli a motore e loro rimorchi
 
@@ -30,7 +30,9 @@ Appendice IX - Art. 238 Elementi su cui devono essere effettuati controlli tecni
 
 Appendice X - Art. 241 Attrezzature delle imprese abilitate all revisione dei veicoli
 
-Appendice XI - Art. 255 Targhe provvisorie di circolazione
+((Appendice XI - articoli 255 e 256 (Sigle di individuazione degli uffici provinciali della M.C.T.C. e sigle
+
+di individuazione delle province) ))
 
 Appendice XII - Art. 257 Criteri per la formazione dei dati delle targhe dei veicoli a motore e dei
 
@@ -50,9 +52,9 @@ APPENDICE I - Art. 198
 
 (Caratteristiche costruttive e modalita' di controllo dei ciclomotori)
 
-1. Le caratteristiche costruttive dei ciclomotori ((dotati di
+1. Le caratteristiche costruttive dei ciclomotori dotati di
 
-motore termico)) di cui all'articolo 198 sono le seguenti:
+motore termico di cui all'articolo 198 sono le seguenti:
 
 a) Silenziatore di aspirazione: la sezione totale delle luci di ammissione non deve essere inferiore a 1,1 volte quella del diffusore del carburatore.
 
@@ -70,29 +72,31 @@ g) Cilindro e testa: non vi devono essere discontinuita' artificiali nei condott
 
 h) Sistema di scarico: la parte del tubo di scarico che si trova all'interno del silenziatore deve essere saldata con la parte esterna del tubo stesso e comunque inamovibile.
 
-i) ((LETTERA SOPPRESSA DAL D.P.R. 16 SETTEMBRE 1996, N. 610)).
+i) LETTERA SOPPRESSA DAL D.P.R. 16 SETTEMBRE 1996, N. 610.
 
 APPENDICE II - Art. 199
 
 (Caratteristiche costruttive dei quadricicli a motore)
 
-1. Le caratteristiche costruttive del ((motore termico di cui
+1. Le caratteristiche costruttive del motore termico di cui
 
-possono essere dotati i)) quadricicli sono le seguenti:
+possono essere dotati i quadricicli sono le seguenti:
 
-a) numero massimo di cilindri: 2 ((...)) ;
+a) numero massimo di cilindri: 2 ;
 
 b) cilindrata massima: 300 cm(Elevato al Cubo) per motori ad accensione comandata a due tempi, 550 cm(Elevato al Cubo) per motori ad accensione comandata a quattro tempi, con esclusione della sovralimentazione in ambedue i casi; 800 cm(Elevato al Cubo) per motori ad accensione spontanea;
 
 c) sezione minima del carburatore o dei carburatori (Venturi) non ottenuta con boccole ad inserimento forzato o facilmente asportabili;
 
-d) sezione totale delle valvole di aspirazione di ogni cilindro dei motori a 4 tempi non superiore a 1,3 volte la sezione minima del carburatore, come definita ((alla lettera c) )) ;
+d) sezione totale delle valvole di aspirazione di ogni cilindro dei motori a 4 tempi non superiore a 1,3 volte la sezione minima del carburatore, come definita alla lettera c);
 
-e) sezione minima del condotto nella testa di ogni cilindro dei motori a 4 tempi non superiore alla sezione minima del carburatore, come definita ((alla lettera c) )) ;
+e) sezione minima del condotto nella testa di ogni cilindro dei motori a 4 tempi non superiore alla sezione minima del carburatore, come definita alla lettera c) ;
 
 f) per i motori a 2 tempi, sezione minima dei condotti non
 
-superiore alla sezione minima del carburatore, come definita ((alla lettera c) )) ;
+superiore alla sezione minima del carburatore, come definita alla
+
+lettera c) ;
 
 g) per i motori diesel, dispositivo di limitazione del regime massimo a vuoto del motore realizzato con una tolleranza di (Piu' o Meno) 150 giri/minuto;
 
@@ -108,7 +112,7 @@ n) spessore della guarnizione della testa non superiore a 1,8 mm e di quella tra
 
 2. Le caratteristiche tecniche della paratia di divisione del vano cabina devono assicurare che:
 
-a) sia solidale alla struttura del veicolo e fissata a non piu' di 25 cm di distanza ((dal sedile)) di guida nella posizione di
+a) sia solidale alla struttura del veicolo e fissata a non piu' di 25 cm di distanza dal sedile di guida nella posizione di
 
 massimo arretramento;
 
@@ -120,7 +124,7 @@ APPENDICE III - Art. 219
 
 (Valore massimo della massa rimorchiabile e sua determinazione.
 
-Procedure per l'agganciamento dei ((veicoli)) )
+Procedure per l'agganciamento dei veicoli)
 
 1. Il valore massimo ammissibile della massa rimorchiabile e' limitato dal rapporto tra la massa complessiva a pieno carico del rimorchio e la massa complessiva a pieno carico della motrice, costituenti un complesso di veicoli. Detto rapporto, arrotondato ai 100 kg, non deve superare:
 
@@ -128,25 +132,31 @@ a) 1,45 se il complesso di veicoli e' provvisto di dispositivo di frenatura di t
 
 b) 0,8 se il complesso di veicoli non e' provvisto di dispositivo di frenatura di tipo continuo ed automatico. Per le autovetture, per gli autoveicoli per trasporto promiscuo di persone e cose e per le autocaravan, in ogni caso, il valore della massa rimorchiabile non puo' essere superiore al valore della tara (massa del veicolo in ordine di marcia piu' il conducente) di tali veicoli;
 
-((c) 0,5 nei casi in cui il veicolo trainato non sia provvisto di dispositivo di frenatura.))
+c) 0,5 nei casi in cui il veicolo trainato non sia provvisto
+
+di dispositivo di frenatura.
 
 2. Per gli autoarticolati i valori massimi di cui sopra si riferiscono al rapporto tra la massa massima sugli assi del semirimorchio e la tara del trattore aumentata del carico massimo gravante sulla ralla. Per massa rimorchiabile del trattore si deve comunque intendere la massa complessiva a pieno carico del semirimorchio.
 
-((3. Non e' ammesso il traino di veicoli privi di idonei dispositivi di frenatura, qualora prescritti, salvo quanto previsto dall'articolo 63, comma 2, del codice.))
+3. Non e' ammesso il traino di veicoli privi di idonei dispositivi di frenatura, qualora prescritti, salvo quanto previsto dall'articolo 63, comma 2, del codice.
 
-((4. Per i veicoli eccezionali o adibiti ai trasporti eccezionali, eccedenti i limiti previsti dall'articolo 62 del codice, il valore della massa rimorchiabile e le relative prove sono stabilite secondo le norme previste dall'appendice I al titolo I.))
+4. Per i veicoli eccezionali o adibiti ai trasporti eccezionali,
+
+eccedenti i limiti previsti dall'articolo 62 del codice, il valore della massa rimorchiabile e le relative prove sono stabilite secondo le norme previste dall'appendice I al titolo I
 
 5. Le prove per la determinazione della massa rimorchiabile, da effettuarsi a pieno carico, sono dirette ad accertare:
 
 a) che il complesso dei veicoli possa avviarsi su pendenza non inferiore all'8%;
 
-b) che il complesso dei veicoli possa marciare ad una velocita' che non differisca piu' del 10% dalla velocita' corrispondente al numero di giri di potenza massima del motore, con il rapporto piu' elevato della trasmissione, su pendenza non inferiore all'1%; l'accertamento puo' essere effettuato verificando che l'accelerazione media su strada piana non sia inferiore a 0,1 m/sec(Elevato al Quadrato), nel campo di utilizzazione del rapporto piu' alto della trasmissione fra i regimi di coppia massima e di potenza massima. ((Qualora nella prova, per qualsiasi motivo, compresa l'eventuale
+b) che il complesso dei veicoli possa marciare ad una velocita' che non differisca piu' del 10% dalla velocita' corrispondente al numero di giri di potenza massima del motore, con il rapporto piu' elevato della trasmissione, su pendenza non inferiore all'1%; l'accertamento puo' essere effettuato verificando che l'accelerazione media su strada piana non sia inferiore a 0,1 m/sec(Elevato al Quadrato), nel campo di utilizzazione del rapporto piu' alto della trasmissione fra i regimi di coppia massima e di potenza massima.
 
-presenza di limitatori di velocita' approvati dalla Direzione generale della M.C.T.C., il regime di velocita' massima non sia superiore almeno del 7% a quello di potenza massima del motore, la prova sara' limitata al regime di velocita' massima ridotta del 7%;))
+Qualora nella prova, per qualsiasi motivo, compresa l'eventuale
 
-((c) L'accertamento di cui alla lettera b) non si effettua nel caso degli autoarticolati, autosnodati, autotreni e filotreni per i quali sia verificato che il rapporto tra la potenza massima del motore e
+presenza di limitatori di velocita' approvati dalla Direzione generale della M.C.T.C., il regime di velocita' massima non sia superiore almeno del 7% a quello di potenza massima del motore, la prova sara' limitata al regime di velocita' massima ridotta del 7%;
 
-la massa totale del complesso non sia inferiore a 5,88 kW/t.))
+c) L'accertamento di cui alla lettera b) non si effettua nel caso degli autoarticolati, autosnodati, autotreni e filotreni per i quali sia verificato che il rapporto tra la potenza massima del motore e
+
+la massa totale del complesso non sia inferiore a 5,88 kW/t.
 
 6. Per effettuare il traino di un rimorchio o di un semirimorchio e' necessario che:
 
@@ -158,9 +168,13 @@ c) i dispositivi di frenatura dei due veicoli del complesso veicolare siano comp
 
 d) i sistemi di attacco delle giunzioni dei dispositivi di frenatura e d'illuminazione e segnalazione visiva siano compatibili tra loro;
 
-e) le dimensioni dei singoli veicoli o del complesso veicolare non superino i limiti di cui all'articolo 61 del codice, fatta eccezione per i veicoli adibiti al trasporto di ((veicoli, di containers e di animali vivi)) di cui all'articolo 10, comma 3,
+e) le dimensioni dei singoli veicoli o del complesso veicolare non superino i limiti di cui all'articolo 61 del codice, fatta
 
-((lettere d), e) e g),)) del codice, quando per tali veicoli
+eccezione per i veicoli adibiti al trasporto di veicoli, di
+
+containers e di animali vivi di cui all'articolo 10, comma 3,
+
+lettere d), e) e g), del codice, quando per tali veicoli
 
 non ricorra l'obbligo dell'autorizzazione alla circolazione ai sensi del comma 6 dello stesso articolo;
 
@@ -238,11 +252,11 @@ APPENDICE V - Art. 227
 
 A - Masse, dimensioni ed allestimenti
 
-((a) Massa in ordine di marcia (tara).
+a) Massa in ordine di marcia (tara).
 
 b) Massa massima tecnicamente ammissibile.
 
-c) Masse massime sugli assi.))
+c) Masse massime sugli assi.
 
 d) Dimensioni massime di ingombro.
 
@@ -268,7 +282,7 @@ a) Determinazione velocita' calcolata.
 
 b) Verifica della velocita' massima.
 
-((c) Per il motore: numero cilindri, cilindrata, ciclo di funzionamento, potenza e coppia massima e relativi numeri di giri, alimentazione, combustibile.))
+c) Per il motore: numero cilindri, cilindrata, ciclo di funzionamento, potenza e coppia massima e relativi numeri di giri, alimentazione, combustibile.
 
 d) Determinazione consumo combustibile.
 
@@ -310,7 +324,7 @@ n) Tergilavacristallo parabrezza.
 
 o) Cerchi e ruote.
 
-((p) Pneumatici e sospensioni.))
+p) Pneumatici e sospensioni.
 
 q) Sistemazione dei pedali di comando.
 
@@ -338,7 +352,7 @@ l) Calzatoie.
 
 m) Sterzo.
 
-((n) Sistemazione interna e rumorosita', resistenza dei sedili e loro ancoraggi.))
+n) Sistemazione interna e rumorosita', resistenza dei sedili e loro ancoraggi.
 
 o) Cinture di sicurezza.
 
@@ -406,7 +420,7 @@ d) Targhette e iscrizioni.
 
 e) Marcatura di identificazione del motore.
 
-f) ((LETTERA SOPPRESSA DAL D.P.R. 16 SETTEMBRE 1996, N. 610))
+f) LETTERA SOPPRESSA DAL D.P.R. 16 SETTEMBRE 1996, N. 610
 
 H - Varie
 
@@ -424,41 +438,41 @@ f) Dispositivo di rimorchio dei veicoli in avaria od in rimozione.
 
 g) Identificazione comandi, spie, indicatori.
 
-h) ((LETTERA SOPPRESSA DAL D.P.R. 16 SETTEMBRE 1996, N. 610))
+h) LETTERA SOPPRESSA DAL D.P.R. 16 SETTEMBRE 1996, N. 610
 
-(( h) )) Portabagagli.
+h) Portabagagli.
 
-(( i) )) Portasci.
+i) Portasci.
 
-(( l) Antenna radio o radiotelefonica.))
+l) Antenna radio o radiotelefonica.
 
 APPENDICE VI - Art. 231
 
-(Particolari costruttivi del segnale mobile plurifunzionale di soccorso)
+(Particolari costruttivi
+
+del segnale mobile plurifunzionale di soccorso)
 
 1. Le specifiche delle diciture e dei simboli del segnale mobile plurifunzionale realizzato con pellicola retroriflettente sono:
 
 a) Prima faccia:
 
-iscrizione ((Sos)) in nero su campo bianco o giallo di 350 (Piu' o Meno) 10 mm x 250 (Piu' o Meno) 10 mm costituita da caratteri maiuscoli di altezza 140 (Piu' o Meno) 5 mm.
+iscrizione Sos in nero su campo bianco o giallo di 350 (Piu' o Meno) 10 mm x 250 (Piu' o Meno) 10 mm costituita da caratteri maiuscoli di altezza 140 (Piu' o Meno) 5 mm.
 
 b) Seconda faccia:
 
-questa faccia e' costituita da un ((Sos)) fisso e da un simbolo variabile tramite due schede bifacciali.
+questa faccia e' costituita da un Sos fisso e da un simbolo variabile tramite due schede bifacciali.
 
-L'iscrizione ((Sos)) in nero in campo bianco o giallo di 100 (Piu' o
+L'iscrizione Sos in nero in campo bianco o giallo di 100 (Piu' o Meno) 5 mm x 250 (Piu' o Meno) 10 mm, e' costituita da caratteri maiuscoli di altezza 80 (Piu' o Meno) 5 mm. I simboli variabili sono realizzati in campo bianco o giallo di 250 (Piu' o Meno) 5 mm x 250 (Piu' o Meno) 10 mm e sono:
 
-Meno) 5 mm x 250 (Piu' o Meno) 10 mm, e' costituita da caratteri maiuscoli di altezza 80 (Piu' o Meno) 5 mm. I simboli variabili sono realizzati in campo bianco o giallo di 250 (Piu' o Meno) 5 mm x 250 (Piu' o Meno) 10 mm e sono:
-
-((CROCE ROSSA: colore rosso, altezza simbolo: 200 (Piu' o Meno) 5 mm;
+CROCE ROSSA: colore rosso, altezza simbolo: 200 (Piu' o Meno) 5 mm;
 
 CHIAVE INGLESE: colore nero, altezza simbolo: 200 (Piu' o Meno) 5 mm;
 
-DISTRIBUTORE COMBUSTIBILE: colore nero, altezza simbolo: 200 (Piu' o Meno) 5 mm.))
+DISTRIBUTORE COMBUSTIBILE: colore nero, altezza simbolo: 200 (Piu' o Meno) 5 mm.
 
 2. Le coordinate tricromatiche dei campioni rappresentativi del segnale mobile plurifunzionale, realizzato con pellicola
 
-retroriflettente nei colori bianco o giallo, ((...)) devono
+retroriflettente nei colori bianco o giallo, devono
 
 essere comprese nelle zone del diagramma colorimetrico elaborato dalla Commissione Internazionale per l'Illuminazione (C.I.E.) 1931 delimitate dai quattro punti definiti nella tabella sotto riprodotta.
 
@@ -474,13 +488,17 @@ bianco | |
 
 | y | 0,360 0,310 0,325 0,375
 
-giallo
+-----------|-----|---------------------------------------------------
 
-x y
+| x | 0,545 0,487 0,427 0,465
 
-0,545 0,487 0,427 0,465 0,454 0,423 0,483 0,534
+giallo | |
 
-3. Le modalita' di prova del segnale mobile plurifunzionale, anche ai fini del rispetto di quanto prescritto ai commi 5 ed 8 dell'articolo 230 sono stabilite dal Ministero dei trasporti ((e della navigazione)) - Direzione generale della M.C.T.C.
+| y | 0,454 0,423 0,483 0,534
+
+-----------|-----|---------------------------------------------------
+
+3. Le modalita' di prova del segnale mobile plurifunzionale, anche ai fini del rispetto di quanto prescritto ai commi 5 ed 8 dell'articolo 230 sono stabilite dal Ministero dei trasporti e della navigazione - Direzione generale della M.C.T.C.
 
 APPENDICE VII - Art. 233
 
@@ -498,11 +516,11 @@ a) Ruote, pneumatici e sistemi equivalenti.
 
 Sia le ruote che i pneumatici, o sistemi equivalenti, montati sugli autoveicoli, motoveicoli, ciclomotori, rimorchi e filoveicoli devono essere in perfetta efficienza, privi di lesioni che possano compromettere la sicurezza. Il battistrada, ove previsto, dovra' avere il disegno a rilievo ben visibile su tutta la sua larghezza e su tutta la sua circonferenza; la profondita' degli intagli principali del battistrada dovra' essere di almeno 1,60 mm per gli autoveicoli, i filoveicoli e rimorchi, di almeno 1,00 mm per i motoveicoli e di almeno 0,50 mm per i ciclomotori. Per intagli principali si intendono gli intagli larghi situati nella zona centrale del battistrada che copre all'incirca i tre quarti della superficie dello stesso.
 
-((b) Sistemi di frenatura.
+b) Sistemi di frenatura.
 
 Devono rispondere a quanto prescritto dalla direttiva 92/54/CEE.
 
-L'efficienza dei sistemi di frenatura in relazione alle diverse categorie di veicoli, in assenza di prescrizioni comunitarie in proposito, viene stabilita dal Ministero dei trasporti e della navigazione - Direzione generale della M.C.T.C..))
+L'efficienza dei sistemi di frenatura in relazione alle diverse categorie di veicoli, in assenza di prescrizioni comunitarie in proposito, viene stabilita dal Ministero dei trasporti e della navigazione - Direzione generale della M.C.T.C..
 
 c) Dispositivi di segnalazione visiva e di illuminazione, impianto elettrico.
 
@@ -836,43 +854,55 @@ veicolo
 
 APPENDICE X - Art. 241
 
-(Attrezzature delle imprese ((e dei consorzi abilitati)) alla revisione dei veicoli)
+(Attrezzature delle imprese e dei consorzi abilitati
+
+alla revisione dei veicoli)
 
 1. Le attrezzature e le strumentazioni di cui devono essere
 
-((dotati le imprese ed i consorzi abilitati)) alla revisione dei
+dotati le imprese ed i consorzi abilitati alla revisione dei
 
 veicoli sono le seguenti:
 
-a) BANCO PROVA FRENI: apparecchiatura che permette di eseguire la verifica delle condizioni di efficienza dei dispositivi di frenatura degli autoveicoli e dei rimorchi misurando su ogni ruota la forza di frenatura. I banchi prova freni ((devono)) avere:
+a) BANCO PROVA FRENI: apparecchiatura che permette di eseguire la verifica delle condizioni di efficienza dei dispositivi di frenatura degli autoveicoli e dei rimorchi misurando su ogni ruota la forza di frenatura. I banchi prova freni devono avere:
 
 1) carico ammissibile per asse non inferiore a 25000 N;
 
 2) sistema di misurazione elettronico;
 
-((3) carreggiata minima di almeno 800 mm e massima non inferiore a 2200 mm;))
+3) carreggiata minima di almeno 800 mm e massima non inferiore a 2200 mm;
 
 4) stampante dei dati misurati;
 
-5) fondo scala di misura non inferiore a 6000 N ((;))
+5) fondo scala di misura non inferiore a 6000 N;
 
-((6) sistema di pesatura che permetta di individuare la massa su di un asse o su ogni singola ruota, con portata di almeno 3000 kg, per consentire la determinazione del tasso di frenatura.))
+6) sistema di pesatura che permetta di individuare la massa su di un asse o su ogni singola ruota, con portata di almeno 3000 kg, per consentire la determinazione del tasso di frenatura.
 
-Le imprese ((ed i consorzi)), che non abbiano disponibili banchi
+Le imprese ed i consorzi, che non abbiano disponibili banchi
 
 prova freni appositamente concepiti, non potranno effettuare revisioni di autoveicoli con quattro ruote motrici o con piu' assi motori.
 
-b) OPACIMETRO: apparecchio per la misurazione della fumosita' dei gas di scarico dei motori diesel (rilievo ed analisi delle fuliggini) che permette di esprimere un giudizio sull'efficienza della combustione, ai fini delle emissioni delle fuliggini e sul conseguente grado di inquinamento prodotto dal funzionamento di un veicolo con motore ad accensione spontanea. I tipi di opacimetri impiegati dovranno essere conformi alle specifiche di cui alla direttiva n. 72/306/CEE, pubblicata nella Gazzetta Ufficiale n. 251 del 26 settembre 1974, recepita con decreto ministeriale del 5 agosto 1974 ((...)).
+b) OPACIMETRO: apparecchio per la misurazione della fumosita' dei gas di scarico dei motori diesel (rilievo ed analisi delle fuliggini) che permette di esprimere un giudizio sull'efficienza della combustione, ai fini delle emissioni delle fuliggini e sul conseguente grado di inquinamento prodotto dal funzionamento di un veicolo con motore ad accensione spontanea. I tipi di opacimetri impiegati dovranno essere conformi alle specifiche di cui alla direttiva n. 72/306/CEE, pubblicata nella Gazzetta Ufficiale n. 251 del 26 settembre 1974, recepita con decreto ministeriale del 5 agosto 1974.
 
-c) ANALIZZATORE DI GAS DI SCARICO: apparecchiatura in grado di valutare le emissioni allo scarico degli autoveicoli ad accensione comandata. Tale apparecchia tura dovra' essere in grado di controllare le emissioni inquinanti e, per gli autoveicoli dotati di marmitta catalitica e sonda lambda, il contenuto di ossigeno (O2) ed il valore lambda. ((PERIODO SOPPRESSO DAL D.P.R. 16 SETTEMBRE 1996, N.
+c) ANALIZZATORE DI GAS DI SCARICO: apparecchiatura in grado di valutare le emissioni allo scarico degli autoveicoli ad accensione comandata. Tale apparecchia tura dovra' essere in grado di controllare le emissioni inquinanti e, per gli autoveicoli dotati di marmitta catalitica e sonda lambda, il contenuto di ossigeno (O2) ed il valore lambda. PERIODO SOPPRESSO DAL D.P.R. 16 SETTEMBRE 1996, N.
 
-610)).
+610.
 
-d) BANCO PROVA GIOCHI: apparecchiatura idraulica o pneumatica che permette di rilevare visivamente i giochi dei sistemi di sterzatura e delle sospensioni; deve essere posta direttamente sul ponte sollevatore o in asse con le fosse d'ispezione per consentire l'esame dell'autoveicolo dal basso. ((La forza di translazione delle singole piastre deve essere sufficiente a determinare lo spostamento dell'area di appoggio del pneumatico sulla piastra, trasversalmente, longitudinalmente o in combinazione, per una corsa non inferiore a 40 mm. Le piastre devono garantire una superficie di attrito che escluda lo slittamento relativo ruota-piastra, anche in condizione di bagnato. Il carico ammissibile sulle piastre deve essere non inferiore a 25000 N per asse.)) In alternativa al banco prova giochi e' ammessa l'utilizzazione di un banco oscillatore che consenta la verifica dell'efficienza delle sospensioni, dei relativi giochi e di quelli dei sistemi di sterzatura.
+d) BANCO PROVA GIOCHI: apparecchiatura idraulica o pneumatica che permette di rilevare visivamente i giochi dei sistemi di sterzatura e delle sospensioni; deve essere posta direttamente sul ponte sollevatore o in asse con le fosse d'ispezione per consentire l'esame
 
-e) FONOMETRO: strumento capace di determinare il rumore di diversi livelli ((...)) provenienti da una sorgente sonora. Esso,
+dell'autoveicolo dal basso. La forza di translazione delle singole
 
-in base a quanto previsto dalla direttiva n. 84/424/CEE articolo 1, punto 5.2.2.1, e' un fonometro di precisione conforme al modello prescritto dalla pubblicazione n. 179 "Fonometri di precisione", seconda edizione, della Commissione elettronica internazionale (IEC) ((, e successive modificazioni ed integrazioni.))
+piastre deve essere sufficiente a determinare lo spostamento dell'area di appoggio del pneumatico sulla piastra, trasversalmente, longitudinalmente o in combinazione, per una corsa non inferiore a 40 mm. Le piastre devono garantire una superficie di attrito che escluda lo slittamento relativo ruota-piastra, anche in condizione di bagnato. Il carico ammissibile sulle piastre deve essere non
+
+inferiore a 25000 N per asse. In alternativa al banco prova giochi
+
+e' ammessa l'utilizzazione di un banco oscillatore che consenta la verifica dell'efficienza delle sospensioni, dei relativi giochi e di quelli dei sistemi di sterzatura.
+
+e) FONOMETRO: strumento capace di determinare il rumore di
+
+diversi livelli provenienti da una sorgente sonora. Esso,
+
+in base a quanto previsto dalla direttiva n. 84/424/CEE articolo 1, punto 5.2.2.1, e' un fonometro di precisione conforme al modello prescritto dalla pubblicazione n. 179 "Fonometri di precisione", seconda edizione, della Commissione elettronica internazionale (IEC) , e successive modificazioni ed integrazioni.
 
 f) CONTAGIRI: apparecchiatura che consente di misurare il numero di giri dell'albero motore di un autoveicolo senza procedere a smontaggi. Per l'esecuzione delle prove sui veicoli da sottoporre a revisione, e' necessario che l'impresa concessionaria abbia la disponibilita' di contagiri, sia per motori ad accensione comandata che per motori ad accensione spontanea.
 
@@ -888,7 +918,9 @@ L'attrezzatura deve essere dotata di un sistema di controllo che permetta di ver
 
 4) sistema ottico che permetta di controllare proiettori con il centro di altezza da terra compreso tra 300 e 1400 mm.
 
-h) PONTE SOLLEVATORE: attrezzatura che permette di sollevare un ((veicolo)) ad un'altezza tale che consenta di verificare dal basso le strutture e gli organi di trasmissione del veicolo. Il ponte sollevatore e l'ambiente in cui e' installato devono poter garantire un'altezza di sollevamento pari ad 1,8 m per veicoli di massa pari almeno a 3500 kg. Devono, altresi', essere assicurati:
+h) PONTE SOLLEVATORE: attrezzatura che permette di sollevare un veicolo ad un'altezza tale che consenta di verificare dal basso
+
+le strutture e gli organi di trasmissione del veicolo. Il ponte sollevatore e l'ambiente in cui e' installato devono poter garantire un'altezza di sollevamento pari ad 1,8 m per veicoli di massa pari almeno a 3500 kg. Devono, altresi', essere assicurati:
 
 1) uno spazio libero di larghezza di almeno 60 cm, intorno al ponte;
 
@@ -912,21 +944,23 @@ i) FOSSA D'ISPEZIONE: in luogo del ponte sollevatore possono essere utilizzate f
 
 3) altezza non inferiore a 1,8 m.
 
-l) SISTEMA DI PESATURA: apparecchiatura che permette di individuare la massa ((complessiva,)) su un asse ((o)) su ogni singola
+l) SISTEMA DI PESATURA: apparecchiatura che permette di
 
-ruota in assenza di dislivelli (veicoli perfettamente in piano).
+individuare la massa complessiva, su un asse o su ogni singola ruota in assenza di dislivelli (veicoli perfettamente in piano).
 
-L'apparecchiatura deve avere una portata di almeno 4000 kg e deve essere dotata di sistema di riproduzione delle misure effettuate su supporto cartaceo. ((Il sistema in questione, qualora rispondente
+L'apparecchiatura deve avere una portata di almeno 4000 kg e deve essere dotata di sistema di riproduzione delle misure effettuate su supporto cartaceo. Il sistema in questione, qualora rispondente anche
 
-anche alle caratteristiche previste al punto 6), sub a) puo'
+alle caratteristiche previste al punto 6), sub a) puo' intendersi
 
-intendersi sostitutivo di quello ivi previsto.))
+sostitutivo di quello ivi previsto.
 
-((2. Le apparecchiature indicate alle lettere a), b), c), e), f) e g) devono rispondere altresi' alle caratteristiche tecnico-funzionali dettate dalle tabelle di unificazione a carattere definitivo approvate dal Ministero dei trasporti e della navigazione. Dette tebelle indicano altresi' le modalita' di utilizzazione delle apparecchiature medesime.))
+2. Le apparecchiature indicate alle lettere a), b), c), e), f) e g) devono rispondere altresi' alle caratteristiche tecnico-funzionali dettate dalle tabelle di unificazione a carattere definitivo approvate dal Ministero dei trasporti e della navigazione. Dette tebelle indicano altresi' le modalita' di utilizzazione delle apparecchiature medesime.
 
-APPENDICE XI - Art. 255
+((Appendice XI - articoli 255 e 256
 
-(Targhe provvisorie di circolazione)
+(Sigle di individuazione degli uffici provinciali
+
+della M.C.T.C. e sigle di individuazione delle province)))
 
 1. Le sigle di individuazione degli uffici provinciali della Direzione generale della M.C.T.C. sono le seguenti:
 
@@ -1170,19 +1204,241 @@ X3 Sassari
 
 X4 Oristano
 
+((1-bis. Le sigle di individuazione delle province sono le seguenti:
+
+Agrigento AG
+
+Alessandria AL
+
+Ancona AN
+
+Aosta AO La O e' sormontata dallo stemma
+
+Arezzo AR
+
+Ascoli Piceno AP
+
+Asti AT
+
+Avellino AV
+
+Bari BA
+
+Belluno BL
+
+Benevento BN
+
+Bergamo BG
+
+Biella BI
+
+Bologna BO
+
+Bolzano BZ La Z e' sormontata dallo stemma
+
+Brescia BS
+
+Brindisi BR
+
+Cagliari CA
+
+Caltanissetta CL
+
+Campobasso CB
+
+Caserta CE
+
+Catania CT
+
+Catanzaro CZ
+
+Chieti CH
+
+Como CO
+
+Cosenza CS
+
+Cremona CR
+
+Crotone KR
+
+Cuneo CN
+
+Enna EN
+
+Ferrara FE
+
+Firenze FI
+
+Foggia FG
+
+Forli' Cesena FC
+
+Frosinone FR
+
+Genova GE
+
+Gorizia GO
+
+Grosseto GR
+
+Imperia IM
+
+Isernia IS
+
+L'Aquila AQ
+
+La Spezia SP
+
+Latina LT
+
+Lecce LE
+
+Lecco LC
+
+Livorno LI
+
+Lodi LO
+
+Lucca LU
+
+Macerata MC
+
+Mantova MN
+
+Massa Carrara MS
+
+Matera MT
+
+Messina ME
+
+Milano MI
+
+Modena MO
+
+Napoli NA
+
+Novara NO
+
+Nuoro NU
+
+Oristano OR
+
+Padova PD
+
+Palermo PA
+
+Parma PR
+
+Pavia PV
+
+Perugia PG
+
+Pesaro e Urbino PU
+
+Pescara PE
+
+Piacenza PC
+
+Pisa PI
+
+Pistoia PT
+
+Pordenone PN
+
+Potenza PZ
+
+Prato PO
+
+Ragusa RG
+
+Ravenna RA
+
+Reggio Calabria RC
+
+Reggio Emilia RE
+
+Rieti RI
+
+Rimini RN
+
+Roma Roma
+
+Rovigo RO
+
+Salerno SA
+
+Sassari SS
+
+Savona SV
+
+Siena SI
+
+Siracusa SR
+
+Sondrio SO
+
+Taranto TA
+
+Teramo TE
+
+Terni TR
+
+Torino TO
+
+Trapani TP
+
+Trento TN La N e' sormontata dallo stemma
+
+Treviso TV
+
+Trieste TS
+
+Udine UD
+
+Varese VA
+
+Venezia VE
+
+Verbano Cusio Ossola VB
+
+Vercelli VC
+
+Verona VR
+
+Vibo Valenzia VV
+
+Vicenza VI
+
+Viterbo VT))
+
 APPENDICE XII - Art. 257
 
 (Criteri per la formazione dei dati delle targhe
 
 dei veicoli a motore e dei rimorchi)
 
-1. I criteri per la formazione dei dati sono:
+1. I criteri per la formazione dei dati sono: a) targa anteriore e posteriore degli autoveicoli (figg. III.4/a,
 
-a) targa anteriore e posteriore degli autoveicoli (figg. III.4/a, III.4/b, III.4/c): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, tre caratteri numerici e due caratteri alfabetici;
+III.4/b, III.4/c): riporta, nell'ordine ((una zona rettangolare a sinistra dove, su fondo blu, e' impressa in giallo nella parte superiore la corona di stelle simbolo della Unione europea e nella parte inferiore e' impressa in bianco la lettera I)), due
+
+caratteri alfabetici, il marchio ufficiale della Repubblica italiana, tre caratteri numerici e due caratteri alfabetici; ((una zona rettangolare a destra, a fondo blu, destinata ad ospitare i
+
+talloncini di cui al comma 3 dell'articolo 260.))
 
 b) targa dei rimorchi degli autoveicoli (fig. III.4/d): riporta, nell'ordine, la scritta "Rimorchio", due caratteri alfabetici, il marchio ufficiale della Repubblica italiana e cinque caratteri numerici;
 
-c) targa dei motoveicoli (fig. III.4/e): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana e cinque caratteri numerici;
+((c) targa dei motoveicoli (fig. III 4/e): riporta nell'ordine,
+
+una zona rettangolare a sinistra dove, su fondo blu, e' impressa
+
+in giallo nella parte superiore la corona di stelle simbolo della
+
+Unioneeuropea e nella parte inferiore e' impressa in bianco la lettera
+
+I;due caratteri alfabetici, il marchio della Repubblica italiana, tre
+
+caratteri numerici e due caratteri alfabetici; una zona rettangolare a destra, a fondo blu, destinata ad ospitare i talloncini di cui al comma 3 dell'articolo 260;))
 
 d) targa delle macchine agricole semoventi (figura III.4/f): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, tre caratteri numerici ed un carattere alfabetico;
 
@@ -1194,13 +1450,19 @@ g) targa delle macchine operatrici trainate (fig. III.4/i): riporta, nell'ordine
 
 h) targa ripetitrice per rimorchi e carrelli appendice (fig.
 
-III.4/l): riporta, nell'ordine, due caratteri alfabetici, la lettera "R", ((e sei caratteri alfanumerici));
+III.4/l): riporta, nell'ordine, due caratteri alfabetici, la lettera "R", e sei caratteri alfanumerici;
 
-i) targa ripetitrice per rimorchi agricoli e per macchine operatrici trainate (fig. III.4/m): riporta, nell'ordine, due caratteri alfabetici, la lettera "R" e ((cinque)) caratteri alfanumerici;
+i) targa ripetitrice per rimorchi agricoli e per macchine operatrici trainate (fig. III.4/m): riporta, nell'ordine, due
+
+caratteri alfabetici, la lettera "R" e cinque caratteri
+
+alfanumerici;
 
 l) targa prova per autoveicoli e rimorchi (fig. III.4/n): riporta, nell'ordine, due caratteri alfabetici, la lettera "P", il marchio ufficiale della Repubblica italiana e quattro caratteri numerici;
 
-m) ((targa prova per ciclomotori e motoveicoli)) (fig. III.4/o): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, la lettera "P" e tre caratteri numerici;
+m) targa prova per ciclomotori e motoveicoli (fig. III.4/o):
+
+riporta,nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, la lettera "P" e tre caratteri numerici;
 
 n) targa prova per macchine agricole (fig. III.4/p): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, la lettera "P", tre caratteri numerici e la scritta "MA" con le lettere poste in successione verticale;
 
@@ -1214,13 +1476,13 @@ q) targa EE per rimorchi degli autoveicoli (fig. III.4/s): riporta, nell'ordine,
 
 r) targa ripetitrice per rimorchi e carrelli appendice di autoveicoli con targa EE (fig. III.4/t): riporta, nell'ordine, la
 
-scritta "EE", la lettera "R", ((cinque
+scritta "EE", la lettera "R", cinque
 
-caratteri alfanumerici));
+caratteri alfanumerici;
 
 s) targa EE per motoveicoli (fig. III.4/u): riporta, nell'ordine, la sigla "EE", il marchio ufficiale della Repubblica italiana, la sigla dello Stato italiano, il rettangolo destinato a contenere il talloncino di scadenza, tre caratteri numerici ed un carattere alfabetico.
 
-2. I caratteri numerici di cui ((alle lettere)) da a) ad s) del
+2. I caratteri numerici di cui alle lettere da a) ad s) del
 
 comma 1 assumono tutti i valori da zero a nove. La progressione,
 
@@ -1234,9 +1496,11 @@ caratteri alfabetici utilizzabili sono: A, B, C, D, E, F, G, H, J, K,
 
 L, M, N, P, R, S, T,V, W, X, Y, Z (tabelle da III.3/a a III.3/d che fanno parte integrante del presente regolamento).
 
-3. Le targhe ripetitrici relative ai veicoli rimorchiati, ivi compresi i carrelli appendice, hanno le medesime caratteristiche e dimensioni previste dal presente regolamento per le targhe dei veicoli trainanti (nel caso degli autoveicoli riferite alla targa posteriore di formato A). Esse hanno fondo retroriflettente di colore giallo e contengono soltanto la lettera "R" in rosso, senza il marchio ufficiale della Repubblica italiana. In luogo delle cifre e ((delle lettere)) costituenti il numero o il contrassegno di
+3. Le targhe ripetitrici relative ai veicoli rimorchiati, ivi compresi i carrelli appendice, hanno le medesime caratteristiche e dimensioni previste dal presente regolamento per le targhe dei veicoli trainanti (nel caso degli autoveicoli riferite alla targa posteriore di formato A). Esse hanno fondo retroriflettente di colore giallo e contengono soltanto la lettera "R" in rosso, senza il marchio ufficiale della Repubblica italiana. In luogo delle cifre e delle lettere costituenti il numero o il contrassegno di
 
-immatricolazione, le targhe ripetitrici sono dotate di riquadri rettangolari, aventi dimensioni di 80 x 40 o 60 x 30 o 65 x 31 millimetri, rispettivamente per i veicoli trainati da autoveicoli, o da macchine agricole od operatrici, o da autoveicoli "Escursionisti Esteri", realizzati a rilievo con le stesse caratteristiche previste per i simboli alfanumerici, ciascuno dei quali e' riservato a ricevere un carattere alfabetico o numerico. Gli interessati avranno cura di riprodurre su dette targhe, con caratteri neri autoadesivi o impressi con sistemi equivalenti, il numero o il contrassegno di immatricolazione della motrice cui il veicolo viene agganciato, non impegnando la prima o le prime caselle eventualmente eccedenti rispetto alla quantita' di caratteri costituenti il numero d'immatricolazione. ((Nel caso in cui la targa del veicolo traente contenga la parola Roma essa viene riportata sulla targa ripetitrice mediante la sigla RM.)) I caratteri devono avere le medesime caratteristiche dimensionali di quelli previsti dal presente regolamento per le targhe del veicolo trattore.
+immatricolazione, le targhe ripetitrici sono dotate di riquadri rettangolari, aventi dimensioni di 80 x 40 o 60 x 30 o 65 x 31 millimetri, rispettivamente per i veicoli trainati da autoveicoli, o da macchine agricole od operatrici, o da autoveicoli "Escursionisti Esteri", realizzati a rilievo con le stesse caratteristiche previste per i simboli alfanumerici, ciascuno dei quali e' riservato a ricevere un carattere alfabetico o numerico. Gli interessati avranno cura di riprodurre su dette targhe, con caratteri neri autoadesivi o impressi con sistemi equivalenti, il numero o il contrassegno di immatricolazione della motrice cui il veicolo viene agganciato, non impegnando la prima o le prime caselle eventualmente eccedenti rispetto alla quantita' di caratteri costituenti il numero d'immatricolazione. Nel caso in cui la targa del veicolo traente
+
+contenga la parola Roma essa viene riportata sulla targa ripetitrice mediante la sigla RM. I caratteri devono avere le medesime caratteristiche dimensionali di quelli previsti dal presente regolamento per le targhe del veicolo trattore.
 
 APPENDICE XIII - Art. 260
 
@@ -1302,7 +1566,9 @@ l) le targhe in prova delle macchine operatrici;
 
 m) le targhe ripetitrici per tutti i veicoli trainati.
 
-Le prescrizioni cromatiche relative ai colori bianco e giallo sono contenute al punto 4.1.
+Le prescrizioni cromatiche relative ai colori ((bianco, giallo
+
+e blu)) sono contenute al punto 4.1.
 
 1.4. Fori e spigoli.
 
@@ -1318,7 +1584,7 @@ Il supporto metallico deve essere in lamiera di alluminio tipo Al 99,5 UNI 9001,
 
 Le pellicole retroriflettenti per targhe devono essere di materiale plastico, sottili, perfettamente lisce, di spessore uniforme e autoadesive, cioe' recare sul retro un adesivo pronto all'uso, protetto da un foglio di minimo spessore "liner", che sia facilmente e completamente asportabile senza dover ricorrere ad acqua, solventi, a speciali tecniche o attrezzature. Tali pellicole, separate dal foglio protettivo di cui sopra, devono aderire a qualsiasi supporto, rigido, liscio e perfettamente pulito. Esse devono, inoltre, essere imbutibili con profondita' di imbutitura di 1,5 mm; devono essere colorabili sia con inchiostri e sia con paste serigrafiche, avere caratteristiche fisiche stabili nel tempo ed essere resistenti all'aggressione degli agenti chimici. La rispondenza delle pellicole ai requisiti prescritti e' accertata dal Ministero dei trasporti
 
-((e della navigazione)) secondo le procedure illustrate nel
+e della navigazione secondo le procedure illustrate nel
 
 presente disciplinare.
 
@@ -1332,7 +1598,7 @@ I trasparenti protettivi devono, inoltre, presentare caratteristiche di resisten
 
 3.1. Targhe.
 
-All'atto della fornitura delle targhe ai vari Uffici provinciali della Direzione generale della M.C.T.C., il Provveditorato generale dello Stato vigilera' che le targhe siano realizzate a regola d'arte secondo le prescrizioni contenute nel paragrafo 1, con lamiera di tipo prescritto e con pellicola retroriflettente conforme a quella di tipo riconosciuto ammissibile. Nei casi di controversia sulla idoneita' delle forniture per difetto di fabbricazione, la questione viene definita dal Ministero dei trasporti ((e della navigazione))
+All'atto della fornitura delle targhe ai vari Uffici provinciali della Direzione generale della M.C.T.C., il Provveditorato generale dello Stato vigilera' che le targhe siano realizzate a regola d'arte secondo le prescrizioni contenute nel paragrafo 1, con lamiera di tipo prescritto e con pellicola retroriflettente conforme a quella di tipo riconosciuto ammissibile. Nei casi di controversia sulla idoneita' delle forniture per difetto di fabbricazione, la questione viene definita dal Ministero dei trasporti e della navigazione
 
 d'intesa con il Provveditorato generale dello Stato.
 
@@ -1368,9 +1634,15 @@ Per ogni tipo di pellicola per la quale e' richiesto il riconoscimento di idonei
 
 3.2.4. Procedura amministrativa.
 
-L'Istituto Poligrafico e Zecca dello Stato, raccolte le documentazioni ed i materiali necessari al riconoscimento di idoneita', sotto la vigilanza del Provveditorato generale dello Stato, rendera' anonime le campionature approntate in conformita' al punto 3.2.3 e le inoltrera' al Ministero dei trasporti ((e della
+L'Istituto Poligrafico e Zecca dello Stato, raccolte le documentazioni ed i materiali necessari al riconoscimento di idoneita', sotto la vigilanza del Provveditorato generale dello Stato, rendera' anonime le campionature approntate in conformita' al punto 3.2.3 e le inoltrera' al Ministero dei trasporti e della
 
-navigazione-)) Direzione generale della M.C.T.C. per le prove di cui al paragrafo 4. Per le prove di cui al paragrafo 5 l'Istituto Poligrafico e Zecca dello Stato mettera' i materiali pervenuti a disposizione del Provveditorato generale dello Stato, che li rendera' anonimi e li restituira' all'Istituto Poligrafico e Zecca dello Stato per l'effettuazione delle prove. Il Ministero dei trasporti ((e della navigazione)) - Direzione generale della M.C.T.C. e l'Istituto
+navigazione-Direzione generale della M.C.T.C. per le prove di cui
+
+al paragrafo 4. Per le prove di cui al paragrafo 5 l'Istituto Poligrafico e Zecca dello Stato mettera' i materiali pervenuti a disposizione del Provveditorato generale dello Stato, che li rendera' anonimi e li restituira' all'Istituto Poligrafico e Zecca dello Stato
+
+per l'effettuazione delle prove. Il Ministero dei trasporti e
+
+della navigazione- Direzione generale della M.C.T.C. e l'Istituto
 
 Poligrafico e Zecca dello Stato, effettuate le verifiche tecniche previste ai paragrafi 4 e 5, ne comunicheranno l'esito al Provveditorato generale dello Stato che emanera' l'atto di riconoscimento di idoneita'. Tale riconoscimento potra' essere rilasciato al richiedente solamente se tutte le verifiche e gli accertamenti di cui sopra avranno dato esito positivo, e dopo che sara' stata consegnata una dichiarazione indicante la composizione chimica dei prodotti e quant'altro ritenuto necessario dall'Istituto Poligrafico e Zecca dello Stato di concerto con l'Istituto Superiore di Sanita' per accertamenti in materia di igiene e sicurezza dei lavoratori.
 
@@ -1386,7 +1658,7 @@ b) a marcare le pellicole fornite all'Istituto Poligrafico e Zecca dello Stato c
 
 3.4.1. Facolta' di prelievo.
 
-Il Ministero dei trasporti ((e della navigazione)), d'intesa con
+Il Ministero dei trasporti e della navigazione, d'intesa con
 
 il Provveditorato generale dello Stato, si riserva la facolta' piu' ampia di prelevare campioni di pellicola presso i magazzini dell'Istituto Poligrafico e Zecca dello Stato per verificarne la conformita' alle prescrizioni tecniche del presente disciplinare.
 
@@ -1400,9 +1672,13 @@ Nelle eventualita' che i campioni prelevati non soddisfacessero alle prescrizion
 
 La validita' del riconoscimento di idoneita' accordato dal Provveditorato generale dello Stato, in virtu' del punto 3.2.4, puo' essere confermata di cinque anni in cinque anni.
 
-3.5.2. Domanda. La conferma della validita' e' richiesta dal titolare del
+3.5.2. Domanda.
 
-riconoscimento di idoneita' ((non oltre i sei mesi successivi alla)) sua scadenza, con una domanda rivolta al Provveditorato
+La conferma della validita' e' richiesta dal titolare del
+
+riconoscimento di idoneita' non oltre i sei mesi successivi
+
+alla sua scadenza, con una domanda rivolta al Provveditorato
 
 generale dello Stato, tramite l'Istituto Poligrafico e Zecca dello Stato. La domanda dovra' fare riferimento al riconoscimento di idoneita' precedentemente ottenuto.
 
@@ -1414,7 +1690,7 @@ Per ogni tipo di pellicola per il quale e' richiesta la conferma di idoneita', i
 
 L'Istituto Poligrafico e Zecca dello Stato, inoltrera' le
 
-campionature al Ministero dei trasporti ((e della navigazione-))
+campionature al Ministero dei trasporti e della navigazione-
 
 Direzione generale della M.C.T.C. Questi, effettuate le verifiche e prove di fotometria, di adesivita', di imbutibilita' e di resistenza all'abrasione dei trasparenti protettivi con i criteri di cui rispettivamente ai sottoparagrafi 4.2, 4.3, 4.8 e 4.9, ne comunichera' l'esito al Provveditorato generale dello Stato che emanera' l'atto di conferma della validita' del riconoscimento di idoneita'. Tale conferma consentira' al titolare del riconoscimento di continuare ad usufruire per altri cinque anni delle prerogative di cui ai capoversi a) e b) del sottoparagrafo 3.3.
 
@@ -1424,153 +1700,79 @@ Direzione generale della M.C.T.C. Questi, effettuate le verifiche e prove di fot
 
 I colori delle pellicole retroriflettenti da impiegare nella fabbricazione delle targhe, protette da vernice trasparente applicata secondo le istruzioni dichiarate dal fabbricante nella relazione tecnica, devono avere coordinate colorimetriche comprese all'interno dei quadrilateri appresso definiti mediante indicazione delle coordi- nate dei vertici.
 
-4.1.1 Determinazioni effettuate con l'illuminante "C" della C.I.E.
+4.1.1 ((Coordinate tricromatiche e fattore di luminanza))
 
-4.1.1.1 Colore "bianco".
+((--------------------------------------------------------------------
 
-Punti
+Colore | Coordinate dei 4 punti che delimitano le zone | Fattore
 
-1
+| consentite nel diagramma colorimetrico C.I.E. |di
 
-2
+| 1931 (illuminante normalizzato D65, geometria |luminanza
 
-3
+| 45/0) |
 
-4
+---------------------------------------------------------------------
 
-X Y
+| | 1 | 2 | 3 | 4 |
 
-0,315 0,305
+--------|----|-------|----------|----------|----------|--------------
 
-0,360 0,360
+| x |0,355 |0,305 |0,285 | 0,335 |> o =
 
-0,338 0,377
+Bianco | | | | | | 0,35
 
-0,295 0,323
+| y |0,355 |0,305 |0,325 | 0,375 |
 
-con limite minimo di riflettenza del 34%.
+---------------------------------------------------------------------
 
-4.1.1.2 Colore "giallo".
+| x |0,545 |0,487 |0,427 | 0,465 |> o =
 
-Punti
+Giallo | | | | | | 0,27
 
-1
+| y |0,454 |0,423 |0,483 | 0,534 |
 
-2
+---------------------------------------------------------------------
 
-3
+| x |0,078 |0,150 |0,210 |0,137 |> o =
 
-4
+Blu | | | | | | 0,01
 
-X Y
+| y |0,171 |0,220 |0,160 |0,038 |
 
-0,490 0,430
-
-0,538 0,460
-
-0,478 0,520
-
-0,443 0,477
-
-con limite minimo di riflettenza del 27%.
-
-4.1.2 Determinazioni effettuate con l'illuminante "A" della C.I.E.
-
-4.1.2.1 Colore "bianco".
-
-Punti
-
-1
-
-2
-
-3
-
-4
-
-X Y
-
-0,450 0,513
-
-0,548 0,404
-
-0,417 0,359
-
-0,372 0,405
-
-4.1.2.2 Colore "giallo".
-
-Punti
-
-1
-
-2
-
-3
-
-4
-
-X Y
-
-0,585 0,385
-
-0,610 0,390
-
-0,520 0,480
-
-0,505 0,465
+Metodo di prova secondo C.I.E. n. 15.))
 
 4.2. Fotometria.
 
 4.2.1. Prescrizioni.
 
-4.2.1.1. Valori minimi.
+((4.2.1.1. Valori
 
-Nella tabella che segue sono riportati in mcd/lux cm(Elevato al Quadrato) i valori ammessi per il coefficiente specifico di intensita' luminosa (C.I.L.) delle pellicole retroriflettenti per targhe, illuminate con l'illuminante "A" della C.I.E.
+minimi. Nella tabella che segue sono riportati in cd/lux m i valori ammessi per il coefficiente specifico di intensita' luminosa delle pellicole retroriflettenti per targhe, del colore blu dell'Eurologo e degli inserti blu relativi alle sigle provinciali ed all'anno di immatricolazione. L'illuminante di riferimento e' l'illuminante ''A'' della C.I.E., metodo di misura C.I.E. n. 54.))
 
-"bianco":
+((Angolo di Angolo di
 
-=====================================================================
+divergenza illuminazione Bianco Giallo Blu
 
-Angolo | Angolo di incidenza
+(alfa) Beta1 (Beta2=0)
 
-di divergenza|-------------------------------------------------------
+5 45,0 37,0 3,0
 
-(Piu' o Meno) 5
+12' 30 22,0 18,0 1,5
 
-(Piu' o Meno) 30
+40 14,0 8,0 1,0
 
-(Piu' o Meno) 40
+5 35,0 28,0 1,5
 
-12' 20' 2
+20' 30 17,0 14,0 1,0
 
-4,50 3,50 0,30
+40 7,0 6,0
 
-2,20 1,70 0,20
+5 3,0 2,5
 
-1,40 0,70 0,10
+2 30 2,0 1,6
 
-"giallo":
-
-=====================================================================
-
-Angolo | Angolo di incidenza
-
-di divergenza|-------------------------------------------------------
-
-(Piu' o Meno) 5
-
-(Piu' o Meno) 30
-
-(Piu' o Meno) 40
-
-12' 20' 2
-
-3,70 2,80 0,25
-
-1,80 1,40 0,16
-
-0,80 0,60 0,08
+40 1,0 0,8))
 
 4.2.1.2. Valori massimi.
 

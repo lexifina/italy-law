@@ -1,8 +1,6 @@
 ALLEGATI
 
-Gli allegati richiamati nel testo del presente regolamento sono
-
-ordinati in gruppi corrispondenti ai singoli Titoli.
+Gli allegati richiamati nel testo del presente regolamento sono ordinati in gruppi corrispondenti ai singoli Titoli.
 
 Ogni gruppo e' organizzato in:
 
@@ -14,9 +12,7 @@ Ogni gruppo e' organizzato in:
 
 4) Figure
 
-N.B. - Per le misure dei simboli e delle iscrizioni contenute all'interno dei segnali stradali e non codificate nelle tabelle si dovra' procedere per ingrandimento fotografico, essendo i segnali
-
-stessi riprodotti in scala.
+N.B. - Per le misure dei simboli e delle iscrizioni contenute all'interno dei segnali stradali e non codificate nelle tabelle si dovra' procedere per ingrandimento fotografico, essendo i segnali stessi riprodotti in scala.
 
 TITOLO I
 
@@ -52,9 +48,9 @@ PROFILO PROFESSIONALE
 
 Segue
 
--------------------------------------------------------------------
+------------------------------------------------------------------|
 
-| TIPO DI REQUISITI ACCERTAMENTI | | |
+| TIPO DI | REQUISITI |ACCERTAMENTI|
 
 | DI | CULTURALI E |CONSENTITI| |
 
@@ -296,27 +292,37 @@ TABELLA III 2 ART. 250 - CARATTERI PER I CONTRASSEGNI DEI CICLOMOTORI
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/a ART. 257 - CARATTERI PER TARGHE ANTERIORI PER AUTOVEICOLI E LORO RIMORCHI, PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, PER RIMORCHI "ESCURSIONISTI ESTERI"
+TABELLA III 3/a ART. 257 - CARATTERI PER ((TARGHE PER RIMORCHI TRAINATI DA AUTOVEICOLI)), PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, PER RIMORCHI "ESCURSIONISTI ESTERI"
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/b ART. 257 - CARATTERI PER TARGHE POSTERIORI
-
-AUTOVEICOLI, RIPETITRICI PER VEICOLI TRAINATI DA
-
-AUTOVEICOLI E PROVA AUTOVEICOLI E LORO RIMORCHI
+TABELLA III 3/b ART. 257 - CARATTERI PER TARGHE ((...)) RIPETITRICI PER VEICOLI TRAINATI DA AUTOVEICOLI E PROVA AUTOVEICOLI E LORO RIMORCHI
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/c ART. 257 - CARATTERI PER TARGHE PER MOTOVEICOLI, MACCHINE AGRICOLE SEMOVENTI MACCHINE OPERATRICI SEMOVENTI;PER TARGHE RIPETITRICI PER RIMORCHI AGRICOLI E PER MACCHINE OPERATRICI TRAINATE;
+TABELLA III 3/c ART. 257 - CARATTERI PER TARGHE PER ((...)) MACCHINE AGRICOLE SEMOVENTI MACCHINE OPERATRICI SEMOVENTI;PER TARGHE RIPETITRICI PER RIMORCHI AGRICOLI E PER MACCHINE OPERATRICI TRAINATE;
 
-PER TARGHE PROVA PER MOTOVEICOLI, MACCHINE AGRICOLE, MACCHINE OPERATRICI; PER TARGHE PER MOTOVEICOLI "ESCURSIONISTI ESTERI"
+PER TARGHE PROVA PER ((...)) MACCHINE AGRICOLE, MACCHINE OPERATRICI;
+
+PER TARGHE PER MOTOVEICOLI "ESCURSIONISTI ESTERI"
 
 Parte di provvedimento in formato grafico
 
 TABELLA III 3/d ART. 257 - CARATTERI PER TARGHE PER AUTOVEICOLI "ESCURSIONISTI ESTERI" E RELATIVE TARGHE RIPETITRICI
 
 Parte di provvedimento in formato grafico
+
+((TABELLA III 3/e ART. 257 - CARATTERI PER
+
+TARGHE POSTERIORI PER AUTOVEICOLI))
+
+((Parte di provvedimento in formato grafico))
+
+((TABELLA III 3/f ART. 257 - CARATTERI PER TARGHE
+
+PER MOTOVEICOLI ED ANTERIORI PER AUTOVEICOLI))
+
+((Parte di provvedimento in formato grafico))
 
 TABELLA III 4 ART. 274/277 - DECELERAZIONE MEDIA DELLE MACCHINE AGRICOLE SEMOVENTI
 
@@ -326,7 +332,7 @@ FIGURE
 
 Parte di provvedimento in formato grafico
 
-(6)
+(6) ((13))
 
 TITOLO IV
 
@@ -336,227 +342,7 @@ DIPENDENTI DELLA DIREZIONE GENERALE M.C.T.C.
 
 ABILITATI AD EFFETTUARE ESAMI DI IDONEITA'
 
-___________________________________________________________________
-
-|ESAMI DI IDONEITA' RUOLO PROFILO REQUISITI | | DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI||-------------------------------------------------------------------|
-
-| | | | |
-
-|Esami per insegnanti|DIRIGENTI| |Diploma di Laurea |
-
-|e istruttori di |TECNICI | |in Ingegneria ed |
-
-|scuola guida (Art. | | |abilitazione |
-
-|123 Cds. Comma 7), | | |all'esercizio |
-
-|esami per la patente| | |della professione |
-
-|di guida dei veicoli| | |__________________|
-
-|a motore delle | | | |
-
-|categorie A, B, C, | | |Diploma di Laurea |
-
-|D, E, (Art. 116 CdS,| | |in Architettura |
-
-|comma 3) e per le | | |ed abilitazione |
-
-|patenti speciali | | |all'esercizio |
-
-|delle categorie A, | | |della professione |
-
-|B, C, D, (Art. 116 | | | |
-
-|CdS, Comma 5); esami| | | |
-
-|di revisione della | | | |
-
-|patente di guida |_________|_________________|__________________|
-
-|(Art. 128 CdS). | | | |
-
-|Esami per il | |Ingegnere |Diploma di Laurea |
-
-|rilascio del | |Direttore |in Ingegneria ed |
-
-|certificato di | |Coordinatore |abilitazione |
-
-|abilitazione, | | |all'esercizio |
-
-|idoneita', capacita'| | |della professione |
-
-|o formazione | IX |_________________|__________________|
-
-|professionale per la| | | |
-
-|guida dei veicoli | |Architetto |Diploma di Laurea |
-
-|adibiti a | |Direttore |in Architettura |
-
-|determinati | |Coordinatore |ed abilitazione |
-
-|trasporti | | |all'esercizio |
-
-|professionali (Art. | | |della professione |
-
-|116 CdS, Comma 9), |_________|_________________|__________________|
-
-|per il rilascio del | | | |
-
-|certificato di | |Ingegnere |Diploma di Laurea |
-
-|abilitazione | |Direttore |in Ingegneria ed |
-
-|professionale (Art. | | |abilitazione |
-
-|116 CdS, Comma 8), | | |all'esercizio |
-
-|per il rilascio del | | |della professione |
-
-|certificato di | VIII |_________________|__________________|
-
-|idoneita' alla guida| | | |
-
-|di filoveicoli (Art.| |Architetto |Diploma di Laurea |
-
-|118 CdS, Comma 1), | |Direttore |in Architettura |
-
-|per il rilascio del | | |ed abilitazione |
-
-|certificato di | | |all'esercizio |
-
-|abilitazione al cari| | |della professione |
-
-|co ed allo scarico |_________|_________________|__________________|
-
-|delle merci pericolo| | | |
-
-|se (Art. 168 CdS, | | | |
-
-|Comma 2). | |Ingegnere |Diploma di Laurea |
-
-| | | |in Ingegneria ed |
-
-| | | |abilitazione |
-
-| | | |all'esercizio |
-
-| | | |della professione |
-
-| | VII |_________________|__________________|
-
-| | | | |
-
-| | |Architetto |Diploma di Laurea |
-
-| | | |in Architettura |
-
-| | | |ed abilitazione |
-
-| | | |all'esercizio |
-
-| | | |della professione |
-
-|____________________|_________|_________________|__________________|
-
-| | | |Diploma di Laurea |
-
-|Esami per la patente|DIRIGENTI| |o di istruzione |
-
-|di guida delle |AMM.VI | |Secondaria di |
-
-|categorie A e B | | |secondo grado. |
-
-|(Art. 116 CdS, Comma| | |Abilitazione agli |
-
-|3) e relativi esami | | |esami di idoneita'|
-
-|di revisione (Art. | | |rilasciata dalla |
-
-|128 CdS). | | |Direzione Generale|
-
-| |_________|_________________|della M.C.T.C. |
-
-| | |Direttore Amm.vo | |
-
-| | |Direttore Amm.vo | |
-
-| | |Cont. | |
-
-| | |Direttore | |
-
-| | |Statistico | |
-
-| | IX | | |
-
-| |_________|_________________| |
-
-| | |Funzionario | |
-
-| | |Amm.vo | |
-
-| | |Funzionario | |
-
-| | |Amm.vo Cont. | |
-
-| | |Funzionario | |
-
-| | VIII |Statistico | |
-
-| |_________|_________________| |
-
-| | |Collaboratore | |
-
-| | |Amm.vo | |
-
-| | |Coll. Amm.vo Cont| |
-
-| | |Collaboratore | |
-
-| | |Statistico | |
-
-| | VII |Capo Tecnico | |
-
-| | |Traduttore | |
-
-| | |Interprete | |
-
-|____________________|_________|_________________|__________________|
-
-| | |Assistente |Diploma di |
-
-|Esami per la patente| |Tecnico |istruzione |
-
-|di guida delle | |Assistente Amm.vo|Secondaria di |
-
-|categorie A e B | |Ragioniere |secondo grado. |
-
-|(Art. 116 CdS, Comma| |Assistente |Abilitazione agli |
-
-|3). | |Statistico |esami di idoneita'|
-
-| | VI |Assistente |rilasciata dalla |
-
-| | |Linguistico |Direzione Generale|
-
-| | |Programmatore |della M.C.T.C. |
-
-| | |Procedurista di | |
-
-| | |Organ. | |
-
-| | |Programmatore di | |
-
-| | |Gest. operativa | |
-
-| | |Capo Unita' | |
-
-| | |Operativa | |
-
-| | |consollista | |
-
-|____________________|_________|_________________|__________________|
+_____________________________________________________________________ |ESAMI DI IDONEITA' RUOLO PROFILO REQUISITI | | DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita'| | |della professione | |o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida| | | | |di filoveicoli (Art.| |Architetto |Diploma di Laurea | |118 CdS, Comma 1), | |Direttore |in Architettura | |per il rilascio del | | |ed abilitazione | |certificato di | | |all'esercizio | |abilitazione al cari| | |della professione | |co ed allo scarico |_________|_________________|__________________| |delle merci pericolo| | | | |se (Art. 168 CdS, | | | | |Comma 2). | |Ingegnere |Diploma di Laurea | | | | |in Ingegneria ed | | | | |abilitazione | | | | |all'esercizio | | | | |della professione | | | VII |_________________|__________________| | | | | | | | |Architetto |Diploma di Laurea | | | | |in Architettura | | | | |ed abilitazione | | | | |all'esercizio | | | | |della professione | |____________________|_________|_________________|__________________| | | | |Diploma di Laurea | |Esami per la patente|DIRIGENTI| |o di istruzione | |di guida delle |AMM.VI | |Secondaria di | |categorie A e B | | |secondo grado. | |(Art. 116 CdS, Comma| | |Abilitazione agli | |3) e relativi esami | | |esami di idoneita'| |di revisione (Art. | | |rilasciata dalla | |128 CdS). | | |Direzione Generale| | |_________|_________________|della M.C.T.C. | | | |Direttore Amm.vo | | | | |Direttore Amm.vo | | | | |Cont. | | | | |Direttore | | | | |Statistico | | | | IX | | | | |_________|_________________| | | | |Funzionario | | | | |Amm.vo | | | | |Funzionario | | | | |Amm.vo Cont. | | | | |Funzionario | | | | VIII |Statistico | | | |_________|_________________| | | | |Collaboratore | | | | |Amm.vo | | | | |Coll. Amm.vo Cont| | | | |Collaboratore | | | | |Statistico | | | | VII |Capo Tecnico | | | | |Traduttore | | | | |Interprete | | |____________________|_________|_________________|__________________| | | |Assistente |Diploma di | |Esami per la patente| |Tecnico |istruzione | |di guida delle | |Assistente Amm.vo|Secondaria di | |categorie A e B | |Ragioniere |secondo grado. | |(Art. 116 CdS, Comma| |Assistente |Abilitazione agli | |3). | |Statistico |esami di idoneita'| | | VI |Assistente |rilasciata dalla | | | |Linguistico |Direzione Generale| | | |Programmatore |della M.C.T.C. | | | |Procedurista di | | | | |Organ. | | | | |Programmatore di | | | | |Gest. operativa | | | | |Capo Unita' | | | | |Operativa | | | | |consollista | | |____________________|_________|_________________|__________________|
 
 Modello IV 1 Art. 307
 
@@ -628,13 +414,11 @@ ___________________________________________________________________
 
 | |
 
-___________________________________________________________________|
+|___________________________________________________________________|
 
 Modello IV 4 Art. 331
 
-_____________________________________________________________________
-
-COMUNICAZIONE
+_____________________________________________________________________ COMUNICAZIONE
 
 Modello IV 5 Art. 331
 
@@ -642,13 +426,9 @@ CERTIFICATO MEDICO
 
 ___________________________________________________________________
 
-| _________ | | |Marca | | | |da bollo | CERTIFICATO MEDICO | | |annullata| | | |L. 15000 | per ............................ (1) della patente di| | |_________| guida | | _______________ ___ ___ ___ ___ ___ | | | | della categoria | A | B | C | D | E | (2) | | | Foto 35x42 mm | |___|___|___|___|___| | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | medico che | | | | rilascia il | | | | documento (3) | | | | | | | |_______________| | | | | Si certifica che il signor. ..................................... | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | _________________________________________________________________ | | Non presenta sintomi che lo rivelino fare abuso di bevande | | alcooliche od essere in stato di dipendenza da sostanze | | stupefacenti, psicotrope o che comunque alterino lo stato psico- | | fisico della persona. | | E' esente da anomalie della conformazione o dello sviluppo | | somatico, e da malattie fisiche o psichiche, deficienze organiche | | o minorazioni anatomiche e/o funzionali che possono comunque | | pregiudicare la sicurezza della guida di quei determinati tipi di | | veicoli ai quali la patente abilita. | | _________________________________________________________________ | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (4) protesi acustica | | senza | | monoaurale | | ----------- (4) | | binaurale | | | | a destra a ........... m a sinistra ............. m | | | | _________________________________________________________________ | | | | possiede tempi di reazione a stimoli semplici (misura in decili) | | | | stimoli luminosi rapidita'........... regolarita'....... | | | | stimoli acustici rapidita'........... regolarita'....... | | _________________________________________________________________ | | e' idoneo | | in conseguenza si giudica che -------------- (4) per (1) -------- | | non e' idoneo | | __ | | della patente di guida di categoria (5) |__| | | | | | | osservazioni (6) ................................................ | | _________________________________________________________________ | | ___ | | (7) |___| - obbligo di lenti durante la guida | | ___ | | (7) |___| - obbligo di apparecchio acustico durante la guida | | | | all. n. .......... TIMBRO generalita', qualifica e | | firma del sanitario | | rilasciato il ................ | | | | _________________________________________________________________ | | | | (1) Indicare, secondo i casi, il conseguimento oppure la revisione| | oppure la conferma della validita' | | | | (2) Contrassegnare con una croce il caso che ricorre | | | | (3) Foto da applicare solo in caso di primo rilascio della patente| | | | (4) Depennare il caso che non ricorre | | | | (5) Indicare la categoria di patente per la quale si esprime il | | giudizio | | | | (6) Il giudizio di non idoneita' deve essere adeguatamente | | motivato | | | | (7) Indicare si oppure no |
+| _________ | | |Marca | | | |da bollo | CERTIFICATO MEDICO | | |annullata| | | |L. 15000 | per ............................ (1) della patente di| | |_________| guida | | _______________ ___ ___ ___ ___ ___ | | | | della categoria | A | B | C | D | E | (2) | | | Foto 35x42 mm | |___|___|___|___|___| | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | medico che | | | | rilascia il | | | | documento (3) | | | | | | | |_______________| | | | | Si certifica che il signor. ..................................... | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | _________________________________________________________________ | | Non presenta sintomi che lo rivelino fare abuso di bevande | | alcooliche od essere in stato di dipendenza da sostanze | | stupefacenti, psicotrope o che comunque alterino lo stato psico- | | fisico della persona. | | E' esente da anomalie della conformazione o dello sviluppo | | somatico, e da malattie fisiche o psichiche, deficienze organiche | | o minorazioni anatomiche e/o funzionali che possono comunque | | pregiudicare la sicurezza della guida di quei determinati tipi di | | veicoli ai quali la patente abilita. | | _________________________________________________________________ | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (4) protesi acustica | | senza | | monoaurale | | ----------- (4) | | binaurale | | | | a destra a ........... m a sinistra ............. m | | | | _________________________________________________________________ | | | | possiede tempi di reazione a stimoli semplici (misura in decili) | | | | stimoli luminosi rapidita'........... regolarita'....... | | | | stimoli acustici rapidita'........... regolarita'....... | | _________________________________________________________________ | | e' idoneo | | in conseguenza si giudica che -------------- (4) per (1) -------- | | non e' idoneo | | __ | | della patente di guida di categoria (5) |__| | | | | | | osservazioni (6) ................................................ | | _________________________________________________________________ | | ___ | | (7) |___| - obbligo di lenti durante la guida | | ___ | | (7) |___| - obbligo di apparecchio acustico durante la guida | | | | all. n. .......... TIMBRO generalita', qualifica e | | firma del sanitario | | rilasciato il ................ | | | | _________________________________________________________________ | | | | (1) Indicare, secondo i casi, il conseguimento oppure la revisione| | oppure la conferma della validita' | | | | (2) Contrassegnare con una croce il caso che ricorre | | | | (3) Foto da applicare solo in caso di primo rilascio della patente| | | | (4) Depennare il caso che non ricorre | | | | (5) Indicare la categoria di patente per la quale si esprime il | | giudizio | | | | (6) Il giudizio di non idoneita' deve essere adeguatamente | | motivato | | | | (7) Indicare si oppure no | |___________________________________________________________________| Modello IV 5 Art. 331
 
-___________________________________________________________________|
-
-Modello IV 5 Art. 331
-
-CERTIFICATO MEDICO
+_____________________________________________________________________ CERTIFICATO MEDICO
 
 Modello IV 6 Art. 331
 
@@ -656,9 +436,7 @@ CERTIFICATO COMMISSIONE MEDICA LOCALE
 
 ___________________________________________________________________ | _________ | | |Marca | | | |da bollo | COMMISSIONE MEDICA LOCALE DI ................... (1)| | |L. 15000 | | | |_________| CERTIFICATO MEDICO | | | | per ........................... (2) della patente di guida | | ___ ___ ___ ___ ___ ___ ___ ___ | | normale | A | B | C | D | E | (3) speciale | A | B | C | (3) | | |___|___|___|___|___| |___|___|___| | | | | _______________ | | | Foto 35x42 mm | | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | Presidente | | | | della | | | | Commissione | | | | (4) | | | |_______________| | | | | Si certifica che .. sig. ........................................ | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | | | | | osservazioni (5) ................................................ | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | (1) Indicare il capoluogo di provincia. Se nella stessa provincia | | operano piu' commissioni, far seguire dal numero romano che la | | contraddistingue. | | | | (2) Indicare, secondo i casi, il conseguimento oppure la revisione| | oppure la conferma della validita' | | | | (3) Contrassegnare con una croce il caso che ricorre | | | | (4) Foto da applicare solo in caso di primo rilascio della patente| | | | (5) Descrivere, ove ricorra il caso, le malattie di cui all'art. | | 320 del Regolamento, le minorazioni ed il livello di gravida' | | delle stesse. | | | |___________________________________________________________________| ___________________________________________________________________ | | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione (1) | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (2) protesi acustica | | senza | | monoaurale | | ----------- (2) | | binaurale | | | | a destra, a ......... m a sinistra, a .......... m | | | | _________________________________________________________________ | | | | ottiene i seguenti tempi di reazione | | | | a stimoli semplici luminosi rapidita'....... regolarita'....... | | | | (misura in decili) acustici rapidita'....... regolarita'....... | | | | a stimoli multipli, a scelta, sufficientemente rapidi | | anche agli effetti del __________________ (2) e | | comportamento in situazione insufficientemente regolari| | sperimentale di allarme | | | | _________________________________________________________________ | | | | presenta reazioni della personalita' normali - inadeguate(2)| | _________________________________________________________________ | | ___ ___ | | presenta minorazioni | | (3) ascrivibili alla | | (4) | | invalidanti |___| classe |___| | | | | osservazioni .................................................... | | | | _________________________________________________________________ | | | | e' idoneo | | in conseguenza si giudica che -------------- (2) per la patente | | non e' idoneo | | normale ___ | | di guida ------------ (2) categoria | | (5) | | speciale |___| | | | | osservazioni (6) ................................................ | | _________________________________________________________________ | | PRESCRIZIONI | | ___ | | (3) |___| - obbligo di lenti (a contatto) durante la guida | | ___ | | (3) |___| - obbligo di apparecchio acustico durante la guida | | ___ | | (7) |___| - protesi (ortesi) | | ___ | | (8) |___| - adattamenti del veicolo e disposizioni dei comandi | | | | osservazioni .................................................... | | _________________________________________________________________ | | | | ritirato il ...................... | rilasciato il ............ | | | La Commissione | | Firma dell'interessato | .................. | | | TIMBRO .................. | | .................................. | .................. | | | | | allegati n ........ | | | _________________________________________________________________ | | | | (1) Deve sempre essere indicato quando sussista l'obbligo di fare | | uso delle lenti durante la guida | | | | (2) Depennare il caso che non ricorre | | | | (3) Indicare si oppure no | | | | (4) Fare riferimento alla classificazione ministeriale o | | descrivere nelle osservazioni | | | | (5) Indicare la categoria di patente per la quale si esprime il | | giudizio | | | | (6) Il giudizio di non idoneita' deve essere adeguatamente | | motivato | | | | (7) Indicare si oppure no. Se si la protesi deve essere descritta | | | | (8) Fare riferimento alla codifica ministeriale oppure indicare | | nelle osservazioni i diversi adattamenti previsti indicandone i | | motivi | | | |___________________________________________________________________| Modello IV 6 Art. 331
 
-_____________________________________________________________________
-
-CERTIFICATO COMMISSIONE MEDICA LOCALE
+_____________________________________________________________________ CERTIFICATO COMMISSIONE MEDICA LOCALE
 
 (Questo certificato deve essere stampato su carta di colore celeste)
 
@@ -690,87 +468,87 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-L. ((117.000))
+L. 117.000
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-L. ((235.000))
+L. 235.000
 
 C
 
 Come al punto A per gare fuori programma
 
-L. ((235.000))
+L. 235.000
 
 D
 
 Come al punto B per gare fuori programma
 
-L. ((470.000))
+L. 470.000
 
 E
 
 Approvazione dispositivi segnaletici
 
-L. ((587.000))
+L. 587.000
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-L. ((294.000))
+L. 294.000
 
 G
 
 Omologazione dispositivi segnaletici
 
-L.((1.175.000))
+L. 1.175.000
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-L. ((587.000))
+L. 587.000
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-L.((1.762.000))
+L.1.762.000
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-L.((1.762.000))
+L.1.762.000
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-L.((1.175.000))
+L.1.175.000
 
 N
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto L
 
-L. ((587.000))
+L. 587.000
 
 O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-L.1.((762.000))
+L.1.762.000
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-L. ((587.000))
+L. 587.000
 
-(3)((7))
+(3)(7)
 
 --------------
 
@@ -792,23 +570,51 @@ Il D.P.R. 16 settembre 1996, n. 610 ha disposto:
 
 "
 
-+--------------+--------+----------+-----------+-------+--------+
+A
 
-| | A | B | C | D | R |
+B
 
-+--------------+--------+----------+-----------+-------+--------+
+C
 
-piccolo | 10 | 0,2 | 0,4 | 25 | 2 |
+D
 
-+--------------+--------+----------+-----------+-------+--------+
+R
 
-normale | 15 | 0,3 | 0,6 | 35 | 2,5 |
+piccolo
 
-+--------------+--------+----------+-----------+-------+--------+
+10
 
-grande | 25 | 0,4 | 0,8 | 50 | 3 |
+0,2
 
-+--------------+--------+----------+-----------+-------+--------+"
+0,4
+
+25
+
+2
+
+normale
+
+15
+
+0,3
+
+0,6
+
+35
+
+2,5
+
+grande
+
+25
+
+0,4
+
+0,8
+
+50
+
+3
 
 II) La TABELLA II.13 e' sostituita dalle seguenti tabelle:
 
@@ -1071,3 +877,11 @@ Parte di provvedimento in formato grafico
 AGGIORNAMENTO (7)
 
 Il Decreto 27 dicembre 1996 (in G.U. 10/02/1997, n. 33) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 1997".
+
+---------------
+
+AGGIORNAMENTO (13)
+
+Il D.P.R. 4 settembre 1998, n. 355 ha disposto (con l'art. 8, comma 1, lettera e)) che le figure III 4/a , III 4/b , III 4/c e III 4/e sono sostituite dalle seguenti:
+
+Parte di provvedimento in formato grafico
