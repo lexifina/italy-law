@@ -8,7 +8,7 @@ Ai fini della determinazione dei redditi assimilati a quelli di lavoro dipendent
 
 a)
 
-ai fini della determinazione del reddito di cui alla lettera a) del comma 1 dell'articolo 47, i contributi versati alle forme pensionistiche complementari previste dal decreto legislativo 21 aprile 1993, n. 124 dai lavoratori soci o dalle cooperative di produzione e lavoro non concorrono a formare il reddito fino ad un importo non superiore al 6 per cento, e comunque a 5 milioni di lire, dell'imponibile rilevante ai fini della contribuzione previdenziale obbligatoria;
+((LETTERA SOPPRESSA DAL D.LGS. 18 FEBBRAIO 2000, N. 47)); ((97))
 
 a-bis)
 
@@ -20,11 +20,13 @@ ai fini della determinazione delle indennita' di cui alla lettera g) del comma 1
 
 c)
 
-per le rendite e gli assegni indicati alle lettere h) e i) del comma 1 dell'articolo 47 non si applicano le disposizioni del predetto articolo 48. Le predette rendite e assegni si presumono percepiti, salvo prova contraria, nella misura e alle scadenze risultanti dai relativi titoli. Le rendite costituiscono reddito per il 60 per cento dell'ammontare lordo percepito nel periodo d'imposta;
+per le rendite e gli assegni indicati alle lettere h) e i) del comma 1 dell'articolo 47 non si applicano le disposizioni del predetto articolo 48. Le predette rendite e assegni si presumono percepiti, salvo prova contraria, nella misura e alle scadenze risultanti dai relativi titoli. ((PERIODO SOPPRESSO DAL D.LGS 18 FEBBRAIO 2000, N. 47)); ((97))
 
-d)
+d-bis)
 
-per le prestazioni periodiche indicate alla lettera h-bis) del comma 1 dell'articolo 47 non si applicano le disposizioni del richiamato articolo 48 e le stesse costituiscono reddito per l'87,5 per cento dell'ammontare lordo corrisposto.
+i compensi di cui alla lettera l) del comma 1 dell'articolo 47, percepiti dai soggetti che hanno raggiunto l'eta' prevista dalla vigente legislazione per la pensione di vecchiaia e che possiedono un reddito complessivo di importo non superiore a lire 18 milioni al netto della deduzione prevista dall'articolo 10, comma 3-bis per l'unita' immobiliare adibita ad abitazione principale e per le relative pertinenze, costituiscono reddito per la parte che eccede complessivamente nel periodo d'imposta lire sei milioni. (95)
+
+((d-bis) per le prestazioni pensionistiche di cui alla lettera h-bis) del comma 1, dell'articolo 47, erogate in forma capitale a seguito di riscatto della posizione individuale ai sensi dell'articolo 10, comma 1, lettera c), del decreto legislativo 21 aprile 1993, n. 124, non si applicano le disposizioni del richiamato articolo 48. Le stesse assumono al netto dei redditi gia' assoggettati ad imposta, se determinabili)). ((97))
 
 ---------------
 
@@ -37,3 +39,13 @@ La L. 23 dicembre 1999, n. 488 ha disposto (con l'art 6, comma 4) che le present
 AGGIORNAMENTO (95)
 
 Il D.Lgs. 23 dicembre 1999, n. 505 ha disposto (con l'art. 13, comma 2) che la presente modifica si applica a decorrere dal 1 gennaio 2000.
+
+---------------
+
+AGGIORNAMENTO (97)
+
+Il D.Lgs. 18 febbraio 2000, n. 47 ha disposto:
+
+- (con l'art. 16, comma 1) che la modifica di cui al comma 1, lettera c), del presente articolo "si applicano per i contratti stipulati a decorrere dalla data da cui ha effetto il presente decreto".
+
+- (con l'art. 19, comma 1) che "Il presente decreto entra in vigore il 1 giugno 2000 ed ha effetto relativamente ai contributi versati, ai rendimenti maturati, ai contratti stipulati, alle prestazioni maturate, alle rendite erogate a decorrere dal 1 gennaio 2001".
