@@ -18,17 +18,21 @@ c)
 
 Le spese sanitarie, per la parte che eccede lire 250 mila.
 
-Dette spese sono costituite esclusivamente dalle spese mediche, diverse da quelle indicate nell'articolo 10, comma 1, lettera b), e dalle spese chirurgiche, per prestazioni specialistiche e per protesi dentarie e sanitarie in genere. Le spese riguardanti i mezzi necessari all'accompagnamento, alla deambulazione, alla locomozione e al sollevamento e per sussidi tecnici e informatici rivolti a facilitare l'autosufficienza e le possibilita' di integrazione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, si assumono integralmente. Tra i mezzi necessari per la locomozione dei soggetti indicati nel precedente periodo, con ridotte o impedite capacita' motorie permanenti, si comprendono i motoveicoli e gli autoveicoli di cui, rispettivamente, agli articoli 53, comma 1, lettere b), c) ed f), e 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, anche se prodotti in serie e adattati in funzione delle suddette limitazioni permanenti delle capacita' motorie. Tra i veicoli adattati alla guida sono compresi anche quelli dotati di solo cambio automatico, purche' prescritto dalla commissione medica locale di cui all'articolo 119 del decreto legislativo 30 aprile 1992, n. 285. Tra i mezzi necessari per la locomozione dei non vedenti sono compresi i cani guida e gli autoveicoli rispondenti alle caratteristiche da stabilire con decreto del Ministro delle finanze. Tra i mezzi necessari per la locomozione dei sordomuti sono compresi gli autoveicoli rispondenti alle caratteristiche da stabilire con decreto del Ministro delle finanze.
-
-La detrazione spetta una sola volta in un periodo di quattro anni, salvo i casi in cui dal Pubblico registro automobilistico risulti che il suddetto veicolo sia stato cancellato da detto registro, e con riferimento a un solo veicolo, nei limiti della spesa di lire trentacinque milioni o, nei casi in cui risultasse che il suddetto veicolo sia stato rubato e non ritrovato, nei limiti della spesa massima di lire trentacinque milioni da cui va detratto l'eventuale rimborso assicurativo. E' consentito, alternativamente, di ripartire la predetta detrazione in quattro quote annuali costanti e di pari importo. Si considerano rimaste a carico del contribuente anche le spese rimborsate per effetto di contributi o premi di assicurazione da lui versati e per i quali non spetta la detrazione d'imposta o che non sono deducibili dal suo reddito complessivo ne' dai redditi che concorrono a formarlo. Si considerano, altresi', rimaste a carico del contribuente le spese rimborsate per effetto di contributi o premi che, pur essendo versati da altri, concorrono a formare il suo reddito, salvo che il datore di lavoro ne abbia riconosciuto la detrazione in sede di ritenuta; (65) (66) (94)
+Dette spese sono costituite esclusivamente dalle spese mediche ((e di assistenza specifica)), diverse da quelle indicate nell'articolo 10, comma 1, lettera b), e dalle spese chirurgiche, per prestazioni specialistiche e per protesi dentarie e sanitarie in genere. Le spese riguardanti i mezzi necessari all'accompagnamento, alla deambulazione, alla locomozione e al sollevamento e per sussidi tecnici e informatici rivolti a facilitare l'autosufficienza e le possibilita' di integrazione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, si assumono integralmente. Tra i mezzi necessari per la locomozione dei soggetti indicati nel precedente periodo, con ridotte o impedite capacita' motorie permanenti, si comprendono i motoveicoli e gli autoveicoli di cui, rispettivamente, agli articoli 53, comma 1, lettere b), c) ed f), e 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, anche se prodotti in serie e adattati in funzione delle suddette limitazioni permanenti delle capacita' motorie. Tra i veicoli adattati alla guida sono compresi anche quelli dotati di solo cambio automatico, purche' prescritto dalla commissione medica locale di cui all'articolo 119 del decreto legislativo 30 aprile 1992, n. 285. Tra i mezzi necessari per la locomozione dei non vedenti sono compresi i cani guida e gli autoveicoli rispondenti alle caratteristiche da stabilire con decreto del Ministro delle finanze. Tra i mezzi necessari per la locomozione dei sordomuti sono compresi gli autoveicoli rispondenti alle caratteristiche da stabilire con decreto del Ministro delle finanze. La detrazione spetta una sola volta in un periodo di quattro anni, salvo i casi in cui dal Pubblico registro automobilistico risulti che il suddetto veicolo sia stato cancellato da detto registro, e con riferimento a un solo veicolo, nei limiti della spesa di lire trentacinque milioni o, nei casi in cui risultasse che il suddetto veicolo sia stato rubato e non ritrovato, nei limiti della spesa massima di lire trentacinque milioni da cui va detratto l'eventuale rimborso assicurativo. E' consentito, alternativamente, di ripartire la predetta detrazione in quattro quote annuali costanti e di pari importo. Si considerano rimaste a carico del contribuente anche le spese rimborsate per effetto di contributi o premi di assicurazione da lui versati e per i quali non spetta la detrazione d'imposta o che non sono deducibili dal suo reddito complessivo ne' dai redditi che concorrono a formarlo. Si considerano, altresi', rimaste a carico del contribuente le spese rimborsate per effetto di contributi o premi che, pur essendo versati da altri, concorrono a formare il suo reddito, salvo che il datore di lavoro ne abbia riconosciuto la detrazione in sede di ritenuta; (65) (66) (94) ((102))
 
 d)
 
-le spese funebri sostenute in dipendenza della morte di persone indicate nell'articolo 433 del codice civile e di affidati o affiliati, per importo non superiore a ((3 milioni di lire)) per ciascuna di esse; (94)
+le spese funebri sostenute in dipendenza della morte di persone indicate nell'articolo 433 del codice civile e di affidati o affiliati, per importo non superiore a 3 milioni di lire per ciascuna di esse; (94)
 
 e)
 
 le spese per frequenza di corsi di istruzione secondaria e universitaria, in misura non superiore a quella stabilita per le tasse e i contributi degli istituti statali;
+
+f)
+
+i premi per assicurazioni aventi per oggetto il rischio di morte o di invalidita' permanente superiore al 5 per cento da qualsiasi causa derivante, ovvero di non autosufficienza nel compimento degli atti della vita quotidiana, se l'impresa di assicurazione non ha facolta' di recesso dal contratto, per un importo complessivamente non superiore a lire 2 milioni e 500 mila.
+
+Con decreto del Ministero delle finanze, sentito l'Istituto per la vigilanza sulle assicurazioni private (ISVAP), sono stabilite le caratteristiche alle quali devono rispondere i contratti che assicurano il rischio di non autosufficienza. Per i percettori di redditi di lavoro dipendente e assimilato, si tiene conto, ai fini del predetto limite, anche dei premi di assicurazione in relazione ai quali il datore di lavoro ha effettuato la detrazione in sede di ritenuta; (97)
 
 g)
 
@@ -52,10 +56,6 @@ i-bis)
 
 le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire, a favore delle organizzazioni non lucrative di utilita' sociale (ONLUS), nonche' i contributi associativi, per importo non superiore a 2 milioni e 500 mila lire, versati dai soci alle societa' di mutuo soccorso che operano esclusivamente nei settori di cui all'articolo 1 della legge 15 aprile 1886, n. 3818, al fine di assicurare ai soci un sussidio nei casi di malattia, di impotenza al lavoro o di vecchiaia, ovvero, in caso di decesso, un aiuto alle loro famiglie. La detrazione e' consentita a condizione che il versamento di tali erogazioni e contributi sia eseguito tramite banca o ufficio postale ovvero mediante gli altri sistemi di pagamento previsti dall'articolo 23 del decreto legislativo 9 luglio 1997, n. 241, e secondo ulteriori modalita' idonee a consentire all'Amministrazione finanziaria lo svolgimento di efficaci controlli, che possono essere stabilite con decreto del Ministro delle finanze da emanarsi ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400.
 
-i-ter)
-
-le erogazioni liberali in denaro, per un importo complessivo in ciascun periodo di imposta non superiore a un milione di lire, in favore delle societa' sportive dilettantistiche.
-
 1-bis.
 
 Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni liberali in denaro in favore dei partiti e movimenti politici per importi compresi tra 100.000 e 200 milioni di lire effettuate mediante versamento bancario o postale. (68)
@@ -70,7 +70,7 @@ Dall'imposta lorda si detrae, nella misura forfettaria di lire un milione, la sp
 
 2.
 
-Per gli oneri indicati alle lettere c ), e ) e f) del comma 1 la detrazione spetta anche se sono stati sostenuti nell'interesse delle persone indicate nell'articolo 12 che si trovino nelle condizioni ivi previste, fermo restando, per gli oneri di cui alla lettera f), il limite complessivo ivi stabilito.
+Per gli oneri indicati alle lettere c ), e ) e f) del comma 1 la detrazione spetta anche se sono stati sostenuti nell'interesse delle persone indicate nell'articolo 12 che si trovino nelle condizioni ivi previste, fermo restando, per gli oneri di cui alla lettera f), il limite complessivo ivi stabilito. ((Per gli oneri di cui alla lettera c) del medesimo comma 1 sostenuti nell'interesse delle persone indicate nell'articolo 12 che non si trovino nelle condizioni previste dal comma 3 del medesimo articolo, affette da patologie che danno diritto all'esenzione dalla partecipazione alla spesa sanitaria, la detrazione spetta per la parte che non trova capienza nell'imposta da esse dovuta, relativamente alle sole spese sanitarie riguardanti tali patologie, ed entro il limite annuo di lire 12.000.000)). ((102))
 
 3.
 
@@ -171,3 +171,15 @@ Il D.Lgs. 18 febbraio 2000, n. 47 ha disposto:
 - (con l'art. 16, comma 1) che "Le disposizioni dell'articolo 13 si applicano per i contratti stipulati a decorrere dalla data da cui ha effetto il presente decreto";
 
 - (con l'art. 19, comma 1) che "Il presente decreto entra in vigore il 1 giugno 2000 ed ha effetto relativamente ai contributi versati, ai rendimenti maturati, ai contratti stipulati, alle prestazioni maturate, alle rendite erogate a decorrere dal 1 gennaio 2001".
+
+---------------
+
+AGGIORNAMENTO (102)
+
+La L. 21 novembre 2000, n. 342 ha disposto:
+
+- (con l'art. 31, comma 3) che "Le disposizioni di cui al presente articolo si applicano agli oneri sostenuti a partire dal periodo di imposta 2000";
+
+- (con l'art. 32, comma 2) che "Le disposizioni del comma 1 si applicano a partire dal periodo d'imposta 2000";
+
+- (con l'art. 37, comma 4) che "Le disposizioni dei commi 1, 2 e 3 si applicano dal 1° gennaio 2000".
