@@ -194,7 +194,7 @@ APPENDICE IV - Art. 225
 
 Colore |N.ro| Posizione| Sup. minima | Angolo | Angoli
 
-del | | | di ciascun |divergente | di
+del | | | di ciascun |divergente| di
 
 dispositivo| | | dispositivo | | incidenza
 
@@ -206,7 +206,7 @@ dispositivo| | | dispositivo | | incidenza
 
 -----------|----|----------|---------------|-------------|-------------
 
-Rosso | 1 | Post. | 25 |(Piu' o Meno)|30| 20 | 12
+Rosso | 1 | Post. | 25 |(Piu' o Meno)|30 | 20 | 12
 
 | | | | 20' | | |
 
@@ -972,9 +972,9 @@ d) fondo scala di misura non inferiore a 3.000 N;
 
 e) sistema di pesatura che permetta di individuare la massa su ogni singola ruota con portata di almeno 5.000 N.
 
-((f) analizzatore dei gas di scarico: apparecchiatura in grado di valutare le emissioni allo scarico dei ciclomotori e motoveicoli con motore ad accensione comandata a due e quattro tempi. Tale apparecchiatura dovra' essere in grado di controllare le emissioni inquinanti del CO, CO2, HC e O2.))
+f) analizzatore dei gas di scarico: apparecchiatura in grado di valutare le emissioni allo scarico dei ciclomotori e motoveicoli con motore ad accensione comandata a due e quattro tempi. Tale apparecchiatura dovra' essere in grado di controllare le emissioni inquinanti del CO, CO2, HC e O2.
 
-((1-ter. Le imprese o i consorzi abilitati alle revisioni dei
+1-ter. Le imprese o i consorzi abilitati alle revisioni dei
 
 veicoli a due ruote devono possedere le seguenti attrezzature e strumentazioni:
 
@@ -1006,7 +1006,7 @@ e) ponte sollevatore: attrezzatura che permette di sollevare il ciclomotore o mo
 
 4) un dispositivo di sicurezza nei confronti del sovraccarico;
 
-f) contagiri: apparecchiatura che consente di misurare il numero di giri del motore del ciclomotore o motoveicolo senza procedere a smontaggi delle parti meccaniche dello stesso.))
+f) contagiri: apparecchiatura che consente di misurare il numero di giri del motore del ciclomotore o motoveicolo senza procedere a smontaggi delle parti meccaniche dello stesso.
 
 2. Le apparecchiature indicare alle lettere a), b), c), e), f) e g) del comma 1, nonche', quella di cui al comma 1-bis, devono rispondere altresi' alle caratteristiche tecnico-funzionali dettate dalle tabelle di unificazione a carattere definitivo, approvate dal Ministero dei trasporti e della navigazione. Dette tabelle indicano anche le modalita' di utilizzazione delle apparecchiature medesime.
 
@@ -1496,15 +1496,11 @@ una zona rettangolare a sinistra dove, su fondo blu, e' impressa
 
 in giallo nella parte superiore la corona di stelle simbolo della
 
-Unione europea e nella parte inferiore e' impressa in bianco la
+Unioneeuropea e nella parte inferiore e' impressa in bianco la lettera
 
-lettera I;due caratteri alfabetici, il marchio della Repubblica
+I;due caratteri alfabetici, il marchio della Repubblica italiana, tre
 
-italiana, tre caratteri numerici e due caratteri alfabetici; una zona
-
-rettangolare a destra, a fondo blu, destinata ad ospitare i
-
-talloncini di cui al comma 3 dell'articolo 260;
+caratteri numerici e due caratteri alfabetici; una zona rettangolare a destra, a fondo blu, destinata ad ospitare i talloncini di cui al comma 3 dell'articolo 260;
 
 d) targa delle macchine agricole semoventi (figura III.4/f): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, tre caratteri numerici ed un carattere alfabetico;
 
@@ -1524,15 +1520,7 @@ caratteri alfabetici, la lettera "R" e cinque caratteri
 
 alfanumerici;
 
-l) targa prova per autoveicoli e rimorchi (fig. III.4/n): riporta, nell'ordine, due caratteri alfabetici, la lettera "P", il marchio ufficiale della Repubblica italiana e quattro caratteri numerici;
-
-m) targa prova per ciclomotori e motoveicoli (fig. III.4/o):
-
-riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, la lettera "P" e tre caratteri numerici;
-
-n) targa prova per macchine agricole (fig. III.4/p): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, la lettera "P", tre caratteri numerici e la scritta "MA" con le lettere poste in successione verticale;
-
-o) targa prova per macchine operatrici (fig. III.4/q): riporta nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, la lettera "P", tre caratteri numerici e la scritta "MO" con le lettere poste in successione verticale;
+l) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)). m) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)). n) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)). o) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)).
 
 p) targa EE anteriore e posteriore per autoveicoli (fig.
 
@@ -1564,9 +1552,7 @@ L, M, N, P, R, S, T,V, W, X, Y, Z (tabelle da III.3/a a III.3/d che fanno parte 
 
 3. Le targhe ripetitrici relative ai veicoli rimorchiati, ivi compresi i carrelli appendice, hanno le medesime caratteristiche e dimensioni previste dal presente regolamento per le targhe dei veicoli trainanti (nel caso degli autoveicoli riferite alla targa posteriore di formato A). Esse hanno fondo retroriflettente di colore giallo e contengono soltanto la lettera "R" in rosso, senza il marchio ufficiale della Repubblica italiana. In luogo delle cifre e delle lettere costituenti il numero o il contrassegno di
 
-immatricolazione, le targhe ripetitrici sono dotate di riquadri rettangolari, aventi dimensioni di 80 x 40 o 60 x 30 o 65 x 31 millimetri, rispettivamente per i veicoli trainati da autoveicoli, o da macchine agricole od operatrici, o da autoveicoli "Escursionisti Esteri", realizzati a rilievo con le stesse caratteristiche previste per i simboli alfanumerici, ciascuno dei quali e' riservato a ricevere un carattere alfabetico o numerico. Gli interessati avranno cura di riprodurre su dette targhe, con caratteri neri autoadesivi o impressi con sistemi equivalenti, il numero o il contrassegno di immatricolazione della motrice cui il veicolo viene agganciato, non impegnando la prima o le prime caselle eventualmente eccedenti rispetto alla quantita' di caratteri costituenti il numero d'immatricolazione. Nel caso in cui la targa del veicolo traente
-
-contenga la parola Roma essa viene riportata sulla targa ripetitrice mediante la sigla RM. I caratteri devono avere le medesime caratteristiche dimensionali di quelli previsti dal presente regolamento per le targhe del veicolo trattore.
+immatricolazione, le targhe ripetitrici sono dotate di riquadri rettangolari, aventi dimensioni di 80 x 40 o 60 x 30 o 65 x 31 millimetri, rispettivamente per i veicoli trainati da autoveicoli, o da macchine agricole od operatrici, o da autoveicoli "Escursionisti Esteri", realizzati a rilievo con le stesse caratteristiche previste per i simboli alfanumerici, ciascuno dei quali e' riservato a ricevere un carattere alfabetico o numerico. Gli interessati avranno cura di riprodurre su dette targhe, con caratteri neri autoadesivi o impressi con sistemi equivalenti, il numero o il contrassegno di immatricolazione della motrice cui il veicolo viene agganciato, non impegnando la prima o le prime caselle eventualmente eccedenti rispetto alla quantita' di caratteri costituenti il numero d'immatricolazione. Nel caso in cui la targa del veicolo traente contenga la parola Roma essa viene riportata sulla targa ripetitrice mediante la sigla RM. I caratteri devono avere le medesime caratteristiche dimensionali di quelli previsti dal presente regolamento per le targhe del veicolo trattore.
 
 APPENDICE XIII - Art. 260
 
@@ -1582,7 +1568,11 @@ Il presente disciplinare serve a verificare l'idoneita' delle targhe a fondo ret
 
 0.2. Campo di applicazione.
 
-Il presente disciplinare si applica alle targhe di immatricolazione, ripetitrici, in prova e di riconoscimento definite dal presente regolamento e realizzate con pellicola retroriflettente applicata su supporto di alluminio.
+Il presente disciplinare si applica alle targhe di
+
+immatricolazione, ripetitrici ((...)) e di riconoscimento definite
+
+dal presente regolamento e realizzate con pellicola retroriflettente applicata su supporto di alluminio.
 
 1. PRESCRIZIONI APPLICABILI ALLE TARGHE.
 
@@ -1610,11 +1600,11 @@ bianco per:
 
 a) le targhe di immatricolazione posteriori ed anteriori degli autoveicoli;
 
-b) le targhe in prova degli autoveicoli e dei rimorchi;
+b) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)).
 
 c) le targhe di immatricolazione dei motoveicoli;
 
-d) le targhe in prova dei motoveicoli;
+d) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)).
 
 e) le targhe di immatricolazione dei rimorchi;
 
@@ -1626,9 +1616,7 @@ g) le targhe di immatricolazione delle macchine agricole semoventi e trainate;
 
 h) le targhe di immatricolazione delle macchine operatrici semoventi e trainate;
 
-i) le targhe in prova delle macchine agricole;
-
-l) le targhe in prova delle macchine operatrici;
+i) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)). l) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)).
 
 m) le targhe ripetitrici per tutti i veicoli trainati.
 
