@@ -1,4 +1,4 @@
-((APPENDICI AL TITOLO I
+APPENDICI AL TITOLO I
 
 Appendice I - Art. 9 Caratteristiche costruttive e
 
@@ -52,7 +52,7 @@ b.1) massa rimorchiabile compresa tra 3 e 6 volte la massa complessiva massima d
 
 b.2) massa aderente non inferiore al 65% della massa complessiva massima. Massa minima sull'asse direttivo non inferiore al 20% della massa complessiva per i veicoli a due o a tre assi. Nel caso di due assi direttivi il valore della massa gravante su ciascuno di essi deve essere non inferiore al 17.5% della massa complessiva;
 
-b.3) velocita' massima calcolata per costruzione in servizio di traino: 40 km/h, con l'eccezione di cui al successivo punto b.4);
+b.3) velocita' massima calcolata per costruzione in servizio di traino: ((62,5 km/h)),con l'eccezione di cui al successivo punto b.4);
 
 b.4) trasmissioni: e' ammesso l'attrezzaggio con trasmissioni che consentano di raggiungere una velocita' massima calcolata non superiore a 70 km/h nei casi sotto indicati e se il conseguimento di tale velocita' e' reso possibile da elementi costruttivi:
 
@@ -76,9 +76,11 @@ c.2) velocita' di base ai fini del dimensionamento e dell'equipaggiamento, tenut
 
 c.2.1) 80 km/h se di massa complessiva da 29 a 42,6 t;
 
-c.2.2) 40 km/h se di massa complessiva superiore a 42,6 t e sino a 80 t;
+c.2.2) ((62,5 km/h)) se di massa complessiva superiore a 42,6 t e sino
 
-c.2.3) 25 km/h se di massa complessiva superiore a 80 t. Per i veicoli rimorchiati eccezionali e per trasporti eccezionali, abbinabili a trattori classificati mezzi d'opera, la velocita' di base deve comunque essere non inferiore a 80 km/h;
+a 80 t;
+
+c.2.3) ((40 km/h)) se di massa complessiva superiore a 80 t. Per i veicoli rimorchiati eccezionali e per trasporti eccezionali, abbinabili a trattori classificati mezzi d'opera, la velocita' di base deve comunque essere non inferiore a 80 km/h;
 
 c.3) dimensioni: entro o eccedenti i limiti dall'articolo 61 del codice;
 
@@ -216,4 +218,4 @@ g) gli eventuali sbalzi anteriori non devono determinare condizioni di visibilit
 
 h) tutte le parti a sbalzo degli allestimenti che possono ruotare in un qualsiasi piano, devono essere assicurate nella posizione assunta per la marcia del veicolo con sicuri ed affidabili dispositivi meccanici o idraulici. I comandi idraulici del sistema o dei sistemi di lavoro dei vari attrezzi non devono poter essere azionati involontariamente dal conducente durante la marcia su strada;
 
-i) il sistema di lavoro deve inoltre essere bloccato, con valvole sul circuito idraulico o con vincoli meccanici, nella posizione individuata per la marcia su strada in sede di visita e prova.))
+i) il sistema di lavoro deve inoltre essere bloccato, con valvole sul circuito idraulico o con vincoli meccanici, nella posizione individuata per la marcia su strada in sede di visita e prova.
