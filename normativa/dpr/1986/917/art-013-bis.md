@@ -54,9 +54,13 @@ i-bis)
 
 le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire, a favore delle organizzazioni non lucrative di utilita' sociale (ONLUS), nonche' i contributi associativi, per importo non superiore a 2 milioni e 500 mila lire, versati dai soci alle societa' di mutuo soccorso che operano esclusivamente nei settori di cui all'articolo 1 della legge 15 aprile 1886, n. 3818, al fine di assicurare ai soci un sussidio nei casi di malattia, di impotenza al lavoro o di vecchiaia, ovvero, in caso di decesso, un aiuto alle loro famiglie. La detrazione e' consentita a condizione che il versamento di tali erogazioni e contributi sia eseguito tramite banca o ufficio postale ovvero mediante gli altri sistemi di pagamento previsti dall'articolo 23 del decreto legislativo 9 luglio 1997, n. 241, e secondo ulteriori modalita' idonee a consentire all'Amministrazione finanziaria lo svolgimento di efficaci controlli, che possono essere stabilite con decreto del Ministro delle finanze da emanarsi ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400.
 
+i-ter)
+
+le erogazioni liberali in denaro, per un importo complessivo in ciascun periodo di imposta non superiore a un milione di lire, in favore delle societa' sportive dilettantistiche.
+
 1-bis.
 
-Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni liberali in denaro in favore dei partiti e movimenti politici per importi compresi tra 500.000 e 50 milioni di lire effettuate mediante versamento bancario o postale. (68)
+Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni liberali in denaro in favore dei partiti e movimenti politici per importi ((compresi tra 100.000 e 200 milioni di lire)) effettuate mediante versamento bancario o postale. (68)
 
 1-ter.
 
