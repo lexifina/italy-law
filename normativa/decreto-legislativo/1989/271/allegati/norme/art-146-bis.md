@@ -1,6 +1,6 @@
 Art. 146-bis
 
-(( (Partecipazione al dibattimento a distanza).
+(Partecipazione al dibattimento a distanza).
 
 1. Quando si procede per taluno dei delitti indicati nell'articolo 51, comma 3-bis, del codice, nei confronti di persona che si trova, a qualsiasi titolo, in stato di detenzione in carcere, la partecipazione al dibattimento avviene a distanza nei seguenti casi:
 
@@ -12,9 +12,11 @@ b) qualora il dibattimento sia di particolari complessita' e la partecipazione a
 
 distinti processi presso diverse sedi giudiziarie;
 
-c) qualora si tratti di detenuto nei cui confronti e' stata disposta l'applicazione delle misure di cui all'articolo 41-bis della legge 26 luglio 1975, n. 354, e successive modificazioni ed
+c) ((LETTERA SOPPRESSA DAL D.L. 24 NOVEMBRE 2000, N. 341,
 
-integrazioni.
+CONVERTITO CON MODIFICAZIONI DALLA L. 19 GENNAIO 2001, N. 4)).
+
+((1-bis. Fuori dei casi previsti dal comma 1, la partecipazione al dibattimento avviene a distanza anche quando si procede nei confronti di detenuto al quale sono state applicate le misure di cui all'articolo 41-bis, comma 2, della legge 26 luglio 1975, n. 354, e successive modificazioni.))
 
 2. La partecipazione al dibattimento a distanza e' disposta, anche d'ufficio, dal presidente del tribunale o della corte di assise con decreto motivato emesso nella fase degli atti preliminari, ovvero dal giudice con ordinanza nel corso del dibattimento. Il decreto e' comunicato alle parti e ai difensori almeno dieci giorni prima
 
@@ -36,7 +38,7 @@ equiparato all'aula di udienza.
 
 dell'articolo 136 del codice.
 
-7. Se nel dibattimento occorre procedere a confronto o ricognizione dell'imputato o ad altro atto che implica l'osservazione della sua persona, il giudice, ove lo ritenga indispensabile, sentite le parti, dispone la presenza dell'imputato nell'aula di udienza per il tempo necessario al compimento dell'atto)). ((27))
+7. Se nel dibattimento occorre procedere a confronto o ricognizione dell'imputato o ad altro atto che implica l'osservazione della sua persona, il giudice, ove lo ritenga indispensabile, sentite le parti, dispone la presenza dell'imputato nell'aula di udienza per il tempo necessario al compimento dell'atto. (27) ((33))
 
 ----------------
 
@@ -45,3 +47,11 @@ AGGIORNAMENTO (27)
 La L. 7 gennaio 1998, n. 11 ha disposto (con l'art. 6, comma 1 che
 
 la suddetta modifica ha efficacia dal 31 dicembre 2000.
+
+----------------
+
+AGGIORNAMENTO (33)
+
+La L. 7 gennaio 1998, n. 11, come modificata dal D.L. 24 novembre
+
+2000, n. 341, convertito con modificazioni dalla L. 19 gennaio 2001, n. 4, ha disposto (con l'art. 6, comma 1) che le modifiche dalla stessa introdotte hanno efficacia dal 31 dicembre 2002.

@@ -1,6 +1,6 @@
 Art. 147-bis.
 
-(( (Esame delle persone che collaborano con la giustizia e degli imputati di reato connesso).
+(Esame delle persone che collaborano con la giustizia e degli imputati di reato connesso).
 
 1. L'esame in dibattimento delle persone ammesse, in base alla legge, a programmi o misure di protezione anche di tipo urgente o provvisorio si svolge con le cautele necessarie alla tutela della persona sottoposta all'esame, determinate, d'ufficio ovvero su richiesta di parte o dell'autorita' che ha disposto il programma o le misure di protezione, dal giudice o, nei casi di urgenza, dal
 
@@ -32,14 +32,18 @@ c) quando, nell'ambito di un processo per taluno dei delitti previsti dall'artic
 
 5. Le modaiita' di cui al comma 2 possono essere altresi' adottate, a richiesta di parte, per l'esame della persona di cui e' stata disposta la nuova assunzione a norma dell'articolo 495, comma 1, del codice, o quando vi siano gravi difficolta' ad assicurare la
 
-comparizione della persona da sottoporre ad esame.))
-
-((27))
+comparizione della persona da sottoporre ad esame. (27) ((33))
 
 ----------------
 
 AGGIORNAMENTO (27)
 
-La L. 7 gennaio 1998, n. 11 ha disposto (con l'art. 6, comma 1) che
+La L. 7 gennaio 1998, n. 11 ha disposto (con l'art. 6, comma 1) che la suddetta modifica ha efficacia dal 31 dicembre 2000.
 
-la suddetta modifica ha efficacia dal 31 dicembre 2000.
+----------------
+
+AGGIORNAMENTO (33)
+
+La L. 7 gennaio 1998, n. 11, come modificata dal D.L. 24 novembre
+
+2000, n. 341, convertito con modificazioni dalla L. 19 gennaio 2001, n. 4, ha disposto (con l'art. 6, comma 1) che le modifiche dalla stessa introdotte hanno efficacia dal 31 dicembre 2002.
