@@ -8,7 +8,7 @@ b) pelli da pellicceria, conciate o preparate, anche confezionate in tavole, sac
 
 c) vini spumanti a denominazione di origine la cui regolamentazione obbliga alla preparazione mediante fermentazione naturale in bottiglia;
 
-d) autovetture e autoveicoli di cui all'articolo 26, lettere a) e c), del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 centimetri cubici, esclusi quelli adibiti ad uso pubblico e quelli con motore diesel fino a 2500 centimetri cubici diversi da quelli indicati alla successiva lettera e);
+d) ((LETTERA SOPPRESSA DALLA L. 13 MAGGIO 1999, N. 133));
 
 e) autoveicoli per il trasporto promiscuo di persone e di cose carrozzati a pianale o a cassone con cabina profonda o a furgone anche fenestrato con motore di cilindrata superiore a 2000 centimetri cubici o con motore diesel superiore a 2500 centimetri cubici;
 
@@ -16,7 +16,7 @@ f) motocicli per uso privato con motore di cilindrata superiore a 350 centimetri
 
 g) navi e imbarcazioni da diporto di stazza lorda superiore a diciotto tonnellate;
 
-h) tappeti e guide fabbricati a mano originari dall'Oriente, dall'Estremo Oriente e dal Nord Africa. (38)((54))
+h) tappeti e guide fabbricati a mano originari dall'Oriente, dall'Estremo Oriente e dal Nord Africa. (38) (54)
 
 -----------------
 
