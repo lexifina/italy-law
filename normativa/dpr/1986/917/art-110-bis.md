@@ -6,7 +6,7 @@ Art. 110-bis.
 
 Dall'imposta lorda si detrae, fino alla concorrenza del suo ammontare, un importo pari al 22 per cento degli oneri indicati alle lettere a ), g ), h ), h-bis) e i) del comma 1 dell'articolo 13-bis.
 
-La detrazione spetta a condizione che i predetti oneri non siano deducibili nella determinazione dei singoli redditi che concorrono a formare il reddito complessivo. In caso di rimborso degli oneri per i quali si e' fruito della detrazione l'imposta dovuta per il periodo nel quale l'ente ha conseguito il rimborso e' aumentata di un importo pari al 22 per cento dell'onere rimborsato. (48) (52) (73) ((78))
+La detrazione spetta a condizione che i predetti oneri non siano deducibili nella determinazione dei singoli redditi che concorrono a formare il reddito complessivo. In caso di rimborso degli oneri per i quali si e' fruito della detrazione l'imposta dovuta per il periodo nel quale l'ente ha conseguito il rimborso e' aumentata di un importo pari al 22 per cento dell'onere rimborsato. (48) (52) (73) (78) ((103))
 
 ---------------
 
@@ -33,3 +33,9 @@ AGGIORNAMENTO (78)
 Il D. Lgs. 4 dicembre 1997, n.460 ha disposto (con l'art. 13, comma 1, lettera c)) che nell'articolo 110-bis, comma 1, le parole: "oneri indicati alle lettere a), g), h) e i) del comma 1 dell'articolo 13-bis" sono sostituite dalle seguenti: "oneri indicati alle lettere a), g), h), i) ed i-bis) del comma 1 dell'articolo 13-bis".
 
 Ha inoltre disposto (con l'art. 30, comma 1) che "Le disposizioni del presente decreto entrano in vigore il 1 gennaio 1998 e, relativamente alle imposte sui redditi, si applicano a decorrere dal periodo d'imposta successivo a quello in corso alla data del 31 dicembre 1997".
+
+---------------
+
+AGGIORNAMENTO (103)
+
+La L. 7 dicembre 2000, n. 383 ha disposto (con l'art. 22, comma 1, lettera c)) che "all'articolo 110-bis, comma 1, relativo alle detrazioni di imposta per oneri sostenuti da enti non commerciali, le parole: "oneri indicati alle lettere a), g), h), h-bis), i) ed i-bis) del comma 1 dell'articolo 13-bis" sono sostituite dalle seguenti: "oneri indicati alle lettere a), g), h), h-bis), i), i-bis) e i-quater) del comma 1 dell'articolo 13-bis"".
