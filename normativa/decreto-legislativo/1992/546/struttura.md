@@ -12,7 +12,7 @@
 
 - Sezione V Sospensione, interruzione ed estinzione del processo (Art. 39.)
 
-- Capo II I PROCEDIMENTI CAUTELARE E PREVENTIVO (Art. 47.)
+- Capo II I PROCEDIMENTI CAUTELARE E ((CONCILIATIVO)) (Art. 47.)
 
 - Capo III LE IMPUGNAZIONI Sezione I Le impugnazioni in generale (Art. 49.)
 
