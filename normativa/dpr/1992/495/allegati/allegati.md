@@ -24,13 +24,13 @@ TABELLA I 1 ART. 18 - MODALITA' PER IL CALCOLO DELL'INDENNIZZO PER ECCEZIONALE U
 
 Parte di provvedimento in formato grafico
 
-TABELLA I 2 ART. 18 - ((COSTI D'USO PER ASSE PER L'ANNO 1993
+TABELLA I 2 ART. 18 - COSTI D'USO PER ASSE PER L'ANNO 1993
 
-| | TIPO DI ASSE | |CARICHI | | |PER |S C2 | G | C4V | C4L | C8 | MG | TSS | TSG | 2xC4L|4xCAL| |ASSE IN | | | | | | | | | | | |QUINTALI| LIRE / KM | | | | | 0-30 | 0 0 0 0 0 0 0 0 0 0| | | | | 35 | 0 0 0 0 0 0 0 0 0 0| | | | | 40 | 7 2 0 0 0 0 0 0 0 0| | | | | 45 | 10 2 3 0 0 0 0 0 0 0| | | | | 50 | 16 3 7 0 0 0 0 0 0 0| | | | | 55 | 22 5 10 0 0 0 0 0 0 0| | | | | 60 | 35 9 19 3 7 0 0 0 0 0| | | | | 65 | 83 12 29 7 10 0 3 0 0 0| | | | | 70 | 138 17 41 10 14 0 5 0 0 0| | | | | 75 | 195 22 54 14 19 0 9 0 0 0| | | | | 80 | 261 29 59 19 24 0 10 0 0 0| | | | | 85 | 328 36 85 26 29 0 14 0 0 0| | | | | 90 | 403 45 104 35 38 0 16 2 0 0| | | | | 95 | 484 54 123 43 48 0 19 3 0 0| | | | | 100 | 574 64 145 54 60 0 22 5 0 0| | | | | 105 | 670 81 180 69 76 0 28 7 0 0| | | | | 110 | 781 102 225 86 93 202 33 7 0 0| | | | | 115 | 938 130 282 105 114 250 41 10 3 0| | | | | 120 | 1047 161 356 128 138 317 50 12 5 0| | | | | 125 | 1193 194 632 206 166 420 85 16 9 0| | | | | 130 | 1343 228 911 285 195 550 119 17 10 0| | | | | 135 | 1503 268 1189 366 225 710 159 21 14 0| | | | | 140 | 1672 311 1469 449 257 870 199 24 16 0| | | | | 145 | 1854 449 1749 532 295 1030 240 29 19 0| | | | | 150 | 2044 608 2030 615 339 1220 282 33 21 0| | | | | 155 | 2244 771 2314 700 391 1430 330 38 24 0| | | | | 160 | 2456 938 2602 786 456 1630 377 43 28 0| | | | | 165 | 2677 1132 2896 876 539 0 425 48 33 0| | | | | 170 | 2908 1332 3224 969 624 0 473 52 38 0| | | | | 175 | 3151 1538 3622 1070 710 0 527 59 45 0| | | | | 180 | 3402 1752 4054 1175 798 0 581 64 50 0| | | | | 185 | 3665 1979 4539 1293 886 0 639 71 57 0| | | | | 190 | 3940 2219 5025 1422 976 0 698 78 62 0| | | | | 195 | 4227 2474 5511 1569 1070 0 764 85 71 0| | | | | 200 | 4522 2746 5996 1737 1166 0 828 92 78 0| | | | | 210 | 0 3363 0 0 1305 0 966 118 100 0| | | | | 220 | 0 3974 0 0 1633 0 1126 147 124 0| | | | | 230 | 0 0 0 0 2203 0 1353 187 152 3| | | | | 240 | 0 0 0 0 3292 0 1510 232 185 5| | | | | 250 | 0 0 0 0 4584 0 0 280 0 9| | | | | 260 | 0 0 0 0 5875 0 0 328 0 10| | | | | 270 | 0 0 0 0 7517 0 0 387 0 14| | | | | 280 | 0 0 0 0 9158 0 0 449 0 16| | | | | 290 | 0 0 0 0 10757 0 0 648 0 19| | | | | 300 | 0 0 0 0 12355 0 0 878 0 21| | | | | 310 | 0 0 0 0 0 0 0 1111 0 24| | | | | 320 | 0 0 0 0 0 0 0 1353 0 28| | | | | 330 | 0 0 0 0 0 0 0 1634 0 33| | | | | 340 | 0 0 0 0 0 0 0 1922 0 38| | | | | 350 | 0 0 0 0 0 0 0 2217 0 45| | | | | 360 | 0 0 0 0 0 0 0 2526 0 50| | | | | 370 | 0 0 0 0 0 0 0 2852 0 57| | | | | 380 | 0 0 0 0 0 0 0 3199 0 62| | | | | 390 | 0 0 0 0 0 0 0 3568 0 71| | | | | 400 | 0 0 0 0 0 0 0 3959 0 78| | | | | 410 | 0 0 0 0 0 0 0 0 0 90| | | | | 420 | 0 0 0 0 0 0 0 0 0 100| | | | | 430 | 0 0 0 0 0 0 0 0 0 114| | | | | 440 | 0 0 0 0 0 0 0 0 0 126| | | | | 450 | 0 0 0 0 0 0 0 0 0 140| | | | | 460 | 0 0 0 0 0 0 0 0 0 154| | | | | 470 | 0 0 0 0 0 0 0 0 0 171| | | | | 480 | 0 0 0 0 0 0 0 0 0 187| | | | | 490 | 0 0 0 0 0 0 0 0 0 0| | | | | 500 | 0 0 0 0 0 0 0 0 0 0| | | | | 510 | 0 0 0 0 0 0 0 0 0 0| | | | | 520 | 0 0 0 0 0 0 0 0 0 0| | | | | 530 | 0 0 0 0 0 0 0 0 0 0| | | | | 540 | 0 0 0 0 0 0 0 0 0 0| | | | | 550 | 0 0 0 0 0 0 0 0 0 0|))
+| | TIPO DI ASSE | |CARICHI | | |PER |S C2 | G | C4V | C4L | C8 | MG | TSS | TSG | 2xC4L|4xCAL| |ASSE IN | | | | | | | | | | | |QUINTALI| LIRE / KM | | | | | 0-30 | 0 0 0 0 0 0 0 0 0 0| | | | | 35 | 0 0 0 0 0 0 0 0 0 0| | | | | 40 | 7 2 0 0 0 0 0 0 0 0| | | | | 45 | 10 2 3 0 0 0 0 0 0 0| | | | | 50 | 16 3 7 0 0 0 0 0 0 0| | | | | 55 | 22 5 10 0 0 0 0 0 0 0| | | | | 60 | 35 9 19 3 7 0 0 0 0 0| | | | | 65 | 83 12 29 7 10 0 3 0 0 0| | | | | 70 | 138 17 41 10 14 0 5 0 0 0| | | | | 75 | 195 22 54 14 19 0 9 0 0 0| | | | | 80 | 261 29 59 19 24 0 10 0 0 0| | | | | 85 | 328 36 85 26 29 0 14 0 0 0| | | | | 90 | 403 45 104 35 38 0 16 2 0 0| | | | | 95 | 484 54 123 43 48 0 19 3 0 0| | | | | 100 | 574 64 145 54 60 0 22 5 0 0| | | | | 105 | 670 81 180 69 76 0 28 7 0 0| | | | | 110 | 781 102 225 86 93 202 33 7 0 0| | | | | 115 | 938 130 282 105 114 250 41 10 3 0| | | | | 120 | 1047 161 356 128 138 317 50 12 5 0| | | | | 125 | 1193 194 632 206 166 420 85 16 9 0| | | | | 130 | 1343 228 911 285 195 550 119 17 10 0| | | | | 135 | 1503 268 1189 366 225 710 159 21 14 0| | | | | 140 | 1672 311 1469 449 257 870 199 24 16 0| | | | | 145 | 1854 449 1749 532 295 1030 240 29 19 0| | | | | 150 | 2044 608 2030 615 339 1220 282 33 21 0| | | | | 155 | 2244 771 2314 700 391 1430 330 38 24 0| | | | | 160 | 2456 938 2602 786 456 1630 377 43 28 0| | | | | 165 | 2677 1132 2896 876 539 0 425 48 33 0| | | | | 170 | 2908 1332 3224 969 624 0 473 52 38 0| | | | | 175 | 3151 1538 3622 1070 710 0 527 59 45 0| | | | | 180 | 3402 1752 4054 1175 798 0 581 64 50 0| | | | | 185 | 3665 1979 4539 1293 886 0 639 71 57 0| | | | | 190 | 3940 2219 5025 1422 976 0 698 78 62 0| | | | | 195 | 4227 2474 5511 1569 1070 0 764 85 71 0| | | | | 200 | 4522 2746 5996 1737 1166 0 828 92 78 0| | | | | 210 | 0 3363 0 0 1305 0 966 118 100 0| | | | | 220 | 0 3974 0 0 1633 0 1126 147 124 0| | | | | 230 | 0 0 0 0 2203 0 1353 187 152 3| | | | | 240 | 0 0 0 0 3292 0 1510 232 185 5| | | | | 250 | 0 0 0 0 4584 0 0 280 0 9| | | | | 260 | 0 0 0 0 5875 0 0 328 0 10| | | | | 270 | 0 0 0 0 7517 0 0 387 0 14| | | | | 280 | 0 0 0 0 9158 0 0 449 0 16| | | | | 290 | 0 0 0 0 10757 0 0 648 0 19| | | | | 300 | 0 0 0 0 12355 0 0 878 0 21| | | | | 310 | 0 0 0 0 0 0 0 1111 0 24| | | | | 320 | 0 0 0 0 0 0 0 1353 0 28| | | | | 330 | 0 0 0 0 0 0 0 1634 0 33| | | | | 340 | 0 0 0 0 0 0 0 1922 0 38| | | | | 350 | 0 0 0 0 0 0 0 2217 0 45| | | | | 360 | 0 0 0 0 0 0 0 2526 0 50| | | | | 370 | 0 0 0 0 0 0 0 2852 0 57| | | | | 380 | 0 0 0 0 0 0 0 3199 0 62| | | | | 390 | 0 0 0 0 0 0 0 3568 0 71| | | | | 400 | 0 0 0 0 0 0 0 3959 0 78| | | | | 410 | 0 0 0 0 0 0 0 0 0 90| | | | | 420 | 0 0 0 0 0 0 0 0 0 100| | | | | 430 | 0 0 0 0 0 0 0 0 0 114| | | | | 440 | 0 0 0 0 0 0 0 0 0 126| | | | | 450 | 0 0 0 0 0 0 0 0 0 140| | | | | 460 | 0 0 0 0 0 0 0 0 0 154| | | | | 470 | 0 0 0 0 0 0 0 0 0 171| | | | | 480 | 0 0 0 0 0 0 0 0 0 187| | | | | 490 | 0 0 0 0 0 0 0 0 0 0| | | | | 500 | 0 0 0 0 0 0 0 0 0 0| | | | | 510 | 0 0 0 0 0 0 0 0 0 0| | | | | 520 | 0 0 0 0 0 0 0 0 0 0| | | | | 530 | 0 0 0 0 0 0 0 0 0 0| | | | | 540 | 0 0 0 0 0 0 0 0 0 0| | | | | 550 | 0 0 0 0 0 0 0 0 0 0|
 
 TABELLA I 3 ART. 18-DEFINIZIONE DEI TIPI DI ASSE CONSIDERATI NELLA TABELLA I 2
 
-((Parte di provvedimento in formato grafico))
+Parte di provvedimento in formato grafico
 
 TITOLO II
 
@@ -38,223 +38,23 @@ Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
-((6))
+(6)
 
 TITOLO III
 
 TABELLA III 1 ART. 242 - ACCERTAMENTI TECNICI
 
-((
+TIPO DI DI ACCERTAMENTO
 
-|-------------------------------------------------------------------|
+RUOLO DIRIGENZIALE O QUALIFICA FUNZIONALE
 
-| TIPO DI | RUOLO | PROFILO |
-
-| DI | DIRIGENZIALE | PROFESSIONALE|
-
-| ACCERTAMENTO | O QUALIFICA | |
-
-| | FUNZIONALE | |
-
-|-------------------------------------------------------------------|
-
-| a) | | |
-
-| 1) Visite e prove: | | |
-
-| | | |
-
-| 1.1) di omologazione o di | | |
-
-| approvazione di veicoli, di | DIRIGENTI | |
-
-| componenti ed entita' tecniche | TECNICI | |
-
-| degli stessi, di contenitori e | | |
-
-| casse mobili; | | |
-
-| 1.2) di omologazione, di | | |
-
-| approvazione in unico | | |
-
-| esemplare o per serie, nonche' | | |
-
-| accertamenti singoli, periodici e | | |
-
-| straordinari di imballaggi, grandi | | |
-
-| imballaggi per il trasporto alla | | |
-
-| rinfusa (GIR), recipienti, cisterne| | |
-
-| contenitori e casse mobili comunque| | |
-
-| destinati al trasporto di merci | |Ingegnere |
-
-| pericolose; | |Direttore |
-
-| 1.3) per variazione delle merci | |Coordinatore |
-
-| pericolose ammesse al trasporto con| | |
-
-| imballaggi, grandi imballaggi, | | |
-
-| recipienti, cisterne, contenitori | | |
-
-| e casse mobili. | | |
-
-| | IX | |
-
-| | |Architetto |
-
-| | |Direttore |
-
-| | |Coordinatore |
-
-| | | |
-
-| | | |
-
-| 2) Visite e prove di revisione | | |
-
-| dei veicoli a motore e loro | |Ingegnere |
-
-| rimorchi. | |Direttore |
-
-| | | |
-
-| b) | | |
-
-| | | |
-
-| Controlli di conformita' al | | |
-
-| tipo omologato o approvato per | | |
-
-| serie | VIII | |
-
-| | |Architetto |
-
-| c) | |Direttore |
-
-| | | |
-
-| Controlli sulle officine delle | | |
-
-| imprese e dei consorzi | | |
-
-| concessionari di revisioni. | | |
-
-| | | |
-
-| | | |
-
-| d) | |Ingegnere |
-
-| 1) Visite e prove, qualora non | | |
-
-| richiedenti il possesso di | | |
-
-| cognizioni tecnico professionali | | |
-
-| proprie dei vari profili | | |
-
-| professionali di ingegnere: | | |
-
-| | | |
-
-| | VII | |
-
-| 1.1) di omologazione o di | |Architetto |
-
-| approvazione di veicoli, con | | |
-
-| esclusione degli autobus di massa | | |
-
-| superiore a 3,5 t e degli | | |
-
-| autosnodati, di componenti ed | | |
-
-| entita' tecniche degli stessi, di | | |
-
-| contenitori e casse mobili; | | |
-
-| 1.2) di omologazione, di | | |
-
-| approvazione in unico | |Capo Tecnico |
-
-| esemplare o per serie, nonche' | | |
-
-| accertamenti singoli, periodici e | |Collaboratore |
-
-| straordinari di imballaggi, grandi | |Amministrativo|
-
-| imballaggi per il trasporto alla | |(limitatamente|
-
-| rinfusa (GIR), recipienti, cisterne| |ai dipendenti |
-
-| contenitori e casse mobili comunque| VII |inquadrati ai |
-
-| destinati al trasporto di merci | |sensi dell'Art|
-
-| pericolose; | |4 della Legge |
-
-| | |n. 312/80) |
-
-| | | |
-
-| 1.3) per variazione delle merci | |Assistente |
-
-| pericolose ammesse al trasporto con| |Tecnico |
-
-| imballaggi, grandi imballaggi, | | |
-
-| recipienti, cisterne, contenitori | | |
-
-| e casse mobili. | | |
-
-| | | |
-
-| 2) Visite e prove di revisione | | |
-
-| di veicoli a motore e di rimorchi, | | |
-
-| con esclusione degli autobus di | | |
-
-| massa complessiva superiore a | | |
-
-| 3,5 t e degli autosnodati. | | |
-
-| | | |
-
-| | VI | |
-
-| e) | | |
-
-| Controlli di conformita' al tipo | | |
-
-| omologato o approvato per serie, | |Assistente |
-
-| qualora non necessiti il possesso | |Amministrativo|
-
-| di cognizioni tecnico professionali| |(limitatamente|
-
-| proprie dei vari profili | |ai dipendenti |
-
-| professionali di ingegnere. | |inquadrati ai |
-
-| | |sensi dell'Art|
-
-| | |4 della Legge |
-
-| | |n. 312/80) |
+PROFILO PROFESSIONALE
 
 Segue
 
 -------------------------------------------------------------------
 
-|TIPO DI REQUISITI ACCERTAMENTI | | |
+| TIPO DI REQUISITI ACCERTAMENTI | | |
 
 | DI | CULTURALI E |CONSENTITI| |
 
@@ -490,9 +290,9 @@ Segue
 
 | | | |
 
-------------------------------------------------------------------))
+------------------------------------------------------------------
 
-TABELLA III 2 ((ART. 250)) - CARATTERI PER I CONTRASSEGNI DEI CICLOMOTORI
+TABELLA III 2 ART. 250 - CARATTERI PER I CONTRASSEGNI DEI CICLOMOTORI
 
 Parte di provvedimento in formato grafico
 
@@ -526,7 +326,7 @@ FIGURE
 
 Parte di provvedimento in formato grafico
 
-((6))
+(6)
 
 TITOLO IV
 
@@ -536,19 +336,9 @@ DIPENDENTI DELLA DIREZIONE GENERALE M.C.T.C.
 
 ABILITATI AD EFFETTUARE ESAMI DI IDONEITA'
 
-((
+___________________________________________________________________
 
----------------------------------------------------------------------
-
-|ESAMI DI IDONEITA' RUOLO PROFILO REQUISITI |
-
-| DIRIGENZIALE PROFESSIONALE CULTURALI |
-
-| O QUALIFICA E |
-
-| FUNZIONALE PROFESSIONALI|
-
-|-------------------------------------------------------------------|
+|ESAMI DI IDONEITA' RUOLO PROFILO REQUISITI | | DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI||-------------------------------------------------------------------|
 
 | | | | |
 
@@ -766,7 +556,7 @@ ABILITATI AD EFFETTUARE ESAMI DI IDONEITA'
 
 | | |consollista | |
 
-|____________________|_________|_________________|__________________|))
+|____________________|_________|_________________|__________________|
 
 Modello IV 1 Art. 307
 
@@ -788,9 +578,11 @@ Parte di provvedimento in formato grafico
 
 Modello IV 4 Art. 331
 
-((COMUNICAZIONE))
+COMUNICAZIONE
 
-((___________________________________________________________________ | | | | | COMUNICAZIONE AI SENSI DELL'ART. 331 DEL D.P.R. 16 DICEMBRE | | 1992, N. 495 | | | | (DA COMPILARE A MACCHINA O A STAMPATELLO) | | | | Al Sig. .......................... ............................. | | (Cognome) (Nome) | | | | nato a ................... (........) il ..../..../...... | | (Comune) (Sigla (giorno/mese/anno)| | provincia) | | | | nazionalita'.................... codice fiscale .............. | | | | residente in ............................ (..........) | | (Comune) (Sigla provincia) | | | | via ............................. n. ........ c.a.p. ......... | | ________________________________________________________________ | | | | Con visita effettuata in data ............... | | | | E' IDONEO ALLA CONFERMA DI VALIDITA' | | | | Con le seguenti prescrizioni (1) | | _ | | |_| - NESSUNA PRESCRIZIONE (N) | | _ | | |_| - OBBLIGO LENTI (L) | | _ | | N |_| - OBBLIGO LENTI A CONTATTO (C) | | O _ | | N |_| - OBBLIGO PROTESI ACUSTICA (U) | | | | P annotazioni: ................................................ | | I | | E ............................................................. | | G | | A della patente di categoria.......... numero.................. | | R | | E rilasciata dalla | | | | Motorizzazione Civile (2) di ............... il ..../...../.... | | --------------------- (giorno/mese/anno)| | Prefettura | | generalita', qualifica, e firma del | | sanitario | | || TIMBRO ----------------------------------- |
+___________________________________________________________________
+
+| | | | | COMUNICAZIONE AI SENSI DELL'ART. 331 DEL D.P.R. 16 DICEMBRE | | 1992, N. 495 | | | | (DA COMPILARE A MACCHINA O A STAMPATELLO) | | | | Al Sig. .......................... ............................. | | (Cognome) (Nome) | | | | nato a ................... (........) il ..../..../...... | | (Comune) (Sigla (giorno/mese/anno)| | provincia) | | | | nazionalita'.................... codice fiscale .............. | | | | residente in ............................ (..........) | | (Comune) (Sigla provincia) | | | | via ............................. n. ........ c.a.p. ......... | | ________________________________________________________________ | | | | Con visita effettuata in data ............... | | | | E' IDONEO ALLA CONFERMA DI VALIDITA' | | | | Con le seguenti prescrizioni (1) | | _ | | |_| - NESSUNA PRESCRIZIONE (N) | | _ | | |_| - OBBLIGO LENTI (L) | | _ | | N |_| - OBBLIGO LENTI A CONTATTO (C) | | O _ | | N |_| - OBBLIGO PROTESI ACUSTICA (U) | | | | P annotazioni: ................................................ | | I | | E ............................................................. | | G | | A della patente di categoria.......... numero.................. | | R | | E rilasciata dalla | | | | Motorizzazione Civile (2) di ............... il ..../...../.... | | --------------------- (giorno/mese/anno)| | Prefettura | | generalita', qualifica, e firma del | | sanitario | | || TIMBRO ----------------------------------- |
 
 | |
 
@@ -842,35 +634,33 @@ Modello IV 4 Art. 331
 
 _____________________________________________________________________
 
-COMUNICAZIONE))
+COMUNICAZIONE
 
 Modello IV 5 Art. 331
 
 CERTIFICATO MEDICO
 
-((___________________________________________________________________ | _________ | | |Marca | | | |da bollo | CERTIFICATO MEDICO | | |annullata| | | |L. 15000 | per ............................ (1) della patente di| | |_________| guida | | _______________ ___ ___ ___ ___ ___ | | | | della categoria | A | B | C | D | E | (2) | | | Foto 35x42 mm | |___|___|___|___|___| | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | medico che | | | | rilascia il | | | | documento (3) | | | | | | | |_______________| | | | | Si certifica che il signor. ..................................... | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | _________________________________________________________________ | | Non presenta sintomi che lo rivelino fare abuso di bevande | | alcooliche od essere in stato di dipendenza da sostanze | | stupefacenti, psicotrope o che comunque alterino lo stato psico- | | fisico della persona. | | E' esente da anomalie della conformazione o dello sviluppo | | somatico, e da malattie fisiche o psichiche, deficienze organiche | | o minorazioni anatomiche e/o funzionali che possono comunque | | pregiudicare la sicurezza della guida di quei determinati tipi di | | veicoli ai quali la patente abilita. | | _________________________________________________________________ | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (4) protesi acustica | | senza | | monoaurale | | ----------- (4) | | binaurale | | | | a destra a ........... m a sinistra ............. m | | | | _________________________________________________________________ | | | | possiede tempi di reazione a stimoli semplici (misura in decili) | | | | stimoli luminosi rapidita'........... regolarita'....... | | | | stimoli acustici rapidita'........... regolarita'....... | | _________________________________________________________________ | | e' idoneo | | in conseguenza si giudica che -------------- (4) per (1) -------- | | non e' idoneo | | __ | | della patente di guida di categoria (5) |__| | | | | | | osservazioni (6) ................................................ | | _________________________________________________________________ | | ___ | | (7) |___| - obbligo di lenti durante la guida | | ___ | | (7) |___| - obbligo di apparecchio acustico durante la guida | | | | all. n. .......... TIMBRO generalita', qualifica e | | firma del sanitario | | rilasciato il ................ | | | | _________________________________________________________________ | | | | (1) Indicare, secondo i casi, il conseguimento oppure la revisione| | oppure la conferma della validita' | | | | (2) Contrassegnare con una croce il caso che ricorre | | | | (3) Foto da applicare solo in caso di primo rilascio della patente| | | | (4) Depennare il caso che non ricorre | | | | (5) Indicare la categoria di patente per la quale si esprime il | | giudizio | | | | (6) Il giudizio di non idoneita' deve essere adeguatamente | | motivato | | | | (7) Indicare si oppure no |
+___________________________________________________________________
+
+| _________ | | |Marca | | | |da bollo | CERTIFICATO MEDICO | | |annullata| | | |L. 15000 | per ............................ (1) della patente di| | |_________| guida | | _______________ ___ ___ ___ ___ ___ | | | | della categoria | A | B | C | D | E | (2) | | | Foto 35x42 mm | |___|___|___|___|___| | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | medico che | | | | rilascia il | | | | documento (3) | | | | | | | |_______________| | | | | Si certifica che il signor. ..................................... | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | _________________________________________________________________ | | Non presenta sintomi che lo rivelino fare abuso di bevande | | alcooliche od essere in stato di dipendenza da sostanze | | stupefacenti, psicotrope o che comunque alterino lo stato psico- | | fisico della persona. | | E' esente da anomalie della conformazione o dello sviluppo | | somatico, e da malattie fisiche o psichiche, deficienze organiche | | o minorazioni anatomiche e/o funzionali che possono comunque | | pregiudicare la sicurezza della guida di quei determinati tipi di | | veicoli ai quali la patente abilita. | | _________________________________________________________________ | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (4) protesi acustica | | senza | | monoaurale | | ----------- (4) | | binaurale | | | | a destra a ........... m a sinistra ............. m | | | | _________________________________________________________________ | | | | possiede tempi di reazione a stimoli semplici (misura in decili) | | | | stimoli luminosi rapidita'........... regolarita'....... | | | | stimoli acustici rapidita'........... regolarita'....... | | _________________________________________________________________ | | e' idoneo | | in conseguenza si giudica che -------------- (4) per (1) -------- | | non e' idoneo | | __ | | della patente di guida di categoria (5) |__| | | | | | | osservazioni (6) ................................................ | | _________________________________________________________________ | | ___ | | (7) |___| - obbligo di lenti durante la guida | | ___ | | (7) |___| - obbligo di apparecchio acustico durante la guida | | | | all. n. .......... TIMBRO generalita', qualifica e | | firma del sanitario | | rilasciato il ................ | | | | _________________________________________________________________ | | | | (1) Indicare, secondo i casi, il conseguimento oppure la revisione| | oppure la conferma della validita' | | | | (2) Contrassegnare con una croce il caso che ricorre | | | | (3) Foto da applicare solo in caso di primo rilascio della patente| | | | (4) Depennare il caso che non ricorre | | | | (5) Indicare la categoria di patente per la quale si esprime il | | giudizio | | | | (6) Il giudizio di non idoneita' deve essere adeguatamente | | motivato | | | | (7) Indicare si oppure no |
 
 ___________________________________________________________________|
 
 Modello IV 5 Art. 331
 
-CERTIFICATO MEDICO))
+CERTIFICATO MEDICO
 
 Modello IV 6 Art. 331
 
 CERTIFICATO COMMISSIONE MEDICA LOCALE
 
-(( ___________________________________________________________________
-
-| _________ | | |Marca | | | |da bollo | COMMISSIONE MEDICA LOCALE DI ................... (1)| | |L. 15000 | | | |_________| CERTIFICATO MEDICO | | | | per ........................... (2) della patente di guida | | ___ ___ ___ ___ ___ ___ ___ ___ | | normale | A | B | C | D | E | (3) speciale | A | B | C | (3) | | |___|___|___|___|___| |___|___|___| | | | | _______________ | | | Foto 35x42 mm | | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | Presidente | | | | della | | | | Commissione | | | | (4) | | | |_______________| | | | | Si certifica che .. sig. ........................................ | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | | | | | osservazioni (5) ................................................ | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | (1) Indicare il capoluogo di provincia. Se nella stessa provincia | | operano piu' commissioni, far seguire dal numero romano che la | | contraddistingue. | | | | (2) Indicare, secondo i casi, il conseguimento oppure la revisione| | oppure la conferma della validita' | | | | (3) Contrassegnare con una croce il caso che ricorre | | | | (4) Foto da applicare solo in caso di primo rilascio della patente| | | | (5) Descrivere, ove ricorra il caso, le malattie di cui all'art. | | 320 del Regolamento, le minorazioni ed il livello di gravida' | | delle stesse. | | | |___________________________________________________________________|
-
-___________________________________________________________________ | | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione (1) | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (2) protesi acustica | | senza | | monoaurale | | ----------- (2) | | binaurale | | | | a destra, a ......... m a sinistra, a .......... m | | | | _________________________________________________________________ | | | | ottiene i seguenti tempi di reazione | | | | a stimoli semplici luminosi rapidita'....... regolarita'....... | | | | (misura in decili) acustici rapidita'....... regolarita'....... | | | | a stimoli multipli, a scelta, sufficientemente rapidi | | anche agli effetti del __________________ (2) e | | comportamento in situazione insufficientemente regolari| | sperimentale di allarme | | | | _________________________________________________________________ | | | | presenta reazioni della personalita' normali - inadeguate(2)| | _________________________________________________________________ | | ___ ___ | | presenta minorazioni | | (3) ascrivibili alla | | (4) | | invalidanti |___| classe |___| | | | | osservazioni .................................................... | | | | _________________________________________________________________ | | | | e' idoneo | | in conseguenza si giudica che -------------- (2) per la patente | | non e' idoneo | | normale ___ | | di guida ------------ (2) categoria | | (5) | | speciale |___| | | | | osservazioni (6) ................................................ | | _________________________________________________________________ | | PRESCRIZIONI | | ___ | | (3) |___| - obbligo di lenti (a contatto) durante la guida | | ___ | | (3) |___| - obbligo di apparecchio acustico durante la guida | | ___ | | (7) |___| - protesi (ortesi) | | ___ | | (8) |___| - adattamenti del veicolo e disposizioni dei comandi | | | | osservazioni .................................................... | | _________________________________________________________________ | | | | ritirato il ...................... | rilasciato il ............ | | | La Commissione | | Firma dell'interessato | .................. | | | TIMBRO .................. | | .................................. | .................. | | | | | allegati n ........ | | | _________________________________________________________________ | | | | (1) Deve sempre essere indicato quando sussista l'obbligo di fare | | uso delle lenti durante la guida | | | | (2) Depennare il caso che non ricorre | | | | (3) Indicare si oppure no | | | | (4) Fare riferimento alla classificazione ministeriale o | | descrivere nelle osservazioni | | | | (5) Indicare la categoria di patente per la quale si esprime il | | giudizio | | | | (6) Il giudizio di non idoneita' deve essere adeguatamente | | motivato | | | | (7) Indicare si oppure no. Se si la protesi deve essere descritta | | | | (8) Fare riferimento alla codifica ministeriale oppure indicare | | nelle osservazioni i diversi adattamenti previsti indicandone i | | motivi | | | |___________________________________________________________________| Modello IV 6 Art. 331
+___________________________________________________________________ | _________ | | |Marca | | | |da bollo | COMMISSIONE MEDICA LOCALE DI ................... (1)| | |L. 15000 | | | |_________| CERTIFICATO MEDICO | | | | per ........................... (2) della patente di guida | | ___ ___ ___ ___ ___ ___ ___ ___ | | normale | A | B | C | D | E | (3) speciale | A | B | C | (3) | | |___|___|___|___|___| |___|___|___| | | | | _______________ | | | Foto 35x42 mm | | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | Presidente | | | | della | | | | Commissione | | | | (4) | | | |_______________| | | | | Si certifica che .. sig. ........................................ | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | | | | | osservazioni (5) ................................................ | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | (1) Indicare il capoluogo di provincia. Se nella stessa provincia | | operano piu' commissioni, far seguire dal numero romano che la | | contraddistingue. | | | | (2) Indicare, secondo i casi, il conseguimento oppure la revisione| | oppure la conferma della validita' | | | | (3) Contrassegnare con una croce il caso che ricorre | | | | (4) Foto da applicare solo in caso di primo rilascio della patente| | | | (5) Descrivere, ove ricorra il caso, le malattie di cui all'art. | | 320 del Regolamento, le minorazioni ed il livello di gravida' | | delle stesse. | | | |___________________________________________________________________| ___________________________________________________________________ | | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione (1) | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (2) protesi acustica | | senza | | monoaurale | | ----------- (2) | | binaurale | | | | a destra, a ......... m a sinistra, a .......... m | | | | _________________________________________________________________ | | | | ottiene i seguenti tempi di reazione | | | | a stimoli semplici luminosi rapidita'....... regolarita'....... | | | | (misura in decili) acustici rapidita'....... regolarita'....... | | | | a stimoli multipli, a scelta, sufficientemente rapidi | | anche agli effetti del __________________ (2) e | | comportamento in situazione insufficientemente regolari| | sperimentale di allarme | | | | _________________________________________________________________ | | | | presenta reazioni della personalita' normali - inadeguate(2)| | _________________________________________________________________ | | ___ ___ | | presenta minorazioni | | (3) ascrivibili alla | | (4) | | invalidanti |___| classe |___| | | | | osservazioni .................................................... | | | | _________________________________________________________________ | | | | e' idoneo | | in conseguenza si giudica che -------------- (2) per la patente | | non e' idoneo | | normale ___ | | di guida ------------ (2) categoria | | (5) | | speciale |___| | | | | osservazioni (6) ................................................ | | _________________________________________________________________ | | PRESCRIZIONI | | ___ | | (3) |___| - obbligo di lenti (a contatto) durante la guida | | ___ | | (3) |___| - obbligo di apparecchio acustico durante la guida | | ___ | | (7) |___| - protesi (ortesi) | | ___ | | (8) |___| - adattamenti del veicolo e disposizioni dei comandi | | | | osservazioni .................................................... | | _________________________________________________________________ | | | | ritirato il ...................... | rilasciato il ............ | | | La Commissione | | Firma dell'interessato | .................. | | | TIMBRO .................. | | .................................. | .................. | | | | | allegati n ........ | | | _________________________________________________________________ | | | | (1) Deve sempre essere indicato quando sussista l'obbligo di fare | | uso delle lenti durante la guida | | | | (2) Depennare il caso che non ricorre | | | | (3) Indicare si oppure no | | | | (4) Fare riferimento alla classificazione ministeriale o | | descrivere nelle osservazioni | | | | (5) Indicare la categoria di patente per la quale si esprime il | | giudizio | | | | (6) Il giudizio di non idoneita' deve essere adeguatamente | | motivato | | | | (7) Indicare si oppure no. Se si la protesi deve essere descritta | | | | (8) Fare riferimento alla codifica ministeriale oppure indicare | | nelle osservazioni i diversi adattamenti previsti indicandone i | | motivi | | | |___________________________________________________________________| Modello IV 6 Art. 331
 
 _____________________________________________________________________
 
 CERTIFICATO COMMISSIONE MEDICA LOCALE
 
-(Questo certificato deve essere stampato su carta di colore celeste) ))
+(Questo certificato deve essere stampato su carta di colore celeste)
 
 FIGURE
 
@@ -880,7 +670,7 @@ TITOLO V
 
 Parte di provvedimento in formato grafico
 
-((6))
+(6)
 
 TITOLO VI
 
@@ -892,151 +682,95 @@ TABELLA VII 1 Art. 405
 
 DIRITTI DI COMPETENZA DEL MINISTERO DEI LAVORI PUBBLICI
 
-((
+TIPO DI OPERAZIONE
 
-+-----+-------------------------------------------+-----------------+
+TARIFFA
 
-| | TIPO DI OPERAZIONE | TARIFFA |
+A
 
-+-----+-------------------------------------------+-----------------+
+Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-| | | |
+L. ((117.000))
 
-| A | Nulla osta per gare fra motoveicolo da | L. 100.000 |
+B
 
-| | includere nel programma annuale (per | |
+Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-| | ciascuna gara) | |
+L. ((235.000))
 
-+-----+-------------------------------------------+-----------------+
+C
 
-| | | |
+Come al punto A per gare fuori programma
 
-| B | Nulla osta per gare fra autoveicoli da | L. 200.000 |
+L. ((235.000))
 
-| | includere nel programma annuale (per | |
+D
 
-| | ciascuna gara) | |
+Come al punto B per gare fuori programma
 
-+-----+-------------------------------------------+-----------------+
+L. ((470.000))
 
-| | | |
+E
 
-| C | Come al punto A per gare fuori programma | L. 200.000 |
+Approvazione dispositivi segnaletici
 
-+-----+-------------------------------------------+-----------------+
+L. ((587.000))
 
-| | | |
+F
 
-| D | Come al punto B per gare fuori programma | L. 400.000 |
+Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-+-----+-------------------------------------------+-----------------+
+L. ((294.000))
 
-| | | |
+G
 
-| E | Approvazione dispositivi segnaletici | L. 500.000 |
+Omologazione dispositivi segnaletici
 
-+-----+-------------------------------------------+-----------------+
+L.((1.175.000))
 
-| | | |
+H
 
-| F | Approvazioni parziali: approvazione di | L. 250.000 |
+Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-| | dispositivi e di unita' tecniche | |
+L. ((587.000))
 
-| | indipendenti | |
+I
 
-+-----+-------------------------------------------+-----------------+
+Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-| | | |
+L.((1.762.000))
 
-| G | Omologazione dispositivi segnaletici | L.1.000.000 |
+L
 
-+-----+-------------------------------------------+-----------------+
+Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-| | | |
+L.((1.762.000))
 
-| H | Omologazioni parziali: omologazioni di | L. 500.000 |
+M
 
-| | dispositivi e di unita' tecniche | |
+Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-| | indipendenti | |
+L.((1.175.000))
 
-+-----+-------------------------------------------+-----------------+
+N
 
-| | | |
+Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto L
 
-| I | Omologazione di mezzi tecnici di | L.1.500.000 |
+L. ((587.000))
 
-| | controllo, di regolazione del traffico e | |
+O
 
-| | per l'accertamento delle violazioni | |
+Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-+-----+-------------------------------------------+-----------------+
+L.1.((762.000))
 
-| | | |
+P
 
-| L | Approvazione di mezzi tecnici di | L.1.500.000 |
+Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-| | controllo, di regolazione del traffico e | |
+L. ((587.000))
 
-| | per l'accertamento delle violazioni | |
-
-+-----+-------------------------------------------+-----------------+
-
-| | | |
-
-| M | Approvazioni parziali ovvero di componenti| L.1.000.000 |
-
-| | o accessori dei mezzi di cui al punto I | |
-
-+-----+-------------------------------------------+-----------------+
-
-| | | |
-
-| N | Approvazioni parziali ovvero di componenti| L. 500.000 |
-
-| | o accessori dei mezzi di cui al punto L | |
-
-+-----+-------------------------------------------+-----------------+
-
-| | | |
-
-| O | Autorizzazione alle imprese per la | L.1.500.000 |
-
-| | fabbricazione dei segnali stradali | |
-
-| | verticali | |
-
-+-----+-------------------------------------------+-----------------+
-
-| | | |
-
-| P | Verifica triennale del possesso dei | L. 500.000 |
-
-| | requisiti per ciascuna autorizzazione di | |
-
-| | cui al punto O | |
-
-+-----+-------------------------------------------+-----------------+
-
-| | | |
-
-| | | |
-
-+-----+-------------------------------------------+-----------------+
-
-| | | |
-
-| | | |
-
-+-----+-------------------------------------------+-----------------+
-
-| | | |
-
-| | | |
-
-+-----+-------------------------------------------+-----------------+))
+(3)((7))
 
 --------------
 
@@ -1058,51 +792,23 @@ Il D.P.R. 16 settembre 1996, n. 610 ha disposto:
 
 "
 
-A
++--------------+--------+----------+-----------+-------+--------+
 
-B
+| | A | B | C | D | R |
 
-C
++--------------+--------+----------+-----------+-------+--------+
 
-D
+piccolo | 10 | 0,2 | 0,4 | 25 | 2 |
 
-R
++--------------+--------+----------+-----------+-------+--------+
 
-piccolo
+normale | 15 | 0,3 | 0,6 | 35 | 2,5 |
 
-10
++--------------+--------+----------+-----------+-------+--------+
 
-0,2
+grande | 25 | 0,4 | 0,8 | 50 | 3 |
 
-0,4
-
-25
-
-2
-
-normale
-
-15
-
-0,3
-
-0,6
-
-35
-
-2,5
-
-grande
-
-25
-
-0,4
-
-0,8
-
-0
-
-3
++--------------+--------+----------+-----------+-------+--------+"
 
 II) La TABELLA II.13 e' sostituita dalle seguenti tabelle:
 
@@ -1359,3 +1065,9 @@ in figura, le lettere "EE" sono di colore azzurro;
 Al Titolo V la "Figura V.1" e' sostituita dalla seguente:
 
 Parte di provvedimento in formato grafico
+
+--------------
+
+AGGIORNAMENTO (7)
+
+Il Decreto 27 dicembre 1996 (in G.U. 10/02/1997, n. 33) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 1997".
