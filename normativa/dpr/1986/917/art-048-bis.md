@@ -1,8 +1,6 @@
 Art. 48-bis.
 
-(( (Determinazione dei redditi assimilati a quelli di lavoro dipendente) ))
-
-((
+(Determinazione dei redditi assimilati a quelli di lavoro dipendente)
 
 1.
 
@@ -24,4 +22,8 @@ d)
 
 per le prestazioni periodiche indicate alla lettera h-bis) del comma 1 dell'articolo 47 non si applicano le disposizioni del richiamato articolo 48 e le stesse costituiscono reddito per l'87,5 per cento dell'ammontare lordo corrisposto.
 
-))
+---------------
+
+AGGIORNAMENTO (94)
+
+La L. 23 dicembre 1999, n. 488 ha disposto (con l'art 6, comma 4) che le presenti modifiche si applicano a decorrere dal periodo d'imposta 2000.

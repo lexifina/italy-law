@@ -18,11 +18,11 @@ c)
 
 Le spese sanitarie, per la parte che eccede lire 250 mila.
 
-Dette spese sono costituite esclusivamente dalle spese mediche, diverse da quelle indicate nell'articolo 10, comma 1, lettera b), e dalle spese chirurgiche, per prestazioni specialistiche e per protesi dentarie e sanitarie in genere. Le spese riguardanti i mezzi necessari all'accompagnamento, alla deambulazione, alla locomozione e al sollevamento e per sussidi tecnici e informatici rivolti a facilitare l'autosufficienza e le possibilita' di integrazione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, si assumono integralmente. Tra i mezzi necessari per la locomozione dei soggetti indicati nel precedente periodo, con ridotte o impedite capacita' motorie permanenti, si comprendono i motoveicoli e gli autoveicoli di cui, rispettivamente, agli articoli 53, comma 1, lettere b), c) ed f), e 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, anche se prodotti in serie e adattati in funzione delle suddette limitazioni permanenti delle capacita' motorie. Tra i veicoli adattati alla guida sono compresi anche quelli dotati di solo cambio automatico, purche' prescritto dalla commissione medica locale di cui all'articolo 119 del decreto legislativo 30 aprile 1992, n. 285. La detrazione spetta una sola volta in un periodo di quattro anni, salvo i casi in cui dal Pubblico registro automobilistico risulti che il suddetto veicolo sia stato cancellato da detto registro, e con riferimento a un solo veicolo, nei limiti della spesa di lire trentacinque milioni o, nei casi in cui risultasse che il suddetto veicolo sia stato rubato e non ritrovato, nei limiti della spesa massima di lire trentacinque milioni da cui va detratto l'eventuale rimborso assicurativo. E' consentito, alternativamente, di ripartire la predetta detrazione in quattro quote annuali costanti e di pari importo. Si considerano rimaste a carico del contribuente anche le spese rimborsate per effetto di contributi o premi di assicurazione da lui versati e per i quali non spetta la detrazione d'imposta o che non sono deducibili dal suo reddito complessivo ne' dai redditi che concorrono a formarlo. Si considerano, altresi', rimaste a carico del contribuente le spese rimborsate per effetto di contributi o premi che, pur essendo versati da altri, concorrono a formare il suo reddito, salvo che il datore di lavoro ne abbia riconosciuto la detrazione in sede di ritenuta; (65) (66)
+Dette spese sono costituite esclusivamente dalle spese mediche, diverse da quelle indicate nell'articolo 10, comma 1, lettera b), e dalle spese chirurgiche, per prestazioni specialistiche e per protesi dentarie e sanitarie in genere. Le spese riguardanti i mezzi necessari all'accompagnamento, alla deambulazione, alla locomozione e al sollevamento e per sussidi tecnici e informatici rivolti a facilitare l'autosufficienza e le possibilita' di integrazione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, si assumono integralmente. Tra i mezzi necessari per la locomozione dei soggetti indicati nel precedente periodo, con ridotte o impedite capacita' motorie permanenti, si comprendono i motoveicoli e gli autoveicoli di cui, rispettivamente, agli articoli 53, comma 1, lettere b), c) ed f), e 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, anche se prodotti in serie e adattati in funzione delle suddette limitazioni permanenti delle capacita' motorie. Tra i veicoli adattati alla guida sono compresi anche quelli dotati di solo cambio automatico, purche' prescritto dalla commissione medica locale di cui all'articolo 119 del decreto legislativo 30 aprile 1992, n. 285. ((Tra i mezzi necessari per la locomozione dei non vedenti sono compresi i cani guida e gli autoveicoli rispondenti alle caratteristiche da stabilire con decreto del Ministro delle finanze. Tra i mezzi necessari per la locomozione dei sordomuti sono compresi gli autoveicoli rispondenti alle caratteristiche da stabilire con decreto del Ministro delle finanze)). La detrazione spetta una sola volta in un periodo di quattro anni, salvo i casi in cui dal Pubblico registro automobilistico risulti che il suddetto veicolo sia stato cancellato da detto registro, e con riferimento a un solo veicolo, nei limiti della spesa di lire trentacinque milioni o, nei casi in cui risultasse che il suddetto veicolo sia stato rubato e non ritrovato, nei limiti della spesa massima di lire trentacinque milioni da cui va detratto l'eventuale rimborso assicurativo. E' consentito, alternativamente, di ripartire la predetta detrazione in quattro quote annuali costanti e di pari importo. Si considerano rimaste a carico del contribuente anche le spese rimborsate per effetto di contributi o premi di assicurazione da lui versati e per i quali non spetta la detrazione d'imposta o che non sono deducibili dal suo reddito complessivo ne' dai redditi che concorrono a formarlo. Si considerano, altresi', rimaste a carico del contribuente le spese rimborsate per effetto di contributi o premi che, pur essendo versati da altri, concorrono a formare il suo reddito, salvo che il datore di lavoro ne abbia riconosciuto la detrazione in sede di ritenuta; (65) (66) ((94))
 
 d)
 
-le spese funebri sostenute in dipendenza della morte di persone indicate nell'articolo 433 del codice civile e di affidati o affiliati, per importo non superiore a 1 milione di lire per ciascuna di esse;
+le spese funebri sostenute in dipendenza della morte di persone indicate nell'articolo 433 del codice civile e di affidati o affiliati, per importo non superiore a ((3 milioni di lire)) per ciascuna di esse; ((94))
 
 e)
 
@@ -60,11 +60,15 @@ le erogazioni liberali in denaro, per un importo complessivo in ciascun periodo 
 
 1-bis.
 
-Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni liberali in denaro in favore dei partiti e movimenti politici per importi ((compresi tra 100.000 e 200 milioni di lire)) effettuate mediante versamento bancario o postale. (68)
+Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni liberali in denaro in favore dei partiti e movimenti politici per importi compresi tra 100.000 e 200 milioni di lire effettuate mediante versamento bancario o postale. (68)
 
 1-ter.
 
 Ai fini dell'imposta sul reddito delle persone fisiche, si detrae dall'imposta lorda, e fino alla concorrenza del suo ammontare, un importo pari al 19 per cento dell'ammontare complessivo non superiore a 5 milioni di lire degli interessi passivi e relativi oneri accessori, nonche' delle quote di rivalutazione dipendenti da clausole di indicizzazione pagati a soggetti residenti nel territorio dello Stato o di uno Stato membro delle Comunita' europee, ovvero a stabili organizzazioni nel territorio dello Stato di soggetti non residenti, in dipendenza di mutui contratti, a partire dal 1 gennaio 1998 e garantiti da ipoteca, per la costruzione dell'unita' immobiliare da adibire ad abitazione principale. Con decreto del Ministro delle finanze sono stabilite le modalita' e le condizioni alle quali e' subordinata la detrazione di cui al presente comma.
+
+((1-quater. Dall'imposta lorda si detrae, nella misura forfettaria di lire un milione, la spesa sostenuta dai non vedenti per il mantenimento dei cani guida))
+
+((94))
 
 2.
 
@@ -147,3 +151,13 @@ La L. 23 dicembre 1998, n. 448 ha disposto (con l'art. 7, comma 4) che le modifi
 AGGIORNAMENTO (90)
 
 La L. 18 febbraio 1999, n. 28 ha disposto (con l'art. 1, comma 2) che "Per le somme versate al patrimonio della Societa' di cultura e per le somme versate come contributo alla gestione della medesima, fermo quanto previsto dal comma 1 in relazione alla misura della detrazione dall'imposta lorda, il limite del 2 per cento, previsto dagli articoli 13-bis, comma 1, lettera i), e 65, comma 2, lettera c-quinquies), del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e successive modificazioni, e' elevato al 30 per cento".
+
+---------------
+
+AGGIORNAMENTO (94)
+
+La L. 23 dicembre 1999, n. 488 ha disposto (con l'art 6, comma 4) che:
+
+- la modifica di cui al comma 1, lettera d) del presente articolo si applica a decorrere dal periodo d'imposta 1999;
+
+- le modifiche di cui ai commi 1-quater e 1, lettera c) del presente articolo si applicano a decorrere dal periodo d'imposta 2000.
