@@ -32,7 +32,7 @@ PRODOTTI AGRICOLI E ITTICI
 
 13) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti; altre piante e radici vive, comprese le talee e le marze (v. d. 06.01 - 06.02);
 
-14) fiori e boccioli di fiori, recisi, per mazzi o per ornamenti, freschi; fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v. d. ex 06.03 - ex 06.04);(10) (11)
+14) fiori e boccioli di fiori, recisi, per mazzi o per ornamenti, freschi; fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v. d. ex 06.03 - ex 06.04);(10)
 
 15) ortaggi e piante mangerecce, esclusi i tartufi, freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato (v. d. ex 07.01 - ex 07.03);
 
@@ -150,7 +150,7 @@ ALTRI PRODOTTI
 
 13) frutta, anche cotte, congelate o surgelate, senza aggiunta di zuccheri (v.d. 08.10);
 
-14) caffe', anche torrefatto o decaffeinato, e succedanei del caffe' contenenti caffe' in qualsiasi proporzione; te'; mate (v. d. ex 09.01 - 09.02 - 09.03);
+14) caffe', anche torrefatto o decaffeinato, e succedanei del caffe' contenenti caffe' in qualsiasi proporzione; te'; mate (v. d. ex 09.01 - 09.02 - 09.03);(10) (11)
 
 15) farine di cereali; semole, semolini; cereali mondati, perlati, spezzati, schiacciati (compresi i fiocchi), incluso il riso pilato, brillato e lucidato e quello spezzato; germi di cereali anche sfarinati (v.d. 11.01 - 11.02 - ex 10.06);
 
@@ -206,13 +206,13 @@ ALTRI PRODOTTI
 
 42) preparazioni per l'alimentazione dei fanciulli, per usi dietetici o di cucina, a base di farine, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento di peso (v. d. 19.02);
 
-43) ((NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889));
+43) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
 
 44) tapioca, compresa quella di fecola di patate (v. d. 19.04);
 
 45) prodotti a base di cereali ottenuti per soffiatura o tostatura: "piffed rice", "corn flakes" e simili (v. d. 19.05);
 
-46) ((NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889));
+46) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
 
 47) prodotti della panetteria fine, della pasticceria e della biscotteria, anche addizionati di cacao in qualsiasi proporzione (v.
 
@@ -266,7 +266,7 @@ d. 23.03);
 
 70) foraggi melassati o zuccherati; altre preparazioni del genere di quelle utilizzate nella alimentazione degli animali (v.d. 23.07);
 
-71) ((NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889));
+71) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
 
 72) lecitine destinate all'alimentazione umana od animale (v.d. ex 29.04);
 
@@ -312,11 +312,13 @@ SERVIZI
 
 5) prestazioni di servizi mediante macchine agricole o aeromobili rese a imprese agricole singole o associate;(23)
 
-6) ((NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889));
+6) NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889;
 
-7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda.(23)
+7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda;(23)
 
 8) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico.
+
+((9) prestazioni di trasporto eseguite con i mezzi di cui alla legge 23 giugno 1927, n. 1110 e al regio decreto-legge 7 settembre 1938, n. 1696, convertito nella legge 5 gennaio 1939, n. 8.))
 
 (1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10) (11)
 
@@ -339,6 +341,12 @@ Il D.L. 18 marzo 1976, n. 46, convertito con modificazioni dalla L.10 maggio 197
 - (con l'art. 30, comma 5) che "L'aliquota del 6 per cento dell'imposta sul valore aggiunto prevista per le prestazioni di cui alla tabella A, parte III, n. 4, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, nonche' per le somministrazioni di alimenti e bevande nei pubblici esercizi di cui all'articolo 1 della legge 23 dicembre 1972, n. 821, e' elevata al nove per cento";
 
 - (con l'art. 36, comma 1) che le presenti modifiche hanno efficacia fino al 31 dicembre 1977.
+
+----------------
+
+AGGIORNAMENTO (11)
+
+Il D.L. 8 ottobre 1976, n. 691 convertito con modificazioni dalla L. 30 novembre 1976, n. 786, nel modificare l'art. 36, comma 1 del D.L. 18 marzo 1976, n. 46, convertito con modificazioni dalla L.10 maggio 1976, n. 249, ha conseguentemente disposto (con l'art. 5, comma 1) che "Il termine del 31 dicembre 1977 di cui al comma premesso all'art. 36 del decreto-legge 18 marzo 1976, n. 46, con l'art. 1 della legge di conversione 10 maggio 1976, n. 249, e' soppresso limitatamente alle disposizioni concernenti l'imposta di consumo sul gas metano per autotrazione."
 
 ----------------
 
