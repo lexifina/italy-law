@@ -30,13 +30,9 @@ f)
 
 non e' ammessa in detrazione l'imposta relativa all'acquisto o all'importazione di alimenti e bevande ad eccezione di quelli che formano oggetto dell'attivita' propria dell'impresa o di somministrazione in mense scolastiche, aziendali o interaziendali o mediante distributori automatici collocati nei locali dell'impresa;
 
-g)
-
-l'imposta relativa all'acquisto, all'importazione, alle prestazioni di servizi di cui al terzo comma dell'articolo 16, nonche' alle spese di gestione, di apparecchiature terminali per il servizio radiomobile pubblico terrestre di comunicazioni soggette alla tassa sulle concessioni governative di cui all'articolo 21 della tariffa allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 641, come sostituita dal decreto del Ministro delle finanze 28 dicembre 1995, pubblicato nella Gazzetta Ufficiale n. 303 del 30 dicembre 1995, e' ammessa in detrazione nella misura del 50 per cento; ((la predetta limitazione non si applica agli impianti di telefonia fissa installati all'interno dei veicoli utilizzati per il trasporto di merci da parte delle imprese di autotrasporto));
-
 h)
 
-non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, come definite ai fini delle imposte sul reddito ((,tranne quelle sostenute per l'acquisto di beni di costo unitario non superiore a lire cinquantamila));
+non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, come definite ai fini delle imposte sul reddito,tranne quelle sostenute per l'acquisto di beni di costo unitario non superiore a lire cinquantamila;
 
 i)
 

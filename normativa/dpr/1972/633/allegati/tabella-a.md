@@ -162,13 +162,13 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 17) crusche, stacciature ed altri residui della vagliatura, della molitura o di altre lavorazioni dei cereali e dei legumi (v.d. 23.02);
 
-18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, ((anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti,)) ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica; (90)
+18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica; (90)
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748; organismi considerati utili per la lotta biologica in agricoltura; (90)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;(62)
 
-21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota;(65)
+21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
 
 21-bis) costruzioni rurali destinate ad uso abitativo del proprietario del terreno o di altri addetti alle coltivazioni dello stesso o all'allevamento del bestiame e alle attivita' connesse, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione, sempre che ricorrano le condizioni di cui all'articolo 9, comma 3, lettere c) ed e), del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133;
 
@@ -198,7 +198,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 34) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-35) prestazioni relative alla composizione, ((montaggio, duplicazione,)) legatoria e stampa ((, anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti,)) dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; (90)
+35) prestazioni relative alla composizione, montaggio, duplicazione, legatoria e stampa, anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti, dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; (90)
 
 36) canoni di abbonamento alle radiodiffusioni circolari con esclusione di quelle trasmesse in forma codificata (**); prestazioni di servizi delle radiodiffusioni con esclusione di quelle trasmesse in forma codificata aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;(49)(77)
 
@@ -484,7 +484,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 123-bis) servizi telefonici resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
 
-123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite; (90)
+123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite ((ivi comprese le trasmissioni televisive punto-punto)); (90)
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 

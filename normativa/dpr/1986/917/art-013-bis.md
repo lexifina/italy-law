@@ -24,6 +24,10 @@ c-bis)
 
 le spese veterinarie, fino all'importo di lire 750.000, limitatamente alla parte che eccede lire 250.000. Con decreto del Ministero delle finanze sono individuate le tipologie di animali per le quali spetta la detraibilita' delle predette spese; (102)
 
+c-ter)
+
+le spese sostenute per i servizi di interpretariato dai soggetti riconosciuti sordomuti, ai sensi della legge 26 maggio 1970, n. 381;
+
 d)
 
 le spese funebri sostenute in dipendenza della morte di persone indicate nell'articolo 433 del codice civile e di affidati o affiliati, per importo non superiore a 3 milioni di lire per ciascuna di esse; (94)
@@ -62,11 +66,11 @@ le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire,
 
 i-ter)
 
-le erogazioni liberali in denaro, per un importo complessivo in ciascun periodo di imposta non superiore a due milioni di lire, in favore delle societa' sportive dilettantistiche, a condizione che il versamento di tali erogazioni sia eseguito tramite banca o ufficio postale, ovvero secondo altre modalita' stabilite con decreto del Ministro delle finanze da emanare ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400. (102)
+le erogazioni liberali in denaro, per un importo complessivo in ciascun periodo di imposta non superiore a due milioni di lire, in favore delle societa' sportive dilettantistiche, a condizione che il versamento di tali erogazioni sia eseguito tramite banca o ufficio postale, ovvero secondo altre modalita' stabilite con decreto del Ministro delle finanze da emanare ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400. (78)
 
 i-quater)
 
-le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire, a favore delle associazioni di promozione sociale iscritte nei registri previsti dalle vigenti disposizioni di legge. Si applica l'ultimo periodo della lettera i-bis
+le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire, a favore delle associazioni di promozione sociale iscritte nei registri previsti dalle vigenti disposizioni di legge. Si applica l'ultimo periodo della lettera i-bis)
 
 1-bis.
 
@@ -74,7 +78,7 @@ Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni l
 
 1-ter.
 
-Ai fini dell'imposta sul reddito delle persone fisiche, si detrae dall'imposta lorda, e fino alla concorrenza del suo ammontare, un importo pari al 19 per cento dell'ammontare complessivo non superiore a 5 milioni di lire degli interessi passivi e relativi oneri accessori, nonche' delle quote di rivalutazione dipendenti da clausole di indicizzazione pagati a soggetti residenti nel territorio dello Stato o di uno Stato membro delle Comunita' europee, ovvero a stabili organizzazioni nel territorio dello Stato di soggetti non residenti, in dipendenza di mutui contratti, a partire dal 1 gennaio 1998 e garantiti da ipoteca, per la costruzione dell'unita' immobiliare da adibire ad abitazione principale. Con decreto del Ministro delle finanze sono stabilite le modalita' e le condizioni alle quali e' subordinata la detrazione di cui al presente comma.
+Ai fini dell'imposta sul reddito delle persone fisiche, si detrae dall'imposta lorda, e fino alla concorrenza del suo ammontare, un importo pari al 19 per cento dell'ammontare complessivo non superiore a 5 milioni di lire degli interessi passivi e relativi oneri accessori, nonche' delle quote di rivalutazione dipendenti da clausole di indicizzazione pagati a soggetti residenti nel territorio dello Stato o di uno Stato membro delle Comunita' europee, ovvero a stabili organizzazioni nel territorio dello Stato di soggetti non residenti, in dipendenza di mutui contratti, a partire dal 1 gennaio 1998 e garantiti da ipoteca, per la costruzione dell'unita' immobiliare da adibire ad abitazione principale. Con decreto del Ministro delle finanze sono stabilite le modalita' e le condizioni alle quali e' subordinata la detrazione di cui al presente comma. (97)
 
 1-quater.
 
@@ -86,7 +90,7 @@ Per gli oneri indicati alle lettere c ), e ) e f) del comma 1 la detrazione spet
 
 3.
 
-Per gli oneri di cui alle lettere a), g), h), i) ed i-bis) del comma 1 sostenuti dalle societa' semplici di cui all'articolo 5 la detrazione spetta ai singoli soci nella stessa proporzione prevista nel menzionato articolo 5 ai fini della imputazione del reddito. (48) (73) (102) ((103))
+Per gli oneri di cui alle lettere a), g), h), h-bis), i), i-bis) e i-quater) del comma 1 sostenuti dalle societa' semplici di cui all'articolo 5 la detrazione spetta ai singoli soci nella stessa proporzione prevista nel menzionato articolo 5 ai fini della imputazione del reddito. (48) (73) (102) (103)
 
 ---------------
 
