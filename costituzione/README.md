@@ -166,3 +166,5 @@ Costituzione della Repubblica Italiana (G.U. 27 dicembre 1947, n. 298)
 | Allegato-XVI | [allegati/allegato-xvi.md](allegati/allegato-xvi.md) | 0 |  |
 | Allegato-XVII | [allegati/allegato-xvii.md](allegati/allegato-xvii.md) | 0 |  |
 | Allegato-XVIII | [allegati/allegato-xviii.md](allegati/allegato-xviii.md) | 0 |  |
+
+Status of the transitional and final provisions declared spent (XIII, commi 1-2, by Legge costituzionale 1/2002): [notes.json](notes.json).
