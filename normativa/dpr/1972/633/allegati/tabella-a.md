@@ -126,7 +126,7 @@ d. ex 02.02 - ex 02.03 - ex 02.04 - ex 02.06);
 
 PARTE II
 
-BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
+BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%((53))
 
 1) Pesci freschi (vivi o morti), refrigerati, congelati o surgelati, semplicemente salati o in salamoia, secchi o affumicati (v.d. 03.01 - 03.02);
 
@@ -162,15 +162,17 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
 
 17) crusche, stacciature ed altri residui della vagliatura, della molitura o di altre lavorazioni dei cereali e dei legumi (v.d. 23.02);
 
-18) periodici, libri, edizioni musicali a stampa e carte geografiche; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
+((18) giornali quotidiani, libri, periodici, edizioni musicali a stampa e carte geografiche; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;))
+
+((53))
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748;
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;
 
-21) fabbricati e porzioni di fabbricato di cui all'art. 13 della legge 2 luglio 1949, n. 408 e successive modifiche ed integrazioni, nonche' case rurali di cui all'art. 39 del decreto del Presidente della Repubblica 29 settembre 1973, n. 597, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici;((49))
+21) fabbricati e porzioni di fabbricato di cui all'art. 13 della legge 2 luglio 1949, n. 408 e successive modifiche ed integrazioni, nonche' case rurali di cui all'art. 39 del decreto del Presidente della Repubblica 29 settembre 1973, n. 597, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici;(49)
 
-22) opere di urbanizzazione primaria e secondaria elencate nell'art. 4 della legge 29 settembre 1964, n. 847, integrato dall'art. 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane, tranviarie ed altre linee di trasporto ad impianto fisso; impianti di' produzione e reti di distribuzione calore-energia ceduti da imprese costruttrici;((49))
+22) opere di urbanizzazione primaria e secondaria elencate nell'art. 4 della legge 29 settembre 1964, n. 847, integrato dall'art. 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane, tranviarie ed altre linee di trasporto ad impianto fisso; impianti di' produzione e reti di distribuzione calore-energia ceduti da imprese costruttrici;(49)
 
 23) impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione;
 
@@ -178,7 +180,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
 
 25) fabbricati o porzioni di essi sui quali sono stati eseguiti interventi di recupero di cui all'art. 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alla lettera a) dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
-26) assegnazioni di case di abitazione di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, fatte a soci da cooperative edilizie e loro consorzi non fruenti di contributo dello Stato e degli enti pubblici territoriali, qualora non ricorrano i requisiti soggettivi e oggettivi richiesti per le assegnazioni a soci da parte di cooperative a contributo erariale;
+((26) assegnazioni, anche in godimento, di case di abitazione di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e integrazioni, fatte a soci da cooperative edilizie e loro consorzi;))((53))
 
 27) beni destinati alla ricostruzione pubblica e privata finalizzata a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457, e successive modificazioni nonche' beni e servizi destinati alla ricostruzione ed al recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile e 7 e 11 maggio 1984, dalla deflagrazione provocata dall'incendio dei serbatoi di carburante dello stabilimento Agip-Petroli di Napoli e dai fenomeni franosi del 19 luglio 1985 in Val di Fiemme, di cui al decreto-legge 24 settembre 1985, n. 480, convertito, con modificazioni, dalla legge 21 novembre 1985, n. 662 e del 26 luglio 1986 nel comune di Senise;(46)
 
@@ -196,9 +198,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
 
 34) bevande vinose destinate al consumo familiare dei produttori e ad essere somministrate ai collaboratori delle aziende agricole;
 
-35) prestazioni relative alla composizione e stampa dei periodici, libri, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;
+((35) prestazioni relative alla composizione, legatoria e stampa dei giornali quotidiani, libri, periodici, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;))((53))
 
-36) canoni di abbonamento alle radiodiffusioni circolari (**); prestazioni di servizi delle radiodiffusioni aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;((49))
+36) canoni di abbonamento alle radiodiffusioni circolari (**); prestazioni di servizi delle radiodiffusioni aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;(49)
 
 37) somministrazioni di alimenti e bevande effettuate nelle mense aziendali ed interaziendali, nonche' nelle mense delle scuole di ogni ordine e grado;
 
@@ -535,3 +537,17 @@ Il D.L. 14 marzo 1988, n. 70, convertito con modificazioni dalla L. 13 maggio 19
 - (con l'art. 5, comma 2) che "Tra le prestazioni di cui al n. 36 della parte II della tabella A allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, devono intendersi comprese le prestazioni di radiodiffusioni circolari relative al servizio di trasporto pubblico o di noleggio da rimessa";
 
 - (con l'art. 5, comma 2-bis) che "Nel n. 21 della parte II della tabella A allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, le parole: 'case rurali di cui all'articolo 39 del decreto del Presidente della Repubblica 29 settembre 1973, n. 597' devono intendersi riferite alle costruzioni rurali di cui alle lettere a), b), c) e d) del predetto articolo 39."
+
+---------------
+
+AGGIORNAMENTO (53)
+
+Il D.L. 2 marzo 1989, n. 69, convertito con modificazioni dalla L. 27 aprile 1989, n. 154, ha disposto:
+
+- (con l'art. 34, comma 1) che "L'aliquota dell'imposta sul valore aggiunto stabilita nella misura del due per cento e' sostituita, in ogni caso, dall'aliquota del quattro per cento con effetto dal 1° gennaio 1989";
+
+- (con l'art. 34, comma 8) che la modifica all'aliquota dell'imposta sul valore aggiunto stabilita nella misura del due per cento, non si applica alle operazioni nei confronti dello Stato e degli enti e istituti indicati nell'ultimo comma dell'articolo 6 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, per le quali alla data del 31 dicembre 1988 sia stata emessa e registrata la fattura ai sensi degli articoli 21, 23 e 24 del predetto decreto, ancorche' alla data stessa il corrispettivo non sia stato ancora pagato;
+
+-(con l'art. 38, comma 2) che le disposizioni relative all'imposta sul valore aggiunto riguardanti i giornali, i libri ed i periodici hanno effetto dal 1° gennaio 1990;
+
+- (con l'art. 38, comma 2-bis) che le disposizioni relative all'imposta sul valore aggiunto concernenti le assegnazioni, anche in godimento, di case di abitazione, fatte ai soci da cooperative, si applicano a decorrere dal 1° agosto 1989.
