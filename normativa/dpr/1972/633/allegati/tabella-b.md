@@ -42,7 +42,7 @@ prevalente con tali filati o tessuti;
 
 16) autovetture ed autoveicoli di cui all'articolo 26, lettere
 
-a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc. esclusi quelli adibiti ad uso pubblico; motocicli per uso privato con motore di cilindrata superiore a 500 cc.; (9)
+a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc. esclusi quelli adibiti ad uso pubblico; motocicli per uso privato con motore di cilindrata superiore a ((350)) cc.; (9)
 
 17) tabacchi lavorati;
 
@@ -84,9 +84,11 @@ registrazioni analoghe; cilindri, cere, film, fili,
 
 ecc., preparati per la registrazione o registrati; matrici e forme galvaniche per la fabbricazione dei dischi (v.d. ex 92.12). (4)
 
-((27) gin; acqueviti a denominazione di origine o di provenienza,
+27) gin; acqueviti a denominazione di origine o di provenienza,
 
-regolamentate e tutelate con norme specifiche sul territorio di produzione)). (9) ((13))
+regolamentate e tutelate con norme specifiche sul territorio di produzione)). (9) (13)
+
+(9) (13)
 
 (1) Si considerano confezioni di pregio quelle realizzate con impiego di prodotti compresi nella presente tabella.
 
