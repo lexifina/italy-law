@@ -8,7 +8,7 @@ PRODOTTI AGRICOLI E ITTICI
 
 1) Cavalli, asini, muli e bardotti, vivi (v. d. 01.01);
 
-2) animali vivi della specie bovina, compresi gli animali del genere bufalo, suina, ovina e caprina (v. d. 01.02 - 01.03 - 01.04);((30))
+2) animali vivi della specie bovina, compresi gli animali del genere bufalo, suina, ovina e caprina (v. d. 01.02 - 01.03 - 01.04);(30)
 
 3) volatili da cortile vivi; volatili da cortile morti, commestibili, freschi e refrigerati (v. d. 01.05 - ex 02.02);
 
@@ -118,19 +118,19 @@ d. ex 14.01 - ex 14.03);
 
 55) sisal greggia (v.d. ex 57.04).
 
-((56) olio essenziale non deterpenato di mentha piperita)).((31))
+56) olio essenziale non deterpenato di mentha piperita.(31)
 
 PARTE II
 
 ALTRI PRODOTTI
 
-1) Carni, frattaglie e parti commestibili, degli animali della specie equina, asinina, mulesca e bovina (compreso il genere bufalo), suina, ovina e caprina, fresche, refrigerate, congelate o surgelate, salate o in salamoia, secche o affumicate (v.d. 02.01 - ex 02.06);((30))
+1) Carni, frattaglie e parti commestibili, degli animali della specie equina, asinina, mulesca e bovina (compreso il genere bufalo), suina, ovina e caprina, fresche, refrigerate, congelate o surgelate, salate o in salamoia, secche o affumicate (v.d. 02.01 - ex 02.06);(30)
 
 2) volatili da cortile morti, loro parti e frattaglie, compresi i fegati, commestibili, congelati o surgelati (v. d. ex 02.02 - ex 02.03);
 
 3) carni, frattaglie e parti, commestibili, congelate o surgelate di conigli domestici, piccioni, lepri, pernici e fagiani (v.d. ex 02.04);
 
-4) lardo, compresa la ventresca e compreso il grasso di maiale non pressato ne' fuso, fresco, refrigerato, congelato o surgelato, salato o in salamoia, secco o affumicato; grasso di volatili congelato o surgelato (v.d. ex 02.05 - ex 02.06);((30))
+4) lardo, compresa la ventresca e compreso il grasso di maiale non pressato ne' fuso, fresco, refrigerato, congelato o surgelato, salato o in salamoia, secco o affumicato; grasso di volatili congelato o surgelato (v.d. ex 02.05 - ex 02.06);(30)
 
 5) pesci, crostacei e molluschi, compresi i testacei (anche separati dal loro guscio o dalla loro conchiglia), congelati o surgelati (v. d. ex 03.01 - ex 03.03);
 
@@ -166,7 +166,7 @@ ALTRI PRODOTTI
 
 21) farine di semi e di frutti oleosi, non disoleate, esclusa la farina di senapa (v. d. 12.02);
 
-22) succhi ed estratti vegetali di luppolo, manna (v. d. ex 13.03) 23)strutto ed altri grassi di maiale pressati o fusi; grasso di oca e di altri volatili, pressato o fuso (v.d. 15.01);((30))
+22) succhi ed estratti vegetali di luppolo, manna (v. d. ex 13.03) 23)strutto ed altri grassi di maiale pressati o fusi; grasso di oca e di altri volatili, pressato o fuso (v.d. 15.01);(30)
 
 24) sevi (della specie bovina, ovina e caprina) greggi o fusi, compresi i sevi detti "primo sugo, destinati all'alimentazione umana od animale (v. d. ex 15.02);
 
@@ -182,7 +182,7 @@ ALTRI PRODOTTI
 
 30) margarina, imitazioni dello strutto ed altri grassi alimentari preparati (v. d. 15.13);
 
-31) salsicce, salami e simili, di carni, di frattaglie o di sangue (v. d. 16.01);((30))
+31) salsicce, salami e simili, di carni, di frattaglie o di sangue (v. d. 16.01);(30)
 
 32) altre preparazioni e conserve di carni o di frattaglie ad esclusione di quelle di fegato d'oca o di anatra e di quelle di selvaggina (v. d. ex 16.02);
 
@@ -196,27 +196,23 @@ ALTRI PRODOTTI
 
 37) melassi destinati all'alimentazione umana od animale (v. d. ex 17.03);
 
-(( 38) prodotti a base di zucchero non contenenti cacao (caramelle, boli di gomma, pastigliaggi, torrone e simili) in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 17.04) ));((31))
+38) prodotti a base di zucchero non contenenti cacao (caramelle, boli di gomma, pastigliaggi, torrone e simili) in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 17.04);(31)
 
-((39) cacao in polvere non zuccherato (v.d. 18.05);))
+39) cacao in polvere non zuccherato (v.d. 18.05); (31)
 
-((31))
-
-((40) cioccolato ed altre preparazioni alimentari contenenti cacao in confezioni non di pregio quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 18.06);))
-
-((31))
+40) cioccolato ed altre preparazioni alimentari contenenti cacao in confezioni non di pregio quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 18.06); (31)
 
 41) estratti di malto (v. d. 19.01);
 
 42) preparazioni per l'alimentazione dei fanciulli, per usi dietetici o di cucina, a base di farine, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento di peso (v. d. 19.02);
 
-43) paste alimentari (v. d. 19.03);
+43) ((NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889));
 
 44) tapioca, compresa quella di fecola di patate (v. d. 19.04);
 
 45) prodotti a base di cereali ottenuti per soffiatura o tostatura: "piffed rice", "corn flakes" e simili (v. d. 19.05);
 
-46) pane, biscotto di mare ed altri prodotti della panetteria ordinaria, senza aggiunta di zuccheri, miele, uova, materie grasse, formaggio o frutta (v. d. 19.07);
+46) ((NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889));
 
 47) prodotti della panetteria fine, della pasticceria e della biscotteria, anche addizionati di cacao in qualsiasi proporzione (v.
 
@@ -270,7 +266,7 @@ d. 23.03);
 
 70) foraggi melassati o zuccherati; altre preparazioni del genere di quelle utilizzate nella alimentazione degli animali (v.d. 23.07);
 
-71) salgemma, sale di salina, sale marino, sale preparato da tavola; cloruro di sodio puro; acque madri di saline; acqua di mare (v.d. 25.01);
+71) ((NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889));
 
 72) lecitine destinate all'alimentazione umana od animale (v.d. ex 29.04);
 
@@ -286,9 +282,7 @@ d. 23.03);
 
 78) prodotti farmaceutici per la medicina umana o veterinaria, inclusi i vaccini, nonche' prodotti la cui vendita deve essere obbligatoriamente effettuata dalle farmacie;
 
-((79) libri, compresi quelli di antiquariato; edizioni musicali a stampa, carte geografiche; materiali audiovisivi e strumenti musicali per uso didattico; periodici aventi carattere prevalentemente politico o sindacale o culturale o religioso o sportivo;))
-
-((31))
+79) libri, compresi quelli di antiquariato; edizioni musicali a stampa, carte geografiche; materiali audiovisivi e strumenti musicali per uso didattico; periodici aventi carattere prevalentemente politico o sindacale o culturale o religioso o sportivo; (31)
 
 80) materiali e prodotti dell'industria lapidea in qualsiasi forma o grado di lavorazione;
 
@@ -318,11 +312,11 @@ SERVIZI
 
 5) prestazioni di servizi mediante macchine agricole o aeromobili rese a imprese agricole singole o associate;(23)
 
-6) somministrazioni di alimenti e bevande effettuate nelle mense aziendali o mediante distributori automatici collocati in stabilimenti e uffici;(23)
+6) ((NUMERO SOPPRESSO DALLA L. 22 DICEMBRE 1980, N. 889));
 
 7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda.(23)
 
-((8) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico.))
+8) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico.
 
 (1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10) (11)
 
