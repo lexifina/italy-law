@@ -2,9 +2,9 @@ Art. 96-bis.
 
 (Dividendi distribuiti da societa' non residenti)
 
-1.
+((1. Gli utili distribuiti, in occasione diversa dalla liquidazione, da societa' non residenti aventi i requisiti di cui al comma successivo, se la partecipazione diretta nel loro capitale e' non inferiore al 25 per cento ed e' detenuta ininterrottamente per almeno un anno, non concorrono alla formazione del reddito della societa' o dell'ente ricevente per il 95 per cento del loro ammontare e, tuttavia, detto importo rileva agli effetti della determinazione dell'ammontare delle imposte di cui al comma 4 dell'articolo 105, secondo i criteri previsti per i proventi di cui al numero 1 di tale comma))
 
-Gli utili distribuiti, in occasione diversa dalla liquidazione, da societa' non residenti aventi i requisiti di cui al comma successivo non concorrono alla formazione del reddito per il 95 per cento del loro ammontare, a condizione che la partecipazione diretta nel loro capitale sia non inferiore al 25 per cento e sia detenuta ininterrottamente da almeno un anno alla data della relativa delibera.
+((80))
 
 2.
 
@@ -46,11 +46,11 @@ corporation tax nel Regno Unito, o a qualsiasi altra imposta che venga a sostitu
 
 3.
 
-Ai fini delle disposizioni di cui agli articoli 105, 106 e 107, gli utili previsti al comma 1 possono essere distribuiti senza applicazione della maggiorazione di conguaglio.
+((COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N.467)). ((80))
 
 4.
 
-((Le disposizioni degli articoli 11, comma 3, e 94, non sono applicabili relativamente all'eccedenza del credito di imposta di cui all'articolo 14 per la parte del suo ammontare riferibile agli utili conseguiti fino alla concorrenza dei dividendi di cui al comma 1.)) I dividendi di cui al comma 1 concorrono alla formazione dell'utile per la parte che eccede l'utile che si sarebbe formato in assenza dei dividendi medesimi e si considerano distribuiti se la societa' non dispone di utili assoggettabili all'imposta sul reddito delle persone giuridiche e in ogni caso prima della distribuzione di utili assoggettati a maggiorazione di conguaglio. Gli utili che si considerano formati con i dividendi di cui al comma 1 devono essere indicati in apposito allegato alla dichiarazione dei redditi e, se distribuiti, separatamente evidenziati nei modelli di comunicazione di cui all'art. 7 della legge 29 dicembre 1962, n. 1745, o, in mancanza, in apposita comunicazione, salvo che la societa' li assoggetti a maggiorazione di conguaglio. ((L'eccedenza di cui al primo periodo si considera relativa)) ai dividendi di cui al comma 1 per ammontare pari a quello che non si sarebbe determinato in assenza dei predetti dividendi. Le disposizioni del presente comma si applicano ad ogni successivo percettore di utili direttamente o indirettamente formati con i dividendi di cui al comma 1. ((48))
+((COMMA ABROGATO DAL D.LGS. 18 DICEMBRE 1997, N.467)). ((80))
 
 5.
 
@@ -72,6 +72,6 @@ Il D.Lgs. 6 marzo 1993, n. 136 ha disposto (con l'art. 3, comma 1) che le presen
 
 ---------------
 
-AGGIORNAMENTO (48)
+AGGIORNAMENTO (80)
 
-Il D.L. 31 maggio 1994, n. 330 convertito con modificazioni dalla L. 27 luglio 1994, n.473 ha disposto (con l'art. 7, comma 2) che le presenti modifiche si applicano a decorrere dal periodo di imposta in corso alla data dell'8 dicembre 1993.
+Il D.Lgs. 18 dicembre 1997, n. 467 ha disposto (con l'art. 3, comma 3) che "Le modificazioni introdotte dall'articolo 2, comma 1, numeri 7), 8), 9), 10), 11), 12) e 13), decorrono dal secondo esercizio successivo a quello in corso al 31 dicembre 1996. Nella dichiarazione dei redditi presentata per l'esercizio successivo a quello in corso al 31 dicembre 1996 devono essere distintamente indicati gli importi di cui ai commi 1 e 2 dell'articolo 1 del presente decreto e l'ammontare delle imposte di cui alle lettere a) e b) del comma 1 dell'articolo 105, del testo unico delle imposte sui redditi, come sostituito dall'articolo 2, comma 1, numero 10), del presente decreto".
