@@ -82,7 +82,7 @@ Per i titolari di patente per la guida di autoveicoli della categoria E sono esc
 
 6. Per il conseguimento del certificato di abilitazione professionale KD, per i titolari di patente per la guida di autoveicoli della categoria E sono esclusi gli argomenti del titolo I. Per coloro che sono gia' titolari di certificato di abilitazione professionale tipo KC sono da escludere gli argomenti di cui al titolo II salvo i punti da B.8. a B.11.
 
-7. Per il conseguimento del certificato di abilitazione professionale KE gli argomenti del titolo I sono limitati ai tipi di veicoli cui il certificato specificatamente abilita. Dal titolo II sono esclusi gli argomenti ((relativi ai punti da B.4 a B.9 e B.11)).
+7. Per il conseguimento del certificato di abilitazione professionale KE gli argomenti del titolo I sono limitati ai tipi di veicoli cui il certificato specificatamente abilita. Dal titolo II sono esclusi gli argomenti relativi ai punti da B.4 a B.9 e B.11.
 
 I candidati dovranno dimostrare inoltre la conoscenza delle specifiche norme di comportamento che regolano la guida dei veicoli in servizio di emergenza.
 
@@ -98,7 +98,9 @@ La patente di guida non deve essere rilasciata ne' confermata ai candidati o con
 
 B. Diabete.
 
-La patente di guida non deve essere rilasciata, ne' confermata ai candidati o conducenti diabetici colpiti da complicazioni oculari, nervose o cardiovascolari o da acidosi non compensata, di entita' tale da pregiudicare la sicurezza della guida. A giudizio della commissione medica locale e con sua espressa certificazione, a seguito dell'esito di accertamenti specialistici eseguiti presso strutture pubbliche, la patente di guida puo' essere rilasciata o confermata a candidati o conducenti diabetici che non siano colpiti da nessuna delle complicazioni summenzionate o con complicazioni la cui entita' sia tale da non pregiudicare la sicurezza della circolazione. La patente di guida delle categorie C, D, E non deve essere ne' rilasciata ne' confermata a candidati o conducenti diabetici che abbiano bisogno di trattamento con insulina.
+((La patente di guida puo' essere rilasciata o rinnovata al candidato o conducente colpito da diabete mellito, con parere di un medico autorizzato e regolare controllo medico specifico per ogni caso.
+
+La patente di guida non deve essere ne' rilasciata ne' rinnovata al candidato o conducente di questo gruppo colpito da diabete mellito che necessiti di un trattamento con insulina, salvo casi eccezionali debitamente giustificati dal parere di un medico autorizzato e con controllo medico regolare)).
 
 C. Malattie endocrine.
 
