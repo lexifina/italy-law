@@ -166,7 +166,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;(62)
 
-21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota;(65)
+21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
 
 21-bis) costruzioni rurali destinate ad uso abitativo del proprietario del terreno o di altri addetti alle coltivazioni dello stesso o all'allevamento del bestiame e alle attivita' connesse, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione, sempre che ricorrano le condizioni di cui all'articolo 9, comma 3, lettere c) ed e), del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133;
 
@@ -228,7 +228,7 @@ PARTE III
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
-1) Cavalli, asini muli e bardotti, vivi (v.d. 01.01);
+1) ((...)), asini muli e bardotti, vivi (v.d. 01.01);
 
 2) animali vivi della specie ovina e caprina (v.d. 01.04);
 
@@ -490,7 +490,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-bis) somministrazione di gas metano usato come combustibile per usi domestici di cottura cibi e per produzione di acqua calda di cui alla tariffa T 1, prevista dal provvedimento del Comitato interministeriale dei prezzi (CIP) n. 37 del 26 giugno 1986; somministrazione, tramite reti di distribuzione, di gas di petrolio liquefatti per usi domestici di cottura cibi e per produzione di acqua calda; gas di petroli liquefatti contenuti o destinati ad essere immessi in bombole da 10 a 20 kg in qualsiasi fase della commercializzazione;
 
-127-ter) locazioni di immobili di civile abitazione effettuate dalle imprese che li hanno costruiti per la vendita ((...));
+127-ter) locazioni di immobili di civile abitazione effettuate dalle imprese che li hanno costruiti per la vendita;
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
