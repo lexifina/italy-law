@@ -162,7 +162,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 17) crusche, stacciature ed altri residui della vagliatura, della molitura o di altre lavorazioni dei cereali e dei legumi (v.d. 23.02);
 
-18) giornali quotidiani, libri, periodici, edizioni musicali a stampa e carte geografiche; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; (53)
+18) giornali quotidiani, libri, periodici, edizioni musicali a stampa e carte geografiche; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;(53)
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748;
 
@@ -178,7 +178,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 25) fabbricati o porzioni di essi sui quali sono stati eseguiti interventi di recupero di cui all'art. 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alla lettera a) dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
 
-26) assegnazioni, anche in godimento, di case di abitazione di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e integrazioni, fatte a soci da cooperative edilizie e loro consorzi;(53)((55))
+26) assegnazioni, anche in godimento, di case di abitazione di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e integrazioni, fatte a soci da cooperative edilizie e loro consorzi;(53)(55)
 
 27) beni destinati alla ricostruzione pubblica e privata finalizzata a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457, e successive modificazioni nonche' beni e servizi destinati alla ricostruzione ed al recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile e 7 e 11 maggio 1984, dalla deflagrazione provocata dall'incendio dei serbatoi di carburante dello stabilimento Agip-Petroli di Napoli e dai fenomeni franosi del 19 luglio 1985 in Val di Fiemme, di cui al decreto-legge 24 settembre 1985, n. 480, convertito, con modificazioni, dalla legge 21 novembre 1985, n. 662 e del 26 luglio 1986 nel comune di Senise;(46)
 
@@ -207,6 +207,10 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 39) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione dei fabbricati, delle opere e degli impianti di cui ai precedenti numeri 21, 22, 23 e 25;
 
 40) prestazioni di servizi dipendenti da contratti di appalto relativi alla ricostruzione pubblica e privata finalizzati a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457 e successive modificazioni nonche' del decreto-legge 26 maggio 1984, n. 159, convertito, con modificazioni, nella legge 24 luglio 1984, n. 363, e successive integrazioni e modificazioni.(46)
+
+((41) gas metano usato come combustibile per usi domestici di cottura dei cibi e per produzione di acqua calda di cui alla tariffa T1, prevista dal provvedimento del Comitato interministeriale prezzi (CIP) n. 37 del 26 giugno 1986; gas di petrolio liquefatti contenuti in bombole da 10 e 15 kg.))
+
+((58))
 
 -------
 
@@ -472,6 +476,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 127) prestazioni di trasporto eseguite con i mezzi di cui alla legge 23 giugno 1927, n. 1110, e al regio decreto-legge 7 settembre 1938, n. 1696, convertito nella legge 5 gennaio 1939, n. 8.
 
+((58))
+
 Visto, il Ministro delle finanze
 
 VISENTINI
@@ -555,3 +561,9 @@ Il D.L. 2 marzo 1989, n. 69, convertito con modificazioni dalla L. 27 aprile 198
 AGGIORNAMENTO (55)
 
 Il D.L. 29 maggio 1989, n. 202, convertito con modificazioni dalla L. 28 luglio 1989, n. 263, nel modificare l'art. 38, comma 2-bis del D.L. 2 marzo 1989, n. 69, convertito con modificazioni dalla L. 27 aprile 1989, n. 154, ha disposto (con l'art. 1, comma 1-bis) che "Il termine del 1° agosto 1989, previsto dal comma 2- bis dell'articolo 38 del decreto-legge 2 marzo 1989, n. 69, convertito, con modificazioni, dalla legge 27 aprile 1989, n. 154, e' differito al 1° gennaio 1990".
+
+--------------
+
+AGGIORNAMENTO (58)
+
+Il D.L. 7 marzo 1991, n. 68, convertito dalla L. 29 aprile 1991, n. 139, ha disposto (con l'art. 1, comma 4) che la presente modifica, relativamente alle cessioni di gas metano, si applica a partire dalle fatturazioni emesse dalla data di entrata in vigore del presente decreto, limitatamente ai consumi attribuibili, su base giornaliera, al periodo successivo alla predetta data, considerando convenzionalmente costante il consumo nel periodo.
