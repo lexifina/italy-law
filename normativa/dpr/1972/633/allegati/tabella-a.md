@@ -162,7 +162,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 17) crusche, stacciature ed altri residui della vagliatura, della molitura o di altre lavorazioni dei cereali e dei legumi (v.d. 23.02);
 
-18) giornali quotidiani, libri, periodici, edizioni musicali a stampa e carte geografiche; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica ((materiale tipografico, attinente le campagne elettorali));(53)
+18) giornali quotidiani, libri, periodici, edizioni musicali a stampa e carte geografiche; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica materiale tipografico, attinente le campagne elettorali;(53)
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748;
 
@@ -178,7 +178,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, e delle costruzioni rurali di cui al numero 21-bis), e per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo e, fino al 1996, quelli relativi agli interventi per il recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, 7 e 11 maggio 1984;
 
-25) fabbricati o porzioni di essi sui quali sono stati eseguiti inteventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
+25) ((NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133));
 
 26) assegnazioni, anche in godimento, di case di abitazione di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e integrazioni, fatte a soci da cooperative edilizie e loro consorzi;(53)(55)
 
@@ -593,6 +593,12 @@ Il D.L. 2 marzo 1989, n. 69, convertito con modificazioni dalla L. 27 aprile 198
 -(con l'art. 38, comma 2) che le disposizioni relative all'imposta sul valore aggiunto riguardanti i giornali, i libri ed i periodici hanno effetto dal 1° gennaio 1990;
 
 - (con l'art. 38, comma 2-bis) che le disposizioni relative all'imposta sul valore aggiunto concernenti le assegnazioni, anche in godimento, di case di abitazione, fatte ai soci da cooperative, si applicano a decorrere dal 1° agosto 1989.
+
+---------------
+
+AGGIORNAMENTO (55)
+
+Il D.L. 29 maggio 1989, n. 202, convertito con modificazioni dalla L. 28 luglio 1989, n. 263, nel modificare l'art. 38, comma 2-bis del D.L. 2 marzo 1989, n. 69, convertito con modificazioni dalla L. 27 aprile 1989, n. 154, ha disposto (con l'art. 1, comma 1-bis) che "Il termine del 1° agosto 1989, previsto dal comma 2- bis dell'articolo 38 del decreto-legge 2 marzo 1989, n. 69, convertito, con modificazioni, dalla legge 27 aprile 1989, n. 154, e' differito al 1° gennaio 1990".
 
 --------------
 
