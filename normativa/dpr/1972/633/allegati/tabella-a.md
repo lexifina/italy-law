@@ -180,7 +180,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
 
 26) assegnazioni di case di abitazione di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, fatte a soci da cooperative edilizie e loro consorzi non fruenti di contributo dello Stato e degli enti pubblici territoriali, qualora non ricorrano i requisiti soggettivi e oggettivi richiesti per le assegnazioni a soci da parte di cooperative a contributo erariale;
 
-27) beni destinati alla ricostruzione pubblica e privata finalizzata a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457, e successive modificazioni ((nonche' beni e servizi destinati alla ricostruzione ed al recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile e 7 e 11 maggio 1984 e dalla deflagrazione provocata dall'incendio dei serbatoi di carburante dello stabilimento AGIP-Petroli di Napoli));((46))
+27) beni destinati alla ricostruzione pubblica e privata finalizzata a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457, e successive modificazioni nonche' beni e servizi destinati alla ricostruzione ed al recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile e 7 e 11 maggio 1984((, dalla deflagrazione provocata dall'incendio dei serbatoi di carburante dello stabilimento Agip-Petroli di Napoli e dai fenomeni franosi del 19 luglio 1985 in Val di Fiemme, di cui al decreto-legge 24 settembre 1985, n. 480, convertito, con modificazioni, dalla legge 21 novembre 1985, n. 662 e del 26 luglio 1986 nel comune di Senise));(46)
 
 28) case di abitazione non di lusso secondo i criteri di cui all'art. 13 della legge 2 luglio 1949, n. 408, cedute da imprese non costruttrici nei confronti di persone fisiche nei termini e alle condizioni indicati nell'art. 2, primo comma, del decreto legge 7 febbraio 1985, n. 12; (*)
 
@@ -206,7 +206,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%
 
 39) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione dei fabbricati, delle opere e degli impianti di cui ai precedenti numeri 21, 22, 23 e 25;
 
-40) prestazioni di servizi dipendenti da contratti di appalto relativi alla ricostruzione pubblica e privata finalizzati a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457 e successive modificazioni ((nonche' del decreto-legge 26 maggio 1984, n. 159, convertito, con modificazioni, nella legge 24 luglio 1984, n. 363, e successive integrazioni e modificazioni)).((46))
+40) prestazioni di servizi dipendenti da contratti di appalto relativi alla ricostruzione pubblica e privata finalizzati a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457 e successive modificazioni nonche' del decreto-legge 26 maggio 1984, n. 159, convertito, con modificazioni, nella legge 24 luglio 1984, n. 363, e successive integrazioni e modificazioni.(46)
 
 -------
 
