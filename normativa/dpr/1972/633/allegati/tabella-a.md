@@ -276,11 +276,11 @@ d. 23.03);
 
 76) gas ed energia elettrica per uso domestico;
 
-77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte ((case rurali)), ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi;(23)
+77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte case rurali, ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi;(23)
 
 78) prodotti farmaceutici per la medicina umana o veterinaria, inclusi i vaccini, nonche' prodotti la cui vendita deve essere obbligatoriamente effettuata dalle farmacie;
 
-79) libri, compresi quelli di antiquariato; edizioni musicali a stampa, carte geografiche; materiali audiovisivi per uso didattico; periodici aventi carattere prevalentemente politico o sindacale o culturale o religioso o sportivo;
+79) libri, compresi quelli di antiquariato; edizioni musicali a stampa, carte geografiche; materiali audiovisivi per uso didattico; periodici aventi carattere prevalentemente politico o sindacale o culturale o religioso o sportivo;((30))
 
 80) materiali e prodotti dell'industria lapidea in qualsiasi forma o grado di lavorazione;
 
@@ -355,3 +355,9 @@ AGGIORNAMENTO (23)
 Il D.P.R. 29 gennaio 1979, n. 24 ha disposto (con l'art. 3, comma 2) che le presente modifiche hanno effetto dal 1 aprile 1979.
 
 Ha inoltre disposto (con l'art. 3, comma 4) che "Le integrazioni e correzioni apportate [...] al n. 6) della parte terza della tabella A [...] si applicano dal 1 gennaio 1973".
+
+---------------
+
+AGGIORNAMENTO (30)
+
+Il D.L. 31 ottobre 1980, n. 693, convertito con modificazioni dalla L. 22 dicembre 1980, n. 891, ha disposto (con l'art. 10, comma 4) che "Per le cessioni e le importazioni di libri, esclusi quelli di antiquariato, delle edizioni musicali a stampa e delle carte geografiche indicate al n. 79 della tabella A, parte seconda, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del due per cento".

@@ -12,11 +12,9 @@ Prodotti soggetti all'aliquota del 18 per cento
 
 5) pelli da pellicceria, conciate o preparate, anche confezionate in tavole, sacchi, mappette, croci o altri simili manufatti, di zibellino, ermellino, chincilla', ocelot, leopardo, giaguaro, ghepardo,tigre, pantera, zebra, lince, Visone,Pekan,Breitschwanz, Martora, Lontra sealskin, Lontra di fiume, Volpe argentata, Volpe bianca, Ghiottone, Scimmia, Scoiattolo, Orso bianco, Donnola, e le relative confezioni;
 
-((6) quadri, pitture e disegni di autori non viventi eseguiti
+6) quadri, pitture e disegni di autori non viventi eseguiti
 
-interamente a mano; incisioni, stampe e litografie originali, opere originali dell'arte statuaria e dell'arte scultorea di qualsiasi materia, di autori non viventi; collezioni di monete e monete per collezioni non aventi corso legale; collezioni ed esemplari per collezioni di zoologia, botanica, mineralogia, anatomia; oggetti da collezione aventi interesse storico, archeologico, paleontologico, etnografico; oggetti di antichita' aventi piu' di cento anni));
-
-((20))
+interamente a mano; incisioni, stampe e litografie originali, opere originali dell'arte statuaria e dell'arte scultorea di qualsiasi materia, di autori non viventi; collezioni di monete e monete per collezioni non aventi corso legale; collezioni ed esemplari per collezioni di zoologia, botanica, mineralogia, anatomia; oggetti da collezione aventi interesse storico, archeologico, paleontologico, etnografico; oggetti di antichita' aventi piu' di cento anni;
 
 7) carte da giuoco, nonche' servizi, articoli ed accessori per il giuoco;
 
@@ -40,13 +38,13 @@ prevalente con tali filati o tessuti;
 
 15) aeromobili con potenza installata inferiore a 600 HP;
 
-((16-a) autovetture ed autoveicoli di cui all'art. 26, lettere a)
+16-a) autovetture ed autoveicoli di cui all'art. 26, lettere a)
 
 e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc, esclusi quelli adibiti ad uso pubblico e quelli con motore diesel fino a 2500 cc diversi da quelli indicati nella successiva lettera b); motocicli per uso privato con motore di cilindrata superiore a 350 cc;
 
 b) autoveicoli per il trasporto promiscuo di persone e di cose
 
-carrozzati a pianale o a cassone con cabina profonda o a furgone anche fenestrato con motore di cilindrata superiore a 2000 cc o con motore diesel superiore a 2500 cc)); (9)
+carrozzati a pianale o a cassone con cabina profonda o a furgone anche fenestrato con motore di cilindrata superiore a 2000 cc o con motore diesel superiore a 2500 cc; (9)
 
 17) tabacchi lavorati;
 
@@ -74,31 +72,25 @@ o senza riproduzione del suono) (v.d. 90.08).
 
 d'ingrandimento o di riduzione (v.d. 90.09).
 
-25) fonografi, apparecchi per dettare ed altri apparecchi di
+25) ((NUMERO SOPPRESSO DAL D.L. 31 OTTOBRE 1980, N.693, CONVERTITO CON MODIFICAZIONI DALLA L. 22 DICEMBRE 1980, N. 891)) .
 
-registrazione e di riproduzione del suono, compresi i giradischi, girafilm e girafili, con o senza lettore di suono; apparecchi di registrazione e di riproduzione delle immagini e del suono in televisione, mediante processo magnetico (v.d. 92.11); altre parti, pezzi staccati ed accessori degli stessi apparecchi (v.d. 92.13)
+26((NUMERO SOPPRESSO DAL D.L. 31 OTTOBRE 1980, N.693, CONVERTITO
 
-apparecchi riceventi, anche combinati con un apparecchio di
-
-registrazione o di riproduzione del suono per la radio diffusione; combinati per giradischi e/o per giranastri (v.d. ex15/A.III-b-3.
-
-26) supporti di suono per apparecchi della voce n. 92.11 o per
-
-registrazioni analoghe; cilindri, cere, film, fili,
-
-ecc., preparati per la registrazione o registrati; matrici e forme galvaniche per la fabbricazione dei dischi (v.d. ex 92.12). (4)
+CON MODIFICAZIONI DALLA L. 22 DICEMBRE 1980, N. 891)) .
 
 27) gin; acqueviti a denominazione di origine o di provenienza,
 
 regolamentate e tutelate con norme specifiche sul territorio di produzione.
 
-(9) (13)
+(9) (13) ((26))
+
+(1) Si considerano confezioni di pregio quelle realizzate con
+
+impiego di prodotti compresi nella presente tabella.
 
 Visto, il Presidente del Consiglio dei Ministri
 
 ANDREOTTI
-
-(1) Si considerano confezioni di pregio quelle realizzate con impiego di prodotti compresi nella presente tabella.
 
 ---------------
 
@@ -106,13 +98,13 @@ AGGIORNAMENTO (4)
 
 Il D.L. 6 luglio 1974, n. 254, convertito con modificazioni dalla L. 17 agosto 1974, n. 383, ha disposto (con l'art. 6) che "al n. 14), dopo la parola "estratti" cosmetici, esclusi saponi, dentifrici, e tutti i prodotti per l'igiene e la pulizia del corpo e per i capelli, sono aggiunte le seguenti parole "cosmetici, esclusi saponi e dentifrici"".
 
-La L. 17 agosto 1974, n. 383, nel modificare l'art. 6 del D.L. 6 luglio 1974, n. 254 ha conseguentemente dispostio che al numero 26) la parola "eccetera"e' sostituita con le altre: "similari".
-
 -----------------
 
 AGGIORNAMENTO (9)
 
-Il D.L. 18 marzo 1976, n.46, convertito con modificazioni dalla L. 10 maggio 1976, n. 249, ha disposto (con l'art. 30, comma 1) che "per le cessioni e le importazioni delle autovetture e degli autoveicoli di cui al n. 16 della tabella B allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del 35 per cento".
+Il D.L. 18 marzo 1976, n.46, convertito con modificazioni dalla L.
+
+10 maggio 1976, n. 249, ha disposto (con l'art. 30, comma 1) che "per le cessioni e le importazioni delle autovetture e degli autoveicoli di cui al n. 16 della tabella B allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del 35 per cento".
 
 Ha inoltre disposto (con l'art. 30, comma 1) che "Per le cessioni e le importazioni di acqueviti di vino, di vinacce e di frutta l'aliquota dell'imposta sul valore aggiunto e' elevata dal dodici al diciotto per cento; per le altre acqueviti e per il gin di cui all'articolo 27 della tabella B allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota e' elevata dal trenta al trentacinque per cento".
 
@@ -120,10 +112,12 @@ Ha inoltre disposto (con l'art. 30, comma 1) che "Per le cessioni e le importazi
 
 AGGIORNAMENTO (13)
 
-Il D.L. 4 marzo 1977, n. 58, convertito senza modificazioni dalla L. 9 maggio 1977, n. 183, ha disposto (con l'art. 1) che "Per le cessioni e le importazioni di acqueviti diverse da quelle indicate nel n. 27) della tabella B allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del diciotto per cento".
+Il D.L. 4 marzo 1977, n. 58, convertito senza modificazioni dalla
 
----------------
+L. 9 maggio 1977, n. 183, ha disposto (con l'art. 1) che "Per le cessioni e le importazioni di acqueviti diverse da quelle indicate nel n. 27) della tabella B allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del diciotto per cento".
 
-AGGIORNAMENTO (20)
+------------------
 
-Il D.P.R. 29 gennaio 1979, n. 24 ha disposto (con l'art. 3) che "Le integrazioni e correzioni apportate agli articoli 4, 6, 25, ultimo comma, 37, 53 e 58, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, nonche' al n. 6) della parte terza della tabella A e al n. 6) della tabella B allegate al decreto stesso, si applicano dal 1 gennaio 1973. Resta tuttavia ferma, per i soggetti indicati nel quarto comma dell'art. 4, la non imponibilita': 1) delle operazioni effettuate senza distinta organizzazione fino al 31 dicembre 1974; 2) delle cessioni e prestazioni fatte ai propri soci, associati o partecipanti, verso pagamento di corrispettivi specifici o di contributi supplementari, fino al 31 marzo 1979; 3) delle operazioni relative alle attivita' indicate alle lettere d) e g) del quinto comma dell'art. 4 effettuate fino al 31 marzo 1979. I mutui per l'acquisto di abitazioni e i prestiti concessi da enti o casse di previdenza ai propri iscritti si intendono compresi nella esenzione gia' prevista dall'art. 10, n. 18), del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633".
+AGGIORNAMENTO (26)
+
+Il D.L. 31 ottobre 1980, n.693, convertito con modificazioni dalla L. 22 dicembre 1980, n. 891, ha disposto (con l'art. 10, comma 2) che "Per le cessioni e le importazioni di fonografi, apparecchi per dettare ed altri apparecchi di registrazione e di riproduzione del suono, compresi i giradischi, girafilm e girafilm, con o senza lettore del suono; di apparecchi di registrazione e di riproduzione delle immagini e del suono in televisione, mediante processo magnetico (v.d. 92.11); di altre parti, pezzi staccati ed accessori degli stessi apparecchi (v.d. 92.13); di apparecchi riceventi, anche combinati con un apparecchio di registrazione o di riproduzione del suono; per la radiodiffusione, combinati per giradischi e/o per giranastri (v.d. ex 85.15/ A. III.b - 3); di supporti di suono per apparecchi della voce n. 92.11 o per registrazioni analoghe; di cilindri, cere, film, fili e similari, preparati per la registrazione o registrati; di matrici e forme galvaniche per la fabbricazione dei dischi (v.d. ex 92.12), l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del diciotto per cento".
