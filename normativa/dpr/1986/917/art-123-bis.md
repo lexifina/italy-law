@@ -1,8 +1,6 @@
 Art. 123-bis.
 
-(( (Scissione di societa') ))
-
-((
+(Scissione di societa')
 
 1.
 
@@ -74,6 +72,4 @@ Nei confronti della societa' soggetta all'IRPEG beneficiaria della scissione di 
 
 16.
 
-Le disposizioni dell'art. 10 della legge 29 dicembre 1990, n. 408, sono da intepretare nel senso che si applicano anche alle operazioni di scissione, disconoscendosi in ogni caso i vantaggi tributari nell'ipotesi di scissioni non aventi per oggetto aziende o complessi aziendali, anche sotto forma di partecipazioni, ovvero in quelle di assegnazione ai partecipanti di ciascuno dei soggetti beneficiari di azioni o quote in misura non proporzionale alle rispettive partecipazioni nella societa' scissa.
-
-))
+((COMMA SOPPRESSO DAL D. LGS. 8 OTTOBRE 1997, N.358)).
