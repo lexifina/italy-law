@@ -18,7 +18,7 @@ c)
 
 Le spese sanitarie, per la parte che eccede lire 250 mila.
 
-Dette spese sono costituite esclusivamente dalle spese mediche, diverse da quelle indicate nell'articolo 10, comma 1, lettera b), e dalle spese chirurgiche, per prestazioni specialistiche e per protesi dentarie e sanitarie in genere. Le spese riguardanti i mezzi necessari alla deambulazione, alla locomozione e al sollevamento di portatori di menomazioni funzionali permanenti , nonche' quelle per sussidi tecnici e informatici rivolti a facilitare l'autosufficienza e le possibilita' di integrazione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104 si assumono integralmente. Tra i mezzi necessari per la locomozione di portatori di menomazioni funzionali permanenti si comprendono le automobili di cilindrata fino a 2000 centimetri cubici, se con motore a benzina, e fino a 2500 centimetri cubici, se con motore diesel, adattate ad invalidi, per ridotte o impedite capacita' motorie, anche se prodotte in serie. Si considerano rimaste a carico del contribuente anche le spese rimborsate per effetto di contributi o premi di assicurazione da lui versati e per i quali non spetta la detrazione d'imposta o che non sono deducibili dal suo reddito complessivo ne' dai redditi che concorrono a formarlo. Si considerano, altresi', rimaste a carico del contribuente le spese rimborsate per effetto di contributi o premi che, pur essendo versati da altri, concorrono a formare il suo reddito, salvo che il datore di lavoro ne abbia riconosciuto la detrazione in sede di ritenuta; (65) (66)
+Dette spese sono costituite esclusivamente dalle spese mediche, diverse da quelle indicate nell'articolo 10, comma 1, lettera b), e dalle spese chirurgiche, per prestazioni specialistiche e per protesi dentarie e sanitarie in genere. ((Le spese riguardanti i mezzi necessari all'accompagnamento, alla deambulazione, alla locomozione e al sollevamento e per sussidi tecnici e informatici rivolti a facilitare l'autosufficienza e le possibilita' di integrazione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, si assumono integralmente. Tra i mezzi necessari per la locomozione dei soggetti indicati nel precedente periodo, con ridotte o impedite capacita' motorie permanenti, si comprendono i motoveicoli e gli autoveicoli di cui, rispettivamente, agli articoli 53, comma 1, lettere b), c) ed f), e 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, anche se prodotti in serie e adattati in funzione delle suddette limitazioni permanenti delle capacita' motorie. Tra i veicoli adattati alla guida sono compresi anche quelli dotati di solo cambio automatico, purche' prescritto dalla commissione medica locale di cui all'articolo 119 del decreto legislativo 30 aprile 1992, n. 285. La detrazione spetta una sola volta in un periodo di quattro anni, salvo i casi in cui dal Pubblico registro automobilistico risulti che il suddetto veicolo sia stato cancellato da detto registro, e con riferimento a un solo veicolo, nei limiti della spesa di lire trentacinque milioni o, nei casi in cui risultasse che il suddetto veicolo sia stato rubato e non ritrovato, nei limiti della spesa massima di lire trentacinque milioni da cui va detratto l'eventuale rimborso assicurativo. E' consentito, alternativamente, di ripartire la predetta detrazione in quattro quote annuali costanti e di pari importo)). Si considerano rimaste a carico del contribuente anche le spese rimborsate per effetto di contributi o premi di assicurazione da lui versati e per i quali non spetta la detrazione d'imposta o che non sono deducibili dal suo reddito complessivo ne' dai redditi che concorrono a formarlo. Si considerano, altresi', rimaste a carico del contribuente le spese rimborsate per effetto di contributi o premi che, pur essendo versati da altri, concorrono a formare il suo reddito, salvo che il datore di lavoro ne abbia riconosciuto la detrazione in sede di ritenuta; (65) (66)
 
 d)
 
@@ -50,9 +50,15 @@ i)
 
 le erogazioni liberali in denaro, per importo non superiore al 2 per cento del reddito complessivo dichiarato, a favore di enti o istituzioni pubbliche, fondazioni e associazioni legalmente riconosciute che senza scopo di lucro svolgono esclusivamente attivita' nello spettacolo, effettuate per la realizzazione di nuove strutture, per il restauro ed il potenziamento delle strutture esistenti, nonche' per la produzione nei vari settori dello spettacolo. Le erogazioni non utilizzate per tali finalita' dal percipiente entro il termine di due anni dalla data del ricevimento affluiscono, nella loro totalita', all'entrata dello Stato. (60)
 
+i-bis)
+
+le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire, a favore delle organizzazioni non lucrative di utilita' sociale (ONLUS), nonche' i contributi associativi, per importo non superiore a 2 milioni e 500 mila lire, versati dai soci alle societa' di mutuo soccorso che operano esclusivamente nei settori di cui all'articolo 1 della legge 15 aprile 1886, n. 3818, al fine di assicurare ai soci un sussidio nei casi di malattia, di impotenza al lavoro o di vecchiaia, ovvero, in caso di decesso, un aiuto alle loro famiglie. La detrazione e' consentita a condizione che il versamento di tali erogazioni e contributi sia eseguito tramite banca o ufficio postale ovvero mediante gli altri sistemi di pagamento previsti dall'articolo 23 del decreto legislativo 9 luglio 1997, n. 241, e secondo ulteriori modalita' idonee a consentire all'Amministrazione finanziaria lo svolgimento di efficaci controlli, che possono essere stabilite con decreto del Ministro delle finanze da emanarsi ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400.
+
 1-bis.
 
 Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni liberali in denaro in favore dei partiti e movimenti politici per importi compresi tra 500.000 e 50 milioni di lire effettuate mediante versamento bancario o postale. (68)
+
+((1-ter. Ai fini dell'imposta sul reddito delle persone fisiche, si detrae dall'imposta lorda, e fino alla concorrenza del suo ammontare, un importo pari al 19 per cento dell'ammontare complessivo non superiore a 5 milioni di lire degli interessi passivi e relativi oneri accessori, nonche' delle quote di rivalutazione dipendenti da clausole di indicizzazione pagati a soggetti residenti nel territorio dello Stato o di uno Stato membro delle Comunita' europee, ovvero a stabili organizzazioni nel territorio dello Stato di soggetti non residenti, in dipendenza di mutui contratti, a partire dal 1 gennaio 1998 e garantiti da ipoteca, per la costruzione dell'unita' immobiliare da adibire ad abitazione principale. Con decreto del Ministro delle finanze sono stabilite le modalita' e le condizioni alle quali e' subordinata la detrazione di cui al presente comma))
 
 2.
 
@@ -60,7 +66,7 @@ Per gli oneri indicati alle lettere c ), e ) e f) del comma 1 la detrazione spet
 
 3.
 
-Per gli oneri di cui alle lettere a ), g ), h ) ((, h-bis))) e i) del comma 1 sostenuti dalle societa' semplici di cui all'articolo 5 la detrazione spetta ai singoli soci nella stessa proporzione prevista nel menzionato articolo 5 ai fini della imputazione del reddito. (48) ((73))
+Per gli oneri di cui alle lettere a ), g ), h ), h-bis) e i) del comma 1 sostenuti dalle societa' semplici di cui all'articolo 5 la detrazione spetta ai singoli soci nella stessa proporzione prevista nel menzionato articolo 5 ai fini della imputazione del reddito. (48) (73) ((78))
 
 ---------------
 
@@ -109,3 +115,11 @@ Il D.L. 31 dicembre 1996, n. 669 convertito con modificazioni dalla L. 28 febbra
 AGGIORNAMENTO (73)
 
 La L. 8 ottobre 1997, n. 352 ha disposto (con l'art. 2, comma 11) che le presenti modifiche "si applicano dal periodo di imposta successivo a quello in corso alla data di entrata in vigore della presente legge".
+
+---------------
+
+AGGIORNAMENTO (78)
+
+Il D.Lgs. 4 dicembre 1997, n. 460 ha disposto (con l'art. 13, comma 1, lettera a)) che nel comma 3, del presente articolo, le parole: "Per gli oneri di cui alle lettere a), g), h) e i)" sono sostituite con le seguenti: "Per gli oneri di cui alle lettere a), g), h), i) ed i-bis)".
+
+Ha inoltre disposto (con l'art. 30, comma 1) che "Le disposizioni del presente decreto entrano in vigore il 1 gennaio 1998 e, relativamente alle imposte sui redditi, si applicano a decorrere dal periodo d'imposta successivo a quello in corso alla data del 31 dicembre 1997".

@@ -4,7 +4,9 @@ Art. 110-bis.
 
 1.
 
-Dall'imposta lorda si detrae, fino alla concorrenza del suo ammontare, un importo pari al 22 per cento degli oneri indicati alle lettere a ), g ), h ) ((, h-bis))) e i) del comma 1 dell'articolo 13-bis. La detrazione spetta a condizione che i predetti oneri non siano deducibili nella determinazione dei singoli redditi che concorrono a formare il reddito complessivo. In caso di rimborso degli oneri per i quali si e' fruito della detrazione l'imposta dovuta per il periodo nel quale l'ente ha conseguito il rimborso e' aumentata di un importo pari al 22 per cento dell'onere rimborsato. (48) (52) ((73))
+Dall'imposta lorda si detrae, fino alla concorrenza del suo ammontare, un importo pari al 22 per cento degli oneri indicati alle lettere a ), g ), h ), h-bis) e i) del comma 1 dell'articolo 13-bis.
+
+La detrazione spetta a condizione che i predetti oneri non siano deducibili nella determinazione dei singoli redditi che concorrono a formare il reddito complessivo. In caso di rimborso degli oneri per i quali si e' fruito della detrazione l'imposta dovuta per il periodo nel quale l'ente ha conseguito il rimborso e' aumentata di un importo pari al 22 per cento dell'onere rimborsato. (48) (52) (73) ((78))
 
 ---------------
 
@@ -23,3 +25,11 @@ Il D.L. 23 febbraio 1995, n. 41 convertito con modificazioni dalla L. 22 marzo 1
 AGGIORNAMENTO (73)
 
 La L. 8 ottobre 1997, n. 352 ha disposto (con l'art. 2, comma 11) che le presenti modifiche "si applicano dal periodo di imposta successivo a quello in corso alla data di entrata in vigore della presente legge".
+
+---------------
+
+AGGIORNAMENTO (78)
+
+Il D. Lgs. 4 dicembre 1997, n.460 ha disposto (con l'art. 13, comma 1, lettera c)) che nell'articolo 110-bis, comma 1, le parole: "oneri indicati alle lettere a), g), h) e i) del comma 1 dell'articolo 13-bis" sono sostituite dalle seguenti: "oneri indicati alle lettere a), g), h), i) ed i-bis) del comma 1 dell'articolo 13-bis".
+
+Ha inoltre disposto (con l'art. 30, comma 1) che "Le disposizioni del presente decreto entrano in vigore il 1 gennaio 1998 e, relativamente alle imposte sui redditi, si applicano a decorrere dal periodo d'imposta successivo a quello in corso alla data del 31 dicembre 1997".

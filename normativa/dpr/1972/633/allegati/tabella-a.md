@@ -154,25 +154,19 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 14) margarina animale o vegetale (v.d. ex 15.13);
 
-((15) paste alimentari; crackers e fette biscottate; pane, biscotto di mare e altri prodotti della panetteria ordinaria anche contenenti ingredienti e sostanze ammessi dal titolo III della legge 4 luglio 1967, n. 580, senza aggiunta di zuccheri, miele, uova o formaggio;))
-
-((90))
+(15) paste alimentari; crackers e fette biscottate; pane, biscotto di mare e altri prodotti della panetteria ordinaria anche contenenti ingredienti e sostanze ammessi dal titolo III della legge 4 luglio 1967, n. 580, senza aggiunta di zuccheri, miele, uova o formaggio; (90)
 
 16) pomodori pelati e conserve di pomodori (v.d. ex 20.02);
 
 17) crusche, stacciature ed altri residui della vagliatura, della molitura o di altre lavorazioni dei cereali e dei legumi (v.d. 23.02);
 
-((18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica;))
+18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica; (90)
 
-((90))
-
-((19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748; organismi considerati utili per la lotta biologica in agricoltura;))
-
-((90))
+19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748; organismi considerati utili per la lotta biologica in agricoltura; (90)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;(62)
 
-21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
+21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota;(65)
 
 21-bis) costruzioni rurali destinate ad uso abitativo del proprietario del terreno o di altri addetti alle coltivazioni dello stesso o all'allevamento del bestiame e alle attivita' connesse, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione, sempre che ricorrano le condizioni di cui all'articolo 9, comma 3, lettere c) ed e), del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133;
 
@@ -202,9 +196,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 34) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-((35) prestazioni relative alla composizione, legatoria e stampa dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;))
-
-((90))
+35) prestazioni relative alla composizione, legatoria e stampa dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; (90)
 
 36) canoni di abbonamento alle radiodiffusioni circolari con esclusione di quelle trasmesse in forma codificata (**); prestazioni di servizi delle radiodiffusioni con esclusione di quelle trasmesse in forma codificata aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;(49)(77)
 
@@ -222,9 +214,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche;
 
-((41-quater) protesi e ausili inerenti a menomazioni di tipo funzionale permanenti.))
-
-((90))
+41-quater) protesi e ausili inerenti a menomazioni di tipo funzionale permanenti. (90)
 
 -------
 
@@ -242,13 +232,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 1) Cavalli, asini muli e bardotti, vivi (v.d. 01.01);
 
-((2) animali vivi della specie bovina, compresi gli animali del genere bufalo, suina, ovina e caprina (v.d. 01.02; 01.03; 01.04);))
+2) animali vivi della specie bovina, compresi gli animali del genere bufalo, suina, ovina e caprina (v.d. 01.02; 01.03; 01.04); (90)
 
-((90))
-
-((3) carni e parti commestibili degli animali della specie equina, asinina, mulesca, bovina (compreso il genere bufalo), suina, ovina e caprina, fresche, refrigerate, congelate o surgelate, salate o in salamoia, secche o affumicate (v.d. ex 02.01 - ex 02.06);))
-
-((90))
+3) carni e parti commestibili degli animali della specie equina, asinina, mulesca, bovina (compreso il genere bufalo), suina, ovina e caprina, fresche, refrigerate, congelate o surgelate, salate o in salamoia, secche o affumicate (v.d. ex 02.01 - ex 02.06); (90)
 
 4) frattaglie commestibili degli animali della specie equina, asinina, mulesca, bovina (compreso il genere bufalo), suina, ovina e caprina, fresche, refrigerate, congelate o surgelate, salate o in salamoia, secche o affumicate (v.d. ex 02.01 - ex 02.06);
 
@@ -262,17 +248,11 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 9) grasso di volatili non pressato ne' fuso, fresco, refrigerato, salato o in salamoia, secco, affumicato, congelato o surgelato (v.d. ex 02.05);
 
-((10) lardo, compreso il grasso di maiale non pressato ne' fuso, fresco, refrigerato, congelato o surgelato, salato o in salamoia, secco o affumicato (v.d. ex 02.05);))
+10) lardo, compreso il grasso di maiale non pressato ne' fuso, fresco, refrigerato, congelato o surgelato, salato o in salamoia, secco o affumicato (v.d. ex 02.05); (90)
 
-((90))
+10-bis) pesci freschi (vivi o morti), refrigerati, congelati o surgelati, destinati all'alimentazione; semplicemente salati o in salamoia, secchi o affumicati (v.d. ex 03.01 - 03.02). Crostacei e molluschi compresi i testacei (anche separati dal loro guscio o dalla loro conchiglia), freschi, refrigerati, congelati o surgelati, secchi, salati o in salamoia, esclusi astici, aragoste e ostriche; crostacei non sgusciati, semplicemente cotti in acqua o al vapore, esclusi astici e aragoste (v.d. ex 03.03); (90)
 
-((10-bis) pesci freschi (vivi o morti), refrigerati, congelati o surgelati, destinati all'alimentazione; semplicemente salati o in salamoia, secchi o affumicati (v.d. ex 03.01 - 03.02). Crostacei e molluschi compresi i testacei (anche separati dal loro guscio o dalla loro conchiglia), freschi, refrigerati, congelati o surgelati, secchi, salati o in salamoia, esclusi astici, aragoste e ostriche; crostacei non sgusciati, semplicemente cotti in acqua o al vapore, esclusi astici e aragoste (v.d. ex 03.03);))
-
-((90))
-
-((11) yogurt, kephir, latte fresco, latte cagliato, siero di latte, latticello (o latte battuto) e altri tipi di latte fermentati o acidificati (v. d. ex 04.01);))
-
-((90))
+11) yogurt, kephir, latte fresco, latte cagliato, siero di latte, latticello (o latte battuto) e altri tipi di latte fermentati o acidificati (v. d. ex 04.01); (90)
 
 12) latte conservato, concentrato o zuccherato (v.d. ex 04.02);
 
@@ -290,9 +270,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 19) prodotti di origine animale, non nominati ne' compresi altrove, esclusi tendini, nervi, ritagli ed altri simili cascami di pelli non conciate (v.d. ex 05.15);
 
-((20) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti; altre piante e radici vive, comprese le talee e le marze (v.d. 06.01 - 06.02);))
-
-((90))
+((20) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti, altre piante e radici vive, comprese le talee e le marze, fiori e boccioli di fiori recisi, per mazzi o per ornamenti, freschi, fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v.d. ex 06.01 - 06.02. ex 06.03 - 06.04);))
 
 21) ortaggi e piante mangerecce, esclusi i tartufi, disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);
 
@@ -302,9 +280,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 24) te', mate (v.d. 09.02-09.03);
 
-((25) spezie (v.d. da 09.04 a 09.10);))
-
-((90))
+25) spezie (v.d. da 09.04 a 09.10); (90)
 
 26) orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad usi diversi da quello zootecnico (v.d. ex 10.03 - ex 10.04 - ex 10.07);
 
@@ -346,9 +322,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 45) alghe (v.d. ex 14.05);
 
-((46) strutto ed altri grassi di maiale, pressati o fusi, grasso di oca e di altri volatili, pressato o fuso (v.d. ex 15.01);))
-
-((90))
+46) strutto ed altri grassi di maiale, pressati o fusi, grasso di oca e di altri volatili, pressato o fuso (v.d. ex 15.01); (90)
 
 47) sevi (delle specie bovina, ovina e caprina), greggi o fusi, compresi i sevi detti «primo sugo», destinati all'alimentazione umana od animale (v.d. ex 15.02);
 
@@ -366,21 +340,15 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 54) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-((55) salsicce, salami e simili di carni, di frattaglie o di sangue (v.d. 16.01);))
-
-((90))
+55) salsicce, salami e simili di carni, di frattaglie o di sangue (v.d. 16.01); (90)
 
 56) altre preparazioni e conserve di carni o di frattaglie ad esclusione di quelle di fegato di oca o di anatra e di quelle di selvaggina (v.d. ex 16.02);
 
-((57) estratti e sughi di carne ed estratti di pesce (v.d. 16.03);))
-
-((90))
+57) estratti e sughi di carne ed estratti di pesce (v.d. 16.03); (90)
 
 58) preparazioni e conserve di pesci, escluso il caviale e i suoi succedanei; crostacei e molluschi (compresi i testascei), esclusi astici, aragoste ed ostriche, preparati o conservati (v.d. ex 16.04-ex 16.05);
 
-((59) zuccheri di barbabietola e di canna allo stato solido, esclusi quelli aromatizzati o colorati (v.d. ex 17.01);))
-
-((90))
+59) zuccheri di barbabietola e di canna allo stato solido, esclusi quelli aromatizzati o colorati (v.d. ex 17.01); (90)
 
 60) altri zuccheri allo stato solido, esclusi quelli aromatizzati o colorati; sciroppi di zuccheri non aromatizzati ne' colorati; succedanei del miele, anche misti con miele naturale; zuccheri e melassi caramellati; destinati all'alimentazione umana od animale (v.d. ex 17.02);
 
@@ -396,9 +364,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 66) tapioca, compresa quella di fecola di patate (v.d. 19.04);
 
-((67) prodotti a base di cereali; ottenuti per soffiatura o tostatura: ''puffedrice'', ''cornflakes'' e simili (v.d. 19.05);))
-
-((90))
+67) prodotti a base di cereali; ottenuti per soffiatura o tostatura: ''puffedrice'', ''cornflakes'' e simili (v.d. 19.05); (90)
 
 68) prodotti della panetteria fine, della pasticceria e della biscotteria, anche addizionati di cacao in qualsiasi proporzione (v.d. 19.08);
 
@@ -420,9 +386,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 77) farina di senape e senape preparate (v.d. 21.03);
 
-((78) salse; condimenti composti; preparazioni per zuppe, minestre, brodi; zuppe, minestre, brodi, preparati; preparazioni alimentari composte omogeneizzate (v.d. 21.04-21.05);))
-
-((90))
+78) salse; condimenti composti; preparazioni per zuppe, minestre, brodi; zuppe, minestre, brodi, preparati; preparazioni alimentari composte omogeneizzate (v.d. 21.04-21.05); (90)
 
 79) lieviti naturali, vivi o morti, lieviti artificiali preparati (v.d. 21.06);
 
@@ -442,9 +406,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 87) polpe di barbabietole, cascami di canne da zucchero esaurite ed altri cascami della fabbricazione dello zucchero; avanzi della fabbricazione della birra e della distillazione degli alcoli; avanzi della fabbricazione degli amidi ed altri avanzi e residui simili (v.d. ex 23.03);
 
-((88) panelli, sansa di olive ed altri residui dell'estrazione dell'olio di oliva, escluse le morchie; panelli ed altri residui della disoleazione di semi e frutti oleosi (v.d. 23.04);))
-
-((90))
+88) panelli, sansa di olive ed altri residui dell'estrazione dell'olio di oliva, escluse le morchie; panelli ed altri residui della disoleazione di semi e frutti oleosi (v.d. 23.04); (90)
 
 89) fecce di vino, tartaro greggio (v.d. 23.05);
 
@@ -508,9 +470,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 119) contratti di scrittura connessi con gli spettacoli teatrali;
 
-120) prestazioni rese ai clienti alloggiati nelle aziende alberghiere e nei parchi di campeggio nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari; ((121) somministrazioni di alimenti e bevande, escluse quelle effettuate in pubblici esercizi di categoria lusso; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande;))
+120) prestazioni rese ai clienti alloggiati nelle aziende alberghiere e nei parchi di campeggio nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
-((90))
+121) somministrazioni di alimenti e bevande, escluse quelle effettuate in pubblici esercizi di categoria lusso; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande; (90)
 
 122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
 
@@ -518,9 +480,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 123-bis) servizi telefonici resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
 
-((123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite;))
-
-((90))
+123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite; (90)
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -544,27 +504,21 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-octies) prestazioni dei servizi di assistenza per la stipula di accordi in deroga previsti dall'articolo 11, comma 2, del decreto- legge 11 luglio 1992, n. 333, convertito, con modificazioni, dalla legge 8 agosto 1992, n. 359, resi dalle organizzazioni della proprieta' edilizia e dei conduttori per il tramite delle loro organizzazioni provinciali;
 
-((127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle esenti a norma dell'articolo 10, numero 14), del presente decreto;))
-
-((90))
+127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90)
 
 127-decies) francobolli da collezione e collezioni di francobolli;
 
 127-undecies) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969 anche se assegnate in proprieta' o in godimento a soci da cooperative edilizie e loro consorzi, ancorche' non ultimate, purche' permanga l'originaria destinazione, qualora non ricorrano le condizioni richiamate nel numero 21) della parte seconda della presente tabella; fabbricati o porzioni di fabbricato, diversi dalle predette case di abitazione, di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici; (65)(69)
 
-127-duodecies) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243; (65)
+((127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica));
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;(69)
 
-((127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto;))
+127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto; (90)
 
-((90))
-
-((127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari.))
-
-((90))
+127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari. (90)
 
 (58)
 
