@@ -76,7 +76,7 @@ d. ex 02.02 - ex 02.03 - ex 02.04 - ex 02.06);
 
 35) mosti di uve parzialmente fermentati anche mutizzati con metodi diversi dalla aggiunta di alcole; mosti di uve fresche anche mutizzati con alcole (v.d. ex 20.07 - 22.04 - ex 22.05);
 
-36) vini di uve fresche con esclusione di quelli liquorosi ed alcoolizzati e di quelli contenenti piu' del ventuno per cento in volume di alcole (v.d. ex 22.05);
+((36) vini di uve fresche con esclusione di quelli liquorosi ed alcoolizzati e di quelli contenenti piu' del ventidue per cento in volume di alcole (v.d. ex 22.05);))
 
 37) sidro, sidro di pere e idromele (v.d. ex 22.07);
 
@@ -168,23 +168,25 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;(62)
 
-((21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota));((65))
+21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
 
-((21-bis) costruzioni rurali di cui all'articolo 39 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione;))
+21-bis) costruzioni rurali di cui all'articolo 39 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione; (65)
 
-((65))
+22) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-22) opere di urbanizzazione primaria e secondaria elencate nell'art. 4 della legge 29 settembre 1964, n. 847, integrato dall'art. 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane, tranviarie ed altre linee di trasporto ad impianto fisso; impianti di' produzione e reti di distribuzione calore-energia ceduti da imprese costruttrici;(49)
+23) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-23) impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; ((24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, nonche' delle costruzioni rurali di cui al numero 21-bis); e per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alla lettera a) del primo comma dello stesso articolo)); ((65)) 25) fabbricati o porzioni di essi sui quali sono stati eseguiti interventi di recupero di cui all'art. 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alla lettera a) dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;
+((24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, e delle costruzioni rurali di cui al numero 21-bis), e per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo e, fino al 1996, quelli relativi agli interventi per il recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, 7 e 11 maggio 1984));
+
+((25) fabbricati o porzioni di essi sui quali sono stati eseguiti inteventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi));
 
 26) assegnazioni, anche in godimento, di case di abitazione di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e integrazioni, fatte a soci da cooperative edilizie e loro consorzi;(53)(55)
 
-27) beni destinati alla ricostruzione pubblica e privata finalizzata a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457, e successive modificazioni nonche' beni e servizi destinati alla ricostruzione ed al recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile e 7 e 11 maggio 1984, dalla deflagrazione provocata dall'incendio dei serbatoi di carburante dello stabilimento Agip-Petroli di Napoli e dai fenomeni franosi del 19 luglio 1985 in Val di Fiemme, di cui al decreto-legge 24 settembre 1985, n. 480, convertito, con modificazioni, dalla legge 21 novembre 1985, n. 662 e del 26 luglio 1986 nel comune di Senise;(46)
+27) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-28) ((NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243)); (*) ((65))
+28) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243; (*) (65)
 
-29) ((NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243)); (*) ((65))
+29) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243; (*) (65)
 
 30) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti ed apparecchi per fratture (docce, stecche e simili); oggetti ed apparecchi di protesi dentaria, oculistica ed altre; apparecchi per facilitare l'audizione ai sordi ed altri apparecchi da tenere in mano, da portare sulla persona o da inserire nell'organismo, per compensare una deficienza o una infermita' (v.d. 90.19);
 
@@ -194,29 +196,31 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 33) parti, pezzi staccati ed accessori esclusivamente destinati ai beni indicati ai precedenti numeri 30, 31 e 32;
 
-34) bevande vinose destinate al consumo familiare dei produttori e ad essere somministrate ai collaboratori delle aziende agricole;
+34) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 35) prestazioni relative alla composizione, legatoria e stampa dei giornali quotidiani, libri, periodici, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica;(53)
 
 36) canoni di abbonamento alle radiodiffusioni circolari (**); prestazioni di servizi delle radiodiffusioni aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;(49)
 
-37) somministrazioni di alimenti e bevande effettuate nelle mense aziendali ed interaziendali, nonche' nelle mense delle scuole di ogni ordine e grado;
+((37) somministrazioni di alimenti e bevande effettuate nelle mense aziendali ed interaziendali, nelle mense delle scuole di ogni ordine e grado, nonche' nelle mense per indigenti anche se le somministrazioni sono eseguite sulla base di contratti di appalto o di apposite convenzioni));
 
-38) somministrazioni di alimenti e bevande effettuate mediante distributori automatici collocati in stabilimenti, uffici e scuole; ((39) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, nonche' delle costruzioni rurali di cui al numero 21-bis) e alla realizzazione degli interventi di recupero di cui al numero 25);))
+((38) somministrazioni di alimenti e bevande effettuate mediante distributori automatici collocati in stabilimenti, ospedali, case di cura, uffici, scuole, caserme e altri edifici destinati a collettivita'));
 
-((65))
+39) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, nonche' delle costruzioni rurali di cui al numero 21-bis) e alla realizzazione degli interventi di recupero di cui al numero 25); (65)
 
-40) prestazioni di servizi dipendenti da contratti di appalto relativi alla ricostruzione pubblica e privata finalizzati a realizzare gli obiettivi della legge 4 novembre 1963, n. 1457 e successive modificazioni nonche' del decreto-legge 26 maggio 1984, n. 159, convertito, con modificazioni, nella legge 24 luglio 1984, n. 363, e successive integrazioni e modificazioni.(46)
+40) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-41) gas metano usato come combustibile per usi domestici di cottura dei cibi e per produzione di acqua calda di cui alla tariffa T1, prevista dal provvedimento del Comitato interministeriale prezzi (CIP) n. 37 del 26 giugno 1986; gas di petrolio liquefatti contenuti in bombole da 10 e 15 kg.(58)
+41) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-41- bis) prestazioni di carattere socio-sanitario ed educativo rese da cooperative sociali.
+((41-bis) prestazioni di carattere socio-sanitario ed educativo rese da cooperative sociali e loro consorzi));
+
+((41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche)).
 
 -------
 
-(*) ((NOTA SOPPRESSA DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243)).
+(*) NOTA SOPPRESSA DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243.
 
-(*) ((NOTA SOPPRESSA DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243)).
+(*) NOTA SOPPRESSA DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243.
 
 (**) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari e sulla base imponibile costituita dalla quota spettante, ai sensi delle vigenti disposizioni, all'ente concessionario del servizio; si applicano le disposizioni di cui agli articoli 22 e 24.
 
@@ -274,7 +278,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 23) scorze di agrumi e di meloni, fresche, escluse quelle congelate, presentate immerse nell'acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, oppure secche (v.d. ex 08.13);
 
-24) caffe', anche torrefatto o decaffeinato; succedanei del caffe' contenenti caffe' in qualsiasi proporzione; te', mate' (v.d. ex 09.01 - 09.02 - 09.03);
+(( 24) te', mate (v.d. 09.02-09.03) ));
 
 25) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
@@ -334,7 +338,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 53) cera d'api greggia (v.d. ex 15.15);
 
-54) morchie e fecce di olio di oliva (v.d. ex 15.17);
+54) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 55) salsicce, salami e simili di carni diverse da quelle totalmente o parzialmente suine, di frattaglie o di sangue (v.d. ex 16.01);
 
@@ -344,7 +348,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 58) preparazioni e conserve di pesci, escluso il caviale e i suoi succedanei; crostacei e molluschi (compresi i testascei), esclusi astici, aragoste ed ostriche, preparati o conservati (v.d. ex 16.04-ex 16.05);
 
-59) zuccheri di barbabietola e di canna, allo stato solido, esclusi quelli aromatizzati o colorati (v.d. ex 17.01);
+59) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 60) altri zuccheri allo stato solido, esclusi quelli aromatizzati o colorati; sciroppi di zuccheri non aromatizzati ne' colorati; succedanei del miele, anche misti con miele naturale; zuccheri e melassi caramellati; destinati all'alimentazione umana od animale (v.d. ex 17.02);
 
@@ -376,7 +380,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 74) frutta altrimenti preparate o conservate, anche con aggiunta di zuccheri (v.d. ex 20.06);
 
-75) mosti di uva parzialmente fermentati anche mutizzati con metodi diversi dalla aggiunta di alcole; mosti di uve fresche anche mutizzati con alcole (v.d. ex 20.07 - 22.04 - ex 22.05);
+75) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 76) cicoria torrefatta e altri succedanei torrefatti del caffe' e loro estratti; estratti o essenze di caffe', di te', di mate e di camomilla; preparazioni a base di questi estratti o essenze (v.d. 21.02 - ex 30.03);
 
@@ -386,15 +390,15 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 79) lieviti naturali, vivi o morti, lieviti artificiali preparati (v.d. 21.06);
 
-80) preparazioni alimentari non nominate ne' comprese altrove, esclusi gli sciroppi di zucchero aromatizzati o colorati (v.d. ex 21.07);
+((80) preparazioni alimentari non nominate ne' comprese altrove (v.d. ex 21.07), esclusi gli sciroppi di qualsiasi natura;))
 
 81) acqua, acque minerali (v.d. ex 22.01);
 
 82) birra (v.d. 22.03);
 
-83) vini di uve fresche, esclusi i vini spumanti e quelli contenenti piu' del ventuno per cento in volume di alcole; vini liquorosi ed alcolizzati; vermouth ed altri vini di uve fresche aromatizzati con parti di piante o con sostanze aromatiche con esclusione di quelli contenenti piu' del ventuno per cento in volume di alcole (v.d. ex 22.05 - ex 22.06);
+83) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-84) sidro, sidro di pere e idromele (v.d. ex 22.07);
+84) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 85) aceto di vino; aceti commestibili non di vino e loro succedanei (v.d. 22.10);
 
@@ -402,7 +406,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 87) polpe di barbabietole, cascami di canne da zucchero esaurite ed altri cascami della fabbricazione dello zucchero; avanzi della fabbricazione della birra e della distillazione degli alcoli; avanzi della fabbricazione degli amidi ed altri avanzi e residui simili (v.d. ex 23.03);
 
-88) panelli, sansa di olive ed altri residui dell'estrazione dell'olio di oliva, escluse le morchie; panelli ed altri residui della disoleazione dei semi e frutti oleosi (v.d. 23.04);
+88) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 89) fecce di vino, tartaro greggio (v.d. 23.05);
 
@@ -414,13 +418,13 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 93) lecitine destinate all'alimentazione umana od animale (v.d. ex 29.24);
 
-94) polveri per acque da tavola (v.d. ex 30.03);
+94) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-95) olio essenziale non deterpenato di mentha piperita (v.d. ex 33.01);
+95) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-96) saponi comuni (v.d. ex 34.01);
+96) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-97) pelli gregge, ancorche' salate, degli animali delle specie bovina, ovina, suina ed equina (v.d. ex 41.01);
+97) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura (v.d. 44.01);
 
@@ -432,19 +436,19 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 102) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-103) energia elettrica e gas per uso domestico e per uso di imprese estrattive e manufatturiere, comprese le imprese poligrafiche, editoriali e simili; gas metano e gas petroliferi liquefatti, destinati ad essere immessi direttamente nelle tubazioni delle reti di distribuzione per essere successivamente erogati;
+((103) energia elettrica per uso domestico; energia elettrica e gas per uso di imprese estrattive e manifatturiere comprese le imprese poligrafiche, editoriali e simili; gas, gas metano e gas petroliferi liquefatti, destinati ad essere immessi direttamente nelle tubazioni delle reti di distribuzione per essere successivamente erogati;))
 
-104) prodotti petroliferi di cui ai punti F/4, 1/2 e 1/3 della tabella A allegata al decreto-legge 23 ottobre 1964 n. 989, convertito in legge, con modificazioni, dalla legge 18 dicembre 1964, n. 1350, e successive modificazioni ed ai punti A/1, A/3, G/4, H/1, H/4, H/5, H/9 e L/1 della tabella B allegata allo stesso decreto come sostituiti dalla legge 19 marzo 1973, n. 32, e successive modificazioni;
+((104) oli minerali greggi, oli combustibili ed estratti aromatici impiegati per generare, direttamente o indirettamente, energia elettrica, purche' la potenza installata non sia inferiore ad 1 Kw; oli minerali greggi, oli combustibili (ad eccezione degli oli combustibili fluidi per riscaldamento) e terre da filtro residuate dalla lavorazione degli oli lubrificanti, contenenti non piu' del 45 per cento in peso di prodotti petrolici, da usare direttamente come combustibili nelle caldaie e nei forni; oli combustibili impiegati per produrre direttamente forza motrice con motori fissi in stabilimenti industriali, agricolo-industriali, laboratori, cantieri di costruzione; oli combustibili diversi da quelli speciali destinati alla trasformazione in gas da immettere nelle reti cittadine di distribuzione; oli minerali non raffinati provenienti dalla distillazione primaria del petrolio naturale greggio o dalle lavorazioni degli stabilimenti che trasformano gli oli minerali in prodotti chimici di natura diversa, aventi punto di infiammabilita' (in vaso chiuso) inferiore a 55 C, nei quali il distillato a 225 C sia inferiore al 95 per cento in volume ed a 300 C sia almeno il 90 per cento in volume, destinati alla trasformazione in gas da immettere nelle reti cittadine di distribuzione));
 
-105) carboni fossili, comprese le mattonelle, gli ovoidi e simili (v.d. 27.01); ligniti e relativi agglomerati (v.d 27.02); coke e semi-coke di carbon fossile e di lignite agglomerati o non (v.d. 27.04-A e B); coke di petrolio (v.d. 27.14-B);
+105) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 106) prodotti petroliferi per uso agricolo e per la pesca in acque interne;
 
-107) materiali audiovisivi e strumenti musicali per uso didattico;
+107) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-108) materiali e prodotti dell'industria lapidea in qualsiasi forma o grado di lavorazione;
+108) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-109) apparecchiature scientifiche la cui esclusiva destinazione alla ricerca sia stata accertata dal Consiglio nazionale delle ricerche;
+109) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 110) prodotti fitosanitari;
 
@@ -456,13 +460,13 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 114) specialita' medicinali, prodotti galenici, vaccini ed altri prodotti biologici di cui agli articoli 180 e seguenti del testo unico delle leggi sanitarie approvate con regio decreto 27 luglio 1934, n. 1265 e successive modificazioni; sostanze farmaceutiche e articoli di medicazione di cui le farmacie debbono obbligatoriamente essere dotate, secondo la farmacopea ufficiale;
 
-115) beni mobili ed immobili vincolati ai sensi della legge 1° giugno 1939, n. 1089 e successive modificazioni;
+115) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
-116) materie prime e semilavorate per l'edilizia: materiali inerti, quale polistirolo liquido o in granuli; leganti e loro composti, quali cementi normali e clinker; laterizi, quali tegole, mattoni, anche refrattari pure per stufe; ferro per cemento armato; manufatti e prefabbricati in gesso, cemento, e laterocemento, ferrocemento, fibrocemento, eventualmente anche con altri composti, quali pali in calcestruzzo compresi quelli per recinzione; materiali per pavimentazione interna o esterna, quali moquette, pavimenti in gomma, pavimenti in P.V.C., prodotto ceramico cotto denominato biscotto, e per rivestimenti, quali carta da parati e carta-stoffa da parati, quarzo plastico, piastrelle da rivestimento murale in sughero; materiali di coibentazione, impermeabilizzanti, quali isolanti flessibili in gomma per tubi; bituminosi, e bitumati, quali conglomerati bituminosi;
+116) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 117) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-118) noleggi di film posti in essere nei confronti degli esercenti cinematografici e dei circoli di cultura cinematografica di cui all'art. 44 della legge 4 novembre 1965, n. 1213, e successive modificazioni;
+118) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 119) contratti di scrittura connessi con gli spettacoli teatrali;
 
@@ -472,25 +476,43 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
 
-123) spettacoli cinematografici, spettacoli sportivi di cui alla legge 5 dicembre 1975, n. 656, e teatrali elencati al n. 4 della tariffa annessa al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, ivi compresi gli spettacoli di burattini e marionette ovunque tenuti e le attivita' circensi e dello spettacolo viaggiante;
+((123) spettacoli cinematografici, spettacoli sportivi per ingressi di prezzo fino a lire 25.000 nette, spettacoli teatrali elencati al n. 4 della tariffa allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, spettacoli di burattini e marionette ovunque tenuti e attivita' circensi e dello spettacolo viaggiante));
 
-124) servizi telefonici per utenze private, compresi quelli resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
+((124) servizi telefonici per utenze private, compresi quelli resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico; servizio radiomobile pubblico di comunicazione per utenze residenziali));
 
 125) prestazioni di servizi mediante macchine agricole o aeromobili rese a imprese agricole singole o associate;
 
-126) cessioni dei contratti di prestazione sportiva, a titolo oneroso svolta in forma professionistica, di cui all'art. 5 della legge 23 marzo 1981, n. 91;
+126) ((NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427));
 
 127) prestazioni di trasporto eseguite con i mezzi di cui alla legge 23 giugno 1927, n. 1110, e al regio decreto-legge 7 settembre 1938, n. 1696, convertito nella legge 5 gennaio 1939, n. 8.
 
-((127-undecies) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, qualora non ricorrano le condizioni richiamate nel numero 21) della parte seconda della presente tabella; fabbricati o porzioni di fabbricato, diversi dalle predette case di abitazione, di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici;))
+((127-bis) somministrazione di gas metano usato come combustibile per usi domestici di cottura cibi e per produzione di acqua calda di cui alla tariffa T 1, prevista dal provvedimento del Comitato interministeriale dei prezzi (CIP) n. 37 del 26 giugno 1986; somministrazione, tramite reti di distribuzione, di gas di petrolio liquefatti per usi domestici di cottura cibi e per produzione di acqua calda; gas di petroli liquefatti contenuti o destinati ad essere immessi in bombole da 10 a 20 kg in qualsiasi fase della commercializzazione;))
 
-((65))
+((127-ter) locazioni di immobili di civile abitazione effettuate dalle imprese che li hanno costruiti per la vendita o acquistati per la rivendita;))
 
-((127-duodecies) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243)); ((65))
+((127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;))
 
-((127-terdecies) beni, escluse le materie prime e semilavorate, forniti per gli interventi di recupero relativi alle opere di urbanizzazione primaria e secondaria)); ((65))
+((127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, ceduti da imprese costruttrici;))
 
-((127-quaterdecies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alla lettera a) del primo comma dello stesso articolo, relativi alle opere di urbanizzazione primaria e secondaria)). ((65))
+((127-sexies) beni, escluse materie prime e semilavorate, forniti per la costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);))
+
+((127-septies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);))
+
+((127-octies) prestazioni dei servizi di assistenza per la stipula di accordi in deroga previsti dall'articolo 11, comma 2, del decreto- legge 11 luglio 1992, n. 333, convertito, con modificazioni, dalla legge 8 agosto 1992, n. 359, resi dalle organizzazioni della proprieta' edilizia e dei conduttori per il tramite delle loro organizzazioni provinciali;))
+
+((127-novies) prestazioni di trasporto aereo di persone;))
+
+((127-decies) francobolli da collezione e collezioni di francobolli));
+
+127-undecies) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, qualora non ricorrano le condizioni richiamate nel numero 21) della parte seconda della presente tabella; fabbricati o porzioni di fabbricato, diversi dalle predette case di abitazione, di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni ed integrazioni, ancorche' non ultimati, purche' permanga l'originaria destinazione, ceduti da imprese costruttrici; (65)
+
+127-duodecies) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243; (65)
+
+(( 127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, relativi alle opere, agli impianti e agli edifici di cui al numero 127-quinquies) ));
+
+((127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, relativi alle opere, agli impianti e agli edifici di cui al numero 127-quinquies);))
+
+((127-quinquiesdecies) opere, impianti ed edifici di cui al numero 127-quinquies) sui quali siano stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi)).
 
 (58)
 
