@@ -162,7 +162,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 17) crusche, stacciature ed altri residui della vagliatura, della molitura o di altre lavorazioni dei cereali e dei legumi (v.d. 23.02);
 
-18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica; (90)
+18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, ((anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti,)) ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica; (90)
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748; organismi considerati utili per la lotta biologica in agricoltura; (90)
 
@@ -190,9 +190,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 30) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti ed apparecchi per fratture (docce, stecche e simili); oggetti ed apparecchi di protesi dentaria, oculistica ed altre; apparecchi per facilitare l'audizione ai sordi ed altri apparecchi da tenere in mano, da portare sulla persona o da inserire nell'organismo, per compensare una deficienza o una infermita' (v.d. 90.19);
 
-((31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie; motoveicoli di cui all'articolo 53, comma 1, lettere b), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, nonche' autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), dello stesso decreto, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, anche prodotti in serie, adattati per la locomozione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, con ridotte o impedite capacita' motorie permanenti, ceduti ai detti soggetti o ai familiari di cui essi sono fiscalmente a carico, nonche' le prestazioni rese dalle officine per adattare i veicoli, anche non nuovi di fabbrica, compresi i relativi accessori e strumenti necessari per l'adattamento, effettuate nei confronti dei soggetti medesimi; autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, ceduti a soggetti non vedenti e a soggetti sordomuti, ovvero ai familiari di cui essi sono fiscalmente a carico;))
-
-((114))
+31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie; motoveicoli di cui all'articolo 53, comma 1, lettere b), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, nonche' autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), dello stesso decreto, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, anche prodotti in serie, adattati per la locomozione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, con ridotte o impedite capacita' motorie permanenti, ceduti ai detti soggetti o ai familiari di cui essi sono fiscalmente a carico, nonche' le prestazioni rese dalle officine per adattare i veicoli, anche non nuovi di fabbrica, compresi i relativi accessori e strumenti necessari per l'adattamento, effettuate nei confronti dei soggetti medesimi; autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, ceduti a soggetti non vedenti e a soggetti sordomuti, ovvero ai familiari di cui essi sono fiscalmente a carico; (114)
 
 32) gas per uso terapeutico; reni artificiali;
 
@@ -200,11 +198,11 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 34) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-35) prestazioni relative alla composizione, legatoria e stampa dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; (90)
+35) prestazioni relative alla composizione, ((montaggio, duplicazione,)) legatoria e stampa ((, anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti,)) dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; (90)
 
 36) canoni di abbonamento alle radiodiffusioni circolari con esclusione di quelle trasmesse in forma codificata (**); prestazioni di servizi delle radiodiffusioni con esclusione di quelle trasmesse in forma codificata aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;(49)(77)
 
-37) somministrazioni di alimenti e bevande effettuate nelle mense aziendali ed interaziendali, nelle mense delle scuole di ogni ordine e grado, nonche' nelle mense per indigenti anche se le somministrazioni sono eseguite sulla base di contratti di appalto o di apposite convenzioni;((114))
+37) somministrazioni di alimenti e bevande effettuate nelle mense aziendali ed interaziendali, nelle mense delle scuole di ogni ordine e grado, nonche' nelle mense per indigenti anche se le somministrazioni sono eseguite sulla base di contratti di appalto o di apposite convenzioni;(114)
 
 38) somministrazioni di alimenti e bevande effettuate mediante distributori automatici collocati in stabilimenti, ospedali, case di cura, uffici, scuole, caserme e altri edifici destinati a collettivita';
 
@@ -464,9 +462,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 113) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali;
 
-((114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale;))
-
-((114))
+114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114)
 
 115) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -478,9 +474,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 119) contratti di scrittura connessi con gli spettacoli teatrali;
 
-120) prestazioni rese ai clienti alloggiati ((nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni)) nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
+120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
-121) somministrazioni di alimenti e bevande, ((...)); prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande; (90)
+121) somministrazioni di alimenti e bevande; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande; (90)
 
 122) prestazioni di servizi relativi alla fornitura e distribuzione di calore-energia per uso domestico;
 
@@ -520,7 +516,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;(69)
 

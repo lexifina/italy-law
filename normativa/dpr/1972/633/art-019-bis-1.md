@@ -32,17 +32,15 @@ non e' ammessa in detrazione l'imposta relativa all'acquisto o all'importazione 
 
 g)
 
-l'imposta relativa all'acquisto, all'importazione, alle prestazioni di servizi di cui al terzo comma dell'articolo 16, nonche' alle spese di gestione, di apparecchiature terminali per il servizio radiomobile pubblico terrestre di comunicazioni soggette alla tassa sulle concessioni governative di cui all'articolo 21 della tariffa allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 641, come sostituita dal decreto del Ministro delle finanze 28 dicembre 1995, pubblicato nella Gazzetta Ufficiale n. 303 del 30 dicembre 1995, e' ammessa in detrazione nella misura del 50 per cento;
+l'imposta relativa all'acquisto, all'importazione, alle prestazioni di servizi di cui al terzo comma dell'articolo 16, nonche' alle spese di gestione, di apparecchiature terminali per il servizio radiomobile pubblico terrestre di comunicazioni soggette alla tassa sulle concessioni governative di cui all'articolo 21 della tariffa allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 641, come sostituita dal decreto del Ministro delle finanze 28 dicembre 1995, pubblicato nella Gazzetta Ufficiale n. 303 del 30 dicembre 1995, e' ammessa in detrazione nella misura del 50 per cento; ((la predetta limitazione non si applica agli impianti di telefonia fissa installati all'interno dei veicoli utilizzati per il trasporto di merci da parte delle imprese di autotrasporto));
 
 h)
 
-non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, come definite ai fini delle imposte sul reddito;
+non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, come definite ai fini delle imposte sul reddito ((,tranne quelle sostenute per l'acquisto di beni di costo unitario non superiore a lire cinquantamila));
 
 i)
 
-non e' ammessa in detrazione l'imposta relativa all'acquisto di fabbricati, o di porzione di fabbricato, a destinazione abitativa ne' quella relativa alla locazione o alla manutenzione, recupero o gestione degli stessi, salvo che per le imprese che hanno per oggetto esclusivo o principale dell'attivita' esercitata la costruzione o la rivendita dei predetti fabbricati o delle predette porzioni. ((La disposizione non si applica per i soggetti che esercitano attivita' che danno luogo ad operazioni esenti di cui al numero 8) dell'articolo 10 che comportano la riduzione della percentuale di detrazione a norma dell'articolo 19, comma 5, e dell'articolo 19-bis.))
-
-((104))
+non e' ammessa in detrazione l'imposta relativa all'acquisto di fabbricati, o di porzione di fabbricato, a destinazione abitativa ne' quella relativa alla locazione o alla manutenzione, recupero o gestione degli stessi, salvo che per le imprese che hanno per oggetto esclusivo o principale dell'attivita' esercitata la costruzione o la rivendita dei predetti fabbricati o delle predette porzioni. La disposizione non si applica per i soggetti che esercitano attivita' che danno luogo ad operazioni esenti di cui al numero 8) dell'articolo 10 che comportano la riduzione della percentuale di detrazione a norma dell'articolo 19, comma 5, e dell'articolo 19-bis.(104)
 
 (91)
 
