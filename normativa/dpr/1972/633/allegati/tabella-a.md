@@ -212,9 +212,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-((41-bis) prestazioni socio-sanitarie, educative, di assistenza domiciliare o ambulatoriale o in comunita' e simili, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da organismi di diritto pubblico, da istituzioni sanitarie riconosciute che erogano assistenza pubblica previste dall'articolo 41 della legge 23 dicembre 1978, n. 833, o da enti aventi finalita' di assistenza sociale, nonche' da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale)).((75))
-
-41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche.
+41-bis) prestazioni socio-sanitarie, educative, di assistenza domiciliare o ambulatoriale o in comunita' e simili, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da organismi di diritto pubblico, da istituzioni sanitarie riconosciute che erogano assistenza pubblica previste dall'articolo 41 della legge 23 dicembre 1978, n. 833, o da enti aventi finalita' di assistenza sociale, nonche' da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale.(75) 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche.
 
 -------
 
@@ -478,7 +476,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 123) spettacoli cinematografici, spettacoli sportivi per ingressi di prezzo fino a lire 25.000 nette, spettacoli teatrali elencati al n. 4 della tariffa allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, spettacoli di burattini e marionette ovunque tenuti e attivita' circensi e dello spettacolo viaggiante;
 
-124) servizi telefonici per utenze private, compresi quelli resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico; servizio radiomobile pubblico di comunicazione per utenze residenziali;
+124) ((NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133));
 
 125) prestazioni di servizi mediante macchine agricole o aeromobili rese a imprese agricole singole o associate;
 
