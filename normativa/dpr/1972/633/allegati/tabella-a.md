@@ -276,7 +276,7 @@ d. 23.03);
 
 76) gas ed energia elettrica per uso domestico;
 
-77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte, ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi;(23)
+77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte ((case rurali)), ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi;(23)
 
 78) prodotti farmaceutici per la medicina umana o veterinaria, inclusi i vaccini, nonche' prodotti la cui vendita deve essere obbligatoriamente effettuata dalle farmacie;
 
@@ -294,7 +294,7 @@ d. 23.03);
 
 85) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali.
 
-86) ((NUMERO SOPPRESSO DAL D.P.R. 29 GENNAIO 1979, N. 24));
+86) NUMERO SOPPRESSO DAL D.P.R. 29 GENNAIO 1979, N. 24;
 
 PARTE III
 
@@ -314,7 +314,7 @@ SERVIZI
 
 7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda.(23)
 
-(1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10)(11)
+(1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10) (11)
 
 (2) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari, in luogo dell'imposta generale sull'entrata e sulla medesima base imponibile, a norma degli articoli 22 e 24. I canoni di abbonamento sono riscossi dall'ente concessionario, o per suo conto, ferme restando per quanto concerne le sanzioni e la riscossione coattiva, le disposizioni degli articoli 19 e seguenti del regio decreto-legge 21 febbraio 1938, n. 246, convertito nella legge 4 giugno 1938, n. 880 e successive modificazioni.
 

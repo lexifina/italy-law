@@ -1,14 +1,12 @@
 Art. 19-ter.
 
-((Detrazione per gli enti non commerciali.
+Detrazione per gli enti non commerciali.
 
 Per gli enti indicati nel quarto comma dell'art. 4 e' ammessa in detrazione, a norma degli articoli precedenti e con le limitazioni, riduzioni e rettifiche ivi previste, soltanto l'imposta relativa agli acquisti e alle importazioni fatti nell'esercizio di attivita' commerciali o agricole.
 
 La detrazione spetta a condizione che l'attivita' commerciale o agricola sia gestita con contabilita' separata da quella relativa all'attivita' principale e conforme alle disposizioni di cui all'art. 20 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600. L'imposta relativa ai beni e ai servizi utilizzati promiscuamente nell'esercizio dell'attivita' commerciale o agricola e dell'attivita' principale e' ammessa in detrazione per la parte imputabile all'esercizio dell'attivita' commerciale o agricola.
 
-La detrazione non e' ammessa in caso di omessa tenuta, anche in relazione all'attivita' principale, della contabilita' obbligatoria a norma di legge o di statuto, ne' quando la contabilita' stessa presenti irregolarita' tali da renderla inattendibile. Per gli enti pubblici territoriali la regolare tenuta della contabilita' stessa e' attestata dagli organi di controllo))
-
-((20))
+La detrazione non e' ammessa in caso di omessa tenuta, anche in relazione all'attivita' principale, della contabilita' obbligatoria a norma di legge o di statuto, ne' quando la contabilita' stessa presenti irregolarita' tali da renderla inattendibile. ((Per le regioni, province, comuni e loro consorzi, la contabilita' separata di cui al comma precedente e' realizzata nell'ambito e con l'osservanza delle modalita' previste per la contabilita' pubblica obbligatoria a norma di legge o di statuto)). (20)
 
 -----------------
 
