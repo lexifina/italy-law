@@ -1,115 +1,111 @@
-((Spostamenti di competenza per i procedimenti penali nei quali un magistrato assume la qualita' di persona sottoposta ad indagini, di imputato ovvero di persona offesa o danneggiata dal reato.
+Spostamenti di competenza per i procedimenti penali nei quali un magistrato assume la qualita' di persona sottoposta ad indagini, di imputato ovvero di persona offesa o danneggiata dal reato.
 
 Tabella A
 
-+---------------------------+---------------------------+
+Dal distretto di
 
-| Dal distretto di | Al distretto di |
+Al distretto di
 
-+---------------------------+---------------------------+
+Roma
 
-| Roma | Perugia |
+Perugia
 
-+---------------------------+---------------------------+
+Perugia
 
-| Perugia | Firenze |
+Firenze
 
-+---------------------------+---------------------------+
+Firenze
 
-| Firenze | Genova |
+Genova
 
-+---------------------------+---------------------------+
+Genova
 
-| Genova | Torino |
+Torino
 
-+---------------------------+---------------------------+
+Torino
 
-| Torino | Milano |
+Milano
 
-+---------------------------+---------------------------+
+Milano
 
-| Milano | Brescia |
+Brescia
 
-+---------------------------+---------------------------+
+Brescia
 
-| Brescia | Venezia |
+Venezia
 
-+---------------------------+---------------------------+
+Venezia
 
-| Venezia | Trento |
+Trento
 
-+---------------------------+---------------------------+
+Trento
 
-| Trento | Trieste |
+Trieste
 
-+---------------------------+---------------------------+
+Trieste
 
-| Trieste | Bologna |
+Bologna
 
-+---------------------------+---------------------------+
+Bologna
 
-| Bologna | Ancona |
+Ancona
 
-+---------------------------+---------------------------+
+Ancona
 
-| Ancona | L'Aquila |
+L'Aquila
 
-+---------------------------+---------------------------+
+L'Aquila
 
-| L'Aquila | Campobasso |
+Campobasso
 
-+---------------------------+---------------------------+
+Campobasso
 
-| Campobasso | Bari |
+Bari
 
-+---------------------------+---------------------------+
+Bari
 
-| Bari | Lecce |
+Lecce
 
-+---------------------------+---------------------------+
+Lecce
 
-| Lecce | Potenza |
+Potenza
 
-+---------------------------+---------------------------+
+Potenza
 
-| Potenza | Catanzaro |
+Catanzaro
 
-+---------------------------+---------------------------+
+((Cagliari))
 
-| Cagliari | Palermo |
+((Roma))
 
-+---------------------------+---------------------------+
+Palermo
 
-| Palermo | Caltanissetta |
+Caltanissetta
 
-+---------------------------+---------------------------+
+Caltanissetta
 
-| Caltanissetta | Catania |
+Catania
 
-+---------------------------+---------------------------+
+Catania
 
-| Catania | Messina |
+Messina
 
-+---------------------------+---------------------------+
+Messina
 
-| Messina | Reggio Calabria |
+Reggio Calabria
 
-+---------------------------+---------------------------+
+Reggio Calabria
 
-| Reggio Calabria | Catanzaro |
+Catanzaro
 
-+---------------------------+---------------------------+
+Catanzaro
 
-| Catanzaro | Salerno |
+Salerno
 
-+---------------------------+---------------------------+
+Salerno
 
-| Salerno | Napoli |
+Napoli
 
-+---------------------------+---------------------------+
+Napoli
 
-| Napoli | Roma. |
-
-+---------------------------+---------------------------+
-
-))
+Roma.
