@@ -228,7 +228,7 @@ PARTE III
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
-1) ((...)), asini muli e bardotti, vivi (v.d. 01.01);
+1) ((Cavalli,)) , asini muli e bardotti, vivi (v.d. 01.01);
 
 2) animali vivi della specie ovina e caprina (v.d. 01.04);
 
@@ -456,7 +456,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 113) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali;
 
-114) medicinali pronti per l'uso, umano e veterinario, ad eccezione dei prodotti omeopatici e dei medicinali da banco o di automedicazione di cui all'articolo 3, comma 1, del decreto legislativo 30 dicembre 1992, n. 539; sostanze farmaceutiche e articoli di medicazione di cui le farmacie debbono obbligatoriamente essere dotate, secondo la Farmacopea ufficiale;(69)
+((114) medicinali pronti per l'uso umano o veterinario, ad eccezione dei prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale;))
 
 115) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -510,7 +510,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) NUMERO SOPPRESSO DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243; (65)
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;(69)
 
