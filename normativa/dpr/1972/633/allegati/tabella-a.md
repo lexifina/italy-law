@@ -12,7 +12,7 @@ PRODOTTI AGRICOLI E ITTICI
 
 3) volatili da cortile vivi; volatili da cortile morti, commestibili, freschi e refrigerati (v. d. 01.05 - ex 02.02);
 
-4) conigli domestici, piccioni, lepri, pernici, fagiani ed altri animali vivi destinati all'alimentazione umana, api e bachi da seta (v. d. ex 01.06);
+4) conigli domestici, piccioni, lepri, pernici, fagiani ((rane)) ed altri animali vivi destinati all'alimentazione umana, api e bachi da seta (v. d. ex 01.06);((23))
 
 5) carni, frattaglie, compresi i fegati, e parti di animali di cui ai numeri 3 e 4, fresche, refrigerate, salate o in salamoia, secche o affumicate (v. d. ex 02.02 - ex 02.03 - ex 02.04 - ex 02.06);
 
@@ -32,7 +32,7 @@ PRODOTTI AGRICOLI E ITTICI
 
 13) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti; altre piante e radici vive, comprese le talee e le marze (v. d. 06.01 - 06.02);
 
-14) fiori e boccioli di fiori, recisi, per mazzi o per ornamenti, freschi; fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v. d. ex 06.03 - ex 06.04);(10)
+14) fiori e boccioli di fiori, recisi, per mazzi o per ornamenti, freschi; fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v. d. ex 06.03 - ex 06.04);(10) (11)
 
 15) ortaggi e piante mangerecce, esclusi i tartufi, freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato (v. d. ex 07.01 - ex 07.03);
 
@@ -276,7 +276,7 @@ d. 23.03);
 
 76) gas ed energia elettrica per uso domestico;
 
-77) sangue umano e plasma sanguigno;
+((77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte, ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi));((23))
 
 78) prodotti farmaceutici per la medicina umana o veterinaria, inclusi i vaccini, nonche' prodotti la cui vendita deve essere obbligatoriamente effettuata dalle farmacie;
 
@@ -300,13 +300,19 @@ PARTE III
 
 SERVIZI
 
-((1) spettacoli cinematografici, spettacoli sportivi di cui alla legge 5 dicembre 1975, n. 656, e teatrali elencati al n. 4 della tariffa annessa al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, ivi compresi gli spettacoli di burattini e marionette ovunque tenuti e le attivita' circensi e dello spettacolo viaggiante;))(1) ((22))
+1) spettacoli cinematografici, spettacoli sportivi di cui alla legge 5 dicembre 1975, n. 656, e teatrali elencati al n. 4 della tariffa annessa al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, ivi compresi gli spettacoli di burattini e marionette ovunque tenuti e le attivita' circensi e dello spettacolo viaggiante;(1) (22)
 
 2) servizi delle radiodiffusioni circolari; (2)
 
 3) servizi telefonici per utenze private, compresi quelli resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
 
 4) prestazioni rese ai clienti alloggiati nelle aziende alberghiere, escluse quelle classificate di lusso, e nei parchi di campeggio.(10) (11)
+
+((5) prestazioni di servizi mediante macchine agricole o aeromobili rese a imprese agricole singole o associate));((23))
+
+((6) somministrazioni di alimenti e bevande effettuate nelle mense aziendali o mediante distributori automatici collocati in stabilimenti e uffici));((23))
+
+((7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda)).((23))
 
 (1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10) (11)
 
@@ -341,3 +347,11 @@ Il D.L. 8 ottobre 1976, n. 691 convertito con modificazioni dalla L. 30 novembre
 AGGIORNAMENTO (22)
 
 La L. 5 gennaio 1979, n. 1 ha disposto (con l'articolo unico, comma 1) che la presente modifica decorre a partire dal 1 gennaio 1979.
+
+---------------
+
+AGGIORNAMENTO (23)
+
+Il D.P.R. 29 gennaio 1979, n. 24 ha disposto (con l'art. 3, comma 2) che le presente modifiche hanno effetto dal 1 aprile 1979.
+
+Ha inoltre disposto (con l'art. 3, comma 4) che "Le integrazioni e correzioni apportate [...] al n. 6) della parte terza della tabella A [...] si applicano dal 1 gennaio 1973".
