@@ -12,7 +12,7 @@ PRODOTTI AGRICOLI E ITTICI
 
 3) volatili da cortile vivi; volatili da cortile morti, commestibili, freschi e refrigerati (v. d. 01.05 - ex 02.02);
 
-4) conigli domestici, piccioni, lepri, pernici, fagiani ((rane)) ed altri animali vivi destinati all'alimentazione umana, api e bachi da seta (v. d. ex 01.06);((23))
+4) conigli domestici, piccioni, lepri, pernici, fagiani rane ed altri animali vivi destinati all'alimentazione umana, api e bachi da seta (v. d. ex 01.06);(23)
 
 5) carni, frattaglie, compresi i fegati, e parti di animali di cui ai numeri 3 e 4, fresche, refrigerate, salate o in salamoia, secche o affumicate (v. d. ex 02.02 - ex 02.03 - ex 02.04 - ex 02.06);
 
@@ -276,7 +276,7 @@ d. 23.03);
 
 76) gas ed energia elettrica per uso domestico;
 
-((77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte, ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi));((23))
+77) fabbricati e porzioni di fabbricati di cui all'art. 13 della legge 2 luglio 1949, n. 408, e successive modificazioni e aggiunte, ceduti dalle imprese costruttrici; beni, ad esclusione delle materie prime e semilavorate, forniti per la costruzione anche in economia dei fabbricati stessi;(23)
 
 78) prodotti farmaceutici per la medicina umana o veterinaria, inclusi i vaccini, nonche' prodotti la cui vendita deve essere obbligatoriamente effettuata dalle farmacie;
 
@@ -294,7 +294,7 @@ d. 23.03);
 
 85) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali.
 
-86) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti e apparecchi di protesi dentaria, oculistica e simili; apparecchi per facilitare l'audizione ai sordi; oggetti e apparecchi per fratture (docce, stecche e simili) (v.d. 9019);(10) (11)
+86) ((NUMERO SOPPRESSO DAL D.P.R. 29 GENNAIO 1979, N. 24));
 
 PARTE III
 
@@ -308,13 +308,13 @@ SERVIZI
 
 4) prestazioni rese ai clienti alloggiati nelle aziende alberghiere, escluse quelle classificate di lusso, e nei parchi di campeggio.(10) (11)
 
-((5) prestazioni di servizi mediante macchine agricole o aeromobili rese a imprese agricole singole o associate));((23))
+5) prestazioni di servizi mediante macchine agricole o aeromobili rese a imprese agricole singole o associate;(23)
 
-((6) somministrazioni di alimenti e bevande effettuate nelle mense aziendali o mediante distributori automatici collocati in stabilimenti e uffici));((23))
+6) somministrazioni di alimenti e bevande effettuate nelle mense aziendali o mediante distributori automatici collocati in stabilimenti e uffici;(23)
 
-((7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda)).((23))
+7) prestazioni di servizi effettuati in dipendenza di contratti di appalto relativi alla costruzione dei fabbricati di cui al n. 77) della parte seconda.(23)
 
-(1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10) (11)
+(1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10)(11)
 
 (2) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari, in luogo dell'imposta generale sull'entrata e sulla medesima base imponibile, a norma degli articoli 22 e 24. I canoni di abbonamento sono riscossi dall'ente concessionario, o per suo conto, ferme restando per quanto concerne le sanzioni e la riscossione coattiva, le disposizioni degli articoli 19 e seguenti del regio decreto-legge 21 febbraio 1938, n. 246, convertito nella legge 4 giugno 1938, n. 880 e successive modificazioni.
 
