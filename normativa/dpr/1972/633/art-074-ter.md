@@ -1,27 +1,45 @@
 Art. 74-ter.
 
-Disposizioni per le agenzie di viaggio e turismo.
+(((Disposizioni per le agenzie di viaggio e turismo). ))
 
-Per le prestazioni delle agenzie di viaggio e turismo l'imposta e' commisurata alla differenza tra il corrispettivo dovuto dal cliente e il costo sostenuto dall'agenzia per le cessioni di beni e le prestazioni di servizi effettuate da terzi a diretto vantaggio del cliente, al lordo della relativa imposta. Se la differenza, per effetto di variazioni successivamente intervenute nel costo, risulta superiore o inferiore a quella determinata all'atto della conclusione del contratto, la maggiore imposta e' a carico dell'agenzia e il cliente non ha diritto a rimborso della minore imposta.
+((
 
-L'imposta addebitata all'agenzia per le cessioni di beni e le prestazioni di servizi di cui al primo comma non e' ammessa in detrazione ai sensi dell'art. 19.
+1.
 
-Se le prestazioni rese al cliente sono eseguite in tutto o in parte fuori della Comunita' economica europea la parte della prestazione dell'agenzia di viaggio ad essa corrispondente non e' soggetta ad imposta a norma dell'art. 9.
+Le operazioni effettuate dalle agenzie di viaggio e di turismo per la organizzazione di pacchetti turistici costituiti, ai sensi dell'articolo 2 del decreto legislativo 17 marzo 1995, n. 111, da viaggi, vacanze, circuiti tutto compreso e connessi servizi, verso il pagamento di un corrispettivo globale sono considerate come una prestazione di servizi unica. Le disposizioni del presente articolo si applicano anche qualora le suddette prestazioni siano rese dalle agenzie di viaggio e turismo tramite mandatari; le stesse disposizioni non si applicano alle agenzie di viaggio e turismo che agiscono in nome e per conto dei clienti.
 
-Con decreto del Ministro delle finanze saranno stabilite le modalita' per l'applicazione dei commi precedenti.
+2.
 
-Le disposizioni di quest'articolo non si applicano alle prestazioni rese dalle agenzie che agiscono in nome o per conto dei clienti. (20) ((21))
+Ai fini della determinazione dell'imposta sulle operazioni indi- cate nel comma 1, il corrispettivo dovuto all'agenzia di viaggi e turismo e' diminuito dei costi sostenuti per le cessioni di beni e prestazioni di servizi effettuate da terzi a diretto vantaggio dei viaggiatori, al lordo della relativa imposta.
 
------------------
+3.
 
-AGGIORNAMENTO (20)
+Non e' ammessa in detrazione l'imposta relativa ai costi di cui al comma 2.
 
-Il D.P.R. 29 gennaio 1979, n. 24 ha disposto (con l'art. 3) che le
+4.
 
-modifiche al presente articolo hanno effetto dal 1 aprile 1979.
+Se la differenza di cui al comma 2, per effetto di variazioni successivamente intervenute nel costo, risulta superiore a quella determinata all'atto della conclusione del contratto, la maggiore imposta e' a carico dell'agenzia; se risulta inferiore i viaggiatori non hanno diritto al rimborso della minore imposta.
 
-----------------
+5.
 
-AGGIORNAMENTO (21)
+Per le prestazioni rese dalle agenzie di viaggio e turismo che agiscono in nome e per conto proprio relative a pacchetti turistici organizzati da altri soggetti e per le prestazioni dei mandatari senza rappresentanza di cui al secondo periodo del comma 1, l'imposta si applica sulla differenza, al netto dell'imposta, tra il prezzo del pacchetto turistico ed il corrispettivo dovuto all'agenzia di viaggio e turismo, comprensivi dell'imposta.
 
-Il D.P.R. 29 gennaio 1979. n. 24, come modificato dal D.P.R. 31 marzo 1979, n. 94, ha disposto (con l'art. 3) che le modifiche quelle apportate agli articoli 5, 9, limitatamente alle attivita' turistiche internazionali, 34, per la parte concernente il limite del volume d'affari delle imprese agricole minori, 36 e 74-ter dello stesso decreto hanno effetto dal 1 gennaio 1980.
+6.
+
+Se le prestazioni rese al cliente sono eseguite in tutto o in parte fuori della Comunita' economica europea la parte della prestazione della agenzia di viaggio ad essa corrispondente non e' soggetta ad imposta a norma dell'articolo 9.
+
+7.
+
+Per le operazioni di cui al comma 1 deve essere emessa fattura ai sensi dell'articolo 21, senza separata indicazione dell'imposta, considerando quale momento impositivo il pagamento integrale del corrispettivo o l'inizio del viaggio o del soggiorno se antecedente.
+
+Se le operazioni sono effettuate tramite intermediari, la fattura puo' essere emessa entro il mese successivo.
+
+8.
+
+Le agenzie organizzatrici per le prestazioni di intermediazione emettono una fattura riepilogativa mensile per le provvigioni corrisposte a ciascun intermediario, da annotare nei registri di cui agli articoli 23 e 25 entro il mese successivo, inviandone copia, ai sensi e per gli effetti previsti dal primo comma, secondo periodo, dell'articolo 21, al rappresentante, il quale le annota ai sensi dell'articolo 23 senza la contabilizzazione della relativa imposta.
+
+9.
+
+Con decreto del Ministro delle finanze, da adottare ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, sono stabilite le modalita' di attuazione del presente articolo.
+
+))
