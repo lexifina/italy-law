@@ -30,9 +30,11 @@ Appendice IX - Art. 238 Elementi su cui devono essere effettuati controlli tecni
 
 Appendice X - Art. 241 Attrezzature delle imprese abilitate all revisione dei veicoli
 
-((Appendice XI - articoli 255 e 256 (Sigle di individuazione degli uffici provinciali della M.C.T.C. e sigle
+Appendice XI - articoli 255 e 256 (Sigle di individuazione degli
 
-di individuazione delle province) ))
+uffici provinciali della M.C.T.C. e sigle
+
+di individuazione delle province)
 
 Appendice XII - Art. 257 Criteri per la formazione dei dati delle targhe dei veicoli a motore e dei
 
@@ -210,7 +212,7 @@ Rosso | 1 | Post. | 25 |(Piu' o Meno)|30 | 20 | 12
 
 | | | |-------------|-------------
 
-| | | |(Piu' o Meno)| 6 | 3 | 2
+| | | |(Piu' o Meno)|6 | 3 | 2
 
 | | | | 2 | | |
 
@@ -954,13 +956,29 @@ alle caratteristiche previste al punto 6), sub a) puo' intendersi
 
 sostitutivo di quello ivi previsto.
 
-2. Le apparecchiature indicate alle lettere a), b), c), e), f) e g) devono rispondere altresi' alle caratteristiche tecnico-funzionali dettate dalle tabelle di unificazione a carattere definitivo approvate dal Ministero dei trasporti e della navigazione. Dette tebelle indicano altresi' le modalita' di utilizzazione delle apparecchiature medesime.
+((1-bis. Qualora intendano effettuare la revisione dei veicoli a
 
-((Appendice XI - articoli 255 e 256
+due ruote, le imprese e i consorzi di cui al comma 1 devono possedere, in aggiunta alle attrezzature e strumentazioni indicate al comma 1 anche la seguente apparecchiatura:
+
+banco prova freni: apparecchiatura che consente di eseguire la verifica delle condizioni di efficienza dei dispositivi di frenatura dei ciclomotori e motoveicoli a due ruote misurando su ogni ruota la forza di frenatura. I banchi prova freni devono avere:
+
+a) carico ammissibile per ruota non inferiore a 5.000 N;
+
+b) sistema di misurazione elettronico;
+
+c) stampante dei dati misurati;
+
+d) fondo scala di misura non inferiore a 3.000 N;
+
+e) sistema di pesatura che permetta di individuare la massa su ogni singola ruota con portata di almeno 5.000 N.))
+
+((2. Le apparecchiature indicare alle lettere a), b), c), e), f) e g) del comma 1, nonche', quella di cui al comma 1-bis, devono rispondere altresi' alle caratteristiche tecnico-funzionali dettate dalle tabelle di unificazione a carattere definitivo, approvate dal Ministero dei trasporti e della navigazione. Dette tabelle indicano anche le modalita' di utilizzazione delle apparecchiature medesime.))
+
+Appendice XI - articoli 255 e 256
 
 (Sigle di individuazione degli uffici provinciali
 
-della M.C.T.C. e sigle di individuazione delle province)))
+della M.C.T.C. e sigle di individuazione delle province)
 
 1. Le sigle di individuazione degli uffici provinciali della Direzione generale della M.C.T.C. sono le seguenti:
 
@@ -1204,7 +1222,7 @@ X3 Sassari
 
 X4 Oristano
 
-((1-bis. Le sigle di individuazione delle province sono le seguenti:
+1-bis. Le sigle di individuazione delle province sono le seguenti:
 
 Agrigento AG
 
@@ -1410,7 +1428,7 @@ Vibo Valenzia VV
 
 Vicenza VI
 
-Viterbo VT))
+Viterbo VT
 
 APPENDICE XII - Art. 257
 
@@ -1418,17 +1436,25 @@ APPENDICE XII - Art. 257
 
 dei veicoli a motore e dei rimorchi)
 
-1. I criteri per la formazione dei dati sono: a) targa anteriore e posteriore degli autoveicoli (figg. III.4/a,
+1. I criteri per la formazione dei dati sono:
 
-III.4/b, III.4/c): riporta, nell'ordine ((una zona rettangolare a sinistra dove, su fondo blu, e' impressa in giallo nella parte superiore la corona di stelle simbolo della Unione europea e nella parte inferiore e' impressa in bianco la lettera I)), due
+a) targa anteriore e posteriore degli autoveicoli (figg. III.4/a,
 
-caratteri alfabetici, il marchio ufficiale della Repubblica italiana, tre caratteri numerici e due caratteri alfabetici; ((una zona rettangolare a destra, a fondo blu, destinata ad ospitare i
+III.4/b, III.4/c): riporta, nell'ordine una zona rettangolare a
 
-talloncini di cui al comma 3 dell'articolo 260.))
+sinistra dove, su fondo blu, e' impressa in giallo nella parte superiore la corona di stelle simbolo della Unione europea e nella parte inferiore e' impressa in bianco la lettera I, due
+
+caratteri alfabetici, il marchio ufficiale della Repubblica italiana,
+
+tre caratteri numerici e due caratteri alfabetici; una zona
+
+rettangolare a destra, a fondo blu, destinata ad ospitare i
+
+talloncini di cui al comma 3 dell'articolo 260.
 
 b) targa dei rimorchi degli autoveicoli (fig. III.4/d): riporta, nell'ordine, la scritta "Rimorchio", due caratteri alfabetici, il marchio ufficiale della Repubblica italiana e cinque caratteri numerici;
 
-((c) targa dei motoveicoli (fig. III 4/e): riporta nell'ordine,
+c) targa dei motoveicoli (fig. III 4/e): riporta nell'ordine,
 
 una zona rettangolare a sinistra dove, su fondo blu, e' impressa
 
@@ -1438,7 +1464,7 @@ Unioneeuropea e nella parte inferiore e' impressa in bianco la lettera
 
 I;due caratteri alfabetici, il marchio della Repubblica italiana, tre
 
-caratteri numerici e due caratteri alfabetici; una zona rettangolare a destra, a fondo blu, destinata ad ospitare i talloncini di cui al comma 3 dell'articolo 260;))
+caratteri numerici e due caratteri alfabetici; una zona rettangolare a destra, a fondo blu, destinata ad ospitare i talloncini di cui al comma 3 dell'articolo 260;
 
 d) targa delle macchine agricole semoventi (figura III.4/f): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, tre caratteri numerici ed un carattere alfabetico;
 
@@ -1462,7 +1488,7 @@ l) targa prova per autoveicoli e rimorchi (fig. III.4/n): riporta, nell'ordine, 
 
 m) targa prova per ciclomotori e motoveicoli (fig. III.4/o):
 
-riporta,nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, la lettera "P" e tre caratteri numerici;
+riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, la lettera "P" e tre caratteri numerici;
 
 n) targa prova per macchine agricole (fig. III.4/p): riporta, nell'ordine, due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, la lettera "P", tre caratteri numerici e la scritta "MA" con le lettere poste in successione verticale;
 
@@ -1566,9 +1592,9 @@ l) le targhe in prova delle macchine operatrici;
 
 m) le targhe ripetitrici per tutti i veicoli trainati.
 
-Le prescrizioni cromatiche relative ai colori ((bianco, giallo
+Le prescrizioni cromatiche relative ai colori bianco, giallo
 
-e blu)) sono contenute al punto 4.1.
+e blu sono contenute al punto 4.1.
 
 1.4. Fori e spigoli.
 
@@ -1700,9 +1726,9 @@ Direzione generale della M.C.T.C. Questi, effettuate le verifiche e prove di fot
 
 I colori delle pellicole retroriflettenti da impiegare nella fabbricazione delle targhe, protette da vernice trasparente applicata secondo le istruzioni dichiarate dal fabbricante nella relazione tecnica, devono avere coordinate colorimetriche comprese all'interno dei quadrilateri appresso definiti mediante indicazione delle coordi- nate dei vertici.
 
-4.1.1 ((Coordinate tricromatiche e fattore di luminanza))
+4.1.1 Coordinate tricromatiche e fattore di luminanza
 
-((--------------------------------------------------------------------
+--------------------------------------------------------------------
 
 Colore | Coordinate dei 4 punti che delimitano le zone | Fattore
 
@@ -1724,33 +1750,31 @@ Bianco | | | | | | 0,35
 
 | y |0,355 |0,305 |0,325 | 0,375 |
 
----------------------------------------------------------------------
+Giallo
 
-| x |0,545 |0,487 |0,427 | 0,465 |> o =
+x y
 
-Giallo | | | | | | 0,27
+0,545 0,454
 
-| y |0,454 |0,423 |0,483 | 0,534 |
+0,487 0,423
 
----------------------------------------------------------------------
+0,427 0,483
 
-| x |0,078 |0,150 |0,210 |0,137 |> o =
+0,465 0,534
 
-Blu | | | | | | 0,01
+> o = 0,27
 
-| y |0,171 |0,220 |0,160 |0,038 |
-
-Metodo di prova secondo C.I.E. n. 15.))
+Metodo di prova secondo C.I.E. n. 15.
 
 4.2. Fotometria.
 
 4.2.1. Prescrizioni.
 
-((4.2.1.1. Valori
+4.2.1.1. Valori
 
-minimi. Nella tabella che segue sono riportati in cd/lux m i valori ammessi per il coefficiente specifico di intensita' luminosa delle pellicole retroriflettenti per targhe, del colore blu dell'Eurologo e degli inserti blu relativi alle sigle provinciali ed all'anno di immatricolazione. L'illuminante di riferimento e' l'illuminante ''A'' della C.I.E., metodo di misura C.I.E. n. 54.))
+minimi. Nella tabella che segue sono riportati in cd/lux m i valori ammessi per il coefficiente specifico di intensita' luminosa delle pellicole retroriflettenti per targhe, del colore blu dell'Eurologo e degli inserti blu relativi alle sigle provinciali ed all'anno di immatricolazione. L'illuminante di riferimento e' l'illuminante ''A'' della C.I.E., metodo di misura C.I.E. n. 54.
 
-((Angolo di Angolo di
+Angolo di Angolo di
 
 divergenza illuminazione Bianco Giallo Blu
 
@@ -1772,7 +1796,7 @@ divergenza illuminazione Bianco Giallo Blu
 
 2 30 2,0 1,6
 
-40 1,0 0,8))
+40 1,0 0,8
 
 4.2.1.2. Valori massimi.
 
