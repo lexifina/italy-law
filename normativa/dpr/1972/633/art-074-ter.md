@@ -1,8 +1,6 @@
 Art. 74-ter.
 
-(((Disposizioni per le agenzie di viaggio e turismo). ))
-
-((
+(Disposizioni per le agenzie di viaggio e turismo).
 
 1.
 
@@ -24,6 +22,14 @@ Se la differenza di cui al comma 2, per effetto di variazioni successivamente in
 
 Per le prestazioni rese dalle agenzie di viaggio e turismo che agiscono in nome e per conto proprio relative a pacchetti turistici organizzati da altri soggetti e per le prestazioni dei mandatari senza rappresentanza di cui al secondo periodo del comma 1, l'imposta si applica sulla differenza, al netto dell'imposta, tra il prezzo del pacchetto turistico ed il corrispettivo dovuto all'agenzia di viaggio e turismo, comprensivi dell'imposta.
 
+((
+
+5-bis.
+
+Per le operazioni rese dalle agenzie di viaggio e turismo relative a prestazioni di servizi turistici effettuati da altri soggetti, che non possono essere considerati pacchetti turistici ai sensi dell'articolo 2 del decreto legislativo 17 marzo 1995, n. 111, qualora precedentemente acquisite nella disponibilita' dell'agenzia, l'imposta si applica, sempreche' dovuta, con le stesse modalita' previste dal comma 5.
+
+))
+
 6.
 
 Se le prestazioni rese al cliente sono eseguite in tutto o in parte fuori della Comunita' economica europea la parte della prestazione della agenzia di viaggio ad essa corrispondente non e' soggetta ad imposta a norma dell'articolo 9.
@@ -42,4 +48,8 @@ Le agenzie organizzatrici per le prestazioni di intermediazione emettono una fat
 
 Con decreto del Ministro delle finanze, da adottare ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, sono stabilite le modalita' di attuazione del presente articolo.
 
-))
+--------------
+
+AGGIORNAMENTO (79)
+
+Il D. Lgs. 23 marzo 1998, n.56 ha disposto (con l'art. 7, comma 1) che le modifiche al presente articolo hanno effetto a decorrere dal 1 gennaio 1998.
