@@ -62,11 +62,7 @@ le erogazioni liberali in denaro, per importo non superiore al 2 per cento del r
 
 i-bis)
 
-le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire, a favore delle organizzazioni non lucrative di utilita' sociale (ONLUS) ((delle iniziative umanitarie, religiose o laiche, gestite da fondazioni, associazioni, comitati ed enti individuati con decreto del Presidente del Consiglio dei ministri, nei Paesi non appartenenti all'Organizzazione per la cooperazione e lo sviluppo economico (OCSE))), nonche' i contributi associativi, per importo non superiore a 2 milioni e 500 mila lire, versati dai soci alle societa' di mutuo soccorso che operano esclusivamente nei settori di cui all'articolo 1 della legge 15 aprile 1886, n. 3818, al fine di assicurare ai soci un sussidio nei casi di malattia, di impotenza al lavoro o di vecchiaia, ovvero, in caso di decesso, un aiuto alle loro famiglie. La detrazione e' consentita a condizione che il versamento di tali erogazioni e contributi sia eseguito tramite banca o ufficio postale ovvero mediante gli altri sistemi di pagamento previsti dall'articolo 23 del decreto legislativo 9 luglio 1997, n. 241, e secondo ulteriori modalita' idonee a consentire all'Amministrazione finanziaria lo svolgimento di efficaci controlli, che possono essere stabilite con decreto del Ministro delle finanze da emanarsi ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400. (104)
-
-i-ter)
-
-le erogazioni liberali in denaro, per un importo complessivo in ciascun periodo di imposta non superiore a due milioni di lire, in favore delle societa' sportive dilettantistiche, a condizione che il versamento di tali erogazioni sia eseguito tramite banca o ufficio postale, ovvero secondo altre modalita' stabilite con decreto del Ministro delle finanze da emanare ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400. (102)
+le erogazioni liberali in denaro, per importo non superiore a 4 milioni di lire, a favore delle organizzazioni non lucrative di utilita' sociale (ONLUS) delle iniziative umanitarie, religiose o laiche, gestite da fondazioni, associazioni, comitati ed enti individuati con decreto del Presidente del Consiglio dei ministri, nei Paesi non appartenenti all'Organizzazione per la cooperazione e lo sviluppo economico (OCSE), nonche' i contributi associativi, per importo non superiore a 2 milioni e 500 mila lire, versati dai soci alle societa' di mutuo soccorso che operano esclusivamente nei settori di cui all'articolo 1 della legge 15 aprile 1886, n. 3818, al fine di assicurare ai soci un sussidio nei casi di malattia, di impotenza al lavoro o di vecchiaia, ovvero, in caso di decesso, un aiuto alle loro famiglie. La detrazione e' consentita a condizione che il versamento di tali erogazioni e contributi sia eseguito tramite banca o ufficio postale ovvero mediante gli altri sistemi di pagamento previsti dall'articolo 23 del decreto legislativo 9 luglio 1997, n. 241, e secondo ulteriori modalita' idonee a consentire all'Amministrazione finanziaria lo svolgimento di efficaci controlli, che possono essere stabilite con decreto del Ministro delle finanze da emanarsi ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400. (104)
 
 i-quater)
 
@@ -78,7 +74,7 @@ Dall'imposta lorda si detrae un importo pari al 22 per cento per le erogazioni l
 
 1-ter.
 
-Ai fini dell'imposta sul reddito delle persone fisiche, si detrae dall'imposta lorda, e fino alla concorrenza del suo ammontare, un importo pari al 19 per cento dell'ammontare complessivo non superiore a 5 milioni di lire degli interessi passivi e relativi oneri accessori, nonche' delle quote di rivalutazione dipendenti da clausole di indicizzazione pagati a soggetti residenti nel territorio dello Stato o di uno Stato membro delle Comunita' europee, ovvero a stabili organizzazioni nel territorio dello Stato di soggetti non residenti, in dipendenza di mutui contratti, a partire dal 1 gennaio 1998 e garantiti da ipoteca, per la costruzione dell'unita' immobiliare da adibire ad abitazione principale. Con decreto del Ministro delle finanze sono stabilite le modalita' e le condizioni alle quali e' subordinata la detrazione di cui al presente comma.(97)
+Ai fini dell'imposta sul reddito delle persone fisiche, si detrae dall'imposta lorda, e fino alla concorrenza del suo ammontare, un importo pari al 19 per cento dell'ammontare complessivo non superiore a 5 milioni di lire degli interessi passivi e relativi oneri accessori, nonche' delle quote di rivalutazione dipendenti da clausole di indicizzazione pagati a soggetti residenti nel territorio dello Stato o di uno Stato membro delle Comunita' europee, ovvero a stabili organizzazioni nel territorio dello Stato di soggetti non residenti, in dipendenza di mutui contratti, a partire dal 1 gennaio 1998 e garantiti da ipoteca, per la costruzione dell'unita' immobiliare da adibire ad abitazione principale. Con decreto del Ministro delle finanze sono stabilite le modalita' e le condizioni alle quali e' subordinata la detrazione di cui al presente comma. (97)
 
 1-quater.
 
@@ -90,7 +86,7 @@ Per gli oneri indicati alle lettere c ), e ) e f) del comma 1 la detrazione spet
 
 3.
 
-Per gli oneri di cui alle lettere a), g), h), h-bis), i), i-bis) e i-quater) del comma 1 sostenuti dalle societa' semplici di cui all'articolo 5 la detrazione spetta ai singoli soci nella stessa proporzione prevista nel menzionato articolo 5 ai fini della imputazione del reddito. (48) (48) (78) (103)
+Per gli oneri di cui alle lettere a), g), h), h-bis), i), i-bis) e i-quater) del comma 1 sostenuti dalle societa' semplici di cui all'articolo 5 la detrazione spetta ai singoli soci nella stessa proporzione prevista nel menzionato articolo 5 ai fini della imputazione del reddito. (48) (73) (78) (103)
 
 ---------------
 
@@ -136,7 +132,7 @@ Il D.L. 31 dicembre 1996, n. 669 convertito con modificazioni dalla L. 28 febbra
 
 ---------------
 
-AGGIORNAMENTO (48)
+AGGIORNAMENTO (73)
 
 La L. 8 ottobre 1997, n. 352 ha disposto (con l'art. 2, comma 11) che le presenti modifiche "si applicano dal periodo di imposta successivo a quello in corso alla data di entrata in vigore della presente legge".
 

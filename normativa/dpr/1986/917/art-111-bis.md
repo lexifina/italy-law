@@ -1,8 +1,6 @@
 Art. 111-bis.
 
-(( (Perdita della qualifica di ente non commerciale) ))
-
-((
+(Perdita della qualifica di ente non commerciale)
 
 1.
 
@@ -34,12 +32,6 @@ Il mutamento di qualifica opera a partire dal periodo d'imposta in cui vengono m
 
 L'iscrizione nell'inventario deve essere effettuata entro sessanta giorni dall'inizio del periodo di imposta in cui ha effetto il mutamento di qualifica secondo i criteri di cui al decreto del Presidente della Repubblica 23 dicembre 1974, n. 689.
 
-4. Le disposizioni di cui ai commi 1 e 2 non si applicano agli enti ecclesiastici riconosciuti come persone giuridiche agli effetti civili.))
+4.
 
-((78))
-
----------------
-
-AGGIORNAMENTO (78)
-
-Il D.Lgs. 4 dicembre 1997, n. 460 ha disposto (con l'art. 30, comma 1) che "Le disposizioni del presente decreto entrano in vigore il 1 gennaio 1998 e, relativamente alle imposte sui redditi, si applicano a decorrere dal periodo d'imposta successivo a quello in corso alla data del 31 dicembre 1997".
+Le disposizioni di cui ai commi 1 e 2 non si applicano agli enti ecclesiastici riconosciuti come persone giuridiche agli effetti civili ((ed alle associazioni sportive dilettantistiche)).
