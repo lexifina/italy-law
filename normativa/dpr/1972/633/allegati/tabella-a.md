@@ -128,9 +128,9 @@ PARTE II
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
-1) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+1) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-2) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+2) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 3) latte fresco, non concentrato ne' zuccherato, destinato al consumo alimentare, confezionato per la vendita al minuto, sottoposto a pastorizzazione o ad altri trattamenti previsti da leggi sanitarie;
 
@@ -210,6 +210,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) gas metano usato come combustibile per usi domestici di cottura dei cibi e per produzione di acqua calda di cui alla tariffa T1, prevista dal provvedimento del Comitato interministeriale prezzi (CIP) n. 37 del 26 giugno 1986; gas di petrolio liquefatti contenuti in bombole da 10 e 15 kg.(58)
 
+((41- bis) prestazioni di carattere socio-sanitario ed educativo rese da cooperative sociali)).
+
 -------
 
 (*) L'aliquota agevolata e' applicabile fino al 31 dicembre 1985. (*) L'aliquota agevolata e' applicabile fino al 31 dicembre 1985. (**) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari e sulla base imponibile costituita dalla quota spettante, ai sensi delle vigenti disposizioni, all'ente concessionario del servizio; si applicano le disposizioni di cui agli articoli 22 e 24.
@@ -240,7 +242,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 10) lardo, compresa la ventresca e compreso il grasso di maiale non pressato ne' fuso, fresco, refrigerato, congelato o surgelato, salato o in salamoia, secco o affumicato, non destinato all'alimentazione umana (v.D. ex 02.05 - ex 02.06);
 
-((10 bis) pesci freschi (vivi o morti), refrigerati, congelati o surgelati, destinati all'alimentazione; semplicemente salati o in salamoia, secchi o affumicati (v.d. ex 03.01-03.02). Crostacei e molluschi compresi i testacei (anche separati dal loro guscio o dalla loro conchiglia), freschi, refrigerati, congelati o surgelati, secchi, salati o in salamoia, esclusi astici e aragoste; ostriche e crostacei non sgusciati, semplicemente cotti in acqua o al vapore, esclusi astici e aragoste (v.d. ex 03.03) ));
+10 bis) pesci freschi (vivi o morti), refrigerati, congelati o surgelati, destinati all'alimentazione; semplicemente salati o in salamoia, secchi o affumicati (v.d. ex 03.01-03.02). Crostacei e molluschi compresi i testacei (anche separati dal loro guscio o dalla loro conchiglia), freschi, refrigerati, congelati o surgelati, secchi, salati o in salamoia, esclusi astici e aragoste; ostriche e crostacei non sgusciati, semplicemente cotti in acqua o al vapore, esclusi astici e aragoste (v.d. ex 03.03) ;
 
 11) jogurt, kephir, latte cagliato, siero di latte, latticello (o latte battuto) e altri tipi di latte fermentati o acidificati (v.d. ex 04.01);
 
@@ -260,7 +262,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 19) prodotti di origine animale, non nominati ne' compresi altrove, esclusi tendini, nervi, ritagli ed altri simili cascami di pelli non conciate (v.d. ex 05.15);
 
-20) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+20) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 21) ortaggi e piante mangerecce, esclusi i tartufi, disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);
 
@@ -270,7 +272,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 24) caffe', anche torrefatto o decaffeinato; succedanei del caffe' contenenti caffe' in qualsiasi proporzione; te', mate' (v.d. ex 09.01 - 09.02 - 09.03);
 
-25) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+25) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 26) orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad usi diversi da quello zootecnico (v.d. ex 10.03 - ex 10.04 - ex 10.07);
 
@@ -298,7 +300,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 38) coni di luppolo (v.d. ex 12.06);
 
-39) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+39) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 40) radici di cicoria, fresche o disseccate, anche tagliate, non torrefatte; carrube fresche o secche; noccioli di frutta e prodotti vegetali impiegati principalmente nell'alimentazione umana, non nominati ne' compresi altrove (v.d. ex 12.08);
 
@@ -308,7 +310,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 43) succhi ed estratti vegetali di luppolo; manna (v.d. ex 13.03);
 
-44) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+44) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 45) alghe (v.d. ex 14.05);
 
@@ -334,9 +336,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 56) altre preparazioni e conserve di carni o di frattaglie ad esclusione di quelle di fegato di oca o di anatra e di quelle di selvaggina (v.d. ex 16.02);
 
-57) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+57) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-((58) preparazioni e conserve di pesci, escluso il caviale e i suoi succedanei; crostacei e molluschi (compresi i testascei), esclusi astici, aragoste ed ostriche, preparati o conservati (v.d. ex 16.04-ex 16.05) ));
+58) preparazioni e conserve di pesci, escluso il caviale e i suoi succedanei; crostacei e molluschi (compresi i testascei), esclusi astici, aragoste ed ostriche, preparati o conservati (v.d. ex 16.04-ex 16.05);
 
 59) zuccheri di barbabietola e di canna, allo stato solido, esclusi quelli aromatizzati o colorati (v.d. ex 17.01);
 
@@ -354,7 +356,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 66) tapioca, compresa quella di fecola di patate (v.d. 19.04);
 
-67) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+67) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 68) prodotti della panetteria fine, della pasticceria e della biscotteria, anche addizionati di cacao in qualsiasi proporzione (v.d. 19.08);
 
@@ -376,7 +378,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 77) farina di senape e senape preparate (v.d. 21.03);
 
-(( 78) preparazioni alimentari composte omogenizzate (v.d. ex 21.05) ));
+78) preparazioni alimentari composte omogenizzate (v.d. ex 21.05);
 
 79) lieviti naturali, vivi o morti, lieviti artificiali preparati (v.d. 21.06);
 
@@ -402,7 +404,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 90) prodotti di origine vegetale del genere di quelli utilizzati per la nutrizione degli animali, non nominati ne' compresi altrove (v.d. 23.06);
 
-(( 91) foraggi melassati o zuccherati; altre preparazioni del genere di quelle utilizzate nell'alimentazione degli animali, esclusi gli alimenti per cani o gatti condizionati per la vendita al minuto (v.d. ex 23.07) ));
+91) foraggi melassati o zuccherati; altre preparazioni del genere di quelle utilizzate nell'alimentazione degli animali, esclusi gli alimenti per cani o gatti condizionati per la vendita al minuto (v.d. ex 23.07);
 
 92) tabacchi greggi o non lavorati; cascami di tabacco (v.d. 24.01);
 
@@ -418,13 +420,13 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura (v.d. 44.01);
 
-99) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+99) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-100) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+100) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-101) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+101) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-102) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+102) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 103) energia elettrica e gas per uso domestico e per uso di imprese estrattive e manufatturiere, comprese le imprese poligrafiche, editoriali e simili; gas metano e gas petroliferi liquefatti, destinati ad essere immessi direttamente nelle tubazioni delle reti di distribuzione per essere successivamente erogati;
 
@@ -454,7 +456,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9%
 
 116) materie prime e semilavorate per l'edilizia: materiali inerti, quale polistirolo liquido o in granuli; leganti e loro composti, quali cementi normali e clinker; laterizi, quali tegole, mattoni, anche refrattari pure per stufe; ferro per cemento armato; manufatti e prefabbricati in gesso, cemento, e laterocemento, ferrocemento, fibrocemento, eventualmente anche con altri composti, quali pali in calcestruzzo compresi quelli per recinzione; materiali per pavimentazione interna o esterna, quali moquette, pavimenti in gomma, pavimenti in P.V.C., prodotto ceramico cotto denominato biscotto, e per rivestimenti, quali carta da parati e carta-stoffa da parati, quarzo plastico, piastrelle da rivestimento murale in sughero; materiali di coibentazione, impermeabilizzanti, quali isolanti flessibili in gomma per tubi; bituminosi, e bitumati, quali conglomerati bituminosi;
 
-117) ((NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202));
+117) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
 118) noleggi di film posti in essere nei confronti degli esercenti cinematografici e dei circoli di cultura cinematografica di cui all'art. 44 della legge 4 novembre 1965, n. 1213, e successive modificazioni;
 
@@ -488,9 +490,9 @@ AGGIORNAMENTO (10)
 
 Il D.L. 18 marzo 1976, n. 46, convertito con modificazioni dalla L.10 maggio 1976, n. 249, ha disposto:
 
-- (con l'art. 30, comma 3) che "Per le cessioni dei prodotti elencati nella tabella A, parte I, n. 14, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, nonche' per le cessioni di vini spumanti classificabili tra i vini di uve fresche di cui al n. 36 della stessa tabella, ad eccezione di quelli a denominazione di origine la cui regolamentazione obbliga alla preparazione mediante fermentazione naturale in bottiglia, effettuate da soggetti diversi da quelli indicati nell'articolo 34, primo comma, del decreto medesimo, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del dodici per cento. Sulle importazioni da chiunque effettuate l'imposta sul valore aggiunto si applica nella misura del dodici per cento".
+- (con l'art. 30, comma 3) che "Per le cessioni dei prodotti elencati nella tabella A, parte I, n. 14, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, nonche' per le cessioni di vini spumanti classificabili tra i vini di uve fresche di cui al n. 36 della stessa tabella, ad eccezione di quelli a denominazione di origine la cui regolamentazione obbliga alla preparazione mediante fermentazione naturale in bottiglia, effettuate da soggetti diversi da quelli indicati nell'articolo 34, primo comma, del decreto medesimo, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del dodici per cento. Sulle importazioni da chiunque effettuate l'imposta sul valore aggiunto si applica nella misura del dodici per cento";
 
-- (con l'art. 30, comma 5) che "L'aliquota del 6 per cento dell'imposta sul valore aggiunto prevista per le prestazioni di cui alla tabella A, parte III, n. 4, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, nonche' per le somministrazioni di alimenti e bevande nei pubblici esercizi di cui all'articolo 1 della legge 23 dicembre 1972, n. 821, e' elevata al nove per cento".
+- (con l'art. 30, comma 5) che "L'aliquota del 6 per cento dell'imposta sul valore aggiunto prevista per le prestazioni di cui alla tabella A, parte III, n. 4, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, nonche' per le somministrazioni di alimenti e bevande nei pubblici esercizi di cui all'articolo 1 della legge 23 dicembre 1972, n. 821, e' elevata al nove per cento";
 
 - (con l'art. 36, comma 1) che le presenti modifiche hanno efficacia fino al 31 dicembre 1977.
 
