@@ -12,7 +12,7 @@ Prodotti soggetti all'aliquota del 18 per cento
 
 5) pelli da pellicceria, conciate o preparate, anche confezionate in tavole, sacchi, mappette, croci o altri simili manufatti, di zibellino, ermellino, chincilla', ocelot, leopardo, giaguaro, ghepardo,tigre, pantera, zebra, lince, Visone,Pekan,Breitschwanz, Martora, Lontra sealskin, Lontra di fiume, Volpe argentata, Volpe bianca, Ghiottone, Scimmia, Scoiattolo, Orso bianco, Donnola, e le relative confezioni;
 
-6) quadri, pitture e disegni eseguiti intieramente a mano di artisti od autori non viventi; incisioni, stampe e litografie originali; opere originali dell'arte statuaria e dell'arte scultorea, di qualsiasi materia, di artisti od autori non viventi; ((...));
+6) quadri, pitture e disegni eseguiti intieramente a mano di artisti od autori non viventi; incisioni, stampe e litografie originali; opere originali dell'arte statuaria e dell'arte scultorea, di qualsiasi materia, di artisti od autori non viventi;
 
 collezioni di monete e monete per
 
@@ -24,11 +24,11 @@ collezioni non aventi corso legale; collezioni ed esemplari per collezioni di zo
 
 9) pelli di coccodrillo, serpente, lucertola ed altri rettili e prodotti confezionati, in tutto o in parte prevalente, con tali pelli;
 
-10) ((filati e tessuti di vicuna, cammello, cachemir; prodotti
+10) filati e tessuti di vicuna, cammello, cachemir; prodotti
 
 tessili e per l'abbigliamento confezionati in tutto o in parte
 
-prevalente con tali filati o tessuti));
+prevalente con tali filati o tessuti;
 
 11) tessuti e confezioni per l'arredamento detti kelim o kilim, schumacks o soumak, karamanie e simili;
 
@@ -40,11 +40,9 @@ prevalente con tali filati o tessuti));
 
 15) aeromobili con potenza installata inferiore a 600 HP;
 
-16) ((autovetture ed autoveicoli di cui all'articolo 26, lettere
+16) autovetture ed autoveicoli di cui all'articolo 26, lettere
 
-a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc. esclusi quelli adibiti ad uso pubblico; motocicli per uso privato con motore di cilindrata superiore a 500 cc.;))
-
-((9))
+a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc. esclusi quelli adibiti ad uso pubblico; motocicli per uso privato con motore di cilindrata superiore a 500 cc.; (9)
 
 17) tabacchi lavorati;
 
@@ -54,9 +52,9 @@ a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con 
 
 20) cioccolata ed altre preparazioni alimentari contenenti cacao, in confezioni di pregio; (1)
 
-21) ((vini spumanti a denominazione di origine la cui
+21) vini spumanti a denominazione di origine la cui
 
-regolamentazione obbliga alla preparazione mediante fermentazione naturale in bottiglia)).
+regolamentazione obbliga alla preparazione mediante fermentazione naturale in bottiglia.
 
 22) apparecchi fotografici, apparecchi o dispositivi per la
 
@@ -86,13 +84,11 @@ registrazioni analoghe; cilindri, cere, film, fili,
 
 ecc., preparati per la registrazione o registrati; matrici e forme galvaniche per la fabbricazione dei dischi (v.d. ex 92.12). (4)
 
-27) gin e acqueviti, escluse quelle di vino, di vinacce e di
+((27) gin; acqueviti a denominazione di origine o di provenienza,
 
-frutta. ((9))
+regolamentate e tutelate con norme specifiche sul territorio di produzione)). (9) ((13))
 
-(1) Si considerano confezioni di pregio quelle realizzate con
-
-impiego di prodotti compresi nella presente tabella.
+(1) Si considerano confezioni di pregio quelle realizzate con impiego di prodotti compresi nella presente tabella.
 
 Visto, il Presidente del Consiglio dei Ministri
 
@@ -113,3 +109,9 @@ AGGIORNAMENTO (9)
 Il D.L. 18 marzo 1976, n.46, convertito con modificazioni dalla L. 10 maggio 1976, n. 249, ha disposto (con l'art. 30, comma 1) che "per le cessioni e le importazioni delle autovetture e degli autoveicoli di cui al n. 16 della tabella B allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del 35 per cento".
 
 Ha inoltre disposto (con l'art. 30, comma 1) che "Per le cessioni e le importazioni di acqueviti di vino, di vinacce e di frutta l'aliquota dell'imposta sul valore aggiunto e' elevata dal dodici al diciotto per cento; per le altre acqueviti e per il gin di cui all'articolo 27 della tabella B allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota e' elevata dal trenta al trentacinque per cento".
+
+---------------
+
+AGGIORNAMENTO (13)
+
+Il D.L. 4 marzo 1977, n. 58, convertito senza modificazioni dalla L. 9 maggio 1977, n. 183, ha disposto (con l'art. 1) che "Per le cessioni e le importazioni di acqueviti diverse da quelle indicate nel n. 27) della tabella B allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, l'aliquota dell'imposta sul valore aggiunto e' stabilita nella misura del diciotto per cento".
