@@ -1,10 +1,8 @@
 Art. 54-bis.
 
-(((Liquidazione dell'imposta dovuta in base
+(Liquidazione dell'imposta dovuta in base
 
-alle dichiarazioni) ))
-
-((
+alle dichiarazioni)
 
 1.
 
@@ -28,10 +26,8 @@ controllare la rispondenza con la dichiarazione e la tempestivita' dei versament
 
 3.
 
-Quando dai controlli automatici eseguiti emerge un risultato diverso rispetto a quello indicato nella dichiarazione, l'esito della liquidazione e' comunicato ai sensi e per gli effetti di cui al comma 6 dell'articolo 60 al contribuente, nonche' per evitare la reiterazione di errori e per consentire la regolarizzazione degli aspetti formali e la segnalazione all'amministrazione di eventuali dati ed elementi non considerati nella liquidazione.
+Quando dai controlli automatici eseguiti emerge un risultato diverso rispetto a quello indicato nella dichiarazione, l'esito della liquidazione e' comunicato ai sensi e per gli effetti di cui al comma 6 dell'articolo 60 al contribuente, nonche' per evitare la reiterazione di errori e per consentire la regolarizzazione degli aspetti formali ((...)).((Qualora a seguito della comunicazione il contribuente rilevi eventuali dati o elementi non considerati o valutati erroneamente nella liquidazione dei tributi, lo stesso puo' fornire i chiarimenti necessari all'amministrazione finanziaria entro i trenta giorni successivi al ricevimento della comunicazione.))
 
 4.
 
 I dati contabili risultanti dalla liquidazione prevista dal presente articolo si considerano, a tutti gli effetti, come dichiarati dal contribuente.
-
-))
