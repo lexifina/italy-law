@@ -40,9 +40,9 @@ prevalente con tali filati o tessuti;
 
 15) aeromobili con potenza installata inferiore a 600 HP;
 
-16) autovetture ed autoveicoli di cui all'articolo 26, lettere
+((16) autovetture ed autoveicoli di cui all'articolo 26,
 
-a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc. esclusi quelli adibiti ad uso pubblico; motocicli per uso privato con motore di cilindrata superiore a ((350)) cc.; (9)
+lettere a) e c) del decreto del Presidente della Repubblica 15 giugno 1959, n. 393, con motore di cilindrata superiore a 2000 cc, esclusi quelli adibiti ad uso pubblico e quelli con motori diesel fino a 2500 cc; motocicli per uso privato con motore di cilindrata superiore a 350 cc)); (9)
 
 17) tabacchi lavorati;
 
@@ -86,7 +86,7 @@ ecc., preparati per la registrazione o registrati; matrici e forme galvaniche pe
 
 27) gin; acqueviti a denominazione di origine o di provenienza,
 
-regolamentate e tutelate con norme specifiche sul territorio di produzione)). (9) (13)
+regolamentate e tutelate con norme specifiche sul territorio di produzione.
 
 (9) (13)
 
