@@ -1,8 +1,6 @@
 Art. 109-bis.
 
-(( (Regime forfetario degli enti non commerciali) ))
-
-((
+(Regime forfetario degli enti non commerciali)
 
 1.
 
@@ -14,7 +12,7 @@ attivita' di prestazioni di servizi:
 
 1) fino a lire 30.000.000, coefficiente 15 per cento;
 
-2) da lire 30.000.001 a lire 360.000.000, coefficiente 25 per cento;
+2) da lire 30.000.001 a lire 360.000.000, coefficiente 25 per cento; ((108))
 
 b)
 
@@ -36,12 +34,18 @@ Il regime forfetario previsto nel presente articolo si estende di anno in anno q
 
 L'opzione e' esercitata nella dichiarazione annuale dei redditi ed ha effetto dall'inizio del periodo d'imposta nel corso del quale e' esercitata fino a quando non e' revocata e comunque per un triennio. La revoca dell'opzione e' effettuata nella dichiarazione annuale dei redditi ed ha effetto dall'inizio del periodo d'imposta nel corso del quale la dichiarazione stessa e' presentata.
 
-5. Gli enti che intraprendono l'esercizio d'impresa commerciale esercitano l'opzione nella dichiarazione da presentare ai sensi dell'articolo 35 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni.))
+5.
 
-((78))
+Gli enti che intraprendono l'esercizio d'impresa commerciale esercitano l'opzione nella dichiarazione da presentare ai sensi dell'articolo 35 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni. (78)
 
 ---------------
 
 AGGIORNAMENTO (78)
 
 Il D.Lgs. 4 dicembre 1997, n. 460 ha disposto (con l'art. 30, comma 1) che "Le disposizioni del presente decreto entrano in vigore il 1 gennaio 1998 e, relativamente alle imposte sui redditi, si applicano a decorrere dal periodo d'imposta successivo a quello in corso alla data del 31 dicembre 1997".
+
+---------------
+
+AGGIORNAMENTO (108)
+
+Il D.P.R. 12 aprile 2001, n.222 ha disposto (con l'art 4, comma 1) che "Il limite di L. 360.000.000 di cui all'articolo 109-bis, comma 1, lettera a), n. 2), del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, relativo al coefficiente di redditivita' che gli enti non commerciali che effettuano prestazioni di servizi adottano qualora optino per la determinazione forfetaria del reddito, per effetto dell'articolo 1, si intende elevato a L. 600.000.000".
