@@ -1,8 +1,6 @@
 Art. 204-bis.
 
-(( (Ricorso al giudice di pace). ))
-
-((
+(Ricorso al giudice di pace).
 
 1.
 
@@ -14,7 +12,7 @@ Il ricorso e' proposto secondo le modalita' stabilite dall'articolo 22 della leg
 
 3.
 
-All'atto del deposito del ricorso, il ricorrente deve versare presso la cancelleria del giudice di pace, a pena di inammissibilita' del ricorso, una somma pari alla meta' del massimo edittale della sanzione inflitta dall'organo accertatore. Detta somma, in caso di accoglimento del ricorso, e' restituita al ricorrente.
+All'atto del deposito del ricorso, il ricorrente deve versare presso la cancelleria del giudice di pace, a pena di inammissibilita' del ricorso, una somma pari alla meta' del massimo edittale della sanzione inflitta dall'organo accertatore. Detta somma, in caso di accoglimento del ricorso, e' restituita al ricorrente. ((62))
 
 4.
 
@@ -40,4 +38,8 @@ In caso di rigetto del ricorso, il giudice di pace non puo' escludere l'applicaz
 
 Le disposizioni di cui ai commi 2, 5, 6 e 7 si applicano anche nei casi di cui all'articolo 205.
 
-))
+--------------
+
+AGGIORNAMENTO (62)
+
+La Corte Costituzionale, con sentenza 5-8 aprile 2004, n. 114 (in G.U. 1a s.s. 14/4/2004, n. 15) ha dichiarato l'illegittimita' costituzionale del comma 3 del presente articolo.
