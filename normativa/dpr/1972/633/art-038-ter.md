@@ -2,7 +2,7 @@ Art. 38-ter.
 
 Esecuzione dei rimborsi a soggetti non residenti.
 
-I soggetti domiciliati e residenti negli Stati membri della Comunita' economica europea, senza stabile organizzazione in Italia e senza rappresentante nominato ai sensi del secondo comma dell'art. 17, assoggettati all'imposta nello Stato in cui hanno il domicilio o la residenza, che non hanno effettuato operazioni in Italia, ad eccezione delle prestazioni di trasporto e relative prestazioni accessorie non imponibili ai sensi dell'art. 9, nonche' delle prestazioni indicate all'art. 7, quarto comma, lettera e), possono ottenere, in relazione a periodi inferiori all'anno, il rimborso dell'imposta, se detraibile a norma dell'art. 19, relativa ai beni mobili e ai servizi importati o acquistati, sempreche' di importo complessivo non inferiore a lire trecentonovantottomila. Se l'importo complessivo relativo ai periodi infrannuali risulta inferiore a lire trecentonovantottomila il rimborso spetta annualmente, sempreche' di importo non inferiore a lire cinquantamila.
+I soggetti domiciliati e residenti negli Stati membri della Comunita' economica europea, senza stabile organizzazione in Italia e senza rappresentante nominato ai sensi del secondo comma dell'art. 17, assoggettati all'imposta nello Stato in cui hanno il domicilio o la residenza, che non hanno effettuato operazioni in Italia, ad eccezione delle prestazioni di trasporto e relative prestazioni accessorie non imponibili ai sensi dell'art. 9, nonche' delle prestazioni indicate all'art. 7, quarto comma, lettera e), possono ottenere, in relazione a periodi inferiori all'anno, il rimborso dell'imposta, se detraibile a norma dell'art. 19, relativa ai beni mobili e ai servizi importati o acquistati, sempreche' di importo complessivo non inferiore a ((duecento euro)). Se l'importo complessivo relativo ai periodi infrannuali risulta inferiore a ((duecento euro)) il rimborso spetta annualmente, sempreche' di importo non inferiore a ((venticinque euro)).((102))
 
 La disposizione del primo comma si applica, a condizione di reciprocita', anche agli operatori economici domiciliati e residenti in Stati non appartenenti alla Comunita' economica europea, ma limitatamente all'imposta relativa agli acquisti e importazioni di beni e servizi inerenti alla loro attivita'.
 
@@ -21,3 +21,9 @@ L'adeguamento degli ammontari di riferimento previsti nel primo comma e' dispost
 AGGIORNAMENTO (29)
 
 Il D.P.R. 30 dicembre 1981, n.793 ha disposto (con l'art. 27, comma 2) che il le disposizioni che riguardno i rimborsi ai soggetti non residenti hanno effetto dal 1 gennaio 1981.
+
+---------------
+
+AGGIORNAMENTO (102)
+
+Il Decreto 18 febbraio 1999, (in G.U. 11/3/1999, n. 58), ha disposto (con l'art. 1, comma 1) che le presenti modifiche si applicano a decorrere dal 1 gennaio 1999.
