@@ -4,7 +4,7 @@ Art. 110-bis.
 
 1.
 
-Dall'imposta lorda si detrae, fino alla concorrenza del suo ammontare, un importo pari al ((22 per cento)) degli oneri indicati alle lettere a ), g ), h ) e i) del comma 1 dell'articolo 13-bis. La detrazione spetta a condizione che i predetti oneri non siano deducibili nella determinazione dei singoli redditi che concorrono a formare il reddito complessivo. In caso di rimborso degli oneri per i quali si e' fruito della detrazione l'imposta dovuta per il periodo nel quale l'ente ha conseguito il rimborso e' aumentata di un importo pari al ((22 per cento)) dell'onere rimborsato. (48) ((52))
+Dall'imposta lorda si detrae, fino alla concorrenza del suo ammontare, un importo pari al 22 per cento degli oneri indicati alle lettere a ), g ), h ) ((, h-bis))) e i) del comma 1 dell'articolo 13-bis. La detrazione spetta a condizione che i predetti oneri non siano deducibili nella determinazione dei singoli redditi che concorrono a formare il reddito complessivo. In caso di rimborso degli oneri per i quali si e' fruito della detrazione l'imposta dovuta per il periodo nel quale l'ente ha conseguito il rimborso e' aumentata di un importo pari al 22 per cento dell'onere rimborsato. (48) (52) ((73))
 
 ---------------
 
@@ -17,3 +17,9 @@ Il D.L. 31 maggio 1994, n. 330, convertito con modificazioni dalla L. 27 luglio 
 AGGIORNAMENTO (52)
 
 Il D.L. 23 febbraio 1995, n. 41 convertito con modificazioni dalla L. 22 marzo 1995, n. 85 ha disposto (con l'art. 18, comma 2) che le presenti modifiche "si applicano agli oneri sostenuti dal periodo di imposta in corso alla data di entrata in vigore del presente decreto".
+
+---------------
+
+AGGIORNAMENTO (73)
+
+La L. 8 ottobre 1997, n. 352 ha disposto (con l'art. 2, comma 11) che le presenti modifiche "si applicano dal periodo di imposta successivo a quello in corso alla data di entrata in vigore della presente legge".
