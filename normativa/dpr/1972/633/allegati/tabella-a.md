@@ -32,7 +32,7 @@ PRODOTTI AGRICOLI E ITTICI
 
 13) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti; altre piante e radici vive, comprese le talee e le marze (v. d. 06.01 - 06.02);
 
-14) fiori e boccioli di fiori, recisi, per mazzi o per ornamenti, freschi; fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v. d. ex 06.03 - ex 06.04);(10)((11))
+14) fiori e boccioli di fiori, recisi, per mazzi o per ornamenti, freschi; fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v. d. ex 06.03 - ex 06.04);(10)
 
 15) ortaggi e piante mangerecce, esclusi i tartufi, freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato (v. d. ex 07.01 - ex 07.03);
 
@@ -78,7 +78,7 @@ d. ex 14.01 - ex 14.03);
 
 35) mosti di uva parzialmente fermentati anche mutizzati con metodi diversi dalla aggiunta di alcole; mosti di uve fresche anche mutizzati con alcole (v.d. ex 20.07 - 22.04 - ex 22.05);
 
-36) vini di uve fresche con esclusione di quelli liquorosi ed alcoolizzati e di quelli contenenti piu' del ventuno per cento in volume di alcole (v.d. ex 22.05);(10)((11))
+36) vini di uve fresche con esclusione di quelli liquorosi ed alcoolizzati e di quelli contenenti piu' del ventuno per cento in volume di alcole (v.d. ex 22.05);(10) (11)
 
 37) sidro, sidro di pere e idromele (v. d. ex 22.07);
 
@@ -194,11 +194,11 @@ ALTRI PRODOTTI
 
 37) melassi destinati all'alimentazione umana od animale (v. d. ex 17.03);
 
-38) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10)((11))
+38) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10) (11)
 
-39) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10)((11))
+39) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10) (11)
 
-40) preparazioni alimentari contenenti cacao in confezioni di carta, cartone, plastica, banda stagnata, alluminio o vetro (ex v.d. 18.06);(10)((11))
+40) preparazioni alimentari contenenti cacao in confezioni di carta, cartone, plastica, banda stagnata, alluminio o vetro (ex v.d. 18.06);(10) (11)
 
 41) estratti di malto (v. d. 19.01);
 
@@ -228,7 +228,7 @@ d. 19.08);
 
 53) frutta altrimenti preparate o conservate, anche con aggiunta di zuccheri (v. d. ex 20.06);
 
-54) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10)((11))
+54) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10) (11)
 
 55) cicoria torrefatta ed altri succedanei torrefatti del caffe' e loro estratti (v. d. 21.01);
 
@@ -242,9 +242,9 @@ d. 19.08);
 
 60) preparazioni alimentari varie (v. d. 21.07);
 
-61) acqua (v.d. ex 22.01);(10)((11))
+61) acqua (v.d. ex 22.01);(10) (11)
 
-62) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10)((11))
+62) NUMERO SOPPRESSO DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249;(10) (11)
 
 63) birra (v. d. 22.03);
 
@@ -294,21 +294,21 @@ d. 23.03);
 
 85) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali.
 
-86) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti e apparecchi di protesi dentaria, oculistica e simili; apparecchi per facilitare l'audizione ai sordi; oggetti e apparecchi per fratture (docce, stecche e simili) (v.d. 9019);(10)((11))
+86) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti e apparecchi di protesi dentaria, oculistica e simili; apparecchi per facilitare l'audizione ai sordi; oggetti e apparecchi per fratture (docce, stecche e simili) (v.d. 9019);(10) (11)
 
 PARTE III
 
 SERVIZI
 
-1) spettacoli sportivi di cui alla legge 5 dicembre 1975, n. 656, e teatrali elencati al n. 4 della tariffa annessa al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, ivi compresi gli spettacoli di burattini e marionette ovunque tenuti e le attivita' circensi e dello spettacolo viaggiante;(10)((11)) (1)
+((1) spettacoli cinematografici, spettacoli sportivi di cui alla legge 5 dicembre 1975, n. 656, e teatrali elencati al n. 4 della tariffa annessa al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, ivi compresi gli spettacoli di burattini e marionette ovunque tenuti e le attivita' circensi e dello spettacolo viaggiante;))(1) ((22))
 
 2) servizi delle radiodiffusioni circolari; (2)
 
 3) servizi telefonici per utenze private, compresi quelli resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
 
-4) prestazioni rese ai clienti alloggiati nelle aziende alberghiere, escluse quelle classificate di lusso, e nei parchi di campeggio.(10)((11))
+4) prestazioni rese ai clienti alloggiati nelle aziende alberghiere, escluse quelle classificate di lusso, e nei parchi di campeggio.(10) (11)
 
-(1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10)((11))
+(1) NOTA SOPPRESSA DAL D.L. 18 MARZO 1976, N. 46, CONVERTITO CON MODIFICAZIONI DALLA L. 10 MAGGIO 1976, N. 249.(10) (11)
 
 (2) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari, in luogo dell'imposta generale sull'entrata e sulla medesima base imponibile, a norma degli articoli 22 e 24. I canoni di abbonamento sono riscossi dall'ente concessionario, o per suo conto, ferme restando per quanto concerne le sanzioni e la riscossione coattiva, le disposizioni degli articoli 19 e seguenti del regio decreto-legge 21 febbraio 1938, n. 246, convertito nella legge 4 giugno 1938, n. 880 e successive modificazioni.
 
@@ -335,3 +335,9 @@ Il D.L. 18 marzo 1976, n. 46, convertito con modificazioni dalla L.10 maggio 197
 AGGIORNAMENTO (11)
 
 Il D.L. 8 ottobre 1976, n. 691 convertito con modificazioni dalla L. 30 novembre 1976, n. 786, nel modificare l'art. 36, comma 1 del D.L. 18 marzo 1976, n. 46, convertito con modificazioni dalla L.10 maggio 1976, n. 249, ha conseguentemente disposto (con l'art. 5, comma 1) che "Il termine del 31 dicembre 1977 di cui al comma premesso all'art. 36 del decreto-legge 18 marzo 1976, n. 46, con l'art. 1 della legge di conversione 10 maggio 1976, n. 249, e' soppresso limitatamente alle disposizioni concernenti l'imposta di consumo sul gas metano per autotrazione."
+
+---------------
+
+AGGIORNAMENTO (22)
+
+La L. 5 gennaio 1979, n. 1 ha disposto (con l'articolo unico, comma 1) che la presente modifica decorre a partire dal 1 gennaio 1979.
