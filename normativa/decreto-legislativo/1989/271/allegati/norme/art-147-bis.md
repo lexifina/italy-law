@@ -1,7 +1,45 @@
 Art. 147-bis.
 
-(( (Esame delle persone che collaborano con la giustizia).
+(( (Esame delle persone che collaborano con la giustizia e degli imputati di reato connesso).
 
-1. Nei confronti delle persone ammesse, in base alla legge, a programmi o misure di protezione, il giudice o in caso di urgenza il presidente, anche di ufficio, puo' disporre che l'esame in dibattimento si svolga con le necessarie cautele volte alla tutela della persona sottoposta all'esame. Ove siano disponibili strumenti tecnici idonei a consentire il collegamento audiovisivo, l'esame puo' svolgersi a distanza secondo modalita' tali da assicurare la contestuale visibilita' delle persone presenti nel luogo ove la persona sottoposta all'esame si trova. In tal caso, un ausiliario del giudice o altro pubblico ufficiale autorizzato e' presente nel luogo dove si trova la persona sottoposta all'esame e attesta l'identita' di essa dando atto delle cautele adottate per assicurare la genuinita' dell'esame.
+1. L'esame in dibattimento delle persone ammesse, in base alla legge, a programmi o misure di protezione anche di tipo urgente o provvisorio si svolge con le cautele necessarie alla tutela della persona sottoposta all'esame, determinate, d'ufficio ovvero su richiesta di parte o dell'autorita' che ha disposto il programma o le misure di protezione, dal giudice o, nei casi di urgenza, dal
 
-2. Le modalita' di cui al comma 1 possono essere adottate, a richiesta di parte, per l'esame della persona di cui e' stata disposta la nuova assunzione a norma dell'articolo 495, comma 1, del codice, ovvero nel caso di gravi difficolta' ad assicurare la comparizione della persona che deve essere sottoposta ad esame)).
+presidente del tribunale o della corte di assise.
+
+2. Ove siano disponibili strumenti tecnici idonei, il giudice o il presidente, sentite le parti, puo' disporre, anche d'ufficio, che l'esame si svolga a distanza, mediante collegamento audiovisivo che assicuri la contestuale visibilita' delle persone presenti nel luogo dove la persona sottoposta ad esame si trova. In tal caso, un ausiliario abilitato ad assistere il giudice in udienza, designato dal giudice o, in caso di urgenza, dal presidente, e' presente nel luogo ove si trova la persona sottoposta ad esame e ne attesta le generalita', dando atto della osservanza delle disposizioni contenute nel presente comma nonche' delle cautele adottate per assicurare la regolarita' dell'esame con riferimento al luogo ove egli si trova.
+
+Delle operazioni svolte l'ausiliario redige verbale a norma
+
+dell'articolo 136 del codice.
+
+3. Salvo che il giudice ritenga assolutamente necessaria la presenza della persona da esaminare, l'esame si svolge a distanza
+
+secondo le modalita' previste dal comma 2 nei seguenti casi:
+
+a) quando le persone ammesse, in base alla legge, a programmi o misure di protezione sono esaminate nell'ambito di un processo per taluno dei delitti indicati dall'articolo 51, comma 3-bis, del
+
+codice;
+
+b) quando nei confronti della persona sottoposta ad esame e' stato emesso il decreto di cambiamento delle generalita' di cui all'articolo 3 del decreto legislativo 29 marzo 1993, n. 119; in tale caso, nel procedere all'esame, il giudice o il presidente si uniforma a quanto previsto dall'articolo 6, comma 6, del medesimo decreto legislativo e dispone le cautele idonee ad evitare che il volto della
+
+persona sia visibile;
+
+c) quando, nell'ambito di un processo per taluno dei delitti previsti dall'articolo 51, comma 3-bis, del codice, devono essere esaminate le persone indicate nell'articolo 210 del codice nei cui confronti si procede per uno dei delitti di cui al medesimo articolo 51, comma 3-bis, anche se vi e' stata separazione dei procedimenti.
+
+4. Se la persona da esaminare deve essere assistita da un difensore si applicano le disposizioni previste dall'articolo 146-bis, commi 3,
+
+4 e 6.
+
+5. Le modaiita' di cui al comma 2 possono essere altresi' adottate, a richiesta di parte, per l'esame della persona di cui e' stata disposta la nuova assunzione a norma dell'articolo 495, comma 1, del codice, o quando vi siano gravi difficolta' ad assicurare la
+
+comparizione della persona da sottoporre ad esame.))
+
+((27))
+
+----------------
+
+AGGIORNAMENTO (27)
+
+La L. 7 gennaio 1998, n. 11 ha disposto (con l'art. 6, comma 1) che
+
+la suddetta modifica ha efficacia dal 31 dicembre 2000.
