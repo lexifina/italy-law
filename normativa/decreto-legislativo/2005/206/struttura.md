@@ -1,0 +1,51 @@
+- Parte I DISPOSIZIONI GENERALI - - Titolo I DISPOSIZIONI GENERALI E FINALITA' (Art. 1.)
+
+- Parte II EDUCAZIONE, INFORMAZIONE, PUBBLICITA' - - Titolo I EDUCAZIONE DEL CONSUMATORE (Art. 4.)
+
+- Titolo II INFORMAZIONI AI CONSUMATORI Capo I Disposizioni Generali (Art. 5.)
+
+- Capo II Indicazione dei prodotti (Art. 6.)
+
+- Capo III Particolari modalita' di informazione Sezione I Indicazione dei prezzi per unita' di misura (Art. 13.)
+
+- Titolo III PUBBLICITA' E ALTRE COMUNICAZIONI COMMERCIALI Capo I Disposizioni generali (Art. 18.)
+
+- Capo II Caratteri della pubblicita' Sezione I Pubblicita' ingannevole e comparativa (Art. 19.)
+
+- Capo III Particolari modalita' della comunicazione pubblicitaria Sezione I Rafforzamento della tutela del consumatore in materia di televendite (Art. 28.)
+
+- Parte III IL RAPPORTO DI CONSUMO - - Titolo I DEI CONTRATTI DEL CONSUMATORE IN GENERALE (Art. 33.)
+
+- Titolo II ESERCIZIO DELL'ATTIVITA' COMMERCIALE Capo I Disposizioni generali (Art. 39.)
+
+- Capo II Promozione delle vendite Sezione I Credito al consumo (Art. 40.)
+
+- Titolo III MODALITA' CONTRATTUALI (Art. 44.)
+
+- Capo I Particolari modalita' di conclusione del contratto Sezione I Contratti negoziati fuori dei locali commerciali (Art. 45.)
+
+- Sezione II Contratti a distanza (Art. 50.)
+
+- Sezione III Disposizioni comuni (Art. 62.)
+
+- Sezione IV Diritto di recesso (Art. 64.)
+
+- Capo II Commercio elettronico (Art. 68.)
+
+- Titolo IV DISPOSIZIONI RELATIVE A SINGOLI CONTRATTI Capo I Contratti relativi all'acquisizione di un diritto di godimento ripartito di beni immobili (Art. 69.)
+
+- Capo II Servizi turistici (Art. 82.)
+
+- Titolo V EROGAZIONE DI SERVIZI PUBBLICI Capo I Servizi pubblici (Art. 101.)
+
+- Parte IV SICUREZZA E QUALITA' - - Titolo I SICUREZZA DEI PRODOTTI (Art. 102.)
+
+- Titolo II RESPONSABILITA' PER DANNO DA PRODOTTI DIFETTOSI (Art. 114.)
+
+- Titolo III GARANZIA LEGALE DI CONFORMITA' E GARANZIE COMMERCIALI PER I BENI DI CONSUMO Capo I Della vendita dei beni di consumo (Art. 128.)
+
+- Parte V ASSOCIAZIONI DEI CONSUMATORI E ACCESSO ALLA GIUSTIZIA - - Titolo I LE ASSOCIAZIONI RAPPRESENTATIVE A LIVELLO NAZIONALE (Art. 136.)
+
+- Titolo II LE AZIONI INIBITORIE E L'ACCESSO ALLA GIUSTIZIA (Art. 139.)
+
+- Parte VI DISPOSIZIONI FINALI - - - - (Art. 142.)
