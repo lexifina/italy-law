@@ -212,7 +212,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-41-bis prestazioni socio-sanitarie, educative, comprese quelle di assistenza domiciliare o ambulatoriale o in comunita' e simili o ovunque rese, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale; ((131))
+41-bis prestazioni socio-sanitarie, educative, comprese quelle di assistenza domiciliare o ambulatoriale o in comunita' e simili o ovunque rese, in favore degli anziani ed inabili adulti, di tossicodipendenti e malati di AIDS, degli handicappati psicofisici, dei minori, anche coinvolti in situazioni di disadattamento e di devianza, rese da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e di convenzioni in generale; (131)
 
 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche;
 
@@ -440,7 +440,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 102) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-103) energia elettrica per uso domestico; energia elettrica e gas per uso di imprese estrattive, agricole e manifatturiere comprese le imprese poligrafiche, editoriali e simili; energia elettrica fornita ai clienti grossisti di cui all'articolo 2, comma 5, del decreto legislativo 16 marzo 1999, n. 79; gas, gas metano e gas petroliferi liquefatti, destinati ad essere immessi direttamente nelle tubazioni delle reti di distribuzione per essere successivamente erogati, ovvero destinati ad imprese che li impiegano per la produzione di energia elettrica;
+103) energia elettrica per uso domestico; energia elettrica e gas per uso di imprese estrattive, agricole e manifatturiere comprese le imprese poligrafiche, editoriali e simili; ((energia elettrica per il funzionamento degli impianti irrigui, di sollevamento e di scolo delle acque, utilizzati dai consorzi di bonifica e di irrigazione;)) energia elettrica fornita ai clienti grossisti di cui all'articolo 2, comma 5, del decreto legislativo 16 marzo 1999, n. 79; gas, gas metano e gas petroliferi liquefatti, destinati ad essere immessi direttamente nelle tubazioni delle reti di distribuzione per essere successivamente erogati, ovvero destinati ad imprese che li impiegano per la produzione di energia elettrica;((136))
 
 104) oli minerali greggi, oli combustibili ed estratti aromatici impiegati per generare, direttamente o indirettamente, energia elettrica, purche' la potenza installata non sia inferiore ad 1 Kw; oli minerali greggi, oli combustibili (ad eccezione degli oli combustibili fluidi per riscaldamento) e terre da filtro residuate dalla lavorazione degli oli lubrificanti, contenenti non piu' del 45 per cento in peso di prodotti petrolici, da usare direttamente come combustibili nelle caldaie e nei forni; oli combustibili impiegati per produrre direttamente forza motrice con motori fissi in stabilimenti industriali, agricolo-industriali, laboratori, cantieri di costruzione; oli combustibili diversi da quelli speciali destinati alla trasformazione in gas da immettere nelle reti cittadine di distribuzione; oli minerali non raffinati provenienti dalla distillazione primaria del petrolio naturale greggio o dalle lavorazioni degli stabilimenti che trasformano gli oli minerali in prodotti chimici di natura diversa, aventi punto di infiammabilita' (in vaso chiuso) inferiore a 55 C, nei quali il distillato a 225 C sia inferiore al 95 per cento in volume ed a 300 C sia almeno il 90 per cento in volume, destinati alla trasformazione in gas da immettere nelle reti cittadine di distribuzione;
 
@@ -484,7 +484,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 123-bis) servizi telefonici resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
 
-123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite ivi comprese le trasmissioni televisive punto-punto; (90)
+123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite ivi comprese le trasmissioni televisive punto-punto ((, con esclusione dei corrispettivi dovuti per la ricezione di programmi di contenuto pornografico)); (90)
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -687,3 +687,9 @@ La L. 21 novembre 2000, n. 342 ha disposto:
 AGGIORNAMENTO (131)
 
 La L. 30 dicembre 2004, n. 311 ha disposto (con l'art. 1, comma 467) che "Al numero 41-bis) della tabella A, parte seconda, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, sono ricomprese, a decorrere dal 1 gennaio 2005, anche le prestazioni di cui ai numeri 18), 19), 20) e 21) dell'articolo 10 del predetto decreto n. 633 del 1972, e successive modificazioni, rese, in favore dei soggetti indicati nel medesimo numero 41-bis) da cooperative e loro consorzi, sia direttamente che in esecuzione di contratti di appalto e convenzioni in genere. Resta salva la facolta' per le cooperative sociali di cui alla legge 8 novembre 1991, n. 381, di optare per la previsione di maggior favore ai sensi dell'articolo 10, comma 8, del decreto legislativo 4 dicembre 1997, n. 460. Le agevolazioni di cui al presente comma sono concesse nel limite di spesa di 10 milioni di euro annui. Il Ministro dell'economia e delle finanze provvede, con propri decreti, a dare attuazione al presente comma".
+
+--------------
+
+AGGIORNAMENTO (136)
+
+La L. 23 dicembre 2005, n. 266 ha disposto (con l'art. 1, comma 42) che l'efficacia della presente modifica e' subordinata alla preventiva approvazione da parte della Commissione europea ai sensi dell'articolo 88, paragrafo 3, del Trattato istitutivo della Comunita' europea.
