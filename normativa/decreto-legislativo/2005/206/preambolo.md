@@ -40,7 +40,7 @@ Visto il decreto legislativo 25 febbraio 2000, n. 67, recante attuazione della d
 
 Visto il decreto legislativo 25 febbraio 2000, n. 84, recante attuazione della direttiva 98/6/CE relativa alla protezione dei consumatori, in materia di indicazione dei prezzi offerti ai medesimi;
 
-Visto il decreto legislativo 28 luglio 2000, n. 253, recante attuazione della direttiva 97/5/CEE sui bonifici transfrontalieri;
+Visto il decreto legislativo 28 luglio 2000, n. 253, recante ((attuazione della direttiva 97/5/CE)) sui bonifici transfrontalieri;
 
 Visto il decreto del Presidente della Repubblica 6 aprile 2001, n. 218, regolamento recante disciplina delle vendite sottocosto, a norma dell'articolo 15, comma 8, del decreto legislativo 31 marzo 1998, n. 114;
 
