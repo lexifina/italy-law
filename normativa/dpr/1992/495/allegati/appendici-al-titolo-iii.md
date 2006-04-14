@@ -194,7 +194,7 @@ APPENDICE IV - Art. 225
 
 Colore |N.ro| Posizione| Sup. minima | Angolo | Angoli
 
-del | | | di ciascun |divergente| di
+del | | | di ciascun |divergente | di
 
 dispositivo| | | dispositivo | | incidenza
 
@@ -212,25 +212,27 @@ Rosso | 1 | Post. | 25 |(Piu' o Meno)|30 | 20 | 12
 
 | | | |-------------|-------------
 
-| | | |(Piu' o Meno)| 6 | 3 | 2
+| | | |(Piu' o Meno)| 6| 3 | 2
 
 | | | | 2 | | |
 
 -----------|----|----------|---------------|-------------|---|----|----
 
-| 4 | Pedali | |(Piu' o Meno)|20 | 12 | 5
+| 4 | Pedali | |(Piu' o Meno)| 20| 12 | 5
 
 |----|----------| | 20' | | |
 
 Giallo | | | 8 |-------------|---|----|----
 
-| 4 | Laterale | |(Piu' o Meno)| 4 | 3 | 2
+| 4 | Laterale | |(Piu' o Meno)| 4| 3 | 2
 
 | | | | 2 | | |
 
 -----------|----|----------|---------------|-------------|---|----|----
 
-2. Il materiale riflettente dei dispositivi a luce rossa illuminato con luce bianca della temperatura di colore pari a 2848 gradi K (gradi assoluti) deve riflettere luce avente le seguenti coordinate colorimetriche:
+2. Il materiale riflettente dei dispositivi a luce rossa illuminato
+
+con luce bianca della temperatura di colore pari a 2848 gradi K (gradi assoluti) deve riflettere luce avente le seguenti coordinate colorimetriche:
 
 X = 0,652 (Compreso) 0,648
 
@@ -500,7 +502,11 @@ giallo | |
 
 -----------|-----|---------------------------------------------------
 
-3. Le modalita' di prova del segnale mobile plurifunzionale, anche ai fini del rispetto di quanto prescritto ai commi 5 ed 8 dell'articolo 230 sono stabilite dal Ministero dei trasporti e della navigazione - Direzione generale della M.C.T.C.
+3. Le modalita' di prova del segnale mobile plurifunzionale, anche ai fini del rispetto di quanto prescritto ai commi 5 ed 8
+
+dell'articolo 230 sono stabilite dal Ministero dei trasporti e
+
+della navigazione - Direzione generale della M.C.T.C.
 
 APPENDICE VII - Art. 233
 
@@ -758,7 +764,9 @@ carburante carburante
 
 di protezione autocarri
 
-6.1.5. Supporto della ruota di 6.1.5. Sicurezza del dispositivo scorta di accoppiamento (se del caso)
+6.1.5. Supporto della ruota di 6.1.5. Sicurezza del dispositivo
+
+scorta di accoppiamento (se del caso)
 
 6.1.6. Dispositivo di accoppiamento dei
 
@@ -1278,6 +1286,8 @@ Avellino AV
 
 Bari BA
 
+((Barletta - Andria-Trani BT))
+
 Belluno BL
 
 Benevento BN
@@ -1319,6 +1329,8 @@ Crotone KR
 Cuneo CN
 
 Enna EN
+
+((Fermo FM))
 
 Ferrara FE
 
@@ -1369,6 +1381,8 @@ Messina ME
 Milano MI
 
 Modena MO
+
+((Monza-Brianza MB))
 
 Napoli NA
 
@@ -1520,7 +1534,13 @@ caratteri alfabetici, la lettera "R" e cinque caratteri
 
 alfanumerici;
 
-l) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)). m) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)). n) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)). o) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)).
+l) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
+
+m) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
+
+n) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
+
+o) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
 
 p) targa EE anteriore e posteriore per autoveicoli (fig.
 
@@ -1570,7 +1590,7 @@ Il presente disciplinare serve a verificare l'idoneita' delle targhe a fondo ret
 
 Il presente disciplinare si applica alle targhe di
 
-immatricolazione, ripetitrici ((...)) e di riconoscimento definite
+immatricolazione, ripetitrici e di riconoscimento definite
 
 dal presente regolamento e realizzate con pellicola retroriflettente applicata su supporto di alluminio.
 
@@ -1600,11 +1620,11 @@ bianco per:
 
 a) le targhe di immatricolazione posteriori ed anteriori degli autoveicoli;
 
-b) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)).
+b) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
 
 c) le targhe di immatricolazione dei motoveicoli;
 
-d) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)).
+d) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
 
 e) le targhe di immatricolazione dei rimorchi;
 
@@ -1616,7 +1636,9 @@ g) le targhe di immatricolazione delle macchine agricole semoventi e trainate;
 
 h) le targhe di immatricolazione delle macchine operatrici semoventi e trainate;
 
-i) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)). l) ((LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474)).
+i) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
+
+l) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
 
 m) le targhe ripetitrici per tutti i veicoli trainati.
 
@@ -1778,19 +1800,21 @@ Bianco | | | | | | 0,35
 
 | y |0,355 |0,305 |0,325 | 0,375 |
 
-Giallo
+---------------------------------------------------------------------
 
-x y
+| x |0,545 |0,487 |0,427 | 0,465 |> o =
 
-0,545 0,454
+Giallo | | | | | | 0,27
 
-0,487 0,423
+| y |0,454 |0,423 |0,483 | 0,534 |
 
-0,427 0,483
+---------------------------------------------------------------------
 
-0,465 0,534
+| x |0,078 |0,150 |0,210 |0,137 |> o =
 
-> o = 0,27
+Blu | | | | | | 0,01
+
+| y |0,171 |0,220 |0,160 |0,038 |
 
 Metodo di prova secondo C.I.E. n. 15.
 
@@ -1848,13 +1872,39 @@ b) 8 cm a caldo (70 (Piu' o Meno) 2 µC).
 
 4.3.2.1. A temperatura ambiente.
 
-4.3.2.1.1. Preparazione dei provini. Un campione di pellicola viene condizionato mediante mantenimento per 4 ore alla pressione di 0,175 bar alla temperatura di 70 µC (Piu' o Meno) 2 µC ed all'umidita' relativa del 65% (Piu' o Meno) 5%. Riportato il campione a temperatura ambiente, si ritagliano due provini delle dimensioni di 3 x 15 cm e si rimuove manualmente il liner senza fare ricorso ad acqua o ad altri solventi. In tale fase si osservera' se il liner si rompe, si lacera ovvero se asporta adesivo dalla superficie della pellicola retroriflettente.
+4.3.2.1.1. Preparazione dei provini. Un campione di pellicola viene condizionato mediante mantenimento per 4 ore alla pressione di
+
+0,175 bar alla temperatura di 70 µC (Piu' o Meno) 2 µC ed
+
+all'umidita' relativa del 65% (Piu' o Meno) 5%. Riportato il
+
+campione a temperatura ambiente, si ritagliano due provini delle dimensioni di 3 x 15 cm e si rimuove manualmente il liner senza
+
+fare ricorso ad acqua o ad altri solventi. In tale fase si
+
+osservera' se il liner si rompe, si lacera ovvero se asporta adesivo dalla superficie della pellicola retroriflettente.
 
 4.3.2.1.2. Si fanno aderire 10 cm di ogni provino ad una lastra di
 
-alluminio a facce lisce, perfettamente pulite e sgrassate e lo si condiziona per temperatura ed umidita' lasciandolo per almeno 48 ore in un ambiente a temperatura di 20 µC (Piu' o Meno) 2 µC ed al 65% (Piu' o Meno) 5% di umidita' relativa. Successivamente si sospende la lastra in posizione orizzontale con i due provini nella superficie inferiore e si applica la forza di 1 daN ad ognuna delle estremita' libere dei provini permettendo loro di pendere liberamente formando un angolo di 90 con la superficie
+alluminio a facce lisce, perfettamente pulite e sgrassate e lo si condiziona per temperatura ed umidita' lasciandolo per almeno 48 ore in un ambiente a temperatura di 20 µC (Piu' o Meno) 2 µC ed al
 
-della lastra in prova. Trascorsi cinque minuti dalla applicazione delle masse, si misura la lunghezza della striscia che si e' distaccata. La prova e' giudicata favorevole se in fase di rimozione del liner non si sono verificate rotture o lacerazioni della pellicola, o asportazioni di adesivo, e se entrambi i provini si sono distaccati dalla lastra per una lunghezza non superiore a 5,00 cm.
+65% (Piu' o Meno) 5% di umidita' relativa. Successivamente si
+
+sospende la lastra in posizione orizzontale con i due provini
+
+nella superficie inferiore e si applica la forza di 1 daN ad
+
+ognuna delle estremita' libere dei provini permettendo loro di
+
+pendere liberamente formando un angolo di 90 con la superficie
+
+della lastra in prova. Trascorsi cinque minuti dalla applicazione delle masse, si misura la lunghezza della striscia che si e'
+
+distaccata. La prova e' giudicata favorevole se in fase di
+
+rimozione del liner non si sono verificate rotture o lacerazioni della pellicola, o asportazioni di adesivo, e se entrambi i
+
+provini si sono distaccati dalla lastra per una lunghezza non superiore a 5,00 cm.
 
 4.3.2.2. A caldo.
 
@@ -1864,9 +1914,21 @@ della lastra in prova. Trascorsi cinque minuti dalla applicazione delle masse, s
 
 4.3.2.2.2 Si fanno aderire 10 cm di ogni provino ad una lastra di
 
-alluminio a facce lisce perfettamente pulite e sgrassate e lo si condiziona per temperatura ed umidita' lasciandolo per almeno 48 ore in un ambiente a temperatura di 20 µC (Piu' o Meno) 2 µC al 65% (Piu' o Meno) 5% di umidita' relativa. Successivamente i provini vengono condizionati per temperatura mediante mantenimento per 4 ore alla temperatura di 70 µC (Piu' o Meno) 2 µC.
+alluminio a facce lisce perfettamente pulite e sgrassate e lo si condiziona per temperatura ed umidita' lasciandolo per almeno 48 ore in un ambiente a temperatura di 20 µC (Piu' o Meno) 2 µC al
 
-Immediatamente dopo l'estrazione dal forno termostatico, si applica la forza di 1 daN all'estremita' libere dei provini e si procede come al punto 4.3.2.1.2. La prova e' giudicata favorevole se in fase di rimozione del liner non si sono verificate rotture o lacerazioni della pellicola o asportazioni di adesivo e se entrambi i provini si sono distaccati dalla lastra di prova per una lunghezza non superiore a 8,00 cm.
+65% (Piu' o Meno) 5% di umidita' relativa. Successivamente i
+
+provini vengono condizionati per temperatura mediante mantenimento
+
+per 4 ore alla temperatura di 70 µC (Piu' o Meno) 2 µC.
+
+Immediatamente dopo l'estrazione dal forno termostatico, si
+
+applica la forza di 1 daN all'estremita' libere dei provini e si procede come al punto 4.3.2.1.2. La prova e' giudicata favorevole se in fase di rimozione del liner non si sono verificate rotture o
+
+lacerazioni della pellicola o asportazioni di adesivo e se
+
+entrambi i provini si sono distaccati dalla lastra di prova per una lunghezza non superiore a 8,00 cm.
 
 4.4. Allungabilita'.
 
