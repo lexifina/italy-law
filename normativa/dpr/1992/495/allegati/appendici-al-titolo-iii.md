@@ -198,41 +198,39 @@ del | | | di ciascun |divergente | di
 
 dispositivo| | | dispositivo | | incidenza
 
-| | | (cm(Elevato |-------------|-------------
+| | | (cm(Elevato |-------------+-------------
 
 | | | al Quadrato))| |
 
 | | | | | 0 20 40
 
------------|----|----------|---------------|-------------|-------------
+-----------|----|----------|---------------|-------------+-------------
 
 Rosso | 1 | Post. | 25 |(Piu' o Meno)|30 | 20 | 12
 
 | | | | 20' | | |
 
-| | | |-------------|-------------
+| | | |-------------+-------------
 
-| | | |(Piu' o Meno)| 6| 3 | 2
+| | | |(Piu' o Meno)| 6 | 3 | 2
 
 | | | | 2 | | |
 
------------|----|----------|---------------|-------------|---|----|----
+-----------|----|----------|---------------|-------------+---|----|----
 
-| 4 | Pedali | |(Piu' o Meno)| 20| 12 | 5
+| 4 | Pedali | |(Piu' o Meno)|20 | 12 5
 
 |----|----------| | 20' | | |
 
 Giallo | | | 8 |-------------|---|----|----
 
-| 4 | Laterale | |(Piu' o Meno)| 4| 3 | 2
+| 4 | Laterale | |(Piu' o Meno)| 4 | 3 | 2
 
 | | | | 2 | | |
 
 -----------|----|----------|---------------|-------------|---|----|----
 
-2. Il materiale riflettente dei dispositivi a luce rossa illuminato
-
-con luce bianca della temperatura di colore pari a 2848 gradi K (gradi assoluti) deve riflettere luce avente le seguenti coordinate colorimetriche:
+2. Il materiale riflettente dei dispositivi a luce rossa illuminato con luce bianca della temperatura di colore pari a 2848 gradi K (gradi assoluti) deve riflettere luce avente le seguenti coordinate colorimetriche:
 
 X = 0,652 (Compreso) 0,648
 
@@ -502,11 +500,7 @@ giallo | |
 
 -----------|-----|---------------------------------------------------
 
-3. Le modalita' di prova del segnale mobile plurifunzionale, anche ai fini del rispetto di quanto prescritto ai commi 5 ed 8
-
-dell'articolo 230 sono stabilite dal Ministero dei trasporti e
-
-della navigazione - Direzione generale della M.C.T.C.
+3. Le modalita' di prova del segnale mobile plurifunzionale, anche ai fini del rispetto di quanto prescritto ai commi 5 ed 8 dell'articolo 230 sono stabilite dal Ministero dei trasporti e della navigazione - Direzione generale della M.C.T.C.
 
 APPENDICE VII - Art. 233
 
@@ -1070,6 +1064,8 @@ B10 Lecco
 
 B11 Lodi
 
+((B 12 Monza-Brianza))
+
 C Trentino Alto Adige
 
 C1 Bolzano
@@ -1170,6 +1166,8 @@ O3 Macerata
 
 O4 Pesaro
 
+((05 Fermo))
+
 P Lazio
 
 P1 Frosinone
@@ -1223,6 +1221,8 @@ T3 Foggia
 T4 Lecce
 
 T5 Taranto
+
+((T6 Barletta-Andria-Trani))
 
 V Calabria
 
@@ -1286,7 +1286,7 @@ Avellino AV
 
 Bari BA
 
-((Barletta - Andria-Trani BT))
+Barletta - Andria-Trani BT
 
 Belluno BL
 
@@ -1330,7 +1330,7 @@ Cuneo CN
 
 Enna EN
 
-((Fermo FM))
+Fermo FM
 
 Ferrara FE
 
@@ -1382,7 +1382,7 @@ Milano MI
 
 Modena MO
 
-((Monza-Brianza MB))
+Monza-Brianza MB
 
 Napoli NA
 
@@ -1800,21 +1800,19 @@ Bianco | | | | | | 0,35
 
 | y |0,355 |0,305 |0,325 | 0,375 |
 
----------------------------------------------------------------------
+Giallo
 
-| x |0,545 |0,487 |0,427 | 0,465 |> o =
+x y
 
-Giallo | | | | | | 0,27
+0,545 0,454
 
-| y |0,454 |0,423 |0,483 | 0,534 |
+0,487 0,423
 
----------------------------------------------------------------------
+0,427 0,483
 
-| x |0,078 |0,150 |0,210 |0,137 |> o =
+0,465 0,534
 
-Blu | | | | | | 0,01
-
-| y |0,171 |0,220 |0,160 |0,038 |
+> o = 0,27
 
 Metodo di prova secondo C.I.E. n. 15.
 
