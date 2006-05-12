@@ -58,4 +58,4 @@
 
 - Capo II Sanzioni relative alla Parte terza (Articolo 181)
 
-- PARTE QUINTA Disposizioni transitorie, abrogazioni ed entrata in vigore - - - - (Articolo 182)
+- PARTE QUINTA Disposizioni transitorie, abrogazioni ed entrata in vigore - - - - (Art. 182.)
