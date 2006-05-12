@@ -1,8 +1,8 @@
 Allegato A
 
-(Previsto dagli artt. 63, comma 1; 74, commi 1 e 3;
+((Integrativo della disciplina di cui agli)) artt. 63, comma 1;
 
-75, comma 3, lettera a)
+74, commi 1 e 3; 75, comma 3, lettera a)
 
 A. Categorie di beni:
 
@@ -36,15 +36,15 @@ c) collezioni archeologiche.
 
 12. Archivi e supporti, comprendenti elementi di qualsiasi natura aventi piu' di cinquanta anni.
 
-13.a) Collezioni ed esemplari provenienti da collezioni di zoologia, botanica, mineralogia, anatomia.
+13. a) Collezioni ed esemplari provenienti da collezioni di zoologia, botanica, mineralogia, anatomia.
 
-((b) Collezioni aventi interesse storico, paleontologico, etnografico o numismatico, ad eccezione delle monete antiche e moderne di modesto valore o ripetitive, o conosciute in molti esemplari o non considerate rarissime, ovvero di cui esiste un notevole numero di esemplari tutti uguali.))
+((b) Collezioni aventi interesse storico, paleontologico, etnografico o numismatico.))
 
 14. Mezzi di trasporto aventi piu' di settantacinque anni.
 
 15. Altri oggetti di antiquariato non contemplati dalle categorie da 1 a 14, aventi piu' di cinquanta anni.
 
-I beni culturali rientranti nelle categorie da 1 a 15 sono disci- plinati da questo Testo Unico soltanto se il loro valore e' pari o superiore ai valori indicati alla lettera B.
+((PERIODO SOPPRESSO DALLA D.LGS. 24 MARZO 2006, N. 156)).
 
 B. Valori applicabili alle categorie indicate nella lettera A (in euro):
 
