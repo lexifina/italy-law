@@ -40,15 +40,213 @@ TITOLO III
 
 TABELLA III 1 ART. 242 - ACCERTAMENTI TECNICI
 
-TIPO DI DI ACCERTAMENTO
+| ------------------------------------------------------------------|
 
-RUOLO DIRIGENZIALE O QUALIFICA FUNZIONALE
+| TIPO DI | RUOLO | PROFILO |
 
-PROFILO PROFESSIONALE
+| DI | DIRIGENZIALE | PROFESSIONALE|
+
+| ACCERTAMENTO | O QUALIFICA | |
+
+| | FUNZIONALE | |
+
+|-------------------------------------------------------------------|
+
+| a) | | |
+
+| 1) Visite e prove: | | |
+
+| | | |
+
+| 1.1) di omologazione o di | | |
+
+| approvazione di veicoli, di | DIRIGENTI | |
+
+| componenti ed entita' tecniche | TECNICI | |
+
+| degli stessi, di contenitori e | | |
+
+| casse mobili; | | |
+
+| 1.2) di omologazione, di | | |
+
+| approvazione in unico | | |
+
+| esemplare o per serie, nonche' | | |
+
+| accertamenti singoli, periodici e | | |
+
+| straordinari di imballaggi, grandi | | |
+
+| imballaggi per il trasporto alla | | |
+
+| rinfusa (GIR), recipienti, cisterne| | |
+
+| contenitori e casse mobili comunque| | |
+
+| destinati al trasporto di merci | |Ingegnere |
+
+| pericolose; | |Direttore |
+
+| 1.3) per variazione delle merci | |Coordinatore |
+
+| pericolose ammesse al trasporto con| | |
+
+| imballaggi, grandi imballaggi, | | |
+
+| recipienti, cisterne, contenitori | | |
+
+| e casse mobili. | | |
+
+| | IX | |
+
+| | |Architetto |
+
+| | |Direttore |
+
+| | |Coordinatore |
+
+| | | |
+
+| | | |
+
+| 2) Visite e prove di revisione | | |
+
+| dei veicoli a motore e loro | |Ingegnere |
+
+| rimorchi. | |Direttore |
+
+| | | |
+
+| b) | | |
+
+| | | |
+
+| Controlli di conformita' al | | |
+
+| tipo omologato o approvato per | | |
+
+| serie | VIII | |
+
+| | |Architetto |
+
+| c) | |Direttore |
+
+| | | |
+
+| Controlli sulle officine delle | | |
+
+| imprese e dei consorzi | | |
+
+| concessionari di revisioni. | | |
+
+| | | |
+
+| | | |
+
+| d) | |Ingegnere |
+
+| 1) Visite e prove, qualora non | | |
+
+| richiedenti il possesso di | | |
+
+| cognizioni tecnico professionali | | |
+
+| proprie dei vari profili | | |
+
+| professionali di ingegnere: | | |
+
+| | | |
+
+| | VII | |
+
+| 1.1) di omologazione o di | |Architetto |
+
+| approvazione di veicoli, con | | |
+
+| esclusione degli autobus di massa | | |
+
+| superiore a 3,5 t e degli | | |
+
+| autosnodati, di componenti ed | | |
+
+| entita' tecniche degli stessi, di | | |
+
+| contenitori e casse mobili; | | |
+
+| 1.2) di omologazione, di | | |
+
+| approvazione in unico | |Capo Tecnico |
+
+| esemplare o per serie, nonche' | | |
+
+| accertamenti singoli, periodici e | |Collaboratore |
+
+| straordinari di imballaggi, grandi | |Amministrativo|
+
+| imballaggi per il trasporto alla | |(limitatamente|
+
+| rinfusa (GIR), recipienti, cisterne| |ai dipendenti |
+
+| contenitori e casse mobili comunque| VII |inquadrati ai |
+
+| destinati al trasporto di merci | |sensi dell'Art|
+
+| pericolose; | |4 della Legge |
+
+| | |n. 312/80) |
+
+| | | |
+
+| 1.3) per variazione delle merci | |Assistente |
+
+| pericolose ammesse al trasporto con| |Tecnico |
+
+| imballaggi, grandi imballaggi, | | |
+
+| recipienti, cisterne, contenitori | | |
+
+| e casse mobili. | | |
+
+| | | |
+
+| 2) Visite e prove di revisione | | |
+
+| di veicoli a motore e di rimorchi, | | |
+
+| con esclusione degli autobus di | | |
+
+| massa complessiva superiore a | | |
+
+| 3,5 t e degli autosnodati. | | |
+
+| | | |
+
+| | VI | |
+
+| e) | | |
+
+| Controlli di conformita' al tipo | | |
+
+| omologato o approvato per serie, | |Assistente |
+
+| qualora non necessiti il possesso | |Amministrativo|
+
+| di cognizioni tecnico professionali| |(limitatamente|
+
+| proprie dei vari profili | |ai dipendenti |
+
+| professionali di ingegnere. | |inquadrati ai |
+
+| | |sensi dell'Art|
+
+| | |4 della Legge |
+
+| | |n. 312/80) |
 
 Segue
 
-------------------------------------------------------------------
+------------------------------------------------------------------|
 
 | TIPO DI | REQUISITI |ACCERTAMENTI|
 
@@ -288,9 +486,9 @@ Segue
 
 ------------------------------------------------------------------
 
-TABELLA III 2 ART. 250 - CARATTERI PER I CONTRASSEGNI DEI CICLOMOTORI
+TABELLA III 2 ART. 250 -((CARATTERI PER LE TARGHE DEI CICLOMOTORI))
 
-Parte di provvedimento in formato grafico
+((Parte di provvedimento in formato grafico))
 
 TABELLA III 3/a ART. 257 - CARATTERI PER TARGHE PER RIMORCHI TRAINATI DA AUTOVEICOLI, PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, PER RIMORCHI "ESCURSIONISTI ESTERI"
 
@@ -328,7 +526,7 @@ FIGURE
 
 Parte di provvedimento in formato grafico
 
-(6) (13) (24)
+(6) (13) (24) ((33))
 
 TITOLO IV
 
@@ -340,7 +538,9 @@ ABILITATI AD EFFETTUARE ESAMI DI IDONEITA'
 
 ___________________________________________________________________ |ESAMI DI IDONEITA' RUOLO PROFILO REQUISITI |
 
-| DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita'| | |della professione | |o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida | | | |
+| DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita'| | |della professione |
+
+|o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida| | | |
 
 |di filoveicoli (Art.| |Architetto |Diploma di Laurea | |118 CdS, Comma 1), | |Direttore |in Architettura | |per il rilascio del | | |ed abilitazione | |certificato di | | |all'esercizio | |abilitazione al cari| | |della professione | |co ed allo scarico |_________|_________________|__________________| |delle merci pericolo| | | | |se (Art. 168 CdS, | | | | |Comma 2). | |Ingegnere |Diploma di Laurea | | | | |in Ingegneria ed | | | | |abilitazione | | | | |all'esercizio | | | | |della professione | | | VII |_________________|__________________| | | | | | | | |Architetto |Diploma di Laurea | | | | |in Architettura | | | | |ed abilitazione | | | | |all'esercizio | | | | |della professione | |____________________|_________|_________________|__________________| | | | |Diploma di Laurea | |Esami per la patente|DIRIGENTI| |o di istruzione | |di guida delle |AMM.VI | |Secondaria di | |categorie A e B | | |secondo grado. | |(Art. 116 CdS, Comma| | |Abilitazione agli | |3) e relativi esami | | |esami di idoneita' |
 
@@ -378,7 +578,7 @@ ___________________________________________________________________
 
 | | | residente in ............................ (..........) | | (Comune) (Sigla provincia) | | | | via ............................. n. ........ c.a.p. ......... | | ________________________________________________________________ | | | | Con visita effettuata in data ............... | | | | E' IDONEO ALLA CONFERMA DI VALIDITA' |
 
-| | | Con le seguenti prescrizioni (1) | | _ | | |_| - NESSUNA PRESCRIZIONE (N) | | _ | | |_| - OBBLIGO LENTI (L) | | _ | | N |_| - OBBLIGO LENTI A CONTATTO (C) | | O _ | | N |_| - OBBLIGO PROTESI ACUSTICA (U) | | | | P annotazioni: ................................................ | | I | | E ............................................................. | | G | | A della patente di categoria.......... numero.................. | | R | | E rilasciata dalla | | | | Motorizzazione Civile (2) di ............... il ..../...../.... | | --------------------- (giorno/mese/anno)| | Prefettura | | generalita', qualifica, e firma del
+| | | Con le seguenti prescrizioni (1) | | _ | | |_| - NESSUNA PRESCRIZIONE (N) | | _ | | |_| - OBBLIGO LENTI (L) | | _ | | N |_| - OBBLIGO LENTI A CONTATTO (C) | | O _ | | N |_| - OBBLIGO PROTESI ACUSTICA (U) | | | | P annotazioni: ................................................ | | I | | E ............................................................. | | G | | A della patente di categoria.......... numero.................. | | R | | E rilasciata dalla | | | | Motorizzazione Civile (2) di ............... il ..../...../.... | | --------------------- (giorno/mese/anno)| | Prefettura | | generalita', qualifica, e firma del |
 
 | sanitario | | || TIMBRO ----------------------------------- |
 
@@ -514,67 +714,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-((€71,75))
+€71,75
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-((€143,49))
+€143,49
 
 C
 
 Come al punto A per gare fuori programma
 
-((€143,49))
+€143,49
 
 D
 
 Come al punto B per gare fuori programma
 
-((€286,98))
+€286,98
 
 E
 
 Approvazione dispositivi segnaletici
 
-((€358,73))
+€358,73
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-((€179,37))
+€179,37
 
 G
 
 Omologazione dispositivi segnaletici
 
-((€717,46))
+€717,46
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-((€358,73))
+€358,73
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-((€717,46))
+€717,46
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-((€717,46))
+€717,46
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-((€717,46))
+€717,46
 
 N
 
@@ -586,15 +786,15 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-((€358,73))
+€358,73
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-((€1076,19))
+€1076,19
 
-(3)(7)(16)(22)(25)((30))
+(3)(7)(16)(22)(25)(30)
 
 --------------
 
@@ -674,45 +874,79 @@ Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
-IV) Alla "Tabella II.15", nella didascalia, dopo le parole: "tratto di strada" sono aggiunte le seguenti: "o le iscrizioni lunghe o bilingue";
+IV) Alla "Tabella II.15", nella didascalia, dopo le parole:
 
-V) Nel "Modello II.1", nel "Modello II.2", nella "Figura II.97/b" e nella "Figura II.405", la parola "Km" e' sostituita dalla seguente: "km";
+"tratto di strada" sono aggiunte le seguenti: "o le iscrizioni lunghe o bilingue";
 
-VI) Nel "Modello II.4", in didascalia, la parola "ECCETTO" e' sostituita dalla seguente: "eccetto";
+V) Nel "Modello II.1", nel "Modello II.2", nella "Figura II.97/b"
 
-VII) Nelle figure del "Modello II.6/q2" e "Modello II.8/a" l'iscrizione "Lun-Ven" e' sostituita dalla seguente: "lun-ven";
+e nella "Figura II.405", la parola "Km" e' sostituita dalla seguente:
 
-VIII) Nella "Figura II.21" il titolo della didascalia: "BANCHINA CEDEVOLE" e' sostituito dal seguente: "BANCHINA PERICOLOSA";
+"km";
 
-IX) Nella "Figura II.55", in didascalia, le parole "alle biciclette" sono sostituite dalle seguenti: "ai velocipedi";
+VI) Nel "Modello II.4", in didascalia, la parola "ECCETTO" e'
 
-X) Nella "Figura II.70", in didascalia, e' aggiunto il seguente periodo: "(Il filo nero interno alla cornice serve solo per costruzione)";
+sostituita dalla seguente: "eccetto";
 
-XI) Nella "Figura II.74", in didascalia, le parole "8.00 alle 22.00" sono sostituite dalle seguenti: "8.00 alle 20.00" e dopo le parole: "con cifre" sono aggiunte le seguenti: ", simboli";
+VII) Nelle figure del "Modello II.6/q2" e "Modello II.8/a"
 
-XII) Nella "Figura II.75", in didascalia, sono aggiunti in fine i seguenti periodi: "In assenza di iscrizioni integrative il divieto e' permanente. E' sempre disposta la rimozione coatta del veicolo.";
+l'iscrizione "Lun-Ven" e' sostituita dalla seguente: "lun-ven";
 
-XIII) Nella "Figura II.88" e nella "Figura II.89", in didascalia, la parola "urbana" e' soppressa;
+VIII) Nella "Figura II.21" il titolo della didascalia: "BANCHINA
 
-XIV) Nella "Figura II.90" e nella "Figura II.91", in didascalia, le parole: "alle sole biciclette" sono sostituite dalle seguenti: "ai soli velocipedi";
+CEDEVOLE" e' sostituito dal seguente: "BANCHINA PERICOLOSA";
 
-XV) Nella "Figura II.92/a", nella "Figura II.92/b", e nella "Figura II.93/b", in didascalia, le parole: "alle biciclette" sono sostituite dalle seguenti: "ai velocipedi";
+IX) Nella "Figura II.55", in didascalia, le parole "alle
 
-XVI) La "Figura II.110" e' rinumerata come "Figura II.110/a" ed e' aggiunta di seguito la seguente nuova "Figura II.110/b":
+biciclette" sono sostituite dalle seguenti: "ai velocipedi";
+
+X) Nella "Figura II.70", in didascalia, e' aggiunto il seguente
+
+periodo: "(Il filo nero interno alla cornice serve solo per costruzione)";
+
+XI) Nella "Figura II.74", in didascalia, le parole "8.00 alle
+
+22.00" sono sostituite dalle seguenti: "8.00 alle 20.00" e dopo le parole: "con cifre" sono aggiunte le seguenti: ", simboli";
+
+XII) Nella "Figura II.75", in didascalia, sono aggiunti in fine i
+
+seguenti periodi: "In assenza di iscrizioni integrative il divieto e' permanente. E' sempre disposta la rimozione coatta del veicolo.";
+
+XIII) Nella "Figura II.88" e nella "Figura II.89", in didascalia,
+
+la parola "urbana" e' soppressa;
+
+XIV) Nella "Figura II.90" e nella "Figura II.91", in didascalia,
+
+le parole: "alle sole biciclette" sono sostituite dalle seguenti: "ai soli velocipedi";
+
+XV) Nella "Figura II.92/a", nella "Figura II.92/b", e nella
+
+"Figura II.93/b", in didascalia, le parole: "alle biciclette" sono sostituite dalle seguenti: "ai velocipedi";
+
+XVI) La "Figura II.110" e' rinumerata come "Figura II.110/a" ed e'
+
+aggiunta di seguito la seguente nuova "Figura II.110/b":
 
 Parte di provvedimento in formato grafico
 
-XVII) La "Figura II.140" e' rinumerata come "Figura II.140/a" ed e' aggiunta di seguito la seguente nuova "Figura II.140/b":
+XVII) La "Figura II.140" e' rinumerata come "Figura II.140/a" ed
+
+e' aggiunta di seguito la seguente nuova "Figura II.140/b":
 
 Parte di provvedimento in formato grafico
 
-XVIII) Nella "Figura II.247, in didascalia, e' aggiunto in fine il seguente periodo: "(Da impiegare in caso di intersezioni ravvicinate);
+XVIII) Nella "Figura II.247, in didascalia, e' aggiunto in fine il
+
+seguente periodo: "(Da impiegare in caso di intersezioni ravvicinate);
 
 XIX) La "Figura II.294" e' sostituita dalla seguente:
 
 Parte di provvedimento in formato grafico
 
-XX) Nella "Figura II.295", sotto il titolo, e' aggiunto il seguente periodo: "(Le dimensioni dei pannelli sono quelle dei formati piccolo, normale e grande della tabella II.9)";
+XX) Nella "Figura II.295", sotto il titolo, e' aggiunto il
+
+seguente periodo: "(Le dimensioni dei pannelli sono quelle dei formati piccolo, normale e grande della tabella II.9)";
 
 XXI) La "Figura II.320" e' sostituita dalla seguente:
 
@@ -746,33 +980,61 @@ Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
-XXVI) Il testo del preambolo di "SEGNALI USO CORSIE" e' sostituito dal seguente: "Questo gruppo di segnali indica alcuni esempi circa le modalita' per l'utilizzo delle singole corsie costituenti la carreggiata.".
+XXVI) Il testo del preambolo di "SEGNALI USO CORSIE" e' sostituito
+
+dal seguente: "Questo gruppo di segnali indica alcuni esempi circa le modalita' per l'utilizzo delle singole corsie costituenti la carreggiata.".
 
 XXVII) La "Figura II.347" e' sostituita dalla seguente:
 
 Parte di provvedimento in formato grafico
 
-XXVIII) Nella "Figura II.365", nel titolo della didascalia, dopo la parola "MOTEL" e' aggiunta la seguente: "/ALBERGO" e nel testo, dopo la parola "motel" sono inserite le seguenti: "o un albergo";
+XXVIII) Nella "Figura II.365", nel titolo della didascalia, dopo
 
-XXIX) Nella "Figura II.383", "Figura II.384", "Figura II.385", "Figura II.386", "Figura II.387", "Figura II.388", "Figura II.389", "Figura II.390", "Figura II.391", "Figura II.399/a", "Figura II.399/b", "Figura II.400", "Figura II.404", la cornice esterna dei triangoli e' di colore giallo;
+la parola "MOTEL" e' aggiunta la seguente: "/ALBERGO" e nel testo, dopo la parola "motel" sono inserite le seguenti: "o un albergo";
 
-XXX) Nella "Figura II.398", nel riferimento delle dimensioni del quadrato, e' inserita anche la dimensione "70" e nel riferimento delle dimensioni del disco e' inserita anche la dimensioni "40";
+XXIX) Nella "Figura II.383", "Figura II.384", "Figura II.385",
 
-XXXI) Nella "Figura II.427/b" i simboli dei velocipedi sono di colore bianco e in didascalia la parola: "giallo" e' sostituita dalla seguente: "bianco";
+"Figura II.386", "Figura II.387", "Figura II.388", "Figura II.389", "Figura II.390", "Figura II.391", "Figura II.399/a", "Figura II.399/b", "Figura II.400", "Figura II.404", la cornice esterna dei triangoli e' di colore giallo;
 
-XXXII) Nella "Figura II.441/c" e nella "Figura II.441/d", le parole "BUS" sono di colore giallo;
+XXX) Nella "Figura II.398", nel riferimento delle dimensioni del
 
-XXXIII) Nella "Figura II.442/b il simbolo del velocipede e' di colore bianco e in, figura, nel riferimento alle dimensioni, sono aggiunte le seguenti misure per il formato ridotto: "80" sul lato orizzontale e " 105" sul lato verticale;
+quadrato, e' inserita anche la dimensione "70" e nel riferimento delle dimensioni del disco e' inserita anche la dimensioni "40";
 
-XXXIV) Nella "Figura II.445/a le misure dello stallo di sosta: " 170" e " 300" sono sostituite rispettivamente dalle seguenti: " 190" e 320";
+XXXI) Nella "Figura II.427/b" i simboli dei velocipedi sono di
 
-XXXV) Nella "Figura II.448" e' aggiunta la dimensione dello spessore della striscia: "max 30 cm" e in didascalia, dopo la parola: "marciapiedi" sono aggiunte le seguenti: "o della parete che delimita la strada";
+colore bianco e in didascalia la parola: "giallo" e' sostituita dalla seguente: "bianco";
 
-XXXVI) Nella "Figura II.460", in didascalia, la parola "ciclisti" e' sostituita dalla seguente: "di velocipedi";
+XXXII) Nella "Figura II.441/c" e nella "Figura II.441/d", le
 
-XXXVII) Nella "Figura II.461", in didascalia, dopo le parole: "delle luci rosse lampeggianti" sono inserite le seguenti: "o fisse";
+parole "BUS" sono di colore giallo;
 
-XXXVIII) Nella "Figura II.462", la tabella delle dimensioni e' sostituita dalla seguente:
+XXXIII) Nella "Figura II.442/b il simbolo del velocipede e' di
+
+colore bianco e in, figura, nel riferimento alle dimensioni, sono aggiunte le seguenti misure per il formato ridotto: "80" sul lato orizzontale e " 105" sul lato verticale;
+
+XXXIV) Nella "Figura II.445/a le misure dello stallo di sosta:
+
+" 170" e " 300" sono sostituite rispettivamente dalle seguenti: " 190"
+
+e 320";
+
+XXXV) Nella "Figura II.448" e' aggiunta la dimensione dello
+
+spessore della striscia: "max 30 cm" e in didascalia, dopo la parola:
+
+"marciapiedi" sono aggiunte le seguenti: "o della parete che delimita la strada";
+
+XXXVI) Nella "Figura II.460", in didascalia, la parola "ciclisti"
+
+e' sostituita dalla seguente: "di velocipedi";
+
+XXXVII) Nella "Figura II.461", in didascalia, dopo le parole:
+
+"delle luci rosse lampeggianti" sono inserite le seguenti: "o fisse";
+
+XXXVIII) Nella "Figura II.462", la tabella delle dimensioni e'
+
+sostituita dalla seguente:
 
 "Dimensioni in mm
 
@@ -794,7 +1056,9 @@ Lenti diametro 300 rosso 900 1350 16 8 70
 
 e diametro 200 le altre 700 1000 12 6 45
 
---------------------------------------------------------------------"
+--------------------------------------------------------------------
+
+"
 
 XXXIX) Nella "Figura II.477", il testo della didascalia e'
 
@@ -899,3 +1163,17 @@ Il Decreto 7 gennaio 2003 (in G.U. 24/03/2003, n. 69), ha disposto (con l'art. 1
 AGGIORNAMENTO (30)
 
 Il Decreto 29 dicembre 2004 (in G.U. 3/3/2005, n. 51) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata a decorrere dal 1° gennaio 2005".
+
+---------------
+
+AGGIORNAMENTO (33)
+
+Il D.P.R. 6 marzo 2006, n. 153 ha disposto:
+
+-(con l'art. 6, comma 1) che all'allegato al titolo III la figura III 3 articolo 250 - CONTRASSEGNO DI IDENTIFICAZIONE DEI CICLOMOTORI, del presente decreto, e' sostituita dalla seguente:
+
+Parte di provvedimento in formato grafico
+
+-(con l'art. 8, comma 1) che all'allegato al titolo III del presente decreto, dopo la figura III 3 articolo 250 e' inserita la seguente figura III3/a articolo 251:
+
+Parte di provvedimento in formato grafico
