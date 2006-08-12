@@ -1,6 +1,6 @@
 Art. 74-quater.
 
-(((Disposizioni per le attivita' spettacolistiche) .
+(Disposizioni per le attivita' spettacolistiche) .
 
 1.
 
@@ -27,3 +27,11 @@ I soggetti che effettuano spettacoli viaggianti, nonche' quelli che svolgono le 
 Per le attivita' indicate nella tabella C, nonche' per le attivita' svolte dai soggetti che optano per l'applicazione delle disposizioni di cui alla legge 16 dicembre 1991, n. 398, e per gli intrattenimenti di cui al decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, il concessionario di cui all'articolo 17 del medesimo decreto coopera, ai sensi dell'articolo 52, con gli uffici delle entrate anche attraverso il controllo contestuale delle modalita' di svolgimento delle manifestazioni, ivi compresa l'emissione, la vendita e la prevendita dei titoli d'ingresso, nonche' delle prestazioni di servizi accessori, al fine di acquisire e reperire elementi utili all'accertamento dell'imposta ed alla repressione delle violazioni procedendo di propria iniziativa o su richiesta dei competenti uffici dell'amministrazione finanziaria alle operazioni di accesso, ispezione e verifica secondo le norme e con le facolta' di cui all'articolo 52, trasmettendo agli uffici stessi i relativi processi verbali di constatazione. Si rendono applicabili le norme di coordinamento di cui all'articolo 63, commi secondo e terzo.
 
 Le facolta' di cui all'articolo 52 sono esercitate dal personale del concessionario di cui all'articolo 17 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 640, con rapporto professionale esclusivo, previamente individuato in base al possesso di una adeguata qualificazione e inserito in apposito elenco comunicato al Ministero delle finanze. A tal fine, con decreto del Ministero delle finanze sono stabilite le modalita' per la fornitura dei dati tra gli esercenti le manifestazioni spettacolistiche, il Ministero per i beni e le attivita' culturali il concessionario di cui al predetto articolo 17 del decreto n. 640 del 1972 e l'anagrafe tributaria. Si applicano altresi' le disposizioni di cui agli articoli 18, 22 e 37 dello stesso decreto n. 640 del 1972.
+
+((
+
+6-bis.
+
+Ai fini dell'applicazione dell'aliquota IVA, le consumazioni obbligatorie nelle discoteche e sale da ballo si considerano accessorie alle attivita' di intrattenimento o di spettacolo ivi svolte.
+
+))

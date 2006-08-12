@@ -168,7 +168,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;(62)
 
-21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
+21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota;(65)
 
 21-bis) costruzioni rurali destinate ad uso abitativo del proprietario del terreno o di altri addetti alle coltivazioni dello stesso o all'allevamento del bestiame e alle attivita' connesse, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione, sempre che ricorrano le condizioni di cui all'articolo 9, comma 3, lettere c) ed e), del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133;
 
@@ -440,7 +440,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 102) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
-103) energia elettrica per uso domestico; energia elettrica e gas per uso di imprese estrattive, agricole e manifatturiere comprese le imprese poligrafiche, editoriali e simili; ((energia elettrica per il funzionamento degli impianti irrigui, di sollevamento e di scolo delle acque, utilizzati dai consorzi di bonifica e di irrigazione;)) energia elettrica fornita ai clienti grossisti di cui all'articolo 2, comma 5, del decreto legislativo 16 marzo 1999, n. 79; gas, gas metano e gas petroliferi liquefatti, destinati ad essere immessi direttamente nelle tubazioni delle reti di distribuzione per essere successivamente erogati, ovvero destinati ad imprese che li impiegano per la produzione di energia elettrica;((136))
+103) energia elettrica per uso domestico; energia elettrica e gas per uso di imprese estrattive, agricole e manifatturiere comprese le imprese poligrafiche, editoriali e simili; energia elettrica per il funzionamento degli impianti irrigui, di sollevamento e di scolo delle acque, utilizzati dai consorzi di bonifica e di irrigazione; energia elettrica fornita ai clienti grossisti di cui all'articolo 2, comma 5, del decreto legislativo 16 marzo 1999, n. 79; gas, gas metano e gas petroliferi liquefatti, destinati ad essere immessi direttamente nelle tubazioni delle reti di distribuzione per essere successivamente erogati, ovvero destinati ad imprese che li impiegano per la produzione di energia elettrica;(136)
 
 104) oli minerali greggi, oli combustibili ed estratti aromatici impiegati per generare, direttamente o indirettamente, energia elettrica, purche' la potenza installata non sia inferiore ad 1 Kw; oli minerali greggi, oli combustibili (ad eccezione degli oli combustibili fluidi per riscaldamento) e terre da filtro residuate dalla lavorazione degli oli lubrificanti, contenenti non piu' del 45 per cento in peso di prodotti petrolici, da usare direttamente come combustibili nelle caldaie e nei forni; oli combustibili impiegati per produrre direttamente forza motrice con motori fissi in stabilimenti industriali, agricolo-industriali, laboratori, cantieri di costruzione; oli combustibili diversi da quelli speciali destinati alla trasformazione in gas da immettere nelle reti cittadine di distribuzione; oli minerali non raffinati provenienti dalla distillazione primaria del petrolio naturale greggio o dalle lavorazioni degli stabilimenti che trasformano gli oli minerali in prodotti chimici di natura diversa, aventi punto di infiammabilita' (in vaso chiuso) inferiore a 55 C, nei quali il distillato a 225 C sia inferiore al 95 per cento in volume ed a 300 C sia almeno il 90 per cento in volume, destinati alla trasformazione in gas da immettere nelle reti cittadine di distribuzione;
 
@@ -482,9 +482,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 123) Spettacoli teatrali di qualsiasi tipo, compresi opere liriche, balletto, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali; attivita' circensi e dello spettacolo viaggiante, spettacoli di burattini e marionette ovunque tenuti; (106)
 
-123-bis) servizi telefonici resi attraverso posti telefonici pubblici e telefoni a disposizione del pubblico;
+123-bis) ((NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248));
 
-123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite ivi comprese le trasmissioni televisive punto-punto ((, con esclusione dei corrispettivi dovuti per la ricezione di programmi di contenuto pornografico)); (90)
+123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite ivi comprese le trasmissioni televisive punto-punto, con esclusione dei corrispettivi dovuti per la ricezione di programmi di contenuto pornografico; (90)
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -496,7 +496,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-bis) somministrazione di gas metano usato come combustibile per usi domestici di cottura cibi e per produzione di acqua calda di cui alla tariffa T 1, prevista dal provvedimento del Comitato interministeriale dei prezzi (CIP) n. 37 del 26 giugno 1986; somministrazione, tramite reti di distribuzione, di gas di petrolio liquefatti per usi domestici di cottura cibi e per produzione di acqua calda; gas di petroli liquefatti contenuti o destinati ad essere immessi in bombole da 10 a 20 kg in qualsiasi fase della commercializzazione;
 
-127-ter) locazioni di immobili di civile abitazione effettuate dalle imprese che li hanno costruiti per la vendita;
+127-ter) ((NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248));
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
