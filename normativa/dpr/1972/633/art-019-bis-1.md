@@ -16,7 +16,7 @@ l'imposta relativa all'acquisto o alla importazione degli altri beni elencati ne
 
 c)
 
-l'imposta relativa all'acquisto o alla importazione di ciclomotori, di motocicli e di autovetture ed autoveicoli indicati nell'articolo 54, lettere a) e c), del decreto legislativo 30 aprile 1992, n. 285, non compresi nell'allegata tabella B e non adibiti ad uso pubblico, che non formano oggetto dell'attivita' propria dell'impresa, e dei relativi componenti e ricambi, nonche' alle prestazioni di servizi di cui al terzo comma dell'articolo 16 ed a quelle di impiego, custodia, manutenzione e riparazione relative ai beni stessi, non e' ammessa in detrazione salvo che per gli agenti o rappresentanti di commercio;
+l'imposta relativa all'acquisto o alla importazione di ciclomotori, di motocicli e di autovetture ed autoveicoli indicati nell'articolo 54, lettere a) e c), del decreto legislativo 30 aprile 1992, n. 285, non compresi nell'allegata tabella B e non adibiti ad uso pubblico, che non formano oggetto dell'attivita' propria dell'impresa, e dei relativi componenti e ricambi, nonche' alle prestazioni di servizi di cui al terzo comma dell'articolo 16 ed a quelle di impiego, custodia, manutenzione e riparazione relative ai beni stessi, non e' ammessa in detrazione ((a far data dalla pubblicazione nella Gazzetta Ufficiale dell'Unione europea della autorizzazione riconosciuta all'Italia dal Consiglio dell'Unione europea ai sensi della direttiva 77/388/ CEE del Consiglio, del 17 maggio 1977, a stabilire una misura ridotta della percentuale di detrazione dell'imposta sul valore aggiunto assolta per gli acquisti di beni e le relative spese di cui alla presente lettera, nei termini ivi previsti, senza prova contraria, salvo che per gli agenti o rappresentanti di commercio));
 
 d)
 
@@ -40,7 +40,7 @@ non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, co
 
 i)
 
-non e' ammessa in detrazione l'imposta relativa all'acquisto di fabbricati, o di porzione di fabbricato, a destinazione abitativa ne' quella relativa alla locazione o alla manutenzione, recupero o gestione degli stessi, salvo che per le imprese che hanno per oggetto esclusivo o principale dell'attivita' esercitata la costruzione ((...)) dei predetti fabbricati o delle predette porzioni. La disposizione non si applica per i soggetti che esercitano attivita' che danno luogo ad operazioni esenti di cui al numero 8) dell'articolo 10 che comportano la riduzione della percentuale di detrazione a norma dell'articolo 19, comma 5, e dell'articolo 19-bis.(104)
+non e' ammessa in detrazione l'imposta relativa all'acquisto di fabbricati, o di porzione di fabbricato, a destinazione abitativa ne' quella relativa alla locazione o alla manutenzione, recupero o gestione degli stessi, salvo che per le imprese che hanno per oggetto esclusivo o principale dell'attivita' esercitata la costruzione dei predetti fabbricati o delle predette porzioni. La disposizione non si applica per i soggetti che esercitano attivita' che danno luogo ad operazioni esenti di cui al numero 8) dell'articolo 10 che comportano la riduzione della percentuale di detrazione a norma dell'articolo 19, comma 5, e dell'articolo 19-bis.(104)
 
 (91)
 
