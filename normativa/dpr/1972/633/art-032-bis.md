@@ -1,8 +1,6 @@
 Art. 32-bis.
 
-(((Contribuenti minimi in franchigia). ))
-
-((
+(Contribuenti minimi in franchigia).
 
 1.
 
@@ -36,7 +34,7 @@ L'opzione, valida per almeno un triennio, e' comunicata con la prima dichiarazio
 
 8.
 
-L'applicazione del regime di franchigia comporta la rettifica della detrazione ai sensi dell'articolo 19-bis2. La stessa rettifica si applica se il contribuente transita, anche per opzione, al regime ordinario dell'imposta. In relazione al mutato regime fiscale delle stesse, l'imposta dovuta per effetto della rettifica di cui all'articolo 19-bis2 e' versata in tre rate annuali da corrispondere entro il termine previsto per il versamento del saldo a decorrere dall'anno nel quale e' intervenuta la modifica. La prima rata e' versata entro il 27 dicembre 2006. Il debito puo' essere estinto anche mediante compensazione ai sensi dell'articolo 17 del decreto legislativo 9 luglio 1997, n. 241, ovvero con l'utilizzo di eventuali crediti risultanti dalle liquidazioni periodiche. Il mancato versamento di ogni singola rata comporta l'applicazione dell'articolo 13 del decreto legislativo 18 dicembre 1997, n. 471, e costituisce titolo per la riscossione coattiva.
+L'applicazione del regime di franchigia comporta la rettifica della detrazione ai sensi dell'articolo 19-bis2. La stessa rettifica si applica se il contribuente transita, anche per opzione, al regime ordinario dell'imposta. In relazione al mutato regime fiscale delle stesse, l'imposta dovuta per effetto della rettifica di cui all'articolo 19-bis2 e' versata in tre rate annuali da corrispondere entro il termine previsto per il versamento del saldo a decorrere dall'anno nel quale e' intervenuta la modifica. ((...)). Il debito puo' essere estinto anche mediante compensazione ai sensi dell'articolo 17 del decreto legislativo 9 luglio 1997, n. 241, ovvero con l'utilizzo di eventuali crediti risultanti dalle liquidazioni periodiche. Il mancato versamento di ogni singola rata comporta l'applicazione dell'articolo 13 del decreto legislativo 18 dicembre 1997, n. 471, e costituisce titolo per la riscossione coattiva.
 
 9.
 
@@ -73,5 +71,3 @@ a decorrere dallo stesso anno solare in cui il volume d'affari dichiarato dal co
 15.
 
 Con provvedimento del Direttore dell'Agenzia delle entrate sono stabilite le modalita' da osservare in occasione dell'opzione per il regime ordinario, i termini e le procedure di applicazione delle disposizioni del presente articolo.
-
-))

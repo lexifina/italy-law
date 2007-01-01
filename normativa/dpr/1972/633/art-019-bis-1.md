@@ -16,7 +16,7 @@ l'imposta relativa all'acquisto o alla importazione degli altri beni elencati ne
 
 c)
 
-l'imposta relativa all'acquisto o alla importazione di ciclomotori, di motocicli e di autovetture ed autoveicoli indicati nell'articolo 54, lettere a) e c), del decreto legislativo 30 aprile 1992, n. 285, non compresi nell'allegata tabella B e non adibiti ad uso pubblico, che non formano oggetto dell'attivita' propria dell'impresa, e dei relativi componenti e ricambi, nonche' alle prestazioni di servizi di cui al terzo comma dell'articolo 16 ed a quelle di impiego, custodia, manutenzione e riparazione relative ai beni stessi, non e' ammessa in detrazione ((a far data dalla pubblicazione nella Gazzetta Ufficiale dell'Unione europea della autorizzazione riconosciuta all'Italia dal Consiglio dell'Unione europea ai sensi della direttiva 77/388/ CEE del Consiglio, del 17 maggio 1977, a stabilire una misura ridotta della percentuale di detrazione dell'imposta sul valore aggiunto assolta per gli acquisti di beni e le relative spese di cui alla presente lettera, nei termini ivi previsti, senza prova contraria, salvo che per gli agenti o rappresentanti di commercio));
+l'imposta relativa all'acquisto o alla importazione di ciclomotori, di motocicli e di autovetture ed autoveicoli indicati nell'articolo 54, lettere a) e c), del decreto legislativo 30 aprile 1992, n. 285, non compresi nell'allegata tabella B e non adibiti ad uso pubblico, che non formano oggetto dell'attivita' propria dell'impresa, e dei relativi componenti e ricambi, nonche' alle prestazioni di servizi di cui al terzo comma dell'articolo 16 ed a quelle di impiego, custodia, manutenzione e riparazione relative ai beni stessi, non e' ammessa in detrazione a far data dalla pubblicazione nella Gazzetta Ufficiale dell'Unione europea della autorizzazione riconosciuta all'Italia dal Consiglio dell'Unione europea ai sensi della direttiva 77/388/ CEE del Consiglio, del 17 maggio 1977, a stabilire una misura ridotta della percentuale di detrazione dell'imposta sul valore aggiunto assolta per gli acquisti di beni e le relative spese di cui alla presente lettera, nei termini ivi previsti, senza prova contraria, salvo che per gli agenti o rappresentanti di commercio;
 
 d)
 
@@ -24,7 +24,7 @@ l'imposta relativa all'acquisto o all'importazione di carburanti e lubrificanti 
 
 e)
 
-salvo che formino oggetto dell'attivita' propria dell'impresa, non e' ammessa in detrazione l'imposta relativa a prestazioni alberghiere, a somministrazioni di alimenti e bevande, con esclusione delle somministrazioni effettuate nei confronti dei datori di lavoro nei locali dell'impresa o in locali adibiti a mensa scolastica, aziendale o interaziendale e delle somministrazioni commesse da imprese che forniscono servizi sostitutivi di mense aziendali, a prestazioni di trasporto di persone ed al transito stradale delle autovetture e autoveicoli di cui all'articolo 54, lettere a) e c), del decreto legislativo 30 aprile 1992, n. 285;
+salvo che formino oggetto dell'attivita' propria dell'impresa, non e' ammessa in detrazione l'imposta relativa a prestazioni alberghiere ((e a somministrazioni di alimenti e bevande, con esclusione di quelle inerenti alla partecipazione a convegni, congressi e simili, erogate nei giorni di svolgimento degli stessi,)) delle somministrazioni effettuate nei confronti dei datori di lavoro nei locali dell'impresa o in locali adibiti a mensa scolastica, aziendale o interaziendale e delle somministrazioni commesse da imprese che forniscono servizi sostitutivi di mense aziendali, a prestazioni di trasporto di persone ed al transito stradale delle autovetture e autoveicoli di cui all'articolo 54, lettere a) e c), del decreto legislativo 30 aprile 1992, n. 285;((144))
 
 f)
 
@@ -55,3 +55,9 @@ Il D.Lgs. 2 settembre 1997, n. 313 ha disposto (con l'art. 11, comma 8) che la p
 AGGIORNAMENTO (104)
 
 Il D.Lgs. 19 novembre 1998, n. 422 ha disposto (con l'art. 3, comma 3) che la presente modifica si applica alle operazioni effettuate a decorrere dal 1 gennaio 1998.
+
+-----------------
+
+AGGIORNAMENTO (144)
+
+La L. 27 dicembre 2006, n. 296 ha disposto (con l'art. 1, comma 305) che "Per l'anno 2007 le detrazioni di cui al comma 304 spettano nella misura del 50 per cento".

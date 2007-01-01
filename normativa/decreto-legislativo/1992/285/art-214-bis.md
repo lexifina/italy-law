@@ -1,8 +1,6 @@
 Art. 214-bis.
 
-(( (Alienazione dei veicoli nei casi di sequestro amministrativo, fermo e confisca). ))
-
-((
+Alienazione dei veicoli nei casi di sequestro amministrativo, fermo e confisca).
 
 1.
 
@@ -18,4 +16,4 @@ Fermo quanto previsto dagli articoli 213, comma 2-quater, e 214, comma 1, ultimo
 
 Le disposizioni del presente articolo si applicano all'alienazione dei veicoli confiscati a seguito di sequestro amministrativo in deroga alle norme di cui al decreto del Presidente della Repubblica 13 febbraio 2001, n. 189.
 
-))
+((3-bis. Tutte le trascrizioni ed annotazioni nei pubblici registri relative agli atti posti in essere in attuazione delle operazioni previste dal presente articolo e dagli articoli 213 e 214 sono esenti, per le amministrazioni dello Stato, da qualsiasi tributo ed emolumento))
