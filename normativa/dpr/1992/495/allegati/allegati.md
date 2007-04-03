@@ -40,213 +40,15 @@ TITOLO III
 
 TABELLA III 1 ART. 242 - ACCERTAMENTI TECNICI
 
-| ------------------------------------------------------------------|
+TIPO DI DI ACCERTAMENTO
 
-| TIPO DI | RUOLO | PROFILO |
+RUOLO DIRIGENZIALE O QUALIFICA FUNZIONALE
 
-| DI | DIRIGENZIALE | PROFESSIONALE|
-
-| ACCERTAMENTO | O QUALIFICA | |
-
-| | FUNZIONALE | |
-
-|-------------------------------------------------------------------|
-
-| a) | | |
-
-| 1) Visite e prove: | | |
-
-| | | |
-
-| 1.1) di omologazione o di | | |
-
-| approvazione di veicoli, di | DIRIGENTI | |
-
-| componenti ed entita' tecniche | TECNICI | |
-
-| degli stessi, di contenitori e | | |
-
-| casse mobili; | | |
-
-| 1.2) di omologazione, di | | |
-
-| approvazione in unico | | |
-
-| esemplare o per serie, nonche' | | |
-
-| accertamenti singoli, periodici e | | |
-
-| straordinari di imballaggi, grandi | | |
-
-| imballaggi per il trasporto alla | | |
-
-| rinfusa (GIR), recipienti, cisterne| | |
-
-| contenitori e casse mobili comunque| | |
-
-| destinati al trasporto di merci | |Ingegnere |
-
-| pericolose; | |Direttore |
-
-| 1.3) per variazione delle merci | |Coordinatore |
-
-| pericolose ammesse al trasporto con| | |
-
-| imballaggi, grandi imballaggi, | | |
-
-| recipienti, cisterne, contenitori | | |
-
-| e casse mobili. | | |
-
-| | IX | |
-
-| | |Architetto |
-
-| | |Direttore |
-
-| | |Coordinatore |
-
-| | | |
-
-| | | |
-
-| 2) Visite e prove di revisione | | |
-
-| dei veicoli a motore e loro | |Ingegnere |
-
-| rimorchi. | |Direttore |
-
-| | | |
-
-| b) | | |
-
-| | | |
-
-| Controlli di conformita' al | | |
-
-| tipo omologato o approvato per | | |
-
-| serie | VIII | |
-
-| | |Architetto |
-
-| c) | |Direttore |
-
-| | | |
-
-| Controlli sulle officine delle | | |
-
-| imprese e dei consorzi | | |
-
-| concessionari di revisioni. | | |
-
-| | | |
-
-| | | |
-
-| d) | |Ingegnere |
-
-| 1) Visite e prove, qualora non | | |
-
-| richiedenti il possesso di | | |
-
-| cognizioni tecnico professionali | | |
-
-| proprie dei vari profili | | |
-
-| professionali di ingegnere: | | |
-
-| | | |
-
-| | VII | |
-
-| 1.1) di omologazione o di | |Architetto |
-
-| approvazione di veicoli, con | | |
-
-| esclusione degli autobus di massa | | |
-
-| superiore a 3,5 t e degli | | |
-
-| autosnodati, di componenti ed | | |
-
-| entita' tecniche degli stessi, di | | |
-
-| contenitori e casse mobili; | | |
-
-| 1.2) di omologazione, di | | |
-
-| approvazione in unico | |Capo Tecnico |
-
-| esemplare o per serie, nonche' | | |
-
-| accertamenti singoli, periodici e | |Collaboratore |
-
-| straordinari di imballaggi, grandi | |Amministrativo|
-
-| imballaggi per il trasporto alla | |(limitatamente|
-
-| rinfusa (GIR), recipienti, cisterne| |ai dipendenti |
-
-| contenitori e casse mobili comunque| VII |inquadrati ai |
-
-| destinati al trasporto di merci | |sensi dell'Art|
-
-| pericolose; | |4 della Legge |
-
-| | |n. 312/80) |
-
-| | | |
-
-| 1.3) per variazione delle merci | |Assistente |
-
-| pericolose ammesse al trasporto con| |Tecnico |
-
-| imballaggi, grandi imballaggi, | | |
-
-| recipienti, cisterne, contenitori | | |
-
-| e casse mobili. | | |
-
-| | | |
-
-| 2) Visite e prove di revisione | | |
-
-| di veicoli a motore e di rimorchi, | | |
-
-| con esclusione degli autobus di | | |
-
-| massa complessiva superiore a | | |
-
-| 3,5 t e degli autosnodati. | | |
-
-| | | |
-
-| | VI | |
-
-| e) | | |
-
-| Controlli di conformita' al tipo | | |
-
-| omologato o approvato per serie, | |Assistente |
-
-| qualora non necessiti il possesso | |Amministrativo|
-
-| di cognizioni tecnico professionali| |(limitatamente|
-
-| proprie dei vari profili | |ai dipendenti |
-
-| professionali di ingegnere. | |inquadrati ai |
-
-| | |sensi dell'Art|
-
-| | |4 della Legge |
-
-| | |n. 312/80) |
+PROFILO PROFESSIONALE
 
 Segue
 
-------------------------------------------------------------------|
+|-----------------------------------------------------------------|
 
 | TIPO DI | REQUISITI |ACCERTAMENTI|
 
@@ -486,9 +288,9 @@ Segue
 
 ------------------------------------------------------------------
 
-TABELLA III 2 ART. 250 -((CARATTERI PER LE TARGHE DEI CICLOMOTORI))
+TABELLA III 2 ART. 250 -CARATTERI PER LE TARGHE DEI CICLOMOTORI
 
-((Parte di provvedimento in formato grafico))
+Parte di provvedimento in formato grafico
 
 TABELLA III 3/a ART. 257 - CARATTERI PER TARGHE PER RIMORCHI TRAINATI DA AUTOVEICOLI, PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, PER RIMORCHI "ESCURSIONISTI ESTERI"
 
@@ -526,7 +328,7 @@ FIGURE
 
 Parte di provvedimento in formato grafico
 
-(6) (13) (24) ((33))
+(6) (13) (24) (33)
 
 TITOLO IV
 
@@ -538,13 +340,11 @@ ABILITATI AD EFFETTUARE ESAMI DI IDONEITA'
 
 ___________________________________________________________________ |ESAMI DI IDONEITA' RUOLO PROFILO REQUISITI |
 
-| DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita'| | |della professione |
+| DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita' | | |della professione |
 
-|o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida| | | |
+|o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida | | | |
 
-|di filoveicoli (Art.| |Architetto |Diploma di Laurea | |118 CdS, Comma 1), | |Direttore |in Architettura | |per il rilascio del | | |ed abilitazione | |certificato di | | |all'esercizio | |abilitazione al cari| | |della professione | |co ed allo scarico |_________|_________________|__________________| |delle merci pericolo| | | | |se (Art. 168 CdS, | | | | |Comma 2). | |Ingegnere |Diploma di Laurea | | | | |in Ingegneria ed | | | | |abilitazione | | | | |all'esercizio | | | | |della professione | | | VII |_________________|__________________| | | | | | | | |Architetto |Diploma di Laurea | | | | |in Architettura | | | | |ed abilitazione | | | | |all'esercizio | | | | |della professione | |____________________|_________|_________________|__________________| | | | |Diploma di Laurea | |Esami per la patente|DIRIGENTI| |o di istruzione | |di guida delle |AMM.VI | |Secondaria di | |categorie A e B | | |secondo grado. | |(Art. 116 CdS, Comma| | |Abilitazione agli | |3) e relativi esami | | |esami di idoneita' |
-
-|di revisione (Art. | | |rilasciata dalla | |128 CdS). | | |Direzione Generale| | |_________|_________________|della M.C.T.C. | | | |Direttore Amm.vo | | | | |Direttore Amm.vo | | | | |Cont. | | | | |Direttore | | | | |Statistico | | | | IX | | | | |_________|_________________| | | | |Funzionario | | | | |Amm.vo | | | | |Funzionario | | | | |Amm.vo Cont. | | | | |Funzionario | | | | VIII |Statistico | | | |_________|_________________| | | | |Collaboratore | | | | |Amm.vo | | | | |Coll. Amm.vo Cont| | | | |Collaboratore | | | | |Statistico | | | | VII |Capo Tecnico | | | | |Traduttore | | | | |Interprete | | |____________________|_________|_________________|__________________| | | |Assistente |Diploma di | |Esami per la patente| |Tecnico |istruzione | |di guida delle | |Assistente Amm.vo|Secondaria di | |categorie A e B | |Ragioniere |secondo grado. | |(Art. 116 CdS, Comma| |Assistente |Abilitazione agli | |3). | |Statistico |esami di idoneita' |
+|di filoveicoli (Art.| |Architetto |Diploma di Laurea | |118 CdS, Comma 1), | |Direttore |in Architettura | |per il rilascio del | | |ed abilitazione | |certificato di | | |all'esercizio | |abilitazione al cari| | |della professione | |co ed allo scarico |_________|_________________|__________________| |delle merci pericolo| | | | |se (Art. 168 CdS, | | | | |Comma 2). | |Ingegnere |Diploma di Laurea | | | | |in Ingegneria ed | | | | |abilitazione | | | | |all'esercizio | | | | |della professione | | | VII |_________________|__________________| | | | | | | | |Architetto |Diploma di Laurea | | | | |in Architettura | | | | |ed abilitazione | | | | |all'esercizio | | | | |della professione | |____________________|_________|_________________|__________________| | | | |Diploma di Laurea | |Esami per la patente|DIRIGENTI| |o di istruzione | |di guida delle |AMM.VI | |Secondaria di | |categorie A e B | | |secondo grado. | |(Art. 116 CdS, Comma| | |Abilitazione agli | |3) e relativi esami | | |esami di idoneita'| |di revisione (Art. | | |rilasciata dalla | |128 CdS). | | |Direzione Generale| | |_________|_________________|della M.C.T.C. | | | |Direttore Amm.vo | | | | |Direttore Amm.vo | | | | |Cont. | | | | |Direttore | | | | |Statistico | | | | IX | | | | |_________|_________________| | | | |Funzionario | | | | |Amm.vo | | | | |Funzionario | | | | |Amm.vo Cont. | | | | |Funzionario | | | | VIII |Statistico | | | |_________|_________________| | | | |Collaboratore | | | | |Amm.vo | | | | |Coll. Amm.vo Cont| | | | |Collaboratore | | | | |Statistico | | | | VII |Capo Tecnico | | | | |Traduttore | | | | |Interprete | | |____________________|_________|_________________|__________________| | | |Assistente |Diploma di | |Esami per la patente| |Tecnico |istruzione | |di guida delle | |Assistente Amm.vo|Secondaria di | |categorie A e B | |Ragioniere |secondo grado. | |(Art. 116 CdS, Comma| |Assistente |Abilitazione agli | |3). | |Statistico |esami di idoneita' |
 
 | | VI |Assistente |rilasciata dalla | | | |Linguistico |Direzione Generale| | | |Programmatore |della M.C.T.C. | | | |Procedurista di | | | | |Organ. | | | | |Programmatore di | | | | |Gest. operativa | | | | |Capo Unita' | |
 
@@ -572,9 +372,7 @@ Modello IV 4 Art. 331
 
 COMUNICAZIONE
 
-___________________________________________________________________
-
-| | | | | COMUNICAZIONE AI SENSI DELL'ART. 331 DEL D.P.R. 16 DICEMBRE | | 1992, N. 495 | | | | (DA COMPILARE A MACCHINA O A STAMPATELLO) | | | | Al Sig. .......................... ............................. | | (Cognome) (Nome) | | | | nato a ................... (........) il ..../..../...... | | (Comune) (Sigla (giorno/mese/anno)| | provincia) | | | | nazionalita'.................... codice fiscale .............. |
+___________________________________________________________________ | | | | | COMUNICAZIONE AI SENSI DELL'ART. 331 DEL D.P.R. 16 DICEMBRE | | 1992, N. 495 | | | | (DA COMPILARE A MACCHINA O A STAMPATELLO) | | | | Al Sig. .......................... ............................. | | (Cognome) (Nome) | | | | nato a ................... (........) il ..../..../...... | | (Comune) (Sigla (giorno/mese/anno)| | provincia) | | | | nazionalita'.................... codice fiscale .............. |
 
 | | | residente in ............................ (..........) | | (Comune) (Sigla provincia) | | | | via ............................. n. ........ c.a.p. ......... | | ________________________________________________________________ | | | | Con visita effettuata in data ............... | | | | E' IDONEO ALLA CONFERMA DI VALIDITA' |
 
@@ -636,9 +434,7 @@ Modello IV 5 Art. 331
 
 CERTIFICATO MEDICO
 
-___________________________________________________________________
-
-| _________ | | |Marca | | | |da bollo | CERTIFICATO MEDICO | | |annullata| | | |L. 15000 | per ............................ (1) della patente di| | |_________| guida | | _______________ ___ ___ ___ ___ ___ | | | | della categoria | A | B | C | D | E | (2) | | | Foto 35x42 mm | |___|___|___|___|___| | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | medico che | | | | rilascia il | | | | documento (3) | | | | | | | |_______________| | | | | Si certifica che il signor. ..................................... | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | _________________________________________________________________ | | Non presenta sintomi che lo rivelino fare abuso di bevande | | alcooliche od essere in stato di dipendenza da sostanze | | stupefacenti, psicotrope o che comunque alterino lo stato psico- | | fisico della persona. | | E' esente da anomalie della conformazione o dello sviluppo |
+___________________________________________________________________ | _________ | | |Marca | | | |da bollo | CERTIFICATO MEDICO | | |annullata| | | |L. 15000 | per ............................ (1) della patente di| | |_________| guida | | _______________ ___ ___ ___ ___ ___ | | | | della categoria | A | B | C | D | E | (2) | | | Foto 35x42 mm | |___|___|___|___|___| | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | medico che | | | | rilascia il | | | | documento (3) | | | | | | | |_______________| | | | | Si certifica che il signor. ..................................... | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | _________________________________________________________________ | | Non presenta sintomi che lo rivelino fare abuso di bevande | | alcooliche od essere in stato di dipendenza da sostanze | | stupefacenti, psicotrope o che comunque alterino lo stato psico- | | fisico della persona. | | E' esente da anomalie della conformazione o dello sviluppo |
 
 | somatico, e da malattie fisiche o psichiche, deficienze organiche | | o minorazioni anatomiche e/o funzionali che possono comunque | | pregiudicare la sicurezza della guida di quei determinati tipi di | | veicoli ai quali la patente abilita. | | _________________________________________________________________ | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (4) protesi acustica | | senza | | monoaurale | | ----------- (4) | | binaurale | | | | a destra a ........... m a sinistra ............. m | | | | _________________________________________________________________ | | | | possiede tempi di reazione a stimoli semplici (misura in decili) | | | | stimoli luminosi rapidita'........... regolarita'....... |
 
@@ -714,67 +510,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€71,75
+€((74,27))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€143,49
+€((148,53))
 
 C
 
 Come al punto A per gare fuori programma
 
-€143,49
+€((148,53))
 
 D
 
 Come al punto B per gare fuori programma
 
-€286,98
+€((297,07))
 
 E
 
 Approvazione dispositivi segnaletici
 
-€358,73
+€((371,33))
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€179,37
+€((185,67))
 
 G
 
 Omologazione dispositivi segnaletici
 
-€717,46
+€((742,67))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€358,73
+€((371,33))
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€717,46
+€((742,67))
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€717,46
+€((742,67))
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€717,46
+€((742,67))
 
 N
 
@@ -786,15 +582,15 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€358,73
+€((371,33))
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€1076,19
+€((1.114,00))
 
-(3)(7)(16)(22)(25)(30)
+(3)(7)(16)(22)(25)(30)((35))
 
 --------------
 
@@ -874,23 +670,13 @@ Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
-IV) Alla "Tabella II.15", nella didascalia, dopo le parole:
+IV) Alla "Tabella II.15", nella didascalia, dopo le parole: "tratto di strada" sono aggiunte le seguenti: "o le iscrizioni lunghe o bilingue";
 
-"tratto di strada" sono aggiunte le seguenti: "o le iscrizioni lunghe o bilingue";
+V) Nel "Modello II.1", nel "Modello II.2", nella "Figura II.97/b" e nella "Figura II.405", la parola "Km" e' sostituita dalla seguente: "km";
 
-V) Nel "Modello II.1", nel "Modello II.2", nella "Figura II.97/b"
+VI) Nel "Modello II.4", in didascalia, la parola "ECCETTO" e' sostituita dalla seguente: "eccetto";
 
-e nella "Figura II.405", la parola "Km" e' sostituita dalla seguente:
-
-"km";
-
-VI) Nel "Modello II.4", in didascalia, la parola "ECCETTO" e'
-
-sostituita dalla seguente: "eccetto";
-
-VII) Nelle figure del "Modello II.6/q2" e "Modello II.8/a"
-
-l'iscrizione "Lun-Ven" e' sostituita dalla seguente: "lun-ven";
+VII) Nelle figure del "Modello II.6/q2" e "Modello II.8/a" l'iscrizione "Lun-Ven" e' sostituita dalla seguente: "lun-ven";
 
 VIII) Nella "Figura II.21" il titolo della didascalia: "BANCHINA
 
@@ -1177,3 +963,9 @@ Parte di provvedimento in formato grafico
 -(con l'art. 8, comma 1) che all'allegato al titolo III del presente decreto, dopo la figura III 3 articolo 250 e' inserita la seguente figura III3/a articolo 251:
 
 Parte di provvedimento in formato grafico
+
+---------------
+
+AGGIORNAMENTO (35)
+
+Il Decreto 15 gennaio 2007 (in G.U. 19/03/2007, n. 65) ha dispostp (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei trasporti per le quali la domanda sia presentata successivamente alla pubblicazione del presente decreto nella Gazzetta Ufficiale della Repubblica italiana".
