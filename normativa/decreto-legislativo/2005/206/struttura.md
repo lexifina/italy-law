@@ -1,6 +1,6 @@
 - Parte I DISPOSIZIONI GENERALI - - Titolo I DISPOSIZIONI GENERALI E FINALITA' (Art. 1.)
 
-- Parte II EDUCAZIONE, INFORMAZIONE, PUBBLICITA' - - Titolo I EDUCAZIONE DEL CONSUMATORE (Art. 4.)
+- Parte II ((EDUCAZIONE, INFORMAZIONE, PRATICHE COMMERCIALI, PUBBLICITA')) - - Titolo I EDUCAZIONE DEL CONSUMATORE (Art. 4.)
 
 - Titolo II INFORMAZIONI AI CONSUMATORI Capo I Disposizioni Generali (Art. 5.)
 
@@ -10,9 +10,15 @@
 
 - Titolo III PUBBLICITA' E ALTRE COMUNICAZIONI COMMERCIALI Capo I Disposizioni generali (Art. 18.)
 
-- Capo II Caratteri della pubblicita' Sezione I Pubblicita' ingannevole e comparativa (Art. 19.)
+- ((Capo II Pratiche commerciali scorrette)) (Art. 20.)
 
-- Capo III Particolari modalita' della comunicazione pubblicitaria Sezione I Rafforzamento della tutela del consumatore in materia di televendite (Art. 28.)
+- ((SEZIONE I Pratiche commerciali ingannevoli)) (Art. 21.)
+
+- ((SEZIONE II Pratiche commerciali aggressive)) (Art. 24.)
+
+- ((Capo III Applicazione)) (Art. 27.)
+
+- ((Titolo IV)) Particolari modalita' della comunicazione pubblicitaria ((Capo I)) Rafforzamento della tutela del consumatore in materia di televendite (Art. 28.)
 
 - Parte III IL RAPPORTO DI CONSUMO - - Titolo I DEI CONTRATTI DEL CONSUMATORE IN GENERALE (Art. 33.)
 
