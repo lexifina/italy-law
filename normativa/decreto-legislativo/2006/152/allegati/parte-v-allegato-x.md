@@ -22,7 +22,7 @@ c) gas di raffineria e petrolchimici;
 
 d) gas d'altoforno, di cokeria, e d'acciaieria;
 
-e) gasolio, kerosene ed altri distillati leggeri e medi di petrolio rispondenti alle caratteristiche indicate nella parte II, sezione 1, paragrafo 1, fatto salvo quanto previsto nella sezione 3;
+((e) gasolio, kerosene ed altri distillati leggeri e medi di petrolio rispondenti alle caratteristiche indicate nella parte II, sezione 1, paragrafo 1;))
 
 f) emulsioni acqua-gasolio, acqua-kerosene e acqua-altri distillati leggeri e medi di petrolio di cui alla precedente lettera e), rispondenti alle caratteristiche indicate nella parte II, sezione 3, paragrafo 1;
 
@@ -72,7 +72,7 @@ a) olio combustibile ed altri distillati pesanti di petrolio con contenuto di zo
 
 b) emulsioni acqua-olio combustibile o acqua-altri distillati pesanti di petrolio, di cui alla precedente lettera a) e rispondenti alle caratteristiche indicate nella parte II, sezione 3, paragrafo 2;
 
-c) gas di raffineria, gasolio, kerosene ed altri distillati leggeri e medi di petrolio, olio combustibile ed altri distillati pesanti di petrolio, derivanti esclusivamente da greggi nazionali, e coke da petrolio;
+((c) gas di raffineria, kerosene ed altri distillati leggeri e medi di petrolio, olio combustibile ed altri distillati pesanti di petrolio, derivanti esclusivamente da greggi nazionali, e coke da petrolio;))
 
 d) idrocarburi pesanti derivanti dalla lavorazione del greggio rispondenti alle caratteristiche e secondo le condizioni di utilizzo di cui alla parte II, sezione 5.
 
@@ -108,7 +108,9 @@ f) bitume da petrolio;
 
 g) coke da petrolio;
 
-h) combustibili liquidi con contenuto di zolfo superiore allo 0,3% in massa e loro emulsioni; tale disposizione si applica soltanto agli impianti autorizzati dopo il 24 marzo 1996, salvo il caso in cui le regioni, nei piani e programmi di cui all'articolo 8 e all'articolo 9 del decreto legislativo 4 agosto 1999, n. 351, ne prevedano l'estensione anche agli impianti autorizzati precedentemente ove tale misura sia necessaria per il conseguimento degli obiettivi di qualita' dell'aria.
+h) ((olio combustibile ed altri distillati pesanti di petrolio)) con contenuto di zolfo superiore allo 0,3% in massa e loro emulsioni;
+
+tale disposizione si applica soltanto agli impianti autorizzati dopo il 24 marzo 1996, salvo il caso in cui le regioni, nei piani e programmi di cui all'articolo 8 e all'articolo 9 del decreto legislativo 4 agosto 1999, n. 351, ne prevedano l'estensione anche agli impianti autorizzati precedentemente ove tale misura sia necessaria per il conseguimento degli obiettivi di qualita' dell'aria.
 
 8. I divieti di cui al paragrafo 7 non si applicano ai combustibili prodotti da impianti localizzati nella stessa area delimitata in cui gli stessi sono utilizzati.
 
@@ -128,7 +130,7 @@ b) gas di citta';
 
 c) gas di petrolio liquefatto;
 
-d) gasolio, kerosene ed altri distillati leggeri e medi di petrolio rispondenti alle caratteristiche indicate parte II, sezione 1, paragrafo 1, fatto salvo quanto previsto nella sezione 3;
+((d) gasolio, kerosene ed altri distillati leggeri e medi di petrolio rispondenti alle caratteristiche indicate nella parte II, sezione 1, paragrafo 1;))
 
 e) emulsioni acqua-gasolio, acqua-kerosene e acqua-altri distillati leggeri e medi di petrolio di cui alla precedente lettera d) e rispondenti alle caratteristiche indicate nella parte II, sezione 3, paragrafo 1;
 
@@ -152,89 +154,53 @@ n) biogas individuato nella parte II, sezione 6, alle condizioni ivi previste.
 
 4. Il rispetto delle condizioni di cui al paragrafo 3, deve risultare dalla compilazione iniziale del libretto di impianto o di centrale previsto dal decreto del Presidente della Repubblica n. 412 del 1993 o da annotazioni effettuate su tale libretto prima della data di entrata in vigore del presente decreto, e da documenti comprovanti acquisti periodici di olio combustibile o di altri distillati pesanti di petrolio di cui al paragrafo 1, lettere l) o m).
 
-Sezione 3
+((Sezione 3
 
-Disposizioni per alcune specifiche tipologie di combustibili liquidi 1. Caratteristiche merceologiche e metodi di misura
+Disposizioni per alcune specifiche tipologie di combustibili liquidi 1. Olio combustibile pesante.
 
-1.1 L'olio combustibile pesante di cui all'articolo 292, comma 2, lettera a), utilizzato negli impianti disciplinati dal titolo I, come tale o in emulsione con acqua, deve avere un contenuto di zolfo non superiore all'1,00% in massa e, nei i casi previsti della sezione 1, paragrafo 7, non superiore allo 0,3% in massa.
+1.1. L'olio combustibile pesante di cui all'articolo 292, comma 2, lettera a), utilizzato negli impianti disciplinati dal titolo I, come tale o in emulsione con acqua, deve avere un contenuto di zolfo non superiore all'1% in massa e, nei casi previsti dalla sezione 1, paragrafo 7, non superiore allo 0,3% in massa.
 
-1.2. In deroga a quanto previsto al punto 1.1, negli impianti di cui alla sezione 1, paragrafi da 2 a 6, l'uso di oli combustibili pesanti aventi un tenore massimo di zolfo superiore all'1,00 per cento in massa e' consentito nel caso di:
+1.2. In deroga a quanto previsto al punto 1.1, negli impianti di cui alla sezione 1, paragrafi da 2 a 6, e' consentito, in conformita' a tali paragrafi, l'uso di oli combustibili pesanti aventi un tenore massimo di zolfo superiore all'1% in massa nel caso di:
 
-a) grandi impianti di combustione di cui all'articolo 273, ad eccezione di quelli anteriori al 1988 autorizzati in forma tacita ai sensi del decreto del Presidente della Repubblica n. 20.3 del 1988 e che, nel rispetto della vigente normativa, non hanno completato l'adeguamento autorizzato;
+a) grandi impianti di combustione di cui all'articolo 273, ad eccezione di quelli che beneficiano dell'esenzione ivi prevista al comma 5 e di quelli anteriori al 1988 autorizzati in forma tacita ai sensi del decreto del Presidente della Repubblica n. 203 del 1988, i quali, nel rispetto della vigente normativa, non hanno completato l'adeguamento autorizzato;
 
-b) impianti di combustione non compresi nella precedente lettera a) ubicati nelle raffinerie di oli minerali, a condizione che la media mensile delle emissioni di ossidi di zolfo di tutti gli impianti della raffineria, esclusi quelli di cui alla lettera a), non superi, indipendentemente dal tipo di combustibile e dalle combinazioni di combustibile utilizzati, il valore di 1700 mg/Nm3 ;
+b) impianti di combustione non compresi nella precedente lettera a) ubicati nelle raffinerie di oli minerali, a condizione che la media mensile delle emissioni di ossidi di zolfo di tutti gli impianti della raffineria, esclusi quelli di cui alla lettera a), non superi, indipenden-temente dal tipo di combustibile e dalle combinazioni di combustibile utilizzati, il valore di 1700 mg/Nm3 ;
 
-c) impianti di combustione non compresi alle precedenti lettere a) e b), condizione che sia rispettato, per gli ossidi di zolfo, il valore limite previsto nell'autorizzazione e, nel caso di autorizzazione tacita, almeno il valore di 1700 mg/Nm3 .
+c) impianti di combustione non compresi alle precedenti lettere a) e b), a condizione che sia rispettato, per gli ossidi di zolfo, il valore limite previsto nell'autorizzazione e, nel caso di autorizzazione tacita, almeno il valore di 1700 mg/Nm3 .
 
-1.3. Il gasolio marino di cui all'articolo 292, comma 2, lettera d), come tale o in emulsione con acqua, deve avere un contenuto di zolfo non superiore allo 0,20% in massa e, a partire dal 1° gennaio 2008, non superiore allo 0,10% in massa.
+2. Metodi di misura per i combustibili per uso marittimo.
 
-1.1. I metodi di riferimento per la determinazione del tenore di zolfo nel gasolio marino sono quelli definiti, per tale caratteristica, nella parte II, sezione 1, paragrafo 1. Per la trattazione dei risultati delle misure e l'arbitrato si applica quanto previsto alla parte II, sezione 1, paragrafo 4.
+2.1. Fatti salvi i casi in cui si applica il decreto legislativo 21 marzo 2005, n. 66, i metodi di riferimento per la determinazione del tenore di zolfo nei combustibili per uso marittimo di cui all'articolo 292, comma 2, lettera d), sono quelli definiti, per tale caratteristica, nella parte II, sezione 1, paragrafo 1. Per la trattazione dei risultati delle misure e l'arbitrato si applica quanto previsto alla parte II, sezione 1, paragrafo 4.
 
-Appendice 1
+3. Trasmissione di dati.
 
-1. I dati trasmessi, tramite le rispettive associazioni di categoria, dai gestori dei depositi fiscali ai sensi dell'articolo 295, comma 2, includono:
+3.1. Al fine di consentire l'elaborazione della relazione di cui all'articolo 298, comma 3, i soggetti competenti l'accertamento delle infrazioni ai sensi dell'articolo 296, comma 2 e comma 9, trasmettono all'APAT e al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 marzo di ogni anno, utilizzando il formato indicato nella tabella I, i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d). Entro la stessa data i laboratori chimici delle dogane o, ove istituiti, gli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, trasmettono all'APAT e al Ministero dell'ambiente e della tutela del territorio e del mare i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente, ai sensi della vigente normativa, sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d), prodotti o importati e destinati alla commercializzazione sul mercato nazionale. Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenza adeguata e secondo modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato.
 
-- dati identificativi dell'impianto produttore o importatore;
+3.2. Entro il 31 marzo di ogni anno, i gestori dei depositi fiscali che importano i combustibili di cui al punto 3.1 da Paesi terzi o che li ricevono da Paesi membri dell'Unione europea e i gestori degli impianti di produzione dei medesimi combustibili inviano all'APAT e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nelle tabelle II e III, i dati concernenti i quantitativi di tali combustibili prodotti o importati nel corso dell'anno precedente, con esclusione di quelli destinati all'esportazione. Entro il 31 marzo di ogni anno, i gestori dei grandi impianti di combustione che importano olio combustibile pesante da Paesi terzi o che lo ricevono da Paesi membri dell'Unione europea inviano all'APAT e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nella tabella IV, i dati concernenti i quantitativi di olio combustibile pesante importati nell'anno precedente.
 
-- quantitativi totali di olio combustibile prodotti o importati, e destinati alla commercializzazione sul mercato nazionale inclusi i consumi interni (per gli impianti di produzione), indicando separatamente i quantitativi di olio BTZ 0,3 (tenore di zolfo uguale o inferiore allo 0,3% in massa), BTZ (tenore di zolfo uguale o inferiore all'1% in massa), ATZ (tenore di zolfo superiore all'1% in massa) e bitumi (indicando il contenuto medio di zolfo);
+3.3. Per depositi fiscali, ai sensi del punto 3.2 si intendono gli: impianti in cui vengono fabbricati, trasformati, detenuti, ricevuti o spediti i combustibili oggetto della parte quinta del presente decreto, sottoposti ad accisa, in regime di sospensione dei diritti di accisa, alle condizioni stabilite dall'amministrazione finanziaria; ricadono in tale definizione anche gli impianti di produzione dei combustibili. Per combustibile sottoposto ad accisa si intende un combustibile al quale si applica il regime fiscale delle accise.
 
-- quantitativi totali, inclusi i consumi interni (per gli impianti di produzione), di gasolio prodotto o importato, e destinati alla commercializzazione sul mercato nazionale, e relativo contenuto massimo di zolfo;
+3.4. I dati previsti ai punti 3.1 e 3.2 sono trasmessi all'APAT su supporto digitale, unitamente alla lettera di accompagnamento e, per posta elettronica all'indirizzo dati.combustibili@apat.it e al Ministero dell'ambiente e della tutela del territorio e del mare, per posta elettronica all'indirizzo dati.combustibili@minambiente.it
 
-- quantitativi totali di gasolio marino prodotto o importato, e destinati alla commercializzazione sul mercato nazionale, indicando separatamente i quantitativi delle qualita' DMX, DMA, DMB, DMC, e relativo contenuto massimo di zolfo;
+3.5. La relazione elaborata dall'APAT sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato.
 
-- metodi di misura utilizzati per la determinazione dello zolfo nei sopraccitati combustibili. Qualora si utilizzi un metodo di misura diverso da quelli di riferimento indicati nella parte II, sezione 1, e' necessario produrre una documentazione che attesti:
-
-a) che la precisione e l'accuratezza del metodo di misura impiegato siano non inferiori a quelle del metodo di riferimento;
-
-b) l'equivalenza del metodo utilizzato al metodo di riferimento per la misura dello zolfo.
-
-Tale documentazione deve essere rilasciata dai laboratori chimici delle dogane o, ove istituiti, dagli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, dalla Stazione sperimentale per i combustibili o da altro ente accreditato per i richiamati metodi di riferimento.
-
-2. Ai fini di quanto previsto al punto 1, per commercializzazione si intende qualsiasi operazione diretta a mantenere i combustibili a disposizione di terzi indipendentemente dall'assolvimento dell'accisa.
-
-3. I dati trasmessi dai gestori dei grandi impianti di combustione ai sensi dell'articolo 295, comma 2, includono i quantitativi complessivi di olio combustibile importato nell'anno precedente indicando separatamente i quantitativi di olio BTZ 0,3 (tenore di zolfo uguale o inferiore allo 0,3% in massa), BTZ (tenore di zolfo uguale o inferiore all'1% in massa) e ATZ (tenore di zolfo superiore all'1% in massa).
-
-4. Le informazioni di cui ai punti 1 e 2 sono trasmesse all'APAT su supporto digitale, unitamente alla lettera di accompagnamento, secondo il formato della tabella 1, e al Ministero dell'ambiente e della tutela del territorio, per posta elettronica, all'indirizzo dati.combustibili@minambiente.it.
+Tabella I
 
 Parte di provvedimento in formato grafico
 
-Utilizzare il sistema metrico decimale nel riportare i dati: inserire la virgola e non il punto; inserire solo le cifre decimali previste dai metodi di misura e non aggiungere cifre superflue.
-
-*Per le emulsioni e' escluso il quantitativo di acqua.
-
-**Dato da fornire se disponibile.
-
-Appendice 2
-
-1. I dati trasmessi, tramite le rispettive associazioni di categoria, dai gestori degli impianti di cui al punto 1.2 includono: dati identificativi e ubicazione dell'impianto;
-
-- quantitativi totali di olio combustibile con tenore di zolfo superiore all'1% in massa utilizzato, indicando il contenuto medio di zolfo;
-
-- valore limite di emissione per il biossido di zolfo per cui l'impianto e' stato autorizzato, anche in caso di autorizzazione in forma tacita;
-
-- metodi di misura utilizzati per la determinazione dello zolfo nei sopraccitati combustibili. Qualora si utilizzi un metodo di misura diverso da quelli indicati nella parte II, sezione 1, e' necessario produrre una documentazione che attesti:
-
-a) che la precisione e l'accuratezza del metodo di misura impiegato siano non inferiori a quelle del metodo di riferimento;
-
-b) l'equivalenza del metodo utilizzato al metodo di riferimento per la misura dello zolfo.
-
-Tale documentazione deve essere rilasciata dai laboratori chimici delle dogane o, ove istituiti, dagli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, dalla Stazione sperimentale per i combustibili o da altro ente accreditato per i richiamati metodi di riferimento.
-
-2. Le informazioni sono trasmesse all'APAT su supporto digitale, unitamente alla lettera di accompagnamento, secondo il formato della tabella 2, e al Ministero dell'ambiente e della tutela del territorio, per posta elettronica, all'indirizzo
-
-dati.combustibili@minambiente.it
+Tabella II
 
 Parte di provvedimento in formato grafico
 
-Utilizzare il sistema metrico decimale nel riportare i dati: inserire la virgola e non il punto; inserire solo le cifre decimali previste dai metodi di misura e non aggiungere cifre superflue.
+Tabella III
 
-* Barrare la casella se per l'impianto e' stata rilasciata una autorizzazione definitiva alle emissioni in atmosfera o una
+Parte di provvedimento in formato grafico
 
-autorizzazione integrata ambientale
+Tabella IV
 
-** Barrare la casella se l'impianto e' esercito sulla base di una autorizzazione alle emissioni in atmosfera provvisoria o se e' autorizzato in forma tacita ai sensi del decreto del Presidente della Repubblica n. 203 del 1988.
+Parte di provvedimento in formato grafico
 
-*** Per le emulsioni e' escluso il quantitativo di acqua.
+(1) Per le emulsioni e' escluso il quantitativo di acqua.))
 
 Parte II
 
@@ -248,6 +214,8 @@ Combustibili liquidi
 
 Parte di provvedimento in formato grafico
 
+((8))
+
 1 ) Solo per il gasolio
 
 2 ) Il valore e' di 180 mg/kg per gli impianti di cui alla parte
@@ -260,13 +228,9 @@ I, sezione 1, paragrafo 2 fino all'adeguamento.
 
 5 ) Tale specifica e' riferita solo al gasolio e si applica a partire dal 1 gennaio 2008.
 
-6 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di
+6 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di acqua pari al 15% V/V
 
-acqua pari al 15% V/V
-
-7 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di
-
-ceneri pari all'1,5% m/m
+7 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di ceneri pari all'1,5% m/m
 
 2. Emulsioni acqua - bitumi [parte I, sezione 1, paragrafo 3, lettera a)]
 
@@ -415,3 +379,9 @@ I biogas deve essere costituito prevalentemente da metano e biossido di carbonio
 3. Condizioni di utilizzo:
 
 L'utilizzo del biogas e' consentito nel medesimo comprensorio industriale in cui tale biogas e' prodotto.
+
+-------------
+
+AGGIORNAMENTO (8)
+
+Il D.Lgs. 9 novembre 2007, n. 205, ha disposto (con l'art. 2, comma 6) che "Nell'allegato X alla parte quinta del decreto legislativo 3 aprile 2006, n. 152, Parte II, sezione 1, paragrafo I, i valori relativi allo zolfo, indicati nelle colonne 2, 4, 6 e 10 della tabella, sono sostituiti dal seguente: "1"".
