@@ -8,7 +8,7 @@
 
 - Capo III Particolari modalita' di informazione Sezione I Indicazione dei prezzi per unita' di misura (Art. 13.)
 
-- Titolo III PUBBLICITA' E ALTRE COMUNICAZIONI COMMERCIALI Capo I Disposizioni generali (Art. 18.)
+- Titolo III ((PRATICHE COMMERCIALI,)) PUBBLICITA' E ALTRE COMUNICAZIONI COMMERCIALI Capo I Disposizioni generali (Art. 18.)
 
 - ((Capo II Pratiche commerciali scorrette)) (Art. 20.)
 
@@ -35,6 +35,8 @@
 - Sezione III Disposizioni comuni (Art. 62.)
 
 - Sezione IV Diritto di recesso (Art. 64.)
+
+- ((Sezione IVbis Commercializzazione a distanza di servizi finanziari ai consumatori)) (Art. 67-bis.)
 
 - Capo II Commercio elettronico (Art. 68.)
 

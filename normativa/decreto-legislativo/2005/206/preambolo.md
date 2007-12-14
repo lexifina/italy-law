@@ -12,7 +12,7 @@ Vista la legge 29 luglio 2003, n. 229, recante interventi urgenti in materia di 
 
 Visto l'articolo 2 della legge 27 luglio 2004, n. 186, di conversione, con modificazioni, del decreto-legge 28 maggio 2004, n. 136, nonche' l'articolo 7 della legge 27 dicembre 2004, n. 306;
 
-Visto il decreto del Presidente della Repubblica 24 maggio 1988, n. 224, recante attuazione della direttiva 85/374/CEE relativa al ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri in materia di responsabilita' per danno da prodotti difettosi, ai sensi dell'articolo 15 della legge 16 aprile 1987, n. 183;
+Visto il decreto del Presidente della Repubblica 24 maggio 1988, n. 224, recante attuazione della direttiva 85/374/CEE relativa al ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri in materia di responsabilita' per danno da prodotti difettosi, ai sensi dell'articolo 15 della legge 16 aprile 1987, n. 183 ((, come modificato dal decreto legislativo 2 febbraio 2001, n. 25, di attuazione della direttiva 1999/34/CE));
 
 Vista la legge 10 aprile 1991, n. 126, recante norme per l'informazione del consumatore, e successive modificazioni, nonche' il relativo regolamento di attuazione di cui al decreto del Ministro dell'industria, del commercio e dell'artigianato 8 febbraio 1997, n. 101;
 
@@ -40,7 +40,7 @@ Visto il decreto legislativo 25 febbraio 2000, n. 67, recante attuazione della d
 
 Visto il decreto legislativo 25 febbraio 2000, n. 84, recante attuazione della direttiva 98/6/CE relativa alla protezione dei consumatori, in materia di indicazione dei prezzi offerti ai medesimi;
 
-Visto il decreto legislativo 28 luglio 2000, n. 253, recante ((attuazione della direttiva 97/5/CE)) sui bonifici transfrontalieri;
+Visto il decreto legislativo 28 luglio 2000, n. 253, recante attuazione della direttiva 97/5/CE sui bonifici transfrontalieri;
 
 Visto il decreto del Presidente della Repubblica 6 aprile 2001, n. 218, regolamento recante disciplina delle vendite sottocosto, a norma dell'articolo 15, comma 8, del decreto legislativo 31 marzo 1998, n. 114;
 
