@@ -232,7 +232,7 @@ PARTE III
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
-1) Cavalli, asini muli e bardotti, vivi (v.d. 01.01);
+((1) Cavalli, asini, muli e bardotti, vivi, destinati ad essere utilizzati nella preparazione di prodotti alimentari));
 
 2) animali vivi della specie bovina, compresi gli animali del genere bufalo, suina, ovina e caprina (v.d. 01.02; 01.03; 01.04); (90)
 
@@ -244,7 +244,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 6) carni, frattaglie e parti di animali di cui al n. 5, fresche, refrigerate, salate o in salamoia, secche o affumicate, congelate o surgelate (v.d. ex 02.02 - 02.03);
 
-7) conigli domestici, piccioni, lepri, pernici, fagiani, rane ed altri animali vivi destinati all'alimentazione umana; loro carni, parti e frattaglie, fresche, refrigerate, salate o in salamoia, secche o affumicate; api e bachi da seta (v.d. ex 01.06 - ex 02.04 - ex 02.06);
+7) conigli domestici, piccioni, lepri, pernici, fagiani, rane ed altri animali vivi destinati all'alimentazione umana; loro carni, parti e frattaglie, fresche, refrigerate, salate o in salamoia, secche o affumicate; api e bachi da seta (v.d. ex 01.06 - ex 02.04 - ex 02.06);((143))
 
 8) carni, frattaglie e parti, commestibili, congelate o surgelate di conigli domestici, piccioni, lepri, pernici e fagiani (v.d. ex 02.04);
 
@@ -480,7 +480,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 122) prestazioni di servizi e forniture di apparecchiature e materiali relativi alla fornitura di energia termica per uso domestico attraverso reti pubbliche di teleriscaldamento o nell'ambito del contratto servizio energia, come definito nel decreto interministeriale di cui all'articolo 11, comma 1, del regolamento di cui al decreto del Presidente della Repubblica 26 agosto 1993, n. 412, e successive modificazioni; sono incluse le forniture di energia prodotta da fonti rinnovabili o da impianti di cogenerazione ad alto rendimento; alle forniture di energia da altre fonti, sotto qualsiasi forma, si applica l'aliquota ordinaria;
 
-123) Spettacoli teatrali di qualsiasi tipo, compresi opere liriche, balletto, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali; attivita' circensi e dello spettacolo viaggiante, spettacoli di burattini e marionette ovunque tenuti; (106)
+123) Spettacoli teatrali di qualsiasi tipo, compresi opere liriche, balletto, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali; attivita' circensi e dello spettacolo viaggiante, ((spettacoli di burattini, marionette e maschere, compresi corsi mascherati e in costume, ovunque tenuti)); (106)
 
 123-bis) NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248;
 
@@ -494,9 +494,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127) prestazioni di trasporto eseguite con i mezzi di cui alla legge 23 giugno 1927, n. 1110, e al regio decreto-legge 7 settembre 1938, n. 1696, convertito nella legge 5 gennaio 1939, n. 8.
 
-((127-bis) somministrazione di gas metano usato per combustione per usi civili limitatamente a 480 metri cubi annui; somministrazione, tramite reti di distribuzione, di gas di petrolio liquefatti per usi domestici di cottura cibi e per produzione di acqua calda, gas di petroli liquefatti contenuti o destinati ad essere immessi in bombole da 10 a 20 kg in qualsiasi fase della commercializzazione;))
+127-bis) somministrazione di gas metano usato per combustione per usi civili limitatamente a 480 metri cubi annui; somministrazione, tramite reti di distribuzione, di gas di petrolio liquefatti per usi domestici di cottura cibi e per produzione di acqua calda, gas di petroli liquefatti contenuti o destinati ad essere immessi in bombole da 10 a 20 kg in qualsiasi fase della commercializzazione; (142)
 
-((142)) 127-ter) NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248;
+127-ter) NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248;
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
@@ -516,7 +516,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;(69)
 
@@ -709,3 +709,9 @@ Ha inoltre disposto (con l'art. 1, comma 331) che "Il numero 41-bis) della tabel
 AGGIORNAMENTO (142)
 
 Il D.Lgs. 2 febbraio 2007, n. 26 ha disposto (con l'art. 2, comma 5) che la presente modifica decorre dal 1 gennaio 2008.
+
+---------------
+
+AGGIORNAMENTO (143)
+
+La L. 24 dicembre 2007, n. 244 ha disposto (con l'art. 1, comma 261, lettera f)) che "nella tabella A, parte III, nel numero 7) la parola: "non" e' soppressa".

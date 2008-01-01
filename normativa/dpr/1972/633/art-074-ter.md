@@ -22,13 +22,9 @@ Se la differenza di cui al comma 2, per effetto di variazioni successivamente in
 
 Per le prestazioni rese dalle agenzie di viaggio e turismo che agiscono in nome e per conto proprio relative a pacchetti turistici organizzati da altri soggetti e per le prestazioni dei mandatari senza rappresentanza di cui al secondo periodo del comma 1, l'imposta si applica sulla differenza, al netto dell'imposta, tra il prezzo del pacchetto turistico ed il corrispettivo dovuto all'agenzia di viaggio e turismo, comprensivi dell'imposta.
 
-((
-
 5-bis.
 
 Per le operazioni rese dalle agenzie di viaggio e turismo relative a prestazioni di servizi turistici effettuati da altri soggetti, che non possono essere considerati pacchetti turistici ai sensi dell'articolo 2 del decreto legislativo 17 marzo 1995, n. 111, qualora precedentemente acquisite nella disponibilita' dell'agenzia, l'imposta si applica, sempreche' dovuta, con le stesse modalita' previste dal comma 5.
-
-))
 
 6.
 
@@ -43,6 +39,8 @@ Se le operazioni sono effettuate tramite intermediari, la fattura puo' essere em
 8.
 
 Le agenzie organizzatrici per le prestazioni di intermediazione emettono una fattura riepilogativa mensile per le provvigioni corrisposte a ciascun intermediario, da annotare nei registri di cui agli articoli 23 e 25 entro il mese successivo, inviandone copia, ai sensi e per gli effetti previsti dal primo comma, secondo periodo, dell'articolo 21, al rappresentante, il quale le annota ai sensi dell'articolo 23 senza la contabilizzazione della relativa imposta.
+
+((8-bis. Le agenzie di viaggi e turismo possono, per le prestazioni di organizzazione di convegni, congressi e simili, applicare il regime ordinario dell'imposta. In tali casi le agenzie di viaggi e turismo possono detrarre l'imposta dovuta o versata per i servizi da esse acquistati dai loro fornitori, se si tratta di operazioni effettuate a diretto vantaggio del cliente. Il diritto alla detrazione sorge nel momento in cui diventa esigibile l'imposta per la prestazione in relazione alla quale le agenzie di viaggi e turismo optano per il regime ordinario dell'imposta. Qualora applichino sia il regime ordinario dell'imposta sia il regime speciale d'imposizione sul margine, le agenzie di viaggi e turismo devono registrare separatamente nella propria contabilita' le operazioni che rientrano in ciascuno di tali regimi))
 
 9.
 

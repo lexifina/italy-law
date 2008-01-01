@@ -1,8 +1,6 @@
 Art. 102-bis.
 
-(((Ammortamento dei beni materiali strumentali per l'esercizio di alcune attivita' regolate) ))
-
-((
+(Ammortamento dei beni materiali strumentali per l'esercizio di alcune attivita' regolate)
 
 1.
 
@@ -36,7 +34,7 @@ Le quote di ammortamento del costo dei beni di cui al comma 1 sono deducibili a 
 
 4.
 
-Non e' ammessa alcuna ulteriore deduzione per ammortamento anticipato o per una piu' intensa utilizzazione dei beni rispetto a quella normale del settore.
+((COMMA ABROGATO DALLA L. 24 DICEMBRE 2007, N. 244)). ((133))
 
 5.
 
@@ -50,12 +48,18 @@ In caso di beni utilizzati in locazione finanziaria, indipendentemente dai crite
 
 Le disposizioni del presente articolo si applicano esclusivamente ai beni classificabili nelle categorie omogenee individuate dall'Autorita' per l'energia elettrica e il gas. Per i beni non classificabili in tali categorie continua ad applicarsi l'articolo 102.
 
-8. Per i costi incrementativi capitalizzati successivamente all'entrata in funzione dei beni di cui al comma 1 le quote di ammortamento sono determinate in base alla vita utile residua dei beni))
+8.
 
-((100))
+Per i costi incrementativi capitalizzati successivamente all'entrata in funzione dei beni di cui al comma 1 le quote di ammortamento sono determinate in base alla vita utile residua dei beni (100)
 
 ---------------
 
 AGGIORNAMENTO (100)
 
 La L. 23 dicembre 2005, n. 266 ha disposto (con l'art. 1, comma 327) che "Le disposizioni dell'articolo 102-bis del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, introdotto dal comma 325, si applicano a decorrere dal periodo d'imposta successivo a quello in corso al 31 dicembre 2005, ad eccezione di quelle del comma 6 dello stesso articolo 102-bis che si applicano ai contratti di locazione finanziaria la cui esecuzione inizia successivamente alla data di entrata in vigore della presente legge."
+
+-------------
+
+AGGIORNAMENTO (133)
+
+La L. 24 dicembre 2007, n. 244 ha disposto (con l'art. 1, comma 34) che la presente modifica si applica a decorrere dal periodo d'imposta successivo a quello in corso al 31 dicembre 2007.
