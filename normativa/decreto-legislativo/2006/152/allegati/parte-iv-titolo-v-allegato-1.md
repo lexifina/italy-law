@@ -86,13 +86,11 @@ Di fondamentale importanza e' la scelta del punto di conformita' (soprattutto qu
 
 - punto di conformita' per le acque sotterranee
 
-Rappresenta il punto fra la sorgente ed il punto di esposizione, dove le concentrazioni delle sostanze contaminanti nelle acque sotterranee devono essere minori delle CSR calcolate con l'analisi di rischio.
-
-Tale punto non puo' essere preso in modo generalizzato, dipendendo dalle caratteristiche del sito e dalla destinazione d'uso delle aree interessate secondo i vigenti strumenti urbanistici. Esso dovra' essere necessariamente al di fuori del sito contaminato, indicativamente ad una distanza variabile tra 50 e 500 metri dalla sorgente di contaminazione.
+((Il punto di conformita' per le acque sotterranee rappresenta il punto a valle idrogeologico della sorgente al quale deve essere garantito il ripristino dello stato originale (ecologico, chimico e/o quantitativo) del corpo idrico sotterraneo, onde consentire tutti i suoi usi potenziali, secondo quanto previsto nella parte terza (in particolare articolo 76) e nella parte sesta del presente decreto (in particolare articolo 300). Pertanto in attuazione del principio generale di precauzione, il punto di conformita' deve essere di norma fissato non oltre i confini del sito contaminato oggetto di bonifica e la relativa CSR per ciascun contaminante deve essere fissata equivalente alle CSC di cui all'Allegato 5 della parte quarta del presente decreto. Valori superiori possono essere ammissibili solo in caso di fondo naturale piu' elevato o di modifiche allo stato originario dovute all'inquinamento diffuso, ove accertati o validati dalla Autorita' pubblica competente, o in caso di specifici minori obiettivi di qualita' per il corpo idrico sotterraneo o per altri corpi idrici recettori, ove stabiliti e indicati dall'Autorita' pubblica competente, comunque compatibilmente con l'assenza di rischio igienico-sanitario per eventuali altri recettori a valle. A monte idrogeologico del punto di conformita' cosi' determinato e comunque limitatamente alle aree interne del sito in considerazione, la concentrazione dei contaminanti puo' risultare maggiore della CSR cosi' determinata, purche' compatibile con il rispetto della CSC al punto di conformita' nonche' compatibile con l'analisi del rischio igienico sanitario per ogni altro possibile recettore nell'area stessa)).
 
 - criteri di accettabilita' del rischio cancerogeno e dell'indice di rischio
 
-Si propone 1 x10-5 come valore di rischio incrementale accettabile nel corso della vita come obiettivo di bonifica nei riguardi delle sostanze cancerogene, mentre per le sostanze non cancerogene si propone il criterio universalmente accettato del non superamento della dose tollerabile o accettabile (ADI o TDI) definita per la sostanza. (< 1).
+Si propone 1 x10-5 come valore di rischio incrementale accettabile nel corso della vita come obiettivo di bonifica nei riguardi delle sostanze cancerogene, mentre per le sostanze non cancerogene si propone il criterio universalmente accettato del non superamento della dose tollerabile o accettabile (ADI o TDI) definita per la sostanza. (< 1). ((10))
 
 PROCEDURE DI CALCOLO E STIMA DEL RISCHIO
 
@@ -111,3 +109,11 @@ Gli elementi piu' importanti sono di seguito riportati:
 - Procedure di calcolo utilizzate.
 
 - Fonti utilizzate per la determinazione dei parametri di input degli algoritmi di calcolo.
+
+-------------
+
+AGGIORNAMENTO (10)
+
+Il D.Lgs. 16 gennaio 2008, n. 4 ha disposto (con l'art. 2, comma 43) che "al trattino relativo ai criteri di accettabilita' del rischio cancerogeno e dell'indice di rischio, le parole da "1x10-5" a "(1)" sono sostituite con le parole "1xl0-6 come valore di rischio
+
+incrementale accettabile per la singola sostanza cancerogena e 1x10'5 come valore di rischio incrementale accettabile cumulato per tutte le sostanze cancerogene, mentre per le sostanze non cancerogene si applica il criterio del non superamento della dose tollerabile o accettabile (ADI o TDI) definita per la sostanza (Hazard Index complessivo 1)"".

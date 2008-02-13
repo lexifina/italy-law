@@ -1,33 +1,61 @@
 ALLEGATO V
 
-Informazioni da inserire nello studio di impatto ambientale
+((Criteri per la Verifica di assoggettabilita' di cui all'art. 20.
 
-1. Descrizione del progetto, comprese in particolare:
+1. Caratteristiche dei progetti
 
-- una descrizione delle caratteristiche fisiche dell'insieme del progetto e delle esigenze di utilizzazione del suolo durante le fasi di costruzione e di funzionamento;
+Le caratteristiche dei progetti debbono essere considerate tenendo conto, in particolare:
 
-- una descrizione delle principali caratteristiche dei processi produttivi, con l'indicazione della natura e delle quantita' dei materiali impiegati;
+- delle dimensioni del progetto,
 
-- la descrizione della tecnica prescelta, con riferimento alle migliori tecnologie disponibili a costi non eccessivi, e delle altre tecniche previste per prevenire le emissioni degli impianti e per ridurre l'utilizzo delle risorse naturali, confrontando le tecniche prescelte con le migliori tecnologie disponibili;
+- del cumulo con altri progetti,
 
-- una valutazione del tipo e della quantita' dei residui e delle emissioni previsti (inquinamento dell'acqua, dell'aria e del suolo, rumore, vibrazioni, luce, calore, radiazione, ecc.) risultanti dall'attivita' del progetto proposto;
+- dell'utilizzazione di risorse naturali,
 
-- le relazioni tra il progetto c gli strumenti di programmazione e di pianificazione vigenti.
+- della produzione di rifiuti,
 
-2. Illustrazione delle principali soluzioni alternative prese in esame, con indicazione dei motivi principali della scelta compiuta dal committente o proponente, tenendo conto dell'impatto sull'ambiente, nonche' del rapporto costi-benefici.
+- dell'inquinamento e disturbi ambientali,
 
-3. Analisi della qualita' ambientale con riferimento alle componenti dell'ambiente potenzialmente soggette ad un impatto importante del progetto proposto, con particolare riferimento alla popolazione, alla fauna e alla flora, al suolo, all'acqua, all'aria, ai fattori climatici, ai beni materiali, compreso il patrimonio architettonico e archeologico, al paesaggio e all'interazione tra questi fattori.
+- del rischio di incidenti, per quanto riguarda, in particolare, le sostanze o le tecnologie utilizzate.
 
-4. Descrizione dei probabili effetti rilevanti sull'ambiente, positivi e negativi, dell'opera o intervento progettato, sia in fase di realizzazione che di esercizio:
+2. Localizzazione dei progetti
 
-- dovuti all'esistenza del progetto;
+Deve essere considerata la sensibilita' ambientale delle aree geografiche che possono risentire dell'impatto dei progetti, tenendo conto, in particolare:
 
-- dovuti all'utilizzazione delle risorse naturali;
+- dell'utilizzazione attuale del territorio;
 
-- dovuti all'emissione di inquinanti, alla creazione di sostanze nocive e allo smaltimento dei rifiuti; e la menzione da parte del committente dei metodi di previsione utilizzati per valutare gli effetti sull'ambiente.
+- della ricchezza relativa, della qualita' e della capacita' di rigenerazione delle risorse naturali della zona;
 
-5. Una descrizione delle misure previste per evitare, ridurre e se possibile compensare rilevanti effetti negativi del progetto sull'ambiente.
+- della capacita' di carico dell'ambiente naturale, con particolare attenzione alle seguenti zone:
 
-6. Un riassunto non tecnico delle informazioni trasmesse sulla base dei punti precedenti.
+a) zone umide;
 
-7. Un sommario delle eventuali difficolta' (lacune tecniche o mancanza di conoscenze) incontrate dal committente nella raccolta dei dati richiesti.
+b) zone costiere;
+
+c) zone montuose o forestali;
+
+d) riserve e parchi naturali;
+
+e) zone classificate o protette dalla legislazione degli Stati membri; zone protette speciali designate dagli Stati membri in base alle direttive 79/409/CEE e 92/43/CEE;
+
+f) zone nelle quali gli standard di qualita' ambientale fissati dalla legislazione comunitaria sono gia' stati superati;
+
+g) zone a forte densita' demografica;
+
+h) zone di importanza storica, culturale o archeologica;
+
+i) territori con produzioni agricole di particolare qualita' e tipicita' di cui all'articolo 21 del decreto legislativo 18 maggio 2001, n. 228.
+
+3. Caratteristiche dell'impatto potenziale
+
+Gli impatti potenzialmente significativi dei progetti debbono essere considerati in relazione ai criteri stabiliti ai punti 1 e 2 e tenendo conto, in particolare:
+
+- della portata dell'impatto (area geografica e densita' della popolazione interessata);
+
+- della natura transfrontaliera dell'impatto;
+
+- dell'ordine di grandezza e della complessita' dell'impatto;
+
+- della probabilita' dell'impatto;
+
+- della durata, frequenza e reversibilita' dell'impatto.))

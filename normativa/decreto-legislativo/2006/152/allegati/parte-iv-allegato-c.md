@@ -4,13 +4,9 @@ Operazioni di recupero
 
 N.B. Il presente allegato intende elencare le operazioni di recupero come avvengono nella pratica.
 
-i rifiuti devono essere recuperati senza pericolo per la salute dell'uomo e senza usare procedimenti o metodi che possano recare
+i rifiuti devono essere recuperati senza pericolo per la salute dell'uomo e senza usare procedimenti o metodi che possano recare pregiudizio all'ambiente
 
-pregiudizio all'ambiente
-
-R1 Utilizzazione principale come combustibile o come altro mezzo
-
-per produrre energia
+R1 Utilizzazione principale come combustibile o come altro mezzo per produrre energia
 
 R2 Rigenerazione/recupero di solventi
 
@@ -28,18 +24,12 @@ R8 Recupero dei prodotti provenienti dai catalizzatori
 
 R9 Rigenerazione o altri reimpieghi degli oli
 
-R10 Spandimento sul suolo a beneficio dell'agricoltura o
+R10 Spandimento sul suolo a beneficio dell'agricoltura o dell'ecologia
 
-dell'ecologia
+R11 Utilizzazione di rifiuti ottenuti da una delle operazioni indicate da R1 a R10
 
-R11 Utilizzazione di rifiuti ottenuti da una delle operazioni
-
-indicate da R1 a R10
-
-R12 Scambio di rifiuti per sottoporli a una delle operazioni
-
-indicate da R1 a R11
+R12 Scambio di rifiuti per sottoporli a una delle operazioni indicate da R1 a R11
 
 R13 Messa in riserva di rifiuti per sottoporli a una delle operazioni indicate nei punti da R1 a R12 (escluso il deposito temporaneo, prima della raccolta, nel luogo in cui sono prodotti)
 
-R14 Deposito temporaneo, prima della raccolta, nel luogo in cui sono prodotti i rifiuti qualora non vengano rispettate le condizioni stabilite dalla normativa vigente.
+R14 ((VOCE SOPPRESSA DAL D.LGS. 16 GENNAIO 2008, N. 4)).

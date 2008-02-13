@@ -1,29 +1,35 @@
-ALLEGATI ALLA PARTE SECONDA
-
 ALLEGATO I
 
-Informazioni da inserire nel rapporto ambientale
+((Criteri per la verifica di assoggettabilita' di piani e programmi di cui all'articolo 12.
 
-Le informazioni da fornire con i rapporti ambientali che devono accompagnare le proposte di piani e di programmi sottoposti a valutazione ambientale strategica sono:
+1. Caratteristiche del piano o del programma, tenendo conto in particolare, dei seguenti elementi:
 
-a) illustrazione dei contenuti, degli obiettivi principali del piano o programma e del rapporto con altri pertinenti piani o programmi;
+- in quale misura il piano o il programma stabilisce un quadro di riferimento per progetti ed altre attivita', o per quanto riguarda l'ubicazione, la natura, le dimensioni e le condizioni operative o attraverso la ripartizione delle risorse;
 
-b) aspetti pertinenti dello stato attuale dell'ambiente e sua evoluzione probabile senza l'attuazione del piano o del programma;
+- in quale misura il piano o il programma influenza altri piani o programmi, inclusi quelli gerarchicamente ordinati;
 
-c) caratteristiche ambientali delle aree che potrebbero essere significativamente interessate;
+- la pertinenza del piano o del programma per l'integrazione delle considerazioni ambientali, in particolare al fine di promuovere lo sviluppo sostenibile;
 
-d) qualsiasi problema ambientale esistente, pertinente al piano o programma, ivi compresi in particolare quelli relativi ad aree di particolare rilevanza ambientale, quali le zone designate come zone di protezione speciale per la conservazione degli uccelli selvatici e quelli classificati come siti di importanza comunitaria per la protezione degli habitat naturali e dalla flora e della fauna selvatica;
+- problemi ambientali pertinenti al piano o al programma;
 
-e) obiettivi di protezione ambientale stabiliti a livello internazionale, comunitario o degli Stati membri, pertinenti al piano o al programma, e il modo in cui, durante la sua preparazione, si e' tenuto conto di detti obiettivi e di ogni considerazione ambientale;
+- la rilevanza del piano o del programma per l'attuazione della normativa comunitaria nel settore dell'ambiente (ad es. piani e programmi connessi alla gestione dei rifiuti o alla protezione delle acque).
 
-f) possibili effetti significativi sull'ambiente, compresi aspetti quali la biodiversita', la popolazione, la salute umana, la flora e la fauna, il suolo, l'acqua, l'aria, i fattori climatici, i beni materiali, il patrimonio culturale, anche architettonico e archeologico, il paesaggio e l'interrelazione tra i suddetti fattori.
+2. Caratteristiche degli impatti e delle aree che possono essere interessate, tenendo conto in particolare, dei seguenti elementi:
 
-Devono essere considerati tutti gli effetti significativi, compresi quelli secondari, cumulativi, sinergici, a breve, medio e lungo termine, permanenti e temporanei, positivi e negativi;
+- probabilita', durata, frequenza e reversibilita' degli impatti;
 
-g) misure previste per impedire, ridurre e compensare nel modo piu' completo possibile gli eventuali effetti negativi significativi sull'ambiente dell'attuazione del piano o del programma;
+- carattere cumulativo degli impatti;
 
-h) sintesi delle ragioni della scelta delle alternative individuate e una descrizione di come e' stata effettuata la valutazione, nonche' le eventuali difficolta' incontrate (ad esempio carenze tecniche o difficolta' derivanti dalla novita' dei problemi e delle tecniche per risolverli) nella raccolta delle informazioni richieste;
+- natura transfrontaliera degli impatti;
 
-i) descrizione delle misure previste in merito al monitoraggio e controllo degli effetti ambientali significativi derivanti dall'attuazione del piani o del programma proposto;
+- rischi per la salute umana o per l'ambiente (ad es. in caso di incidenti);
 
-j) sintesi non tecnica delle informazioni di cui alle lettere precedenti.
+- entita' ed estensione nello spazio degli impatti (area geografica e popolazione potenzialmente interessate);
+
+- valore e vulnerabilita' dell'area che potrebbe essere interessata a causa:
+
+- delle speciali caratteristiche naturali o del patrimonio culturale,
+
+- del superamento dei livelli di qualita' ambientale o dei valori limite dell'utilizzo intensivo del suolo;
+
+- impatti su aree o paesaggi riconosciuti come protetti a livello nazionale, comunitario o internazionale.))
