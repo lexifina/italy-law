@@ -30,7 +30,7 @@
 
 - Titolo VI ESERCIZIO DELL'ATTIVITA' DI RIASSICURAZIONE Capo I Imprese di riassicurazione aventi la sede legale nel territorio della Repubblica (Art. 62.)
 
-- Capo II Imprese di riassicurazione aventi la sede legale in un altro Stato membro o in uno Stato terzo (Art. 67.)
+- Capo II ((Imprese di riassicurazione aventi la sede legale in uno Stato terzo)) (Art. 67.)
 
 - Titolo VII ASSETTI PROPRIETARI E GRUPPO ASSICURATIVO Capo I Partecipazioni nelle imprese di assicurazione e di riassicurazione (Art. 68.)
 
