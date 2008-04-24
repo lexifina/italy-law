@@ -2,7 +2,7 @@
 
 - PARTE SECONDA Beni culturali - - TITOLO I Tutela Capo I Oggetto della tutela (Articolo 10)
 
-- Capo II Vigilanza e ispezione (Art. 18.)
+- Capo II Vigilanza e ispezione (Articolo 18)
 
 - Capo III Protezione e conservazione Sezione I Misure di protezione (Articolo 20)
 
@@ -16,13 +16,18 @@
 
 - Sezione III Commercio (Articolo 63)
 
-- Capo V Circolazione in ambito internazionale Sezione I Uscita dal territorio nazionale e ingresso nel territorio nazionale (Articolo 65)
+- Capo V Circolazione in ambito internazionale Sezione I ((Principi in materia di circolazione internazionale)) (Articolo 64-bis)
+
+- ((Sezione Ibis Uscita dal territorio nazionale e ingresso nel territorio nazionale)) (Articolo 65)
 
 - Sezione II Esportazione dal territorio dell'Unione europea (Articolo 73)
 
-- Sezione III Restituzione di beni culturali illecitamente usciti dal territorio di uno Stato membro dell'Unione europea (Articolo 75)
+- Sezione III ((Disciplina in materia di restituzione, nell'ambito dell'Unione
+europea, di beni culturali illecitamente usciti dal territorio di uno
+Stato membro)) (Articolo 75)
 
-- Sezione IV Convenzione UNIDROIT (Articolo 87)
+- Sezione IV ((Disciplina in materia di interdizione della illecita circolazione
+internazionale dei beni culturali)) (Articolo 87)
 
 - Capo VI Ritrovamenti e scoperte Sezione I Ricerche e rinvenimenti fortuiti nell'ambito del territorio nazionale (Articolo 88)
 
