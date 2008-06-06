@@ -198,33 +198,33 @@ del | | | di ciascun |divergente | di
 
 dispositivo| | | dispositivo | | incidenza
 
-| | | (cm(Elevato |-------------+-------------
+| | | (cm(Elevato |-------------|-------------
 
 | | | al Quadrato))| |
 
 | | | | | 0 20 40
 
------------|----|----------|---------------|-------------+-------------
+-----------|----|----------|---------------|-------------|-------------
 
 Rosso | 1 | Post. | 25 |(Piu' o Meno)|30 | 20 | 12
 
 | | | | 20' | | |
 
-| | | |-------------+-------------
+| | | |-------------|-------------
 
 | | | |(Piu' o Meno)| 6 | 3 | 2
 
 | | | | 2 | | |
 
------------|----|----------|---------------|-------------+---|----|----
+-----------|----|----------|---------------|-------------|---|----|----
 
-| 4 | Pedali | |(Piu' o Meno)|20 | 12 5
+| 4 | Pedali | |(Piu' o Meno)|20 | 12 | 5
 
 |----|----------| | 20' | | |
 
 Giallo | | | 8 |-------------|---|----|----
 
-| 4 | Laterale | |(Piu' o Meno)| 4 | 3 | 2
+| 4 | Laterale | |(Piu' o Meno)| 4| 3 | 2
 
 | | | | 2 | | |
 
@@ -1064,7 +1064,7 @@ B10 Lecco
 
 B11 Lodi
 
-((B 12 Monza-Brianza))
+B 12 Monza-Brianza
 
 C Trentino Alto Adige
 
@@ -1166,7 +1166,7 @@ O3 Macerata
 
 O4 Pesaro
 
-((05 Fermo))
+05 Fermo
 
 P Lazio
 
@@ -1222,7 +1222,7 @@ T4 Lecce
 
 T5 Taranto
 
-((T6 Barletta-Andria-Trani))
+T6 Barletta-Andria-Trani
 
 V Calabria
 
@@ -1310,6 +1310,8 @@ Caltanissetta CL
 
 Campobasso CB
 
+Carbonia-Iglesias CI
+
 Caserta CE
 
 Catania CT
@@ -1376,6 +1378,8 @@ Massa Carrara MS
 
 Matera MT
 
+Medio Campidano VS
+
 Messina ME
 
 Milano MI
@@ -1389,6 +1393,10 @@ Napoli NA
 Novara NO
 
 Nuoro NU
+
+Ogliastra OG
+
+Olbia-Tempio OT
 
 Oristano OR
 
@@ -1892,9 +1900,7 @@ sospende la lastra in posizione orizzontale con i due provini
 
 nella superficie inferiore e si applica la forza di 1 daN ad
 
-ognuna delle estremita' libere dei provini permettendo loro di
-
-pendere liberamente formando un angolo di 90 con la superficie
+ognuna delle estremita' libere dei provini permettendo loro di pendere liberamente formando un angolo di 90 con la superficie
 
 della lastra in prova. Trascorsi cinque minuti dalla applicazione delle masse, si misura la lunghezza della striscia che si e'
 
