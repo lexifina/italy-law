@@ -2,57 +2,11 @@ ALLEGATO 1
 
 MONITORAGGIO E CLASSIFICAZIONE DELLE ACQUE IN FUNZIONE DEGLI OBIETTIVI DI QUALITA' AMBIENTALE
 
-Il presente allegato stabilisce i criteri per individuare i corpi idrici significativi e per stabilire lo stato di qualita' ambientale di ciascuno di essi.
+((Il presente allegato stabilisce i criteri per il monitoraggio e la classificazione dei corpi idrici superficiali e sotterranei.))
 
-Sono corpi idrici significativi quelli che le autorita' competenti individuano sulla base delle indicazioni contenute nel presente allegato e che conseguentemente vanno monitorati e classificati al fine del raggiungimento degli obiettivi di qualita' ambientale.
+1.1 ((CORPI IDRICI SUPERFICIALI))
 
-Le caratteristiche dei corpi idrici significativi sono indicate nei puliti 1.1 e 1.2. Sono invece da monitorare e classificare:
-
-a) tutti quei corpi idrici che, per valori naturalistici e/o paesaggistici o per particolari utilizzazioni in atto, hanno rilevante interesse ambientale.
-
-b) tutti quei corpi idrici che, per il carico inquinante da essi convogliato, possono avere una influenza negativa rilevante sui corpi idrici significativi.
-
-1.1 CORPI IDRICI SUPERFICIALI
-
-1.1.1 CORSI D'ACQUA SUPERFICIALI
-
-Per i corsi d'acqua che sfociano in mare il limite delle acque correnti coincide con l'inizio della zona di foce, corrispondente alla sezione del corso d'acqua piu' lontana dalla foce, in cui con bassa marea ed in periodo di magra si riscontra, in uno qualsiasi dei suoi punti, un sensibile aumento del grado di salinita'. Tale limite viene identificato per ciascun corso d'acqua.
-
-Vanno censiti, secondo le modalita' che saranno stabilite con apposito decreto, tutti i corsi d'acqua naturali aventi un bacino idrografico superiore a 10 km2 . Sono significativi almeno i seguenti corsi d'acqua:
-
-- tutti i corsi d'acqua naturali di primo ordine (cioe' quelli recapitanti direttamente in mare) il cui bacino imbrifero abbia una superficie maggiore di 200 km2
-
-- tutti i corsi d'acqua naturali di secondo ordine o superiore il cui bacino imbrifero abbia una superficie maggiore a 400 km2 .
-
-Non sono significativi i corsi d'acqua che per motivi naturali hanno avuto portata uguale a zero per piu' di 120 giorni l'anno, in un anno idrologico medio.
-
-1.1.2 LAGHI
-
-Le raccolte di acque lentiche non temporanee. I laghi sono: a) naturali aperti o chiusi, a seconda che esista o meno un emissario b) naturali ampliati e/o regolati, se provvisti all'incile di opere di regolamentazione idraulica.
-
-Sono significativi i laghi aventi superficie dello specchio liquido pari a 0,5 km2 o superiore. Tale superficie e' riferita al periodo di massimo invaso.
-
-1.1.3 ACQUE MARINE COSTIERE
-
-Sono significative le acque marine comprese entro la distanza di 3.000 metri dalla costa e comunque entro la batimetrica dei 50 metri.
-
-1.1.4 ACQUE DI TRANSIZIONE
-
-Sono acque di transizione le acque delle zone di delta ed estuario e le acque di lagune, di laghi salmastri e di stagni costieri.
-
-Sono significative le acque delle lagune, dei laghi salmastri e degli stagni costieri.
-
-Le zone di delta ed estuario vanno invece considerate come corsi d'acqua superficiali.
-
-1.1.5 CORPI IDRICI ARTIFICIALI
-
-Sono i laghi o i serbatoi, se realizzati mediante manufatti di sbarramento, e i canali artificiali (canali irrigui o scolanti, industriali, navigabili, ecc.) fatta esclusione dei canali appositamente costruiti per l'allontanamento delle acque reflue urbane ed industriali.
-
-Sono considerati significativi tutti i canali artificiali che restituiscano almeno in parte le proprie acque in corpi idrici naturali superficiali e aventi portata di esercizio di almeno 3 m3/s e i serbatoi o i laghi artificiali il cui bacino di alimentazione sia interessato da attivita' antropiche che ne possano compromettere la qualita' e aventi superficie dello specchio liquido almeno pari a 1 km2 o con volume di invaso almeno pari a 5 milioni di m3. Tale superficie e' riferita al periodo di massimo invaso.
-
-1.1.6 CORPI IDRICI FORTEMENTE MODIFICATO
-
-Sono i corpi idrici superficiali la cui natura, a seguito di alterazioni fisiche dovute a un'attivita' umana, e' sostanzialmente modificata, come risulta dalla designazione fattane dall'Autorita' Competente.
+((I corpi idrici superficiali vengono caratterizzati e individuati secondo quanto riportato in allegato 3.))
 
 1.2 CORPI IDRICI SOTTERRANEI
 
