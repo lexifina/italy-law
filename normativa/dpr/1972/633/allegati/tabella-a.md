@@ -232,7 +232,7 @@ PARTE III
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
-((1) Cavalli, asini, muli e bardotti, vivi, destinati ad essere utilizzati nella preparazione di prodotti alimentari));
+1) Cavalli, asini, muli e bardotti, vivi, destinati ad essere utilizzati nella preparazione di prodotti alimentari;
 
 2) animali vivi della specie bovina, compresi gli animali del genere bufalo, suina, ovina e caprina (v.d. 01.02; 01.03; 01.04); (90)
 
@@ -244,7 +244,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 6) carni, frattaglie e parti di animali di cui al n. 5, fresche, refrigerate, salate o in salamoia, secche o affumicate, congelate o surgelate (v.d. ex 02.02 - 02.03);
 
-7) conigli domestici, piccioni, lepri, pernici, fagiani, rane ed altri animali vivi destinati all'alimentazione umana; loro carni, parti e frattaglie, fresche, refrigerate, salate o in salamoia, secche o affumicate; api e bachi da seta (v.d. ex 01.06 - ex 02.04 - ex 02.06);((143))
+7) conigli domestici, piccioni, lepri, pernici, fagiani, rane ed altri animali vivi destinati all'alimentazione umana; loro carni, parti e frattaglie, fresche, refrigerate, salate o in salamoia, secche o affumicate; api e bachi da seta (v.d. ex 01.06 - ex 02.04 - ex 02.06);(143)
 
 8) carni, frattaglie e parti, commestibili, congelate o surgelate di conigli domestici, piccioni, lepri, pernici e fagiani (v.d. ex 02.04);
 
@@ -480,11 +480,11 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 122) prestazioni di servizi e forniture di apparecchiature e materiali relativi alla fornitura di energia termica per uso domestico attraverso reti pubbliche di teleriscaldamento o nell'ambito del contratto servizio energia, come definito nel decreto interministeriale di cui all'articolo 11, comma 1, del regolamento di cui al decreto del Presidente della Repubblica 26 agosto 1993, n. 412, e successive modificazioni; sono incluse le forniture di energia prodotta da fonti rinnovabili o da impianti di cogenerazione ad alto rendimento; alle forniture di energia da altre fonti, sotto qualsiasi forma, si applica l'aliquota ordinaria;
 
-123) Spettacoli teatrali di qualsiasi tipo, compresi opere liriche, balletto, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali; attivita' circensi e dello spettacolo viaggiante, ((spettacoli di burattini, marionette e maschere, compresi corsi mascherati e in costume, ovunque tenuti)); (106)
+123) Spettacoli teatrali di qualsiasi tipo, compresi opere liriche, balletto, prosa, operetta, commedia musicale, rivista; concerti vocali e strumentali; attivita' circensi e dello spettacolo viaggiante, spettacoli di burattini, marionette e maschere, compresi corsi mascherati e in costume, ovunque tenuti; (106)
 
 123-bis) NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248;
 
-123-ter) canoni di abbonamento alle radiodiffusioni circolari trasmesse in forma codificata, nonche' alla diffusione radiotelevisiva con accesso condizionato effettuata in forma digitale a mezzo di reti via cavo o via satellite ivi comprese le trasmissioni televisive punto-punto, con esclusione dei corrispettivi dovuti per la ricezione di programmi di contenuto pornografico; (90)
+123-ter) ((NUMERO SOPPRESSO DAL D.L. 29 NOVEMBRE 2008, N. 185, CONVERTITO CON MODIFICAZIONI DALLA L. 28 GENNAIO 2009, N. 2));
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
