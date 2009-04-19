@@ -2,19 +2,225 @@ ALLEGATO 1
 
 MONITORAGGIO E CLASSIFICAZIONE DELLE ACQUE IN FUNZIONE DEGLI OBIETTIVI DI QUALITA' AMBIENTALE
 
-((Il presente allegato stabilisce i criteri per il monitoraggio e la classificazione dei corpi idrici superficiali e sotterranei.))
+Il presente allegato stabilisce i criteri per il monitoraggio e la classificazione dei corpi idrici superficiali e sotterranei.
 
-1.1 ((CORPI IDRICI SUPERFICIALI))
+1.1 CORPI IDRICI SUPERFICIALI
 
-((I corpi idrici superficiali vengono caratterizzati e individuati secondo quanto riportato in allegato 3.))
+I corpi idrici superficiali vengono caratterizzati e individuati secondo quanto riportato in allegato 3.
 
 1.2 CORPI IDRICI SOTTERRANEI
 
-1.2.1 ACQUE SOTTERRANEE
+1.2 ((Identificazione e caratterizzazione dei corpi idrici sotterranei
 
-Sono significativi gli accumuli d'acqua contenuti nel sottosuolo permeanti la matrice rocciosa, posti al di sotto del livello di saturazione permanente.
+Parte A - Identificazione dei corpi idrici
 
-Fra esse ricadono le falde freatiche e quelle profonde (in pressione o no) contenute in formazioni permeabili, e, in via subordinata, i corpi d'acqua intrappolati entro formazioni permeabili con bassa o nulla velocita' di flusso. Le manifestazioni sorgentizie, concentrate o diffuse (anche subacquee) si considerano appartenenti a tale gruppo di acque in quanto affioramenti della circolazione idrica sotterranea. Non sono significativi gli orizzonti saturi di modesta estensione e continuita' all'interno o sulla superficie di una litozona poco permeabile e di scarsa importanza idrogeologica e irrilevante significato ecologico.
+L'identificazione dei corpi idrici sotterranei e' necessaria ai fini dell'attuazione del presente decreto.
+
+L'identificazione dei complessi idrogeologici e quindi degli acquiferi rappresenta la fase propedeutica alla identificazione dei corpi idrici sotterranei.
+
+E' stato definito un percorso di caratterizzazione che porta alla individuazione dei corpi idrici partendo dai complessi idrogeologici di cui alla Tabella 1, passando per gli acquiferi che rappresentano gli elementi di riferimento gia' in larga parte individuati dalle regioni.
+
+A.1 Identificazione dei complessi idrogeologici
+
+Sulla base dei criteri generali univoci utili per giungere alla definizione dei corpi idrici sotterranei sono state definite sette tipologie di complessi idrogeologici partendo dalla Carta delle risorse idriche sotterranee di Mouton che costituisce il quadro di riferimento nazionale omogeneo.
+
+Tali tipologie sono state definite tenendo in considerazione gli elementi caratterizzanti i complessi idrogeologici (litologia e assetto idrogeologico) e i parametri descrittivi come la produttivita', la facies idrochimica, i contaminanti naturali, la vulnerabilita' e l'impatto antropico (tabella 1).
+
+=====================================================================
+
+Acronimo | Complessi idrogeologici
+
+=====================================================================
+
+DQ |Alluvioni delle depressioni quaternarie
+
+AV |Alluvioni vallive
+
+CA |Calcari
+
+VU |Vulcaniti
+
+DET |Formazioni detritiche degli altipiani plio-quaternarie
+
+LOC |Acquiferi locali
+
+STE |Formazioni sterili
+
+Tabella 1 Fried, J. Mouton, F. Mangano (1982)
+
+Tali sette tipologie di Complessi idrogeologici rappresentano il quadro ove ricollocare gli acquiferi e, successivamente, i corpi idrici sotterranei secondo lo schema di massima, di seguito riportato.
+
+Tipologia di Corpo
+
+Sub- Acquifero Acquifero o Idrico o Complessi → complessi → (assetto → Unita' di → Unita' di Idrogeologici Idrogeologici idraulico) bilancio* bilancio*
+
+*Unita' di bilancio: dominio dotato di una comprovata unita' stratigrafica e/o strutturale, al cui limite si verificano condizioni che annullano od ostacolano le possibilita' di interscambi idrici sotterranei e che al suo interno puo' contenere uno o piu' corpi idrici.
+
+L'individuazione dei limiti delle unita' di bilancio e' un processo iterativo che le regioni perfezionano nel corso del tempo.
+
+A.2 Criteri per l'identificazione degli acquiferi L'identificazione degli acquiferi viene effettuata sulla base di criteri idrogeologici.
+
+L'elaborazione di un modello concettuale permettera' di pervenire ad un bilancio in termini di entrate e di uscite ed alla valutazione della vulnerabilita', tenendo conto delle pressioni antropiche.
+
+La complessita' ed il dettaglio del modello aumentano gradualmente all'aumentare delle conoscenze e vengono approfondite nel tempo durante le fasi di caratterizzazione e di monitoraggio.
+
+L'identificazione degli acquiferi deve comunque soddisfare due criteri: flusso significativo e quantita' significativa.
+
+Se uno o entrambi i criteri sono soddisfatti, le unita' stratigrafiche sono da considerarsi acquifero.
+
+Detti criteri per l'identificazione degli acquiferi sono illustrati nello schema seguente (Fig. 1):
+
++-------------------------------------------+ +-------+
+
+| QUANTITA' SIGNIFICATIVA: e' possibile | si | |
+
+| prelevare in media piu' di 10 m3/giorno, |-------------→| |
+
+| o la quantita' prelevabile e' sufficiente | | |
+
+| per 50 persone | | A |
+
++-------------------------------------------+ | C |
+
+| | Q |
+
+| no | U |
+
+| | I |
+
+↓ | F |
+
++-------------------------------------------+ | E |
+
+| FLUSSO SIGNIFICATIVO: la interruzione del | si | R |
+
+| flusso di acqua sotterranea causa una | | O |
+
+| diminuzione significativa nella qualita' |-------------→| |
+
+| ecologica di un corpo idrico superficiale | | |
+
+| o di un ecosistema terrestre direttamente | | |
+
+| dipendente | | |
+
++-------------------------------------------+ +-------+
+
+|
+
+| no
+
+↓
+
++-------------------------------------+
+
+| Non e' acquifero |
+
++-------------------------------------+
+
+Figura 1: schema per l'identificazione degli acquiferi
+
+A.3 Delimitazione dei corpi idrici
+
+La delimitazione dei corpi idrici sotterranei deve assicurare che vengano raggiunti gli obiettivi di qualita' ambientale di cui all'articolo 76 del decreto n.152 del 2006 ed una descrizione appropriata dello stato chimico e quantitativo delle acque sotterranee. Il corpo idrico sotterraneo e' per definizione "un volume distinto di acque sotterranee contenuto da uno o piu' acquiferi". Deve essere individuato come quella massa di acqua caratterizzata da omogeneita' nello stato ambientale (qualitativo e/o quantitativo), tale da permettere, attraverso l'interpretazione delle misure effettuate in un numero significativo di stazioni di campionamento, di valutarne lo stato e di individuare il trend. Puo' essere coincidente con 1' acquifero che lo contiene, puo' esserne una parte, ovvero corrispondere a piu' acquiferi diversi o loro porzioni.
+
+Le definizioni di acquifero e di corpo idrico sotterraneo permettono di identificare i corpi idrici sotterranei sia separatamente, all'interno di strati diversi che si sovrappongono su un piano verticale, sia come singolo corpo idrico che si estende tra i diversi strati. Un corpo idrico sotterraneo puo' essere all'interno di uno o piu' acquiferi, come, ad esempio, nel caso di due acquiferi adiacenti caratterizzati da pressioni simili e contenenti acque con caratteristiche qualitative e quantitative analoghe.
+
+I corpi idrici devono essere delimitati in modo da permettere una descrizione appropriata ed affidabile dello stato quantitativo e chimico delle acque sotterranee.
+
+La valutazione dello stato quantitativo e' facilitata se i corpi idrici sotterranei sono delimitati in modo tale che qualsiasi flusso di acqua sotterranea da un corpo idrico ad un altro e' talmente piccolo da poter essere trascurato nei calcoli dei bilanci idrici oppure puo' essere stimato con sufficiente precisione.
+
+Le Regioni devono tenere conto delle caratteristiche specifiche degli acquiferi quando procedono alla delimitazione dei corpi idrici sotterranei. Per esempio, le caratteristiche del flusso di alcuni strati geologici, quali il substrato carsico e fratturato, sono molto piu' difficili da prevedere rispetto ad altre. La delimitazione dei corpi idrici deve essere vista come un processo iterativo, da perfezionare nel corso del tempo, nella misura necessaria per valutare e gestire adeguatamente i rischi del non raggiungimento degli obiettivi ambientali.
+
+Potrebbe anche presentarsi il caso di un flusso consistente tra strati con caratteristiche molto differenti (per esempio, i complessi carsici e l'arenaria). Le proprieta' diverse di questi strati potrebbero richiedere approcci diversi di gestione per il raggiungimento degli obiettivi preposti. In questo caso, le Regioni possono delimitare i confini dei corpi idrici in modo che coincidano con i confini tra gli strati. Nel far cio' devono, comunque, assicurare una adeguata valutazione dello stato quantitativo.
+
+A.4 Criteri per la delimitazione dei corpi idrici sotterranei
+
+La delimitazione dei corpi idrici sotterranei si basa inizialmente su criteri di tipo fisico ed e' successivamente perfezionata sulla base di informazioni concernenti lo stato di qualita' ambientale.
+
+Due sono, quindi, i criteri generali che si basano sui seguenti elementi:
+
+a. confini idrogeologici;
+
+b. differenze nello stato di qualita' ambientale.
+
+CRITERIO a)
+
+Possono essere assunti come punto di partenza per la identificazione geografica dei corpi idrici i limiti geologici. Nei casi in cui la descrizione dello stato e/o il raggiungimento degli obiettivi ambientali richiedano una maggiore suddivisione ovvero non sia possibile identificare un limite geologico, si possono utilizzare, ad esempio, lo spartiacque sotterraneo o le linee di flusso.
+
+CRITERIO b)
+
+Differenze nello stato di qualita' ambientale: gli obiettivi di qualita' dei corpi idrici sotterranei e le misure necessarie per raggiungerli dipendono dallo stato di qualita' esistente. I corpi idrici sotterranei devono essere unita' con uno stato chimico ed uno stato quantitativo ben definiti. Quindi, significative variazioni di stato di qualita' all'interno di acque sotterranee devono essere prese in considerazione per individuare i confini dei corpi idrici, procedendo, ove necessario, ad una suddivisione in corpi idrici di dimensioni minori. Qualora le differenze nello stato di qualita' si riducano durante un ciclo di pianificazione, si puo' procedere alla riunificazione dei corpi idrici precedentemente identificati in vista dei successivi cicli di pianificazione. Laddove, invece, lo stato di qualita' sia omogeneo possono essere delimitati estesi corpi idrici sotterranei. Detti confini possono essere ridefiniti ad ogni revisione del Piano di gestione dei bacini idrografici ma devono restare fissi per il periodo di durata di ciascun piano.
+
+Qualora non siano disponibili informazioni sufficienti alla valutazione dello stato di qualita' ambientale nelle fasi iniziali di attuazione del presente decreto, per individuare i confini dei corpi idrici sotterranei, si usano le analisi su pressioni ed impatti come indicatori dello stato di qualita'. Con il miglioramento delle conoscenze relative allo stato delle acque, i confini dei corpi idrici devono essere modificati prima della pubblicazione di ciascun Piano di gestione dei bacini idrografici, ogni 6 anni.
+
+La suddivisione delle acque sotterranee in corpi idrici sotterranei e' quindi una questione che le regioni devono decidere sulla base delle caratteristiche particolari del loro territorio.
+
+Nel prendere tali decisioni sara' necessario trovare un punto di equilibrio tra l'esigenza di descrivere adeguatamente lo stato delle acque sotterranee e la necessita' di evitare una suddivisione degli acquiferi in un numero di corpi idrici impossibile da gestire.
+
+A.5 Procedura suggerita per l'applicazione pratica del termine corpo idrico sotterraneo La figura 2 suggerisce un procedimento iterativo e gerarchico per l'identificazione dei corpi idrici sotterranei, basato sui principi descritti nel presente Allegato.
+
++------------------------------------------------------+
+
+|Identificazione dei complessi idrogeologici secondo la|
+
+| Tabella 1 |
+
++------------------------------------------------------+
+
+↓
+
++------------------------------------------------------+
+
+| Identificazione degli acquiferi |
+
++------------------------------------------------------+
+
+↓
+
++------------------------------------------------------+
+
+| Identificazione provvisoria dei Corpi Idrici |
+
+| sotterranei sulla base dei confini idrogeologici |
+
++------------------------------------------------------+
+
+↓
+
++---------------------------------+
+
+|A questa scala lo stato del Corpo| +------------------+
+
+→ |Idrico sotterraneo puo' essere | → |Corpo Idrico |
+
+| |accuratamente descritto? | Si' |sotterraneo e |
+
+| +---------------------------------+ |acquifero sono |
+
+| |coincidenti |
+
++--------------------------------+ No ↓ +------------------+
+
+|Processo iterativo di rifinitura|
+
+|usando le informazioni della | +---------------------------+
+
+|caratterizzazione di cui alla | |Ulteriore suddivisione |
+
+|Parte B e del monitoraggio di | ← |usando: |
+
+|cui all'allegato 4 | |1. confini geologici |
+
++--------------------------------+ |aggiuntivi; |
+
+|2. spartiacque sotterraneo;|
+
+|3. linee di flusso |
+
++---------------------------+
+
+Fig. 2 - Procedura suggerita per l'identificazione dei corpi idrici sotterranei))
 
 2. MODALITA' PER LA CLASSIFICAZIONE DELLO STATO DI QUALITA' DEI CORPI IDRICI
 
@@ -2062,174 +2268,498 @@ ii) Tali dati sono parte integrante delle informazioni fornite ai sensi del decr
 
 iii) Sulla base delle informazioni di cui ai punti precedenti, ai fini della trasmissione alla Commissione Europea da parte del Ministero dell'ambiente e della tutela del territorio, l'Agenzia per la protezione dell'ambiente e per i servizi tecnici (APAT) elabora, su scala di distretto idrografico, i dati trasmessi dalle regioni.
 
-B. ACQUE SOTTERRANEE
+B. ((Buono stato delle acque sotterranee
 
-B.1. Stato quantitativo delle acque sotterranee
+Parte A - Buono stato chimico
 
-B.1.1. Parametro per la classificazione dello stato quantitativo
+Nella Tabella 1 e' riportata la definizione di buono stato chimico delle acque sotterranee.
 
-Regime di livello delle acque sotterranee
+Tabella 1 - definizione del buono stato chimico
 
-B.1.2. Definizione di stato quantitativo
+Elementi |Stato Buono
 
-Elementi
+---------------------------------------------------------------------
 
-Stato buono
+|La composizione chimica del corpo idrico sotterraneo e'
 
-Livello delle acque sotterranee
+|tale che le concentrazioni di inquinanti: - non
 
-Il livello di acque sotterranee nel corpo sotterranneo e' tale che la media annua dell'estrazione a lungo termine non esaurisca le risorse idriche sotterranee disponibili. Di conseguenza, il livello delle acque sotterranee non subisce alterazioni antropiche tali da: - impedire il conseguimento degli obiettivi ecologici specificati per le acque superficiali connesse, - comportare un deterioramento significativo della qualita' di tali acque, - recare danni significativi agli ecosistemi terrestri direttamente dipendenti dal corpo idrico sotterraneo. Inoltre, alterazioni della direzione di flusso risultanti da variazioni del livello possono verificarsi, su base temporanea o permanente, in un'area delimitata nello spazio; tali inversioni non causano tuttavia l'intrusione di acqua salata o di altro tipo ne' imprimono alla direzione di flusso alcuna tendenza antropica duratura e chiaramente identificabile che possa determinare siffatte intrusioni.
+|presentano effetti di intrusione salina; - non superano
 
-B.2. Monitoraggio dello stato quantitativo delle acque sotterranee
+|gli standard di qualita' ambientale di cui alla tabella
 
-B.2.1. Rete di monitoraggio del livello delle acque sotterranee
+|2 e i valori soglia di cui alla tabella 3 in quanto
 
-La rete di monitoraggio delle acque sotterranee e' istituita ai fini dell'attuazione della normativa vigente. Essa e' progettata in modo da fornire una stima affidabile dello stato quantitativo di tutti i corpi idrici o gruppi di corpi idrici sotterranei, compresa la stima delle risorse idriche sotterranee disponibili. Le regioni inseriscono nel piano di gestione del bacino idrografico una o piu' mappe che riportano la rete di monitoraggio delle acque sotterranee.
+|applicabili; - non sono tali da impedire il
 
-B.2.2. Intervallo spaziale tra i siti di monitoraggio
+|conseguimento degli obiettivi ambientali di cui agli
 
-La rete si articola in sufficienti punti di monitoraggio rappresentativi per stimare il livello delle acque sotterranee di ciascun corpo idrico o gruppo di corpi idrici sotterranei, tenuto conto delle variazioni del ravvenamento a breve e lungo termine e in particolare:
+|articoli 76 e 77 del decreto n.152 del 2006 per le
 
-- per i corpi idrici sotterranei che si ritiene rischino di non conseguire gli obiettivi per essi previsti, fissa un intervallo spaziale tra i punti di monitoraggio sufficiente a valutare l'impatto delle estrazioni e degli scarichi sul livello delle acque sotterranee,
+|acque superficiali connesse ne' da comportare un
 
-- per i corpi idrici sotterranei le cui acque sotterranee fluiscono attraverso la frontiera, sono individuati punti di monitoraggio per stimare la direzione e la velocita' del flusso di acque sotterranee attraverso la frontiera.
+|deterioramento significativo della qualita' ecologica o
 
-B.2.3. Frequenza temporale del monitoraggio
+|chimico di tali corpi ne' da recare danni significativi
 
-La frequenza dei rilevamenti deve essere sufficiente a permettere di stimare lo stato quantitativo di ciascun corpo idrico o gruppo di corpi idrici sotterranei, tenuto conto delle variazioni del ravvenamento a breve e lungo termine. In particolare:
+|agli ecosistemi terrestri direttamente dipendenti dal
 
-- per i corpi idrici sotterranei che si ritiene rischino di non conseguire gli obiettivi ambientali per essi previsti, e' fissata una frequenza delle misurazioni sufficiente a valutare l'impatto delle estrazioni e degli scarichi sul livello delle acque sotterranee,
+Generali |corpo idrico sotterraneo.
 
-- per i corpi idrici sotterranei le cui acque sotterranee fluiscono attraverso la frontiera, e' fissata una frequenza delle misurazioni sufficiente a stimare la direzione e la velocita' del flusso di acque sotterranee attraverso la frontiera.
+---------------------------------------------------------------------
 
-B.2.4. Interpretazione e presentazione dello stato quantitativo delle acque sotterranee
+|Le variazioni della conduttivita' non indicano
 
-i) I risultati ottenuti grazie alla rete di monitoraggio per un corpo idrico o gruppo di corpi idrici sotterranei sono utilizzati per calcolare lo stato quantitativo del corpo o dei corpi in questione.
+|intrusioni saline o di altro tipo nel corpo idrico
 
-Fatto salvo il punto B.5, le regioni forniscono una mappa basata sulla conseguente constatazione dello stato quantitativo delle acque sotterranee, conforme allo schema cromatico seguente:
+Conduttivita'|sotterraneo.
 
-buono: verde
+---------------------------------------------------------------------
 
-scarso: rosso.
+A.1 - Standard di qualita'
 
-(ii) Tali dati sono parte integrante delle informazioni fornite ai sensi del decreto ministeriale 19 agosto 2003 e devono essere trasmesse dalle regioni con frequenza annuale secondo le modalita' individuate nel medesimo decreto.
+Nella Tabella 2 sono inclusi gli standard di qualita' individuati a livello comunitario.
 
-(iii) Sulla base delle informazioni di cui ai punti precedenti, ai fini della trasmissione alla Commissione Europea da parte del Ministero dell'ambiente e della tutela del territorio, l'Agenzia per la protezione dell'ambiente e per i servizi tecnici (APAT) elabora, su scala di distretto idrografico, i dati trasmessi dalle regioni.
+Tabella 2 - Standard di qualita'
 
-B.3. Stato chimico delle acque sotterranee
+Inquinante |Standard di qualita'
 
-B.3.1. Parametri per la determinazione dello stato chimico delle acque sotterranee
+---------------------------------------------------------------------
 
-Conduttivita'
+Nitrati |50 mg/L
 
-Concentrazioni di inquinanti
+---------------------------------------------------------------------
 
-B.3.2. Definizione di buono stato chimico delle acque sotterranee
+Sostanze attive nei pesticidi, |
 
-Elementi
+compresi i loro pertinenti |
 
-Stato buono
+metaboliti, prodotti di |0,1 μg/L
 
-Generali
+degradazione e di reazione * |0,5 μg/L (totale) **
 
-La composizione chimica del corpo idrico sotterraneo e' tale che le concentrazioni degli inquinanti indicati al punto B.4.2.: - non presentano effetti di intrusione salina o di altro tipo, - non superano gli standard di qualita' applicabili ai sensi delle disposizioni nazionali e comunitarie, - non sono tali da impedire il conseguimento degli obiettivi ambientali previsti per le acque superficiali connesse ne' da comportare un deterioramento significativo della qualita' ecologica o chimica di tali corpi ne' da recare danni significativi agli ecosistemi terrestri direttamente dipendenti dal corpo idrico sotterraneo.
+---------------------------------------------------------------------
 
-Conduttivita'
+* Per pesticidi si intendono i prodotti fitosanitari e i biocidi, quali definiti all'articolo 2, rispettivamente del decreto legislativo 17 marzo 1995, n. 194, e del decreto legislativo 25 febbraio 2000, n. 174.
 
-Le variazioni della conduttivita' non indicano intrusioni saline o di altro tipo nel corpo idrico sotterraneo.
+** "Totale" significa la somma di tutti i singoli pesticidi individuati e quantificati nella procedura di monitoraggio, compresi i corrispondenti metaboliti e i prodotti di degradazione e reazione.
 
-B.4. Monitoraggio dello stato chimico delle acque sotterranee
+- I risultati dell'applicazione degli standard di qualita' per i pesticidi ai fini del presente decreto non pregiudicano i risultati delle procedure di valutazione di rischio prescritte dal decreto, n. 194 del 1995 dal decreto del Presidente della Repubblica 23 aprile 2001, n. 290, e dal decreto n. 174 del 2000.
 
-B.4.1. Rete di monitoraggio delle acque sotterranee
+- Quando per un determinato corpo idrico sotterraneo si considera che gli standard di qualita' in materia possono impedire il conseguimento degli obiettivi ambientali specificati agli articoli 76 e 77 del decreto n.152 del 2006 per i corpi idrici superficiali connessi o provocare un deterioramento significativo della qualita' ecologica o chimica di tali corpi o un danno significativo agli ecosistemi terrestri direttamente dipendenti dal corpo idrico sotterraneo sono stabiliti valori soglia piu' severi conformemente all'articolo 3 e all'Allegato 3. I programmi e le misure richiesti in relazione a tali valori soglia si applicano anche alle attivita' che rientrano nel campo di applicazione dell'articolo 92 del decreto n.152 del 2006.
 
-La rete di monitoraggio delle acque sotterranee e' istituita ai fini dell'attuazione della normativa vigente. Essa e' progettata in modo da fornire una panoramica coerente e complessiva dello stato chimico delle acque sotterranee all'interno di ciascun bacino idrografico e da rilevare eventuali tendenze antropiche ascendenti a lungo termine riguardo agli inquinanti.
+A.2 - Valori soglia ai fini del buono stato chimico
 
-In base alla caratterizzazione e alla valutazione dell'impatto effettuata, le regioni definiscono un programma di monitoraggio di sorveglianza per ciascun periodo cui si applica il piano di tutela. I risultati del programma sono utilizzati per elaborare un programma di monitoraggio operativo da applicare per il restante periodo coperto dal piano.
+Il superamento dei valori soglia di cui alla tabella 3, in qualsiasi punto di monitoraggio e' indicativo del rischio che non siano soddisfatte una o piu' condizioni concernenti il buono stato chimico delle acque sotterranee di cui all'articolo 4, comma 2, lettera c, punti 1, 2 e 3.
 
-Il piano riporta le stime sul livello di attendibilita' e precisione dei risultati ottenuti con i programmi di monitoraggio.
+I valori soglia di cui alla tabella 3 si basano sui seguenti elementi:l'entita' delle interazioni tra acque sotterranee ed ecosistemi acquatici associati ed ecosistemi terrestri che dipendono da essi; l'interferenza con legittimi usi delle acque sotterranee, presenti o futuri; la tossicita' umana, l'ecotossicita', la tendenza alla dispersione, la persistenza e il loro potenziale di bioaccumulo.
 
-B.4.2. Monitoraggio di sorveglianza
+Tabella 3 - Valori soglia da considerare ai sensi dell'articolo 3,
 
-Obiettivo
+comma 2, del presente decreto
 
-Il monitoraggio di sorveglianza e' finalizzato a:
+=====================================================================
 
-- integrare e convalidare la procedura di valutazione dell'impatto,
+| |VALORI SOGLIA (μg/L) *
 
-- fornire informazioni utili per la valutazione delle tendenze a lungo termine risultanti sia da mutamenti delle condizioni naturali che dall'attivita' dell'uomo.
+| | (interazione acque
 
-Selezione dei siti di monitoraggio
+INQUINANTI |VALORI SOGLIA (μg/L) | superficiali)
 
-e' selezionato un numero sufficiente di siti di monitoraggio per:
+=====================================================================
 
-- i corpi classificati a rischio in base alla caratterizzazione effettuata e sulla base dei dati rilevati in attuazione del decreto ministeriale 19 agosto 2003,
+METALLI | |
 
-- i corpi che attraversano una frontiera.
+---------------------------------------------------------------------
 
-Selezione dei parametri
+Antimonio | 5 |
 
-In tutti i corpi idrici sotterranei selezionati il monitoraggio riguarda tutti i parametri di base seguenti:
+---------------------------------------------------------------------
 
-- tenore di ossigeno
+Arsenico | 10 |
 
-- valore del pH,
+---------------------------------------------------------------------
 
-- conduttivita',
+| |0,08 (Classe 1)
 
-- nitrati,
+| |0,09 (Classe 2)
 
-- ione ammonio.
+| |0,15 (Classe 3)
 
-Per i corpi che, sulla base dell'attivita' conoscitiva e sulla base dei dati rilevati in attuazione del decreto ministeriale 19 agosto 2003 , si ritiene rischino pesantemente di non raggiungere lo stato buono il monitoraggio riguarda anche i parametri indicativi dell'impatto delle pressioni in questione.
+Cadmio** | 5 |0,25 (Classe 4)
 
-I corpi idrici transfrontalieri sono controllati rispetto ai parametri utili per tutelare tutti gli usi cui e' destinato il flusso di acque sotterranee.
+---------------------------------------------------------------------
 
-B.4.3. Monitoraggio operativo
+Cromo Totale | 50 |
 
-Obiettivo
+---------------------------------------------------------------------
 
-Il monitoraggio operativo e' effettuato nei periodi che intercorrono tra due programmi di monitoraggio di sorveglianza, al fine di:
+Cromo VI | 5 |
 
-- constatare lo stato chimico di tutti i corpi idrici o gruppi di corpi idrici
+---------------------------------------------------------------------
 
-Sotterranei classificati a rischio;
+Mercurio | 1 |0,03
 
-- rilevare le eventuali tendenze antropiche ascendenti a lungo termine riguardo alla concentrazione di inquinanti.
+---------------------------------------------------------------------
 
-Selezione dei siti di monitoraggio
+Nichel | 20 |
 
-Il monitoraggio operativo e' effettuato su tutti i corpi idrici o gruppi di corpi idrici sotterranei che, in base alla valutazione dell'impatto effettuata e al monitoraggio di sorveglianza, risulta rischino di non conseguire gli obiettivi. I siti di monitoraggio sono selezionati anche previa valutazione della rappresentativita' dei dati ivi rilevati rispetto alla qualita' del corpo o corpi idrici sotterranei interessati.
+---------------------------------------------------------------------
 
-Frequenza temporale del monitoraggio
+Piombo | 10 |7,2
 
-Il monitoraggio operativo e' effettuato nei periodi che intercorrono fra due programmi di monitoraggio di sorveglianza a una frequenza sufficiente a rilevare gli impatti delle pressioni in questione, e comunque almeno una volta l'anno.
+---------------------------------------------------------------------
 
-B.4.4. Rilevamento delle tendenze riguardo agli inquinanti
+Selenio | 10 |
 
-Per rilevare le eventuali tendenze antropiche ascendenti a lungo termine riguardo alla concentrazione degli inquinanti, e per invertirle, le regioni si valgono dei dati ottenuti sia con il monitoraggio di sorveglianza che con quello operativo. E' stabilito un anno o periodo di riferimento rispetto al quale calcolare le tendenze rilevate. Queste sono calcolate per un corpo idrico sotterraneo o, se del caso, per un gruppo di corpi idrici sotterranei. L'inversione di una tendenza deve essere statisticamente dimostrata e deve essere dichiarato il grado di attendibilita' associato al rilevamento.
+---------------------------------------------------------------------
 
-B.4.5. Interpretazione e presentazione dello stato chimico delle
+Vanadio | 50 |
 
-acque sotterranee
+---------------------------------------------------------------------
 
-Per stabilire lo stato, i risultati ottenuti nei singoli punti di monitoraggio all'interno di un corpo idrico sotterraneo sono aggregati per il corpo nel suo complesso. Fatte salve le disposizioni che non sono in contrasto con il presente decreto, perche' a un corpo idrico sotterraneo sia riconosciuto lo stato buono relativamente ai parametri chimici per i quali la normativa comunitaria fissa standard di qualita' ambientale:
+INQUINANTI INORGANICI | |
 
-- deve essere calcolata la media dei risultati del monitoraggio ottenuti in ciascun punto del corpo idrico o gruppo di corpi idrici sotterranei,
+---------------------------------------------------------------------
 
-- la conformita' al buono stato chimico delle acque sotterranee deve essere dimostrata dalle medie cosi' calcolate.
+Boro | 1000 |
 
-Fatto salvo il punto B.5, le regioni forniscono una mappa dello stato chimico delle acque sotterranee, conforme allo schema cromatico seguente:
+---------------------------------------------------------------------
 
-buono: verde
+Cianuri liberi | 50 |
 
-scarso: rosso.
+---------------------------------------------------------------------
 
-Le regioni indicano inoltre con un punto nero sulla mappa i corpi idrici sotterranei cui e' impressa, riguardo alle concentrazioni di un qualsiasi inquinante, una tendenza ascendente significativa e duratura dovuta all'impatto di un'attivita' umana. L'inversione di una di queste tendenze e' segnalata sulla mappa da un punto blu.
+Fluoruri | 1500 |
 
-Tali mappe sono incorporate nel piano di tutela e sono parte integrante del decreto ministeriale 19 agosto 2003. Le regioni trasmettono tali informazioni con frequenza annuale secondo le modalita' individuate nel medesimo decreto.
+---------------------------------------------------------------------
 
-Sulla base delle informazioni di cui ai punti precedenti, ai fini della trasmissione alla Commissione Europea da parte del Ministero dell'ambiente e della tutela del territorio, l'Agenzia per la protezione dell'ambiente e per i servizi tecnici (APAT) elabora, su scala di distretto idrografico, i dati trasmessi dalle regioni.
+Nitriti | 500 |
 
-B.5. presentazione dello stato delle acque sotterranee
+---------------------------------------------------------------------
 
-Le regioni inseriscono nel piano di tutela una mappa che riporta, per ciascun corpo idrico o gruppo di corpi idrici sotterranei, sia lo stato quantitativo che quello chimico, secondo lo schema cromatico prescritto ai punti B.2.4 e B.4.5. Le regioni possono evitare di fornire mappe distinte in applicazione dei punti B.2.4 e B.4.5, ma in tal caso devono inoltre indicare sulla mappa prevista al punto B.4.5, secondo i requisiti di cui al medesimo punto, i corpi cui e' impressa una tendenza ascendente significativa e duratura riguardo alla concentrazione di un qualsiasi inquinante o l'eventuale inversione di una tale tendenza
+Solfati | 250 (mg/L) |
+
+---------------------------------------------------------------------
+
+Cloruri | 250 (mg/L) |
+
+---------------------------------------------------------------------
+
+Ammoniaca (ione | |
+
+ammonio) | 500 |
+
+---------------------------------------------------------------------
+
+COMPOSTI ORGANICI | |
+
+AROMATICI | |
+
+---------------------------------------------------------------------
+
+Benzene | |
+
+---------------------------------------------------------------------
+
+Etilbenzene | 50 |
+
+---------------------------------------------------------------------
+
+Toluene | 15 |
+
+---------------------------------------------------------------------
+
+Para-xilene | 10 |
+
+---------------------------------------------------------------------
+
+POLICLICI AROMATICI | |
+
+---------------------------------------------------------------------
+
+Benzo (a) pirene | 0,01 |
+
+---------------------------------------------------------------------
+
+| |(0,03 sommatoria di
+
+| |benzo(b) e benzo (k)
+
+Benzo (b) fluorantene | 0,1 |fluorantene)
+
+---------------------------------------------------------------------
+
+Benzo (k) fluorantene | 0,05 |
+
+---------------------------------------------------------------------
+
+| |(0,002 sommatoria di
+
+| |benzo g,h,i perilene +
+
+| |indeno(1,2,3-cd)
+
+Benzo (g,h,i,) perilene| 0,01 |pirene)
+
+---------------------------------------------------------------------
+
+Dibenzo (a, h) | |
+
+antracene | 0,01 |
+
+---------------------------------------------------------------------
+
+Indeno (1,2,3-c,d) | |
+
+pirene | 0,1 |
+
+---------------------------------------------------------------------
+
+ALIFATICI CLORURATI | |
+
+CANCEROGENI | |
+
+---------------------------------------------------------------------
+
+Triclorometano | 0,15 |
+
+---------------------------------------------------------------------
+
+Cloruro di Vinile | 0,5 |
+
+---------------------------------------------------------------------
+
+1,2 Dicloroetano | 3 |
+
+---------------------------------------------------------------------
+
+Tricloroetilene | 1,5 |
+
+---------------------------------------------------------------------
+
+Tetracloroetilene | 1,1 |
+
+---------------------------------------------------------------------
+
+Esaclorobutadiene | 0,15 |0,05
+
+---------------------------------------------------------------------
+
+Sommatoria | |
+
+organoalogenati | 10 |
+
+---------------------------------------------------------------------
+
+ALIFATICI CLORURATI NON| |
+
+---------------------------------------------------------------------
+
+CANCEROGENI | |
+
+---------------------------------------------------------------------
+
+1,2 Dicloroetilene | 60 |
+
+---------------------------------------------------------------------
+
+ALIFATICI ALOGENATI | |
+
+CANCEROGENI | |
+
+---------------------------------------------------------------------
+
+Dibromoclorometano | 0,13 |
+
+---------------------------------------------------------------------
+
+Bromodiclorometano | 0,17 |
+
+---------------------------------------------------------------------
+
+NITROBENZENI | |
+
+---------------------------------------------------------------------
+
+Nitrobenzene | 3,5 |
+
+---------------------------------------------------------------------
+
+CLOROBENZENI | |
+
+---------------------------------------------------------------------
+
+Monoclorobenzene | 40 |
+
+---------------------------------------------------------------------
+
+1,4 Diclorobenzene | 0,5 |
+
+---------------------------------------------------------------------
+
+1,2,4 Triclorobenzene | 190 |
+
+---------------------------------------------------------------------
+
+Triclorobenzeni | |
+
+(12002-48-1) | |0,4
+
+---------------------------------------------------------------------
+
+Pentaclorobenzene | 5 |0,007
+
+---------------------------------------------------------------------
+
+Esaclorobenzene | 0,01 |0,005
+
+---------------------------------------------------------------------
+
+PESTICIDI | |
+
+---------------------------------------------------------------------
+
+Aldrin | 0,03 |
+
+---------------------------------------------------------------------
+
+| |0,02 Somma degli
+
+Beta-esaclorocicloesano| 0,1 |esaclorocicloesani
+
+---------------------------------------------------------------------
+
+| |***DDT totale: 0,025
+
+DDT, DDD, DDE | 0,1 |p,p DDT: 0,01
+
+---------------------------------------------------------------------
+
+Dieldrin | 0,03 |
+
+---------------------------------------------------------------------
+
+Sommatoria (aldrin, | |
+
+dieldrin, endrin, | |
+
+isodrin) | |0,01
+
+---------------------------------------------------------------------
+
+DIOSSINE E FURANI | |
+
+---------------------------------------------------------------------
+
+Sommatoria PCDD, PCDF |4x10(elevato alla -6)|
+
+---------------------------------------------------------------------
+
+ALTRE SOSTANZE | |
+
+---------------------------------------------------------------------
+
+PCB | 0,01**** |
+
+---------------------------------------------------------------------
+
+Idrocarburi totali | |
+
+(espressi come | |
+
+---------------------------------------------------------------------
+
+n-esano) | 350 |
+
+---------------------------------------------------------------------
+
+Conduttivita' (μScm | |
+
+(elevato alla -1) a | |
+
+20°C) - acqua non | |
+
+aggressiva. | 2500 |
+
+---------------------------------------------------------------------
+
+Nei corpi idrici sotterranei in cui e' dimostrata scientificamente la presenza di metalli e altri parametri di origine naturale in concentrazioni di fondo naturale superiori ai limiti fissati in tabella, tali livelli di fondo costituiscono i valori soglia per la definizione del buono stato chimico.
+
+- Per i pesticidi per cui sono stati definiti i valori soglia si applicano tali valori in sostituzione dello standard di qualita' individuato alla tabella 2.
+
+- Per i metalli il valore dello standard di qualita' si riferisce alla concentrazione disciolta, cioe' alla fase disciolta di un campione di acqua ottenuta per filtrazione con un filtro da 0,45 μm.
+
+- Per tutti gli altri parametri il valore si riferisce alla concentrazione totale nell'intero campione di acqua
+
+- Tali valori sono cautelativi anche per gli ecosistemi acquatici e si applicano ai corpi idrici sotterranei che alimentano i corpi idrici superficiali e gli ecosistemi terrestri dipendenti. Le Regioni, sulla base di una conoscenza approfondita del sistema idrologico superficiale e sotterraneo, possono applicare ai valori di cui alla colonna (*) fattori di attenuazione o diluizione. In assenza di tale conoscenza, si applicano i valori di cui alla medesima colonna.
+
+** Per il cadmio e composti i valori dei valori soglia variano in funzione della durezza dell'acqua classificata secondo le seguenti quattro categorie: Classe 1: <50 mg CaCO3 /l, Classe 2: da 50 a <100
+
+mg CaCO3 /l, Classe 3: da 100 a <200 mg CaCO3 /l e Classe 4: ≥200 mg
+
+CaCO3 /l.
+
+*** Il DDT totale comprende la somma degli isomeri 1,1,1-tricloro-2,2 bis(p-clorofenil)etano (numero CAS 50-29-3; numero UE 200-024-3), 1,1,1-tricloro-2(o-clorofeni1)-2-(p-clorofenil)etano (numero CAS 789-02-6; numero UE 212-332-5), 1,1-dicloro-2,2 bis(p-clorofenil)etilene (numero CAS 72-55-9; numero UE 200-784-6) e 1,1-dicloro-2,2 bis(p-clorofenil)etano (numero CAS 72-54-8; numero UE 200-783-0).
+
+**** Il valore della sommatoria deve far riferimento ai seguenti congeneri: 28,52, 77, 81, 95, 99, 101, 105, 110, 114, 118, 123, 126, 128, 138, 146, 149, 151, 153, 156, 157, 167, 169,170, 177, 180, 183, 187, 189.
+
+A.2.1 Applicazione degli standard di qualita' ambientale e dei valori soglia
+
+1 La conformita' del valore soglia e dello standard di qualita' ambientale deve essere calcolata attraverso la media dei risultati del monitoraggio, riferita al ciclo specifico di monitoraggio, ottenuti in ciascun punto del corpo idrico o gruppo di corpi idrici sotterranei.
+
+2 Il limite di rivelabilita' e' definito come la piu' bassa concentrazione di un analita nel campione di prova che puo' essere distinta in modo statisticamente significativo dallo zero o dal bianco. Il limite di rivelabilita' e' calcolato come la somma di 3 volte lo scarto tipo del segnale ottenuto dal bianco e della concentrazione media del bianco.
+
+3 Il limite di quantificazione e' definito come la piu' bassa concentrazione di un analita che puo' essere determinato in modo quantitativo con una determinata incertezza. Il limite di quantificazione e' definito come 3 volte il limite di rivelabilita'. 4 Incertezza di misura: e' il parametro associato al risultato di una misura che caratterizza la dispersione dei valori che possono essere attribuiti al parametro.
+
+5 Il risultato e' sempre espresso indicando lo stesso numero di decimali usato nella formulazione dello standard.
+
+6 I criteri minimi di prestazione per tutti i metodi di analisi applicati sono basati su un'incertezza di misura del 50% o inferiore (k=2) stimata ad un livello pari al valore degli standard di qualita' ambientali e su di un limite di quantificazione uguale o inferiore al 30% dello standard di qualita' ambientale.
+
+7 Ai fini dell'elaborazione della media, nell'eventualita' che un risultato analitico sia inferiore al limite di quantificazione della metodica analitica utilizzata viene utilizzato il 50% del valore del limite di quantificazione.
+
+8 Il paragrafo 7 non si applica alle sommatorie di sostanze, inclusi i loro metaboliti e prodotti di reazione o degradazione. In questi casi i risultati inferiori al limite di quantificazione delle singole sostanze sono considerati zero.
+
+9 Nel caso in cui il 90% dei risultati analitici siano sotto il limite di quantificazione non e' effettuata la media dei valori; il risultato e' riportato come "minore del limite di quantificazione". 10 I metodi analitici da utilizzare per la determinazione dei vari analiti previsti nelle tabelle del presente Allegato fanno riferimento alle piu' avanzate tecniche di impiego generale. Tali metodi sono tratti da raccolte di metodi standardizzati pubblicati a livello nazionale o a livello internazionale e validati in accordo con la norma UNI/ ISO/ EN 17025.
+
+11 Per le sostanze inquinanti per cui allo stato attuale non esistono metodiche analitiche standardizzate a livello nazionale e internazionale si applicano le migliori tecniche disponibili a costi sostenibili riconosciute come appropriate dalla comunita' analitica internazionale. I metodi utilizzati, basati su queste tecniche, presentano prestazioni minime pari a quelle elencate nel punto 6 e sono validati in accordo con la norma UNI/ISO/EN 17025.
+
+12 a) per le sostanze per cui non sono presenti metodi analitici normalizzati, in attesa che metodi analitici validati ai sensi della ISO 17025 siano resi disponibili da ISPRA, in collaborazione con IRSA-CNR ed ISS, il monitoraggio sara' effettuato utilizzando le migliori tecniche, sia da un punto di vista scientifico che economico, disponibili.
+
+b) I risultati delle attivita' di monitoraggio pregresse, per le sostanze inquinanti di cui al punto 11, sono' utilizzati a titolo conoscitivo.
+
+Parte B - Stato quantitativo
+
+Nella Tabella 4 e' riportata la definizione di buono stato quantitativo delle acque sotterranee.
+
+Tabella 4 - Definizione di buono stato quantitativo
+
+---------------------------------------------------------------------
+
+Elementi:
+
+Livello delle acque sotterranee.
+
+---------------------------------------------------------------------
+
+Stato buono:
+
+Il livello/portata di acque sotterranee nel corpo sotterraneo e' tale che la media annua dell'estrazione a lungo termine non esaurisca le risorse idriche sotterranee disponibili.
+
+Di conseguenza, il livello delle acque sotterranee non subisce alterazioni antropiche tali da:
+
+- impedire il conseguimento degli obiettivi ecologici specificati per le acque superficiali connesse;
+
+- comportare un deterioramento significativo della qualita' di tali acque;
+
+- recare danni significativi agli ecosistemi terrestri direttamente dipendenti dal corpo idrico sotterraneo.
+
+Inoltre, alterazioni della direzione di flusso risultanti da variazioni del livello possono verificarsi, su base temporanea o permanente, in un'area delimitata nello spazio; tali inversioni non causano tuttavia l'intrusione di acqua salata o di altro tipo ne' imprimono alla direzione di flusso alcuna tendenza antropica duratura e chiaramente identificabile che possa determinare siffatte intrusioni.
+
+Un importante elemento da prendere in considerazione al fine della valutazione dello stato quantitativo e' inoltre, specialmente per i complessi idrogeologici alluvionali, l'andamento nel tempo del livello piezometrico. Qualora tale andamento, evidenziato ad esempio con il metodo della regressione lineare, sia positivo o stazionario, lo stato quantitativo del copro idrico e' definito buono. Ai fini dell'ottenimento di un risultato omogeneo e' bene che l'intervallo temporale ed il numero di misure scelte per la valutazione del trend siano confrontabili tra le diverse aree. E' evidente che un intervallo di osservazione lungo permettera' di ottenere dei risultati meno influenzati da variazioni naturali (tipo anni particolarmente siccitosi).
+
+---------------------------------------------------------------------
+
+La media annua dell'estrazione a lungo termine di acque sotterranee e' da ritenersi tale da non esaurirne le risorse idriche qualora non si delineino diminuzioni significative, ovvero trend negativi significativi, delle medesime risorse.
+
+Ai fini della valutazione della conformita' a dette condizioni, e' necessario, nell'ambito della revisione dei piani di gestione e dei piani di tutela da pubblicare nel 2015, acquisire le informazioni utili a valutare il bilancio idrico.))
