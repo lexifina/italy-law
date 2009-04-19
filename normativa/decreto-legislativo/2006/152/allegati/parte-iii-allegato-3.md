@@ -8,7 +8,7 @@ A tal fine si ritiene opportuno che le Regioni si coordinino, anche con il suppo
 
 Devono essere in particolare considerati gli elementi geografici, geologici, idrogeologici, fisici, chimici e biologici dei corpi idrici superficiali e sotterranei, nonche' quelli socioeconomici presenti nel bacino idrografico di propria competenza.
 
-1 ((CARATTERIZZAZIONE DEI CORPI IDRICI SUPERFICIALI))
+1 CARATTERIZZAZIONE DEI CORPI IDRICI SUPERFICIALI
 
 Le regioni, nell'ambito del territorio di competenza, individuano l'ubicazione e il perimetro dei corpi idrici superficiali ed effettuano di tutti una caratterizzazione iniziale, seguendo la metodologia indicata in appresso. Ai fini di tale caratterizzazione iniziale le regioni possono raggruppare i corpi idrici superficiali.
 
@@ -36,7 +36,7 @@ b) individuazione e tipizzazione di aree naturali protette,
 
 c) eventuale caratterizzazione faunistica e vegetazionale dell'area del bacino idrografico.
 
-((SEZIONE A: METODOLOGIA PER L'INDIVIDUAZIONE I TIPI
+SEZIONE A: METODOLOGIA PER L'INDIVIDUAZIONE I TIPI
 
 PER LE DIVERSE CATEGORIE DI ACQUE SUPERFICIALI
 
@@ -74,29 +74,25 @@ Sulla base del processo di tipizzazione e del monitoraggio svolto nel 2008 le Re
 
 tab. 1.1 Descrittori utilizzati per il livello 1 del processo di tipizzazione
 
----------------------------------------------------------------------
+Classi di descrittori
 
-Classi di descrittori |descrittori
+descrittori
 
----------------------------------------------------------------------
+Localizzazione geografica
 
-Localizzazione geografica |Altitudine, Latitudine, Longitudine
+Altitudine, Latitudine, Longitudine
 
----------------------------------------------------------------------
+Descrittori morfometrici
 
-Descrittori morfometrici |Pendenza media del corpo idrico
+Pendenza media del corpo idrico
 
----------------------------------------------------------------------
+Descrittori climatici
 
-Descrittori climatici | - Precipitazioni
+- Precipitazioni - Temperatura dell'aria
 
-| - Temperatura dell'aria
+Descrittori geologici
 
----------------------------------------------------------------------
-
-Descrittori geologici |Composizione geologica del substrato
-
----------------------------------------------------------------------
+Composizione geologica del substrato
 
 Fig. 1.1 Rappresentazione delle idroecoregioni italiane con relativi codici numerici, denominazioni e confini regionali
 
@@ -422,27 +418,25 @@ I descrittori morfometrici per l'individuazi one dei tipi, sono riportati in tab
 
 Tab. 2.2 - Descrittori morfometrici
 
----------------------------------------------------------------------
+LAGHI
 
-LAGHI |INVASI
+INVASI
 
----------------------------------------------------------------------
+Quota media
 
-Quota media |Quota a massima regolazione
+Quota a massima regolazione
 
----------------------------------------------------------------------
+Profondita' massima
 
-Profondita' massima |Profondita' a massima regolazione
+Profondita' a massima regolazione
 
----------------------------------------------------------------------
+Profondita' media
 
-Profondita' media |Profondita' media a massima regolazione
+Profondita' media a massima regolazione
 
----------------------------------------------------------------------
+Superficie
 
-Superficie |Superficie a massima regolazione
-
----------------------------------------------------------------------
+Superficie a massima regolazione
 
 Per i laghi, ai fini del presente allegato, deve intendersi per:
 
@@ -626,27 +620,17 @@ La caratterizzazione delle acque costiere viene effettuata sulla base delle cara
 
 Tab. 3.1. Criteri per la suddivisione delle acque costiere in diversi tipi
 
----------------------------------------------------------------------
+LOCALIZZAZIONE GEOGRAFICA
 
-LOCALIZZAZIONE GEOGRAFICA |APPARTENENZA AD UNA ECOREGIONE (1)
+APPARTENENZA AD UNA ECOREGIONE (1)
 
----------------------------------------------------------------------
+DESCRITTORI GEOMORFOLOGICI
 
-DESCRITTORI GEOMORFOLOGICI |- morfologia dell'area costiera
+- morfologia dell'area costiera sommersa (compresa l'area di terraferma adiacente) (2) - natura del substrato
 
-| sommersa (compresa l'area di
+DESCRITTORI IDROLOGICI
 
-| terraferma adiacente) (2)
-
-|- natura del substrato
-
----------------------------------------------------------------------
-
-DESCRITTORI IDROLOGICI |- stabilita' verticale della colonna
-
-|d'acqua (3)
-
----------------------------------------------------------------------
+- stabilita' verticale della colonna d'acqua (3)
 
 (1) l'Italia si trova all'interno dell'ecoregione Mediterranea
 
@@ -816,39 +800,25 @@ La caratterizzazione delle acque di transizione deve essere effettuata sulla bas
 
 Tab. 4.1. Descrittori per la suddivisione delle acque di transizione in diversi tipi
 
----------------------------------------------------------------------
+LOCALIZZAZIONE GEOGRAFICA
 
-LOCALIZZAZIONE GEOGRAFICA |APPARTENENZA AD UNA ECOREGIONE (1)
+APPARTENENZA AD UNA ECOREGIONE (1)
 
----------------------------------------------------------------------
+GEOMORFOLOGIA
 
-GEOMORFOLOGIA |Lagune costiere o foci fluviali
+Lagune costiere o foci fluviali
 
----------------------------------------------------------------------
+ESCURSIONE DI MAREA
 
-ESCURSIONE DI MAREA |> 50 cm
+> 50 cm < 50 cm
 
-|< 50 cm
+SUPERFICIE (S)
 
----------------------------------------------------------------------
+> 2,5 km2 0,5 < s < 2,5 km2
 
-SUPERFICIE (S) |> 2,5 km2
+SALINITA'
 
-|0,5 < s < 2,5 km2
-
----------------------------------------------------------------------
-
-SALINITA' |Oligoaline < 5 psu
-
-|Mesoaline 5-20 psu
-
-|Polialine 20-30 psu
-
-|Eurialine 30-40 psu
-
-|Iperaline > 40 psu
-
----------------------------------------------------------------------
+Oligoaline < 5 psu Mesoaline 5-20 psu Polialine 20-30 psu Eurialine 30-40 psu Iperaline > 40 psu
 
 (1) l'Italia si trova all'interno dell'ecoregione Mediterranea
 
@@ -882,29 +852,9 @@ I risultati di livello 3 devono essere utilizzati per una ridefinizione piu' acc
 
 Tab. 4.2. Fattori opzionali del Sistema di classificazione B (Allegato II della Direttiva 2000/60/CE).
 
----------------------------------------------------------------------
+Fattori opzionali
 
-|Profondita'
-
-|Velocita' della corrente
-
-|Esposizione alle onde
-
-|Tempo di residenza
-
-Fattori opzionali |Temperatura media dell'acqua
-
-|Caratteristiche di mescolamento
-
-|torbidita'
-
-|Composizione media del substrato
-
-|Configurazione (forma)
-
-|Intervallo delle temperature dell'acqua
-
----------------------------------------------------------------------
+Profondita' Velocita' della corrente Esposizione alle onde Tempo di residenza Temperatura media dell'acqua Caratteristiche di mescolamento torbidita' Composizione media del substrato Configurazione (forma) Intervallo delle temperature dell'acqua
 
 La eventuale sub-tipizzazione regionale, (terzo livello di indagine) deve essere gerarchicamente successiva alla tipizzazione nazionale, in modo tale che sia possibile riportarsi ad un livello di classificazione comune.
 
@@ -990,29 +940,23 @@ Elementi di acque superficiali appartenenti alle categorie sotto
 
 riportate sono identificati come corpi idrici se:
 
----------------------------------------------------------------------
+Fiumi
 
-Fiumi |Laghi/invasi |Acque di transizione
+Laghi/invasi
 
----------------------------------------------------------------------
+Acque di transizione
 
-Il loro bacino |L'area della loro |L'area della loro
+Il loro bacino scolante e' ≥ 10 km2
 
-scolante |superficie |superficie
+L'area della loro superficie e' ≥ 0.5 km2
 
-e' ≥ 10 km2 |e' ≥ 0.5 km2 |e' > 0.5 km2
+L'area della loro superficie e' > 0.5 km2
 
----------------------------------------------------------------------
+Sono soddisfatti uno o piu' criteri fissati nel paragrafo B.3.5.1
 
-Sono soddisfatti uno |Sono soddisfatti uno |Sono soddisfatti uno
+Sono soddisfatti uno o piu' criteri fissati nel paragrafo B.3.5.1
 
-o piu' criteri |o piu' criteri |o piu' criteri
-
-fissati nel paragrafo|fissati nel paragrafo |fissati nel paragrafo
-
-B.3.5.1 |B.3.5.1 |B.3.5.1
-
----------------------------------------------------------------------
+Sono soddisfatti uno o piu' criteri fissati nel paragrafo B.3.5.1
 
 B.3.3 FASE III - Caratteristiche fisiche
 
@@ -1020,89 +964,41 @@ Per assicurare che i corpi idrici rappresentino elementi distinti e significativ
 
 Tab. 2 Alcune delle caratteristiche fisiche per l'individuazione di corpi idrici
 
----------------------------------------------------------------------
+Fiumi
 
-Fiumi |Laghi/invasi |Acque di |Acque costiere
+Laghi/invasi
 
-| |transizione |
+Acque di transizione
 
----------------------------------------------------------------------
+Acque costiere
 
-Confluenze |Componenti |Variazioni di |Presenza/assenza
+Confluenze
 
-|morfologiche che |salinita' |di una forte
+Componenti morfologiche che separano i vari bacini (es. soglia subacquea) 4
 
-|separano i vari | |sorgente di acqua
+Variazioni di salinita'
 
-|bacini (es. | |dolce
+Presenza/assenza di una forte sorgente di acqua dolce
 
-|soglia subacquea)| |
+Variazioni di pendenza
 
-|4 | |
+Strutture morfologiche che determinano un diverso grado di confinamento (es. barene)
 
----------------------------------------------------------------------
+Discontinuita' importanti nella struttura della fascia litoranea per la presenza ad esempio di foci fluviali
 
-Variazioni di | |Strutture |Discontinuita'
+Variazioni di morfologia dell'alveo
 
-pendenza | |morfologiche che|importanti nella
+Cordoni litoranei
 
-| |determinano un |struttura della
+Variazioni della forma della valle
 
-| |diverso grado di|fascia litoranea
+Differenze idrologiche
 
-| |confinamento |per la presenza
+Apporti sorgivi rilevanti
 
-| |(es. barene) |ad esempio di
+Variazioni nell'interazione con la falda
 
-| | |foci fluviali
-
----------------------------------------------------------------------
-
-Variazioni di | |Cordoni |
-
-morfologia | |litoranei |
-
-dell'alveo | | |
-
----------------------------------------------------------------------
-
-Variazioni della| | |
-
-forma della | | |
-
-valle | | |
-
----------------------------------------------------------------------
-
-Differenze | | |
-
-idrologiche | | |
-
----------------------------------------------------------------------
-
-Apporti sorgivi | | |
-
-rilevanti | | |
-
----------------------------------------------------------------------
-
-Variazioni | | |
-
-nell'interazione| | |
-
-con la falda | | |
-
----------------------------------------------------------------------
-
-Discontinuita' | | |
-
-importanti nella| | |
-
-struttura della | | |
-
-fascia riparia | | |
-
----------------------------------------------------------------------
+Discontinuita' importanti nella struttura della fascia riparia
 
 -----------------
 
@@ -1320,7 +1216,7 @@ C.4 Relazione tra analisi di rischio e monitoraggio
 
 L'analisi di rischio effettuata sulla base di quanto riportato nei precedenti paragrafi e' confermata, entro il 2008 , sulla base dei risultati ottenuti con il primo monitoraggio di sorveglianza e deve essere stabilito l'elenco fmale dei corpi idrici "a rischio" e "non a rischio".
 
-Pertanto i corpi idrici indicati inizialmente come probabilmente a rischio sono attribuiti ad una delle due classi sopra riportate.))
+Pertanto i corpi idrici indicati inizialmente come probabilmente a rischio sono attribuiti ad una delle due classi sopra riportate.
 
 1.1.1 - FISSAZIONE DELLE CONDIZIONI DI RIFERIMENTO TIPICHE SPECIFICHE
 
@@ -1338,55 +1234,99 @@ v) Le condizioni biologiche di riferimento tipiche specifiche, basate sulla mode
 
 vi) Se non risulta possibile stabilire, per un elemento qualitativo in un dato tipo di corpo idrico superficiale, condizioni di riferimento tipiche specifiche attendibili a causa della grande variabilita' naturale cui l'elemento e' soggetto - non soltanto in conseguenza delle variazioni stagionali -, detto elemento puo' essere escluso dalla valutazione dello stato ecologico per tale tipo di acque superficiali. In questo caso, le regioni specificano i motivi dell'esclusione nel piano di tutela.
 
-1.1.2 ((PUNTO ABROGATO DAL DECRETO 16 GIUGNO 2008, N. 131)).
+1.1.2 PUNTO ABROGATO DAL DECRETO 16 GIUGNO 2008, N. 131.
 
-1.1.3 ((PUNTO ABROGATO DAL DECRETO 16 GIUGNO 2008, N. 131)).
+1.1.3 PUNTO ABROGATO DAL DECRETO 16 GIUGNO 2008, N. 131.
 
 1.2 ARCHIVIO ANAGRAFICO DEI CORPI IDRICI
 
-((Per ciascun corpo idrico e' predisposta una scheda informatizzata che contenga: i dati derivati dalle attivita' di cui alle sezioni A, B e C, del punto 1.1 del presente allegato; i dati derivanti dalle azioni di monitoraggio e classificazione di cui all'allegato 1 del presente decreto legislativo.))
+Per ciascun corpo idrico e' predisposta una scheda informatizzata che contenga: i dati derivati dalle attivita' di cui alle sezioni A, B e C, del punto 1.1 del presente allegato; i dati derivanti dalle azioni di monitoraggio e classificazione di cui all'allegato 1 del presente decreto legislativo.
 
 2 ACQUE SOTTERRANEE
 
-2.1 ACQUISIZIONE DELLE CONOSCENZE DISPONIBILI
+2.1 ((Parte B - Caratterizzazione dei corpi idrici sotterranei
 
-La fase conoscitiva ha come scopo principale la caratterizzazione qualitativa degli acquiferi. Deve avere come risultato:
+B.1 Finalita'
 
-- definire lo stato attuale delle conoscenze relative agli aspetti quantitativi e qualitativi delle acque sotterranee,
+Le regioni, ai sensi degli articoli 118 e 120 del decreto legislativo n.152 del 2006, conducono l'analisi delle pressioni e degli impatti sui corpi idrici sotterranei ed il rilevamento dello stato di qualita' degli stessi.
 
-- costituire una banca dati informatizzata dei dati idrogeologici e idrochimici,
+Al fine di mettere in atto adeguate misure di ripristino e di tutela dei corpi idrici, e' necessario che per ciascuno di essi venga sviluppata, in relazione anche al bacino idrografico di appartenenza, una corretta e dettagliata conoscenza di:
 
-- localizzare i punti d'acqua sotterranea potenzialmente disponibili per le misure,
+- attivita' antropiche;
 
-- ricostruire il modello idrogeologico, con particolare riferimento ai rapporti di eventuale intercomunicazione tra i diversi acquiferi e tra le acque superficiali e le acque sotterranee.
+- pressioni che le suddette attivita' esercitano sui corpi idrici sotterranei (scarichi di reflui, prelievi idrici, uso di prodotti fitosanitari e di fertilizzanti);
 
-Le informazioni da raccogliere devono essere relative ai seguenti elementi:
+- impatti, ossia gli effetti ambientali causati dalle pressioni.
 
-- studi precedentemente condotti (idrogeologici, geotecnici, geofisici, geomorfologici, ecc) con relativi eventuali elaborati cartografici (carte geologiche, sezioni idrogeologiche, piezometrie, carte idrochimiche, ecc),
+Attraverso attivita' conoscitiva e' possibile effettuare una valutazione della vulnerabilita' dei corpi idrici sotterranei rispetto alle pressioni individuate. Sulla base delle informazioni sulle attivita' antropiche presenti nel bacino idrografico e dei dati di monitoraggio ambientale e' possibile, infatti, pervenire ad una previsione circa la capacita' di un corpo idrico di raggiungere o meno gli obiettivi di qualita' di cui agli articoli 76 e 77 del decreto n.152 del 2006, gli obiettivi specifici, ove pertinenti, previsti (bile leggi istitutive delle aree protette di cui all'Allegato 9 del citato decreto, gli obiettivi di cui all'articolo 3, comma 6, e all'articolo 6, comma 1. Nel caso di previsione di mancato raggiungimento dei predetti obiettivi il corpo idrico viene definito "a rischio".
 
-- dati relativi ai pozzi e piezometri, quali: ubicazione, stratigrafie, utilizzatore (pubblico o privato), stato di attivita' (attivo, in disuso, cementato),
+Per facilitare tale valutazione le regioni si avvalgono del modello concettuale di cui alla Parte C. Sulla base delle informazioni pregresse acquisite ai sensi della normativa comunitaria e nazionale di settore, compresi i dati esistenti sul monitoraggio ambientale e sulle pressioni, le regioni, sentite le autorita' di bacino competenti, effettuano una prima definizione dei corpi idrici come "a rischio", "non a rischio" e "probabilmente a rischio".
 
-- dati relativi alle sorgenti quali: ubicazione, portata, utilizzatore (pubblico o privato), stato di attivita' (attiva, in disuso, ecc.),
+L'attribuzione di categorie di rischio ha lo scopo di individuare un criterio di priorita', basato sul rischio, attraverso il quale orientare i programmi di monitoraggio.
 
-- dati relativi ai valori piezometrici,
+B.2 Classi di rischio dei corpi idrici
 
-- dati relativi al regime delle portate delle sorgenti,
+B.2.1 Prima identificazione di corpi idrici a rischio
 
-- dati esistenti riguardanti accertamenti analitici sulla qualita' delle acque relative a sorgenti, pozzi e piezometri esistenti,
+Nelle more dell'attuazione definitiva di tutte le fasi che concorrono alla definizione del rischio dei corpi idrici, le regioni, sentite le autorita' di bacino competenti, identificano come corpi idrici a rischio i seguenti:
 
-- reticoli di monitoraggio esistenti delle acque sotterranee.
+a) corpi idrici sotterranei destinati alla produzione di acqua potabile le cui caratteristiche non sono conformi alle disposizioni di cui al decreto n. 31 del 2001 limitatamente alle sostanze chimiche;
 
-Devono essere inoltre considerati tutti quegli elementi addizionali suggeriti dalle condizioni locali di insediamento antropico o da particolari situazioni geologiche e geochimiche, nonche' della vulnerabilita' e rischio della risorsa. Dovranno inoltre essere valutate, se esistenti, le indagini relative alle biocenosi degli ambienti sotterranei.
+b) corpi idrici sotterranei correlati a zone vulnerabili da nitrati di origine agricola e da prodotti fitosanitari di cui agli articoli 92 e 93 del decreto n.152 del 2006;
 
-Le azioni conoscitive devono essere accompagnate da tutte quelle iniziative necessarie ad acquisire tutte le informazioni e le documentazioni in materia presenti presso gli enti che ne dispongono, i quali ne dovranno garantire l'accesso.
+c) corpi idrici sotterranei interessati da aree contaminate, identificate come siti di bonifica, ai sensi della Parte quarta, Titolo V, del decreto n.152 del 2006;
 
-Sulla base delle informazione raccolte, delle conoscenze a scala generale e degli studi precedenti, verra' ricostruita la geometria dei principali corpi acquiferi presenti evidenziando la reciproca eventuale intercomunicazione compresa quella con le acque superficiali, la parametrizzazione (laddove disponibile) e le caratteristiche idrochimiche, e dove presenti, quelle biologiche.
+d) corpi idrici che, sulla base delle caratteristiche di qualita' emerse da monitoraggi pregressi, presentano gli indici di qualita' e i parametri correlati all' attivita' antropica che incide sul corpo idrico non conformi con l'obiettivo di qualita' da raggiungere entro il 2015 e per i quali, in relazione allo sviluppo atteso delle pressioni antropiche e alle peculiarita' e fragilita' degli stessi corpi idrici e degli eventuali ecosistemi acquatici connessi, risulta improbabile il raggiungimento degli stessi obiettivi entro il 2015.
 
-La caratterizzazione degli acquiferi sara' revisionata sulla base dei risultati della gestione della rete di monitoraggio effettuato in base alle indicazioni riportate all'allegato 1.
+Possono essere identificati altresi' come a rischio i corpi idrici sotterranei connessi a corpi idrici superficiali dichiarati come aree sensibili ai sensi dell'articolo 91 del decreto n. 152 del 2006. Le regioni, inoltre, valutano l'opportunita' di considerare a rischio anche i corpi idrici per i quali la particolarita' ed intensita' delle pressioni antropiche in essi incidenti, le peculiarita' e fragilita' degli stessi corpi idrici e degli eventuali ecosistemi acquatici connessi possono comportare un rischio per il mantenimento del buono stato di qualita'.
 
-La ricostruzione idrogeologica preliminare dovra' quindi permettere la formulazione di un primo modello concettuale, intendendo con questo termine una schematizzazione idrogeologica semplificata del sottosuolo e una prima parametrizzazione degli acquiferi. In pratica devono essere qui riassunte le proprieta' geologiche, le caratteristiche idrogeologiche del sistema, con particolare riferimento ai meccanismi di ricarica degli acquiferi ed ai rapporti tra le falde, i rapporti esistenti tra acque superficiali e acque sotterranee, nonche' alle caratteristiche qualitative delle acque sotterranee.
+B.2.2 Prima identificazione di corpi idrici non a rischio e probabilmente a rischio
 
-I dati cosi' raccolti dovranno avere un dettaglio rappresentabile significativamente almeno alla scala 1:100.000.
+Sulla base delle informazioni pregresse acquisite ai sensi della normativa comunitaria e nazionale di settore, compresi i dati esistenti sul monitoraggio ambientale, le regioni, sentite le autorita' di bacino competenti, identificano come corpi idrici "non a rischio" quelli sui quali non insistono attivita' antropiche o per i quali e' provato, da specifico controllo dei parametri di qualita' correlati alle attivita' antropiche presenti, che queste non incidono sullo stato di qualita' del corpo idrico.
+
+I corpi idrici, per i quali non esistono dati sufficienti sulle attivita' antropiche e sulle pressioni o, qualora sia nota l'attivita' antropica ma non sia possibile una valutazione dell'impatto provocato dall'attivita' stessa, per mancanza di un monitoraggio pregresso sui parametri ad essa correlati, sono provvisoriamente identificati come "probabilmente a rischio".
+
+B.3 Elenco dei corpi idrici a rischio
+
+Le regioni, sentite le autorita' di bacino competenti, sulla base della prima identificazione di cui al paragrafo B.2.1, compilano gli elenchi dei corpi idrici a rischio indicando, per ciascuno di essi, il bacino idrografico di appartenenza. Tali elenchi devono essere aggiornati sulla base dei risultati del riesame dell'impatto delle attivita' antropiche di cui al paragrafo B.4, dei risultati del monitoraggio di cui all'Allegato 4 e di quello effettuato anche ai sensi delle normative che istituiscono le aree protette, ove pertinenti, nonche' delle modifiche dell'uso del suolo.
+
+B.4 Riesame dell'impatto delle attivita' antropiche sulle acque sotterranee
+
+Oltre che alle finalita' di cui al paragrafo B.3, il riesame dell'impatto delle attivita' antropiche sulle acque sotterranee, affiancato ai risultati dell'attivita' del primo monitoraggio di sorveglianza, di cui al punto 4.2.1 dell'Allegato 4, mira a stabilire, entro il 2009, l'elenco finale dei corpi idrici "a rischio" e "non a rischio" attraverso l'attribuzione ad una delle due categorie dei corpi idrici provvisoriamente classificati come "probabilmente a rischio".
+
+Tale riesame e' ottenuto attraverso la raccolta e l'aggiornamento delle seguenti informazioni:
+
+a) ubicazione dei punti del corpo idrico sotterraneo usati per l'estrazione di acqua, con l'eccezione dei:
+
+1) punti di estrazione che forniscono, in media, meno di 10 mc al giorno o
+
+2) dei punti di estrazione di acqua destinata al consumo umano che forniscono, in media, meno di 10 m3 al giorno o servono meno di 50 persone;
+
+b) medie annue delle portate di estrazione da tali punti;
+
+c) composizione chimica dell'acqua estratta dal corpo idrico sotterraneo;
+
+d) ubicazione dei punti del corpo idrico sotterraneo in cui siano presenti scarichi autorizzati ai sensi delle lettere a), b), e), d), e) e f), comma 1, dell'articolo 103 ed ai sensi dei commi 2 e 4 dell'articolo 104 del decreto n.152 del 2006;
+
+e) portata degli scarichi in tali punti;
+
+f) composizione chimica degli scarichi nel corpo idrico sotterraneo;
+
+g) utilizzazione del suolo nel bacino o nei bacini idrografici da cui il corpo idrico sotterraneo si alimenta (area di ricarica) , comprese le immissioni di inquinanti e le alterazioni antropiche delle caratteristiche di deflusso e di ricarica naturale, come la diversione delle acque meteoriche o del deflusso superficiale causati da impermeabilizzazione del suolo, opere di sbarramento o drenaggio.
+
+B.5 Riesame dell'impatto delle variazioni dei livelli delle acque sotterranee
+
+Le regioni individuano i corpi idrici sotterranei per cui devono essere fissati obiettivi meno rigorosi a norma dell'articolo 77, comma 7, del decreto legislativo 152 del 2006, e comunque nel rispetto delle disposizioni di' cui al comma 8 del medesimo articolo, anche prendendo in considerazione gli effetti dello stato del corpo:
+
+a) sulle acque superficiali e gli ecosistemi terrestri connessi;
+
+b) sulla regolazione delle acque, la protezione dalle inondazioni e il drenaggio dei terreni;
+
+c) sullo sviluppo antropico.
+
+B.6 Riesame dell'impatto dell'inquinamento sulla qualita' delle acque sotterranee
+
+Le regioni identificano i corpi idrici sotterranei per i quali devono essere specificati obiettivi meno rigorosi ai sensi dell'articolo 77, comma 7, del decreto n.152 del 2006, e comunque nel rispetto delle disposizioni di cui al comma 8 del medesimo articolo, laddove in conseguenza dell'impatto dell'attivita' antropica, determinata ai sensi dell'articolo 118 del decreto n.152 del 2006, il corpo idrico sotterraneo sia talmente inquinato da rendere impraticabile oppure sproporzionatamente dispendioso ottenere un buono stato chimico delle acque sotterranee.))
 
 2.2 ARCHIVIO ANAGRAFICO DEI PUNTI D'ACQUA
 
@@ -1416,43 +1356,7 @@ Tale esame dovra' riguardare i seguenti aspetti:
 
 5. analisi delle altre incidenze antropiche sullo stato delle acque.
 
-2.3 RIESAME DEGLI IMPATTI
-
-2.3.1 Riesame dell'impatto delle attivita' umane sulle acque sotterranee
-
-Quanto ai corpi idrici sotterranei che ricadono sotto due o piu' ambiti territoriali di competenza, o che, in base alle informazioni di cui al punto 2.1, si reputa rischino di non conseguire gli obiettivi fissati per ciascun corpo, se del caso, per ciascuno di tali corpi idrici sotterranei si raccolgono e si tengono aggiornate le seguenti informazioni:
-
-a) ubicazione dei punti del corpo idrico sotterraneo usati per l'estrazione di acqua, con l'eccezione:
-
-- dei punti di estrazione che forniscono, in media, meno di 10 m3 al giorno o servono piu' di 50 persone, e
-
-- dei punti di estrazione di acqua destinata al consumo umano che forniscono, in media, meno di 10 m3 al giorno o servono piu' di 50 persone;
-
-b) medie annue di estrazione da tali punti;
-
-c) composizione chimica dell'acqua estratta dal corpo idrico sotterraneo;
-
-d) ubicazione dei punti del corpo idrico sotterraneo in cui l'acqua e' direttamente scaricata;
-
-e) tasso di scarico in tali punti;
-
-f) composizione chimica degli scarichi nel corpo idrico sotterraneo;
-
-g) utilizzazione del suolo nel bacino o nei bacini idrografici da cui il corpo idrico sotterraneo si ravvena, comprese le immissioni di inquinanti e le alterazioni antropiche delle caratteristiche di ravvenamento, quali deviazione di acque meteoriche e di dilavamento mediante riempimento del suolo, ravvenamento artificiale, sbarramento o drenaggio.
-
-2.3.2 Riesame dell'impatto delle variazioni dei livelli delle acque sotterranee
-
-Le regioni individuano inoltre i corpi idrici sotterranei per cui devono essere fissati obiettivi meno rigorosi, anche prendendo in considerazione gli effetti dello stato del corpo:
-
-i) sulle acque superficiali e gli ecosistemi terrestri connessi,
-
-ii) sulla regolazione delle acque, la protezione dalle inondazioni e il drenaggio dei terreni,
-
-iii) sullo sviluppo umano.
-
-2.3.3 Riesame dell'impatto dell'inquinamento sulla qualita' delle acque sotterranee
-
-Le regioni identificano i corpi idrici sotterranei per i quali devono essere specificati obiettivi meno rigorosi laddove in conseguenza dell'attivita' umana, il corpo idrico sotterraneo sia talmente inquinato da rendere impraticabile oppure sproporzionatamente dispendioso ottenere un buono stato chimico delle acque sotterranee.
+((...))
 
 3 MODALITA' DI ELABORAZIONE, GESTIONE E DIFFUSIONE DEI DATI
 
