@@ -240,7 +240,7 @@ Soprattutto al fine di evidenziare ecosistemi di particolare interesse o a carat
 
 3. ghiacciai;
 
-4. sorgenti (e.g. in aree carsiche);
+4. sorgenti ( e.g. in aree carsiche);
 
 5. acque sotterranee (e.g. risorgive e fontanili).
 
@@ -1128,7 +1128,7 @@ Al fine di mettere in atto adeguate misure di ripristino e di tutela dei corpi i
 
 3. degli impatti, ovvero dell'effetto ambientale causato dalla pressione.
 
-Attraverso l'attivita' conoscitiva e' possibile effettuare una valutazione della vulnerabilita' dello stato dei corpi idrici superficiali rispetto alle pressioni individuate. Sulla base delle informazioni sulle attivita' antropiche presenti nel bacino idrografico e dei dati di monitoraggio ambientale e' possibile, infatti, pervenire ad una previsione circa la capacita' di un corpo idrico di raggiungere o meno, nei tempi previsti dalla direttiva, gli obiettivi di qualita' di cui all'articolo 76 e gli obiettivi specifici previsti dalle leggi istitutive delle aree protette di cui all'allegato 9 del presente decreto legislativo . Nel caso di previsione di mancato raggiungimento dei predetti obiettivi il corpo idrico viene definito " a rischio". Per facilitare tale valutazione le autorita' competenti possono avvalersi di tecniche di modellizzazione.
+Attraverso l'attivita' conoscitiva e' possibile effettuare una valutazione della vulnerabilita' dello stato dei corpi idrici superficiali rispetto alle pressioni individuate. Sulla base delle informazioni sulle attivita' antropiche presenti nel bacino idrografico e dei dati di monitoraggio ambientale e' possibile, infatti, pervenire ad una previsione circa la capacita' di un corpo idrico di raggiungere o meno, nei tempi previsti dalla direttiva, gli obiettivi di qualita' di cui all'articolo 76 e gli obiettivi specifici previsti dalle leggi istitutive delle aree protette di cui all'allegato 9 del presente decreto legislativo. Nel caso di previsione di mancato raggiungimento dei predetti obiettivi il corpo idrico viene definito " a rischio". Per facilitare tale valutazione le autorita' competenti possono avvalersi di tecniche di modellizzazione.
 
 Sulla base delle informazioni acquisite ai sensi della normativa pregressa, compresi i dati esistenti sul monitoraggio ambientale e sulle pressioni, le Regioni, sentite le Autorita' di bacino competenti, identificano i corpi idrici "a rischio", "non a rischio" e "probabilmente a rischio".
 
@@ -1218,21 +1218,63 @@ L'analisi di rischio effettuata sulla base di quanto riportato nei precedenti pa
 
 Pertanto i corpi idrici indicati inizialmente come probabilmente a rischio sono attribuiti ad una delle due classi sopra riportate.
 
-1.1.1 - FISSAZIONE DELLE CONDIZIONI DI RIFERIMENTO TIPICHE SPECIFICHE
+((1.1.1 - FISSAZIONE DELLE CONDIZIONI DI RIFERIMENTO TIPO-SPECIFICHE PER I CORPI IDRICI SUPERFICIALI
 
-PER I TIPI DI CORPO IDRICO SUPERFICIALE
+D.1. Premessa
 
-i) Per ciascun tipo di corpo idrico superficiale caratterizzato in base al precedente punto 1.1, sono fissate condizioni idromorfologiche e fisico-chimiche tipiche specifiche che rappresentano i valori degli elementi di qualita' idromorfologica e fisico-chimica che l'allegato 1, punto A.1, specifica per tale tipo di corpo idrico superficiale in stato ecologico elevato, quale definito nella pertinente tabella dell'allegato 1, punto A.2. Sono fissate condizioni biologiche di riferimento tipiche specifiche che rappresentano i valori degli elementi di qualita' biologica che l'allegato 1, punto A.1 specifica per tale tipo di corpo idrico superficiale in stato ecologico elevato, quale definito nella pertinente tabella dell'allegato 1, punto A.2.
+Per ciascun tipo di corpo idrico superficiale, individuato in base a quanto riportato nella precedente sezione A al presente punto, sono definite:
 
-ii) Nell'applicare le procedure stabilite nel presente punto ai corpi idrici superficiali fortemente modificati o artificiali, i riferimenti allo stato ecologico elevato sono considerati riferimenti al potenziale ecologico massimo definito nell'allegato 1, tabella A.2.5. I valori relativi al potenziale ecologico massimo per un corpo idrico sono riveduti ogni sei anni.
+a) le condizioni idromorfologiche e fisico-chimiche tipo-specifiche che rappresentano i valori degli elementi di qualita' idromorfologica e fisico-chimica che l'Allegato 1, punto A.1 alla parte terza del presente decreto legislativo, stabilisce per tale tipo di corpo idrico superficiale in stato ecologico elevato, quale definito nella pertinente tabella dell'Allegato 1, punto A.2;
 
-iii) Le condizioni tipiche specifiche ai fini dei punti i) e ii) e le condizioni biologiche di riferimento tipiche specifiche possono basarsi su criteri spaziali o fondarsi sulla modellizzazione ovvero discendere da una combinazione dei due metodi. Nell'impossibilita' di seguire tali metodi, le regioni possono stabilire dette condizioni ricorrendo a perizie di esperti. Nel definire lo stato ecologico elevato riguardo alle concentrazioni di inquinanti sintetici specifici, i limiti di rilevazione corrispondono ai limiti raggiungibili dalle tecniche a disposizione nel momento in cui si devono fissare le condizioni tipiche specifiche.
+b) le condizioni biologiche di riferimento tipo-specifiche che rappresentano i valori degli elementi di qualita' biologica che l'Allegato 1, punto A.1 specifica per tale tipo di corpo idrico superficiale in stato ecologico elevato, quale definito nella pertinente tabella dell'Allegato 1, punto A.2.
 
-iv) Per le condizioni biologiche di riferimento tipiche specifiche basate su criteri spaziali, le regioni, nell'ambito del territorio di competenza, istituiscono una rete di riferimento per ciascun tipo di corpo idrico superficiale. La rete e' composta di un numero sufficiente di siti di stato elevato, atto a garantire un sufficiente grado di attendibilita' per i valori relativi alle condizioni di riferimento, in considerazione della variabilita' dei valori degli elementi qualitativi corrispondenti allo stato ecologico elevato per il tipo di corpo idrico superficiale in questione e tenuto conto delle tecniche di modellizzazione da applicare a norma del punto v).
+Nell'applicare le procedure previste nella presente sezione ai corpi idrici superficiali fortemente modificati o corpi idrici artificiali, i riferimenti allo stato ecologico elevato sono considerati riferimenti al potenziale ecologico massimo definito nell'Allegato 1, tabella A.2.5. I valori relativi al potenziale ecologico massimo per un corpo idrico sono riveduti ogni sei anni.
 
-v) Le condizioni biologiche di riferimento tipiche specifiche, basate sulla modellizzazione, possono discendere da modelli di estrapolazione o da metodi di estrapolazione all'indietro. I metodi utilizzano i dati storici, paleologici o di altro tipo disponibili e garantiscono un livello di attendibilita' circa i valori delle condizioni di riferimento sufficiente ad assicurare che le condizioni cosi' determinate siano coerenti e valide per ciascun tipo di corpo idrico superficiale.
+D.2. Funzione delle condizioni di riferimento:
 
-vi) Se non risulta possibile stabilire, per un elemento qualitativo in un dato tipo di corpo idrico superficiale, condizioni di riferimento tipiche specifiche attendibili a causa della grande variabilita' naturale cui l'elemento e' soggetto - non soltanto in conseguenza delle variazioni stagionali -, detto elemento puo' essere escluso dalla valutazione dello stato ecologico per tale tipo di acque superficiali. In questo caso, le regioni specificano i motivi dell'esclusione nel piano di tutela.
+Le condizioni di riferimento:
+
+- rappresentano uno stato corrispondente a pressioni molto basse senza gli effetti dell'industrializzazione di massa, dell'urbanizzazione e dell'agricoltura intensiva e con modificazioni molto lievi degli elementi di qualita' biologica, idro-morfologica e chimicofisica;
+
+- sono stabilite per ogni tipo individuato all'interno delle categorie di acque superficiali, esse sono pertanto tipo-specifiche;
+
+- non coincidono necessariamente con le condizioni originarie indisturbate e possono includere disturbi molto lievi, cioe' la presenza di pressioni antropiche e' ammessa purche' non siano rilevabili alterazioni a carico degli elementi di qualita' o queste risultino molto lievi;
+
+- consentono di derivare i valori degli elementi di qualita' biologica necessari per la classificazione dello stato ecologico del corpo idrico;
+
+- vengono espresse come intervallo di valori, in modo tale da rappresentare la variabilita' naturale degli ecosistemi.
+
+D.2.1. Condizioni di riferimento e Rapporto di Qualita' Ecologica (RQE)
+
+L'individuazione delle condizioni di riferimento consente di calcolare, sulla base dei risultati del monitoraggio biologico per ciascun elemento di qualita', il "rapporto di qualita' ecologica" (RQE). L'RQE viene espresso come un valore numerico che varia tra 0 e 1, dove lo stato elevato e' rappresentato dai valori vicino ad 1, mentre lo stato pessimo e' rappresentato da valori numerici vicino allo 0.
+
+L'RQE mette in relazione i valori dei parametri biologici osservati in un dato corpo idrico e il valore per quegli stessi parametri riferiti alle condizioni di riferimento applicabili al corrispondente tipo di corpo idrico e serve a quantificare lo scostamento dei valori degli elementi di qualita' biologica, osservati in un dato sito, dalle condizioni biologiche di riferimento applicabili al corrispondente tipo di corpo idrico. L'entita' di tale scostamento concorre ad effettuare la classificazione dello stato ecologico di un corpo idrico secondo lo schema a 5 classi di cui Allegato 1 punto A2 del presente decreto legislativo.
+
+D.3. Metodi per stabilire le condizioni di riferimento I principali metodi per la definizione delle condizioni di riferimento sono:
+
+- Metodo spaziale, basato sull'uso dei dati provenienti da siti di monitoraggio;
+
+- Metodo teorico basato su modelli statistici, deterministici o empirici di previsione dello stato delle condizioni naturali indisturbate;
+
+- Metodo temporale, basato sull'utilizzazione di dati di serie storiche o paleoricostruzione o una combinazione di entrambi;
+
+- Una combinazione dei precedenti approcci;
+
+Tra i metodi citati e' utilizzato prioritariamente quello spaziale.
+
+Qualora tale approccio non risulti applicabile si ricorre agli altri metodi elencati. Puo' essere inoltre utilizzato un metodo basato sul giudizio degli esperti solo nel caso in cui sia comprovata l'impossibilita' dell'applicazione dei metodi sopra riportati.
+
+D.3.1 Metodo spaziale Il metodo spaziale si basa sui dati di monitoraggio qualora siano disponibili siti, indisturbati o solo lievemente disturbati, idonei a delineare le "condizioni di riferimento" e pertanto identificati come "siti di riferimento". I siti di riferimento sono individuati attraverso l'applicazione dei criteri di selezione basati sull'analisi delle pressioni esistenti e dalla successiva validazione biologica. Possono essere individuati siti diversi per ogni elemento di qualita' biologica. Per l'individuazione dei siti si fa riferimento alle metodologie riportate nei manuali ISPRA, per le acque marino- costiere e di transizione, e CNR-IRSA, per i corsi d'acqua e le acque lacustri.
+
+D.4. Processo per la determinazione delle Condizioni di Riferimento Le Regioni, sentite le Autorita' di bacino, all'interno del proprio territorio, individuano, per ciascuna categoria e tipo di corpo idrico, i potenziali siti di riferimento sulla base dei dati e delle conoscenze relative al proprio territorio in applicazione delle metodologie richiamate al punto D.3 e provvedono a inviare le relative informazioni al MATTM.
+
+Le condizioni di cui alle lettere a) e b) del precedente punto D.1, tenendo conto dei siti di riferimento e dei relativi dati comunicati dalle Regioni, sono stabilite con decreto del Ministero dell'Ambiente e della Tutela del Territorio e del Mare, da emanarsi ai sensi dell'art. 75, comma 3, del presente decreto legislativo.
+
+Se non risulta possibile stabilire, per un elemento qualitativo in un determinato tipo di corpo idrico superficiale, condizioni di riferimento tipo-specifiche attendibili a causa della grande variabilita' naturale cui l'elemento e' soggetto (non soltanto in conseguenza delle variazioni stagionali) detto elemento puo' essere escluso dalla valutazione dello stato ecologico per tale tipo di acque superficiali. In questo caso i motivi dell'esclusione sono specificati nel piano di gestione del bacino idrografico.
+
+Un numero sufficiente di siti in condizioni di riferimento, per ogni tipo individuato, nelle varie categorie di corpi idrici, sono identificati, dal MATTM con il supporto dell'ISPRA e degli altri istituti scientifici, per la costituzione di una rete di controllo, che costituisce parte integrante della rete nucleo di cui al punto A.3.2.4. dell'Allegato 1 al presente decreto legislativo, per lo studio della variazioni, nel tempo, dei valori delle condizioni di riferimento per i diversi tipi.
+
+Le condizioni di riferimento sono aggiornate qualora si presentano variazioni per cause naturali nei siti di riferimento.))
 
 1.1.2 PUNTO ABROGATO DAL DECRETO 16 GIUGNO 2008, N. 131.
 
@@ -1244,7 +1286,7 @@ Per ciascun corpo idrico e' predisposta una scheda informatizzata che contenga: 
 
 2 ACQUE SOTTERRANEE
 
-2.1 ((Parte B - Caratterizzazione dei corpi idrici sotterranei
+2.1 Parte B - Caratterizzazione dei corpi idrici sotterranei
 
 B.1 Finalita'
 
@@ -1326,7 +1368,7 @@ c) sullo sviluppo antropico.
 
 B.6 Riesame dell'impatto dell'inquinamento sulla qualita' delle acque sotterranee
 
-Le regioni identificano i corpi idrici sotterranei per i quali devono essere specificati obiettivi meno rigorosi ai sensi dell'articolo 77, comma 7, del decreto n.152 del 2006, e comunque nel rispetto delle disposizioni di cui al comma 8 del medesimo articolo, laddove in conseguenza dell'impatto dell'attivita' antropica, determinata ai sensi dell'articolo 118 del decreto n.152 del 2006, il corpo idrico sotterraneo sia talmente inquinato da rendere impraticabile oppure sproporzionatamente dispendioso ottenere un buono stato chimico delle acque sotterranee.))
+Le regioni identificano i corpi idrici sotterranei per i quali devono essere specificati obiettivi meno rigorosi ai sensi dell'articolo 77, comma 7, del decreto n.152 del 2006, e comunque nel rispetto delle disposizioni di cui al comma 8 del medesimo articolo, laddove in conseguenza dell'impatto dell'attivita' antropica, determinata ai sensi dell'articolo 118 del decreto n.152 del 2006, il corpo idrico sotterraneo sia talmente inquinato da rendere impraticabile oppure sproporzionatamente dispendioso ottenere un buono stato chimico delle acque sotterranee.
 
 2.2 ARCHIVIO ANAGRAFICO DEI PUNTI D'ACQUA
 
@@ -1355,8 +1397,6 @@ Tale esame dovra' riguardare i seguenti aspetti:
 3. dati derivanti dalle misure relative all'estrazione delle acque 4. stima del ravvenamento artificiale
 
 5. analisi delle altre incidenze antropiche sullo stato delle acque.
-
-((...))
 
 3 MODALITA' DI ELABORAZIONE, GESTIONE E DIFFUSIONE DEI DATI
 
