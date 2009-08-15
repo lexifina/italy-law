@@ -1,6 +1,6 @@
 ALLEGATO IV
 
-((Progetti sottoposti alla Verifica di assoggettabilita' di competenza delle regioni e delle province autonome di Trento e Bolzano.
+Progetti sottoposti alla Verifica di assoggettabilita' di competenza delle regioni e delle province autonome di Trento e Bolzano.
 
 1. Agricoltura
 
@@ -22,11 +22,11 @@ a) impianti termici per la produzione di energia elettrica, vapore e acqua calda
 
 b) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche, incluse le relative attivita' minerarie;
 
-c) impianti industriali non termici per la produzione di energia, vapore ed acqua calda;
+c) impianti industriali non termici per la produzione di energia, vapore ed acqua calda ((con potenza complessiva superiore a 1 MW));
 
 d) impianti industriali per il trasporto del gas, vapore e dell'acqua calda, che alimentano condotte con una lunghezza complessiva superiore ai 20 km;
 
-e) impianti industriali per la produzione di energia mediante lo sfruttamento del vento;
+e) impianti industriali per la produzione di energia mediante lo sfruttamento del vento ((con potenza complessiva superiore a 1 MW));
 
 f) installazione di oleodotti e gasdotti con la lunghezza complessiva superiore ai 20 km;
 
@@ -196,4 +196,4 @@ r) parchi tematici di superficie superiore a 5 ettari;
 
 s) progetti di cui all'allegato III, che servono esclusivamente o essenzialmente per lo sviluppo ed il collaudo di nuovi metodi o prodotti e che non sono utilizzati per piu' di due anni.
 
-t) modifiche o estensioni di progetti di cui all'allegato III o all'allegato IV gia' autorizzati, realizzati o in fase di realizzazione, che possono avere notevoli ripercussioni negative sull'ambiente (modifica o estensione non inclusa nell'allegato III).))
+t) modifiche o estensioni di progetti di cui all'allegato III o all'allegato IV gia' autorizzati, realizzati o in fase di realizzazione, che possono avere notevoli ripercussioni negative sull'ambiente (modifica o estensione non inclusa nell'allegato III).

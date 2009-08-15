@@ -74,7 +74,7 @@ Camino e collettore dovranno essere dimensionati secondo la regola dell'arte.
 
 - avere pareti interne lisce per tutta la lunghezza;
 
-- garantire che siano evitati fenomeni di condensa;
+- garantire che siano evitati fenomeni di condensa ((con esclusione degli impianti termici alimentati da apparecchi a condensazione conformi ai requisiti previsti dalla direttiva 92/42/CEE del Consiglio, del 21 maggio 1992, relativa ai requisiti di rendimento, nonche' da generatori d'aria calda a condensazione a scambio diretto e caldaie affini come definite dalla norma UNI 11071));
 
 - essere adeguatamente distanziati, mediante intercapedine d'aria o isolanti idonei, da materiali combustibili o facilmente infiammabili;
 
@@ -86,7 +86,7 @@ Camino e collettore dovranno essere dimensionati secondo la regola dell'arte.
 
 2.9. Le bocche dei camini devono essere posizionate in modo tale da consentire una adeguata evacuazione e dispersione dei prodotti della combustione e da evitare la reimmissione degli stessi nell'edificio attraverso qualsiasi apertura. A tal fine le bocche dei camini devono risultare piu' alte di almeno un metro rispetto al colmo dei tetti, ai parapetti ed a qualunque altro ostacolo o struttura distante meno di 10 metri.
 
-2.10. Le bocche dei camini situati a distanza compresa fra 10 e 50 metri da aperture di locali abitati devono essere a quota non inferiore a quella del filo superiore dell'apertura piu' alta.
+2.10. Le bocche dei camini situati a distanza compresa fra 10 e 50 metri da aperture di locali abitati devono essere a quota non inferiore a quella del filo superiore dell'apertura piu' alta. ((Le presenti disposizioni non si applicano agli impianti termici a condensazione conformi ai requisiti previsti dalla direttiva 90/396/CE del Consiglio, del 29 giugno 1990, concernente gli apparecchi a gas)).
 
 2.11. La parete interna del camino deve risultare per tutto il suo sviluppo, ad eccezione del tronco terminale emergente dalla copertura degli edifici, sempre distaccata dalle murature circostanti e deve essere circondata da una controcanna continua formante intercapedine per consentire la normale dilatazione termica. Sono ammessi nell'intercapedine elementi distanziatori o di fissaggio necessari per la stabilita del camino.
 
@@ -102,13 +102,13 @@ Camino e collettore dovranno essere dimensionati secondo la regola dell'arte.
 
 3.3. Per quanto riguarda la forma, le variazioni ed i raccordi delle sezioni dei canali da fumo e le loro pareti interne devono essere osservate le medesime norme prescritte per i camini.
 
-3.4. I canali da fumo devono essere costituiti con strutture e materiali aventi le medesime caratteristiche stabilire per i camini.
+3.4. I canali da fumo devono essere costituiti con strutture e materiali aventi le medesime caratteristiche stabilire per i camini. ((Le presenti disposizioni non si applicano agli impianti termici alimentati da apparecchi a condensazione conformi ai requisiti previsti dalla direttiva 92/ 42/CEE del Consiglio, del 21 maggio 1992, relativa ai requisiti di rendimento, nonche' da generatori d'aria calda a condensazione a scambio diretto e caldaie affini come definite dalla norma UNI 11071)).
 
 3.5. I canali da fumo devono avere per tutto il loro sviluppo un efficace e duraturo rivestimento coibente tale che la temperatura delle superfici esterne non sia in nessun punto mm superiore a 50 C.
 
 E' ammesso che il rivestimento coibente venga omesso in corrispondenza dei giunti di dilatazione e degli sportelli d'ispezione dei canali da fumo nonche' dei raccordi metallici con gli apparecchi di cui fanno parte i focolari.
 
-3.6. I raccordi fra i canali da fumo e gli apparecchi di cui fanno parte i focolari devono essere esclusivamente metallici, rimovibili con facilita' e dovranno avere spessore non inferiore ad 1/100 del loro diametro medio, nel caso di materiali ferrosi comuni, e spessore adeguato, nel caso di altri metalli.
+3.6. I raccordi fra i canali da fumo e gli apparecchi di cui fanno parte i focolari devono essere (( . . . )) rimovibili con facilita' e dovranno avere spessore non inferiore ad 1/100 del loro diametro medio, nel caso di materiali ferrosi comuni, e spessore adeguato, nel caso di altri metalli.
 
 3.7. Sulle pareti dei canali da fumo devono essere predisposte aperture per facili ispezioni e pulizie ad intervalli non superiori a 10 metri ed una ad ogni testata di tratto rettilineo. Le aperture dovranno essere munite di sportelli di chiusura a tenuta d'aria, formati con doppia parete metallica.
 

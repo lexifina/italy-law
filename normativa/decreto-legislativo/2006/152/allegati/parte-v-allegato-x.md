@@ -22,7 +22,7 @@ c) gas di raffineria e petrolchimici;
 
 d) gas d'altoforno, di cokeria, e d'acciaieria;
 
-((e) gasolio, kerosene ed altri distillati leggeri e medi di petrolio rispondenti alle caratteristiche indicate nella parte II, sezione 1, paragrafo 1;))
+e) gasolio, kerosene ed altri distillati leggeri e medi di petrolio rispondenti alle caratteristiche indicate nella parte II, sezione 1, paragrafo 1;
 
 f) emulsioni acqua-gasolio, acqua-kerosene e acqua-altri distillati leggeri e medi di petrolio di cui alla precedente lettera e), rispondenti alle caratteristiche indicate nella parte II, sezione 3, paragrafo 1;
 
@@ -72,7 +72,7 @@ a) olio combustibile ed altri distillati pesanti di petrolio con contenuto di zo
 
 b) emulsioni acqua-olio combustibile o acqua-altri distillati pesanti di petrolio, di cui alla precedente lettera a) e rispondenti alle caratteristiche indicate nella parte II, sezione 3, paragrafo 2;
 
-((c) gas di raffineria, kerosene ed altri distillati leggeri e medi di petrolio, olio combustibile ed altri distillati pesanti di petrolio, derivanti esclusivamente da greggi nazionali, e coke da petrolio;))
+c) gas di raffineria, kerosene ed altri distillati leggeri e medi di petrolio, olio combustibile ed altri distillati pesanti di petrolio, derivanti esclusivamente da greggi nazionali, e coke da petrolio;
 
 d) idrocarburi pesanti derivanti dalla lavorazione del greggio rispondenti alle caratteristiche e secondo le condizioni di utilizzo di cui alla parte II, sezione 5.
 
@@ -108,9 +108,7 @@ f) bitume da petrolio;
 
 g) coke da petrolio;
 
-h) ((olio combustibile ed altri distillati pesanti di petrolio)) con contenuto di zolfo superiore allo 0,3% in massa e loro emulsioni;
-
-tale disposizione si applica soltanto agli impianti autorizzati dopo il 24 marzo 1996, salvo il caso in cui le regioni, nei piani e programmi di cui all'articolo 8 e all'articolo 9 del decreto legislativo 4 agosto 1999, n. 351, ne prevedano l'estensione anche agli impianti autorizzati precedentemente ove tale misura sia necessaria per il conseguimento degli obiettivi di qualita' dell'aria.
+h) olio combustibile ed altri distillati pesanti di petrolio con contenuto di zolfo superiore allo 0,3% in massa e loro emulsioni; tale disposizione si applica soltanto agli impianti autorizzati dopo il 24 marzo 1996, salvo il caso in cui le regioni, nei piani e programmi di cui all'articolo 8 e all'articolo 9 del decreto legislativo 4 agosto 1999, n. 351, ne prevedano l'estensione anche agli impianti autorizzati precedentemente ove tale misura sia necessaria per il conseguimento degli obiettivi di qualita' dell'aria.
 
 8. I divieti di cui al paragrafo 7 non si applicano ai combustibili prodotti da impianti localizzati nella stessa area delimitata in cui gli stessi sono utilizzati.
 
@@ -130,7 +128,7 @@ b) gas di citta';
 
 c) gas di petrolio liquefatto;
 
-((d) gasolio, kerosene ed altri distillati leggeri e medi di petrolio rispondenti alle caratteristiche indicate nella parte II, sezione 1, paragrafo 1;))
+d) gasolio, kerosene ed altri distillati leggeri e medi di petrolio rispondenti alle caratteristiche indicate nella parte II, sezione 1, paragrafo 1;
 
 e) emulsioni acqua-gasolio, acqua-kerosene e acqua-altri distillati leggeri e medi di petrolio di cui alla precedente lettera d) e rispondenti alle caratteristiche indicate nella parte II, sezione 3, paragrafo 1;
 
@@ -154,7 +152,7 @@ n) biogas individuato nella parte II, sezione 6, alle condizioni ivi previste.
 
 4. Il rispetto delle condizioni di cui al paragrafo 3, deve risultare dalla compilazione iniziale del libretto di impianto o di centrale previsto dal decreto del Presidente della Repubblica n. 412 del 1993 o da annotazioni effettuate su tale libretto prima della data di entrata in vigore del presente decreto, e da documenti comprovanti acquisti periodici di olio combustibile o di altri distillati pesanti di petrolio di cui al paragrafo 1, lettere l) o m).
 
-((Sezione 3
+Sezione 3
 
 Disposizioni per alcune specifiche tipologie di combustibili liquidi 1. Olio combustibile pesante.
 
@@ -180,7 +178,9 @@ c) impianti di combustione non compresi alle precedenti lettere a) e b), a condi
 
 3.3. Per depositi fiscali, ai sensi del punto 3.2 si intendono gli: impianti in cui vengono fabbricati, trasformati, detenuti, ricevuti o spediti i combustibili oggetto della parte quinta del presente decreto, sottoposti ad accisa, in regime di sospensione dei diritti di accisa, alle condizioni stabilite dall'amministrazione finanziaria; ricadono in tale definizione anche gli impianti di produzione dei combustibili. Per combustibile sottoposto ad accisa si intende un combustibile al quale si applica il regime fiscale delle accise.
 
-3.4. I dati previsti ai punti 3.1 e 3.2 sono trasmessi all'APAT su supporto digitale, unitamente alla lettera di accompagnamento e, per posta elettronica all'indirizzo dati.combustibili@apat.it e al Ministero dell'ambiente e della tutela del territorio e del mare, per posta elettronica all'indirizzo dati.combustibili@minambiente.it
+3.4. I dati previsti ai punti 3.1 e 3.2 sono trasmessi all'APAT su supporto digitale, unitamente alla lettera di accompagnamento e, per posta elettronica all'indirizzo dati.combustibili@apat.it e al Ministero dell'ambiente e della tutela del territorio e del mare, per
+
+posta elettronica all'indirizzo dati.combustibili@minambiente.it
 
 3.5. La relazione elaborata dall'APAT sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato.
 
@@ -200,7 +200,7 @@ Tabella IV
 
 Parte di provvedimento in formato grafico
 
-(1) Per le emulsioni e' escluso il quantitativo di acqua.))
+(1) Per le emulsioni e' escluso il quantitativo di acqua.
 
 Parte II
 
@@ -214,7 +214,7 @@ Combustibili liquidi
 
 Parte di provvedimento in formato grafico
 
-((8))
+(8)
 
 1 ) Solo per il gasolio
 
@@ -228,9 +228,13 @@ I, sezione 1, paragrafo 2 fino all'adeguamento.
 
 5 ) Tale specifica e' riferita solo al gasolio e si applica a partire dal 1 gennaio 2008.
 
-6 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di acqua pari al 15% V/V
+6 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di
 
-7 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di ceneri pari all'1,5% m/m
+acqua pari al 15% V/V
+
+7 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di
+
+ceneri pari all'1,5% m/m
 
 2. Emulsioni acqua - bitumi [parte I, sezione 1, paragrafo 3, lettera a)]
 
@@ -306,7 +310,7 @@ b) Materiale vegetale prodotto da trattamento esclusivamente meccanico di coltiv
 
 c) Materiale vegetale prodotto da interventi selvicolturali, da manutenzione forestale e da potatura;
 
-d) Materiale vegetale prodotto dalla lavorazione esclusivamente meccanica di legno vergine e costituito da cortecce, segatura, trucioli, chips, refili e tondelli di legno vergine, granulati e cascami di legno vergine, granulati e cascami di sughero vergine, tondelli, non contaminati da inquinanti;
+d) Materiale vegetale prodotto dalla lavorazione esclusivamente meccanica ((e dal trattamento con aria, vapore o acqua anche surriscaldata)) di legno vergine e costituito da cortecce, segatura, trucioli, chips, refili e tondelli di legno vergine, granulati e cascami di legno vergine, granulati e cascami di sughero vergine, tondelli, non contaminati da inquinanti;
 
 e) Materiale vegetale prodotto dalla lavorazione esclusivamente
 

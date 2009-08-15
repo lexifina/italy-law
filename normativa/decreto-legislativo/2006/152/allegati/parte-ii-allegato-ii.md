@@ -1,6 +1,6 @@
 ALLEGATO II
 
-((Progetti di competenza statale
+Progetti di competenza statale
 
 1) Raffinerie di petrolio greggio (escluse le imprese che producono soltanto lubrificanti dal petrolio greggio), nonche' impianti di gassificazione e di liquefazione di almeno 500 tonnellate al giorno di carbone o di scisti bituminosi, nonche' terminali di rigassificazione di gas naturale liquefatto.
 
@@ -38,97 +38,73 @@ ALLEGATO II
 
 indicate:
 
----------------------------------------------------------------------
+Classe di prodotto
 
-Classe di prodotto |Soglie* (Gg/anno)
+Soglie* (Gg/anno)
 
----------------------------------------------------------------------
+a) idrocarburi semplici (lineari o anulari, saturi o insaturi, alifatici o aromatici)
 
-a) idrocarburi semplici (lineari o anulari, saturi |
+200
 
-o insaturi, alifatici o aromatici) | 200
+b) idrocarburi ossigenati, segnatamente alcoli, aldeidi, chetoni, acidi carbossilici, esteri, acetati, eteri, perossidi, resine, epossidi
 
----------------------------------------------------------------------
+200
 
-b) idrocarburi ossigenati, segnatamente alcoli, |
+c) idrocarburi solforati
 
-aldeidi, chetoni, acidi carbossilici, esteri, |
+100
 
-acetati, eteri, perossidi, resine, epossidi | 200
+d) idrocarburi azotati, segnatamente ammine, amidi, composti nitrosi, nitrati o nitrici, nitrili, cianati, isocianati
 
----------------------------------------------------------------------
+100
 
-c) idrocarburi solforati | 100
+e) idrocarburi fosforosi
 
----------------------------------------------------------------------
+100
 
-d) idrocarburi azotati, segnatamente ammine, amidi,|
+f) idrocarburi alogenati
 
-composti nitrosi, nitrati o nitrici, nitrili, |
+100
 
-cianati, isocianati | 100
+g) composti organometallici
 
----------------------------------------------------------------------
+100
 
-e) idrocarburi fosforosi | 100
+h) materie plastiche di base (polimeri, fibre sintetiche, fibre a base di cellulosa)
 
----------------------------------------------------------------------
+100
 
-f) idrocarburi alogenati | 100
+i) gomme sintetiche
 
----------------------------------------------------------------------
-
-g) composti organometallici | 100
-
----------------------------------------------------------------------
-
-h) materie plastiche di base (polimeri, fibre |
-
-sintetiche, fibre a base di cellulosa) | 100
-
----------------------------------------------------------------------
-
-i) gomme sintetiche | 100
-
----------------------------------------------------------------------
+100
 
 - per la fabbricazione di prodotti chimici inorganici di base, con capacita' produttiva complessiva annua per classe di prodotto, espressa in milioni di chilogrammi, superiore alle soglie2 di seguito
 
 indicate:
 
----------------------------------------------------------------------
+Classe di prodotto
 
-Classe di prodotto |Soglie* (Gg/anno)
+Soglie* (Gg/anno)
 
----------------------------------------------------------------------
+j) gas, quali ammoniaca, cloro o cloruro di idrogeno, fluoro o fluoruro di idrogeno, ossidi di carbonio, composti di zolfo, ossidi di azoto, idrogeno, biossido di zolfo, bicloruro di carbonile
 
-j) gas, quali ammoniaca, cloro o cloruro di |
+100
 
-idrogeno, fluoro o fluoruro di idrogeno, ossidi di |
+k) acidi, quali acido cromico, acido fluoridrico, acido fosforico, acido nitrico, acido cloridrico, acido solforico, oleum e acidi solforati
 
-carbonio, composti di zolfo, ossidi di azoto, |
+100
 
-idrogeno, biossido di zolfo, bicloruro di carbonile| 100
+l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
----------------------------------------------------------------------
-
-k) acidi, quali acido cromico, acido fluoridrico, |
-
-acido fosforico, acido nitrico, acido cloridrico, |
-
-acido solforico, oleum e acidi solforati | 100
-
----------------------------------------------------------------------
-
-l) basi, quali idrossido d'ammonio, idrossido di |
-
-potassio, idrossido di sodio | 100
-
----------------------------------------------------------------------
+100
 
 - per la fabbricazione di fertilizzanti a base di fosforo, azoto, potassio (fertilizzanti semplici o composti) con capacita' produttiva complessiva annua superiore a 300 milioni di chilogrammi (intesa come somma delle capacita' produttive relative ai singoli composti elencati nella presente classe di prodotto).
 
 7) Prospezione, ricerca e coltivazione di idrocarburi in mare.
+
+((7-bis) Impianti eolici per la produzione di energia elettrica ubicati in mare))
+
+((28))
 
 8) Stoccaggio:
 
@@ -184,4 +160,10 @@ destinati a trattenere, regolare o accumulare le acque a fini energetici in modo
 
 1 Le soglie della tabella sono riferite alla somma delle capacita' produttive relative ai singoli composti che sono riportati in un'unica riga
 
-2 Le soglie della tabella sono riferite alla somma delle capacita' produttive relative ai singoli composti che sono riportati in un'unica riga.))
+2 Le soglie della tabella sono riferite alla somma delle capacita' produttive relative ai singoli composti che sono riportati in un'unica riga.
+
+-------------
+
+AGGIORNAMENTO (28)
+
+La L. 23 luglio 2009, n. 99, ha disposto (con l'art. 42, comma 3) che "In relazione ai progetti di cui al numero 7-bis) dell'allegato II alla parte seconda del decreto legislativo 3 aprile 2006, n. 152, introdotto dal comma 1 del presente articolo, le procedure di valutazione di impatto ambientale avviate prima della data di entrata in vigore della presente legge sono concluse ai sensi delle norme vigenti al momento del loro avvio. Per le medesime procedure avviate prima della data di entrata in vigore della presente legge e' fatta salva la facolta' dei proponenti di richiedere al Ministero dell'ambiente e della tutela del territorio e del mare, entro trenta giorni dalla data di entrata in vigore della presente legge, che la procedura di valutazione di impatto ambientale sia svolta in conformita' a quanto disposto dal comma 1".
