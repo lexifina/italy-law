@@ -1,14 +1,10 @@
 Art. 35-ter.
 
-(((Identificazione ai fini I.V.A. ed obblighi contabili
-
-del soggetto non residente). ))
-
-((
+Identificazione ai fini I.V.A. ed obblighi contabili del soggetto non residente).
 
 1.
 
-I soggetti non residenti nel territorio dello Stato, che, ai sensi dell'articolo 17, secondo comma, intendono assolvere gli obblighi ed esercitare i diritti in materia di imposta sul valore aggiunto direttamente, devono farne dichiarazione all'Ufficio competente, prima dell'effettuazione delle operazioni per le quali si vuole adottare il suddetto sistema.
+I soggetti non residenti nel territorio dello Stato, che, ai sensi dell'articolo 17, ((terzo comma)), intendono assolvere gli obblighi ed esercitare i diritti in materia di imposta sul valore aggiunto direttamente, devono farne dichiarazione all'Ufficio competente, prima dell'effettuazione delle operazioni per le quali si vuole adottare il suddetto sistema.
 
 2.
 
@@ -53,5 +49,3 @@ Possono avvalersi dell'identificazione diretta prevista dal presente articolo, i
 6.
 
 Per quanto non espressamente previsto dal presente articolo anche in materia di utilizzo del servizio di collegamento telematico con l'Agenzia delle entrate per la presentazione di documenti, atti e istanze, si fa rinvio, in quanto applicabili, alle disposizioni dell'articolo 35, come modificato dal decreto del Presidente della Repubblica del 5 ottobre 2001, n. 404.
-
-))
