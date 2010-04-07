@@ -48,7 +48,7 @@
 
 - Capo IV Libri e registri obbligatori (Art. 101.)
 
-- Capo V Revisione contabile (Art. 102.)
+- Capo V ((Revisione legale dei conti)) (Art. 102.)
 
 - Titolo IX INTERMEDIARI DI ASSICURAZIONE E DI RIASSICURAZIONE Capo I Disposizioni generali (Art. 106.)
 
