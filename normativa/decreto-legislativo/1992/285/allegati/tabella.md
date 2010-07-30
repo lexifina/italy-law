@@ -138,7 +138,7 @@ Comma 8
 
 Art. 158
 
-Comma 2, lettere d), g) e h)
+Comma 2, lettere d) e h)
 
 2
 
@@ -342,9 +342,15 @@ Commi 2 e 7
 
 10
 
+((Art. 186-bis
+
+Comma 2
+
+5))
+
 Art. 187
 
-((Commi 1 e 8))
+Commi 1 e 8
 
 10
 
