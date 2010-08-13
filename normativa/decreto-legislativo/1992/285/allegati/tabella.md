@@ -16,17 +16,17 @@ Comma 9, terzo periodo
 
 Art. 142
 
-Comma 8
+((Comma 8
 
-5
+3
 
 Comma 9
 
-10
+6
 
 Comma 9-bis
 
-10
+10))
 
 Art. 143
 
@@ -270,17 +270,37 @@ Commi 3 e 3-bis
 
 Art. 174
 
-Comma 4
+((Comma 5 per violazione dei tempi di guida
 
 2
 
-Comma 5
+Comma 5 per violazione dei tempi di riposo
 
-2
+5
 
-Comma 7
+Comma 6
+
+10
+
+Comma 7 primo periodo
 
 1
+
+Comma 7 secondo periodo
+
+3
+
+Comma 7 terzo periodo per violazione dei tempi di guida
+
+2
+
+Comma 7 terzo periodo per violazione dei tempi di riposo
+
+5
+
+Comma 8
+
+2))
 
 Art. 175
 
@@ -298,11 +318,7 @@ Comma 16
 
 Art. 176
 
-Comma 19
-
-10
-
-Comma 20, con riferimento al comma 1, lettera b)
+((...)) Comma 20, con riferimento al comma 1, lettera b)
 
 10
 
@@ -322,13 +338,37 @@ Comma 5
 
 Art. 178
 
-Comma 3
+((Comma 5 per violazione dei tempi di guida
 
 2
 
-Comma 4
+Comma 5 per violazione dei tempi di riposo
+
+5
+
+Comma 6
+
+10
+
+Comma 7 primo periodo
 
 1
+
+Comma 7 secondo periodo
+
+3
+
+Comma 7 terzo periodo per violazione dei tempi di guida
+
+2
+
+Comma 7 terzo periodo per violazione dei tempi di riposo
+
+5
+
+Comma 8
+
+2))
 
 Art. 179
 
@@ -342,17 +382,23 @@ Commi 2 e 7
 
 10
 
-((Art. 186-bis
+Art.186-bis
 
 Comma 2
 
-5))
+5
 
 Art. 187
 
 Commi 1 e 8
 
 10
+
+((Art. 188
+
+Comma 4
+
+2))
 
 Art. 189
 
@@ -374,21 +420,17 @@ Comma 9
 
 Art. 191
 
-Comma 1
+((Comma 1
 
-5
+8
 
 Comma 2
 
-2
+4
 
-Comma 3
+Comma 3 ...))
 
-5
-
-Comma 4
-
-3
+8
 
 Art. 192
 
@@ -400,4 +442,4 @@ Comma 7
 
 10
 
-Per le patenti rilasciate successivamente al 1 ottobre 2003 a soggetti che non siano gia' titolari di altra patente di categoria B o superiore, i punti riportati nella presente tabella, per ogni singola violazione, sono raddoppiati qualora le violazioni siano commesse entro i primi tre anni dal rilascio.
+Per le patenti rilasciate successivamente al 1 ottobre 2003 a soggetti che non siano gia' titolari di altra patente di categoria B o superiore, i punti riportati nella presente tabella, per ogni singola violazione, sono raddoppiati qualora le violazioni siano commesse entro i primi tre anni dal rilascio. ((Per gli stessi tre anni, la mancanza di violazioni di una norma di comportamento da cui derivi la decurtazione del punteggio determina l'attribuzione, fermo restando quanto previsto dal comma 5, di un punto all'anno fino ad un massimo di tre punti)).
