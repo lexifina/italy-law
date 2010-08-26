@@ -1,0 +1,19 @@
+Articolo 32-bis
+
+((Effetti transfrontalieri ))
+
+((
+
+1.
+
+Nel caso in cui il funzionamento di un impianto possa avere effetti negativi e significativi sull'ambiente di un altro Stato dell'Unione europea, il Ministero dell'ambiente e della tutela del territorio, d'intesa con il Ministero degli affari esteri, comunica a tale Stato membro i dati forniti ai sensi degli articoli 29-ter, 29-quater e 29-octies, nel momento stesso in cui sono messi a disposizione del pubblico. Comunque tali dati devono essere forniti ad uno Stato dell'Unione europea che ne faccia richiesta, qualora ritenga di poter subire effetti negativi e significativi sull'ambiente nel proprio territorio. Nel caso in cui l'impianto non ricada nell'ambito delle competenze statali, l'autorita' competente, qualora constati che il funzionamento di un impianto possa avere effetti negativi e significativi sull'ambiente di un altro Stato dell'Unione europea, informa il Ministero dell'ambiente e della tutela del territorio che provvede ai predetti adempimenti.
+
+2. Il Ministero dell'ambiente e della tutela del territorio provvede, d'intesa con il Ministero degli affari esteri, nel quadro dei rapporti bilaterali fra Stati, affinche', nei casi di cui al comma 1, le domande siano accessibili anche ai cittadini dello Stato eventualmente interessato per un periodo di tempo adeguato che consenta una presa di posizione prima della decisione dell'autorita' competente.))
+
+((40))
+
+-------------
+
+AGGIORNAMENTO (40)
+
+Il D.Lgs. 29 giugno 2010, n. 128 ha disposto (con l'art. 4, comma 2) che "Nel decreto legislativo 3 aprile 2006, n. 152, ovunque ricorrano, le parole "Ministero dell'ambiente e della tutela del territorio", sono sostituite dalle seguenti: "Ministero dell'ambiente e della tutela del territorio e del mare", le parole: "Ministro dell'ambiente e della tutela del territorio" sono sostituite dalle seguenti: "Ministro dell'ambiente e della tutela del territorio e del mare", le parole "Agenzia per la protezione dell'ambiente e per i servizi tecnici" sono sostituite dalle seguenti: "Istituto superiore per la protezione e la ricerca ambientale", e la parola "APAT" e' sostituita dalla seguente: "ISPRA"".

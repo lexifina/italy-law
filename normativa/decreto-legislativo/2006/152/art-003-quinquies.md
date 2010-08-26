@@ -1,12 +1,10 @@
 Art. 3-quinquies.
 
-((Principi di sussidiarieta' e di leale collaborazione))
-
-((
+Principi di sussidiarieta' e di leale collaborazione
 
 1.
 
-I principi desumibili dalle norme del decreto legislativo costituiscono le condizioni minime ed essenziali per assicurare la tutela dell'ambiente su tutto il territorio nazionale;
+I principi ((contenuti nel presente)) decreto legislativo costituiscono le condizioni minime ed essenziali per assicurare la tutela dell'ambiente su tutto il territorio nazionale;
 
 2.
 
@@ -18,6 +16,4 @@ Lo Stato interviene in questioni involgenti interessi ambientali ove gli obietti
 
 4.
 
-Il principio di sussidiarieta' di cui al comma 3 opera anche nei rapporti tra regioni ed enti locali minori.
-
-))
+Il principio di sussidiarieta' di cui al comma 3 opera anche nei rapporti tra regioni ed enti locali minori. ((Qualora sussistano i presupposti per l'esercizio del potere sostitutivo del Governo nei confronti di un ente locale, nelle materie di propria competenza la Regione puo' esercitare il suo potere sostitutivo)).

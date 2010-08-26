@@ -92,7 +92,7 @@ a) centrali termoelettriche e impianti di produzione, combinata e non, di energi
 
 b) impianti di cui al paragrafo 2.
 
-7. In deroga ai paragrafi 1, 5 e 6, negli impianti aventi potenza termica nominale complessiva non superiore a 3 MW, e' vietato l'uso dei seguenti combustibili;
+7. In deroga ai paragrafi 1, 5 e 6, negli impianti aventi potenza termica nominale (( . . . )) non superiore a 3 MW, e' vietato l'uso dei seguenti combustibili;
 
 a) carbone da vapore salvo l'utilizzo negli impianti di lavorazione del ferro forgiato a mano, in conformita' alla parte II, sezione 2, paragrafo 1;
 
@@ -112,7 +112,7 @@ h) olio combustibile ed altri distillati pesanti di petrolio con contenuto di zo
 
 8. I divieti di cui al paragrafo 7 non si applicano ai combustibili prodotti da impianti localizzati nella stessa area delimitata in cui gli stessi sono utilizzati.
 
-9. Ai lini dell'applicazione dei paragrafi 2 e 3 si fa riferimento alla potenza termica nominale di ciascun singolo impianto anche nei casi in cui piu' impianti sono considerati, ai sensi dell'articolo 273, comma 9, come un unico impianto.
+((9. Ai fini dell'applicazione dei paragrafi 2, 3 e 7 si fa riferimento alla potenza termica nominale di ciascun singolo impianto anche nei casi in cui piu' impianti sono considerati, ai sensi degli articoli 270, comma 4, 273, comma 9, o 282, comma 2, come un unico impianto.))
 
 Sezione 2
 
@@ -140,17 +140,19 @@ h) biomasse combustibili individuate nella parte II, sezione 4, alle condizioni 
 
 i) biodiesel avente le caratteristiche indicate in parte II, sezione 1, paragrafo 3;
 
-l) olio combustibile ed altri distillati pesanti di petrolio rispondenti alle caratteristiche indicate nella parte II, sezione 1, paragrafo 1, colonne 1, 3, 5 e 9;
+l) ((LETTERA SOPPRESSA DAL D.LGS. 29 GIUGNO 2010, N. 128));
 
-m) emulsioni acqua-olio combustibile o acqua-altri distillati pesanti di petrolio, di cui alla precedente lettera l), rispondenti alle caratteristiche indicate nella parte II, sezione 3, paragrafo 2;
+m) ((LETTERA SOPPRESSA DAL D.LGS. 29 GIUGNO 2010, N. 128));
 
 n) biogas individuato nella parte II, sezione 6, alle condizioni ivi previste.
 
+((1-bis. L'uso dei combustibili di cui alle lettere f), g) e h) puo' essere limitato o vietato dai piani e programmi di qualita' dell'aria previsti dalla vigente normativa, ove tale misura sia necessaria al conseguimento ed al rispetto dei valori e degli obiettivi di qualita' dell'aria.))
+
 2. I combustibili di cui alle lettere l), m) ed n), non possono essere utilizzati negli impianti di cui all'allegato IV, parte I, punti 5 e 6.
 
-3. L'uso degli oli combustibili ed altri distillati pesanti di petrolio di cui al paragrafo 1, lettera l), o delle loro emulsioni di cui alla lettera m) e' consentito fino al termine fissato nell'ambito dei piani e programmi di cui all'articolo 8, comma 3 e 9, comma 2, del decreto legislativo 4 agosto 1999, n. 351, e comunque non oltre il 1 settembre 2007, in tutti gli impianti che alla data di entrata in vigore del presente decreto funzionano, in ragione delle loro caratteristiche costruttive, ad olio combustibile o ad altri distillati pesanti di petrolio utilizzando detti combustibili in misura pari o superiore al 90% in massa del totale dei combustibili impiegati durante l'ultimo periodo annuale di esercizio, individuato dall'articolo 9 del decreto del Presidente della Repubblica 26 agosto 1993, n. 412.
+3. ((PARAGRAFO SOPPRESSO DAL D.LGS. 29 GIUGNO 2010, N. 128)).
 
-4. Il rispetto delle condizioni di cui al paragrafo 3, deve risultare dalla compilazione iniziale del libretto di impianto o di centrale previsto dal decreto del Presidente della Repubblica n. 412 del 1993 o da annotazioni effettuate su tale libretto prima della data di entrata in vigore del presente decreto, e da documenti comprovanti acquisti periodici di olio combustibile o di altri distillati pesanti di petrolio di cui al paragrafo 1, lettere l) o m).
+4. ((PARAGRAFO SOPPRESSO DAL D.LGS. 29 GIUGNO 2010, N. 128)).
 
 Sezione 3
 
@@ -172,17 +174,17 @@ c) impianti di combustione non compresi alle precedenti lettere a) e b), a condi
 
 3. Trasmissione di dati.
 
-3.1. Al fine di consentire l'elaborazione della relazione di cui all'articolo 298, comma 3, i soggetti competenti l'accertamento delle infrazioni ai sensi dell'articolo 296, comma 2 e comma 9, trasmettono all'APAT e al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 marzo di ogni anno, utilizzando il formato indicato nella tabella I, i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d). Entro la stessa data i laboratori chimici delle dogane o, ove istituiti, gli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, trasmettono all'APAT e al Ministero dell'ambiente e della tutela del territorio e del mare i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente, ai sensi della vigente normativa, sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d), prodotti o importati e destinati alla commercializzazione sul mercato nazionale. Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenza adeguata e secondo modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato.
+3.1. Al fine di consentire l'elaborazione della relazione di cui all'articolo 298, comma 3, i soggetti competenti l'accertamento delle infrazioni ai sensi dell'articolo 296, comma 2 e comma 9, trasmettono all'((ISPRA)) e al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 marzo di ogni anno, utilizzando il formato indicato nella tabella I, i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d). Entro la stessa data i laboratori chimici delle dogane o, ove istituiti, gli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, trasmettono all'((ISPRA)) e al Ministero dell'ambiente e della tutela del territorio e del mare i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente, ai sensi della vigente normativa, sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d), prodotti o importati e destinati alla commercializzazione sul mercato nazionale. Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenza adeguata e secondo modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato.
 
-3.2. Entro il 31 marzo di ogni anno, i gestori dei depositi fiscali che importano i combustibili di cui al punto 3.1 da Paesi terzi o che li ricevono da Paesi membri dell'Unione europea e i gestori degli impianti di produzione dei medesimi combustibili inviano all'APAT e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nelle tabelle II e III, i dati concernenti i quantitativi di tali combustibili prodotti o importati nel corso dell'anno precedente, con esclusione di quelli destinati all'esportazione. Entro il 31 marzo di ogni anno, i gestori dei grandi impianti di combustione che importano olio combustibile pesante da Paesi terzi o che lo ricevono da Paesi membri dell'Unione europea inviano all'APAT e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nella tabella IV, i dati concernenti i quantitativi di olio combustibile pesante importati nell'anno precedente.
+3.2. Entro il 31 marzo di ogni anno, i gestori dei depositi fiscali che importano i combustibili di cui al punto 3.1 da Paesi terzi o che li ricevono da Paesi membri dell'Unione europea e i gestori degli impianti di produzione dei medesimi combustibili inviano all'((ISPRA)) e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nelle tabelle II e III, i dati concernenti i quantitativi di tali combustibili prodotti o importati nel corso dell'anno precedente, con esclusione di quelli destinati all'esportazione. Entro il 31 marzo di ogni anno, i gestori dei grandi impianti di combustione che importano olio combustibile pesante da Paesi terzi o che lo ricevono da Paesi membri dell'Unione europea inviano all'((ISPRA)) e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nella tabella IV, i dati concernenti i quantitativi di olio combustibile pesante importati nell'anno precedente.
 
 3.3. Per depositi fiscali, ai sensi del punto 3.2 si intendono gli: impianti in cui vengono fabbricati, trasformati, detenuti, ricevuti o spediti i combustibili oggetto della parte quinta del presente decreto, sottoposti ad accisa, in regime di sospensione dei diritti di accisa, alle condizioni stabilite dall'amministrazione finanziaria; ricadono in tale definizione anche gli impianti di produzione dei combustibili. Per combustibile sottoposto ad accisa si intende un combustibile al quale si applica il regime fiscale delle accise.
 
-3.4. I dati previsti ai punti 3.1 e 3.2 sono trasmessi all'APAT su supporto digitale, unitamente alla lettera di accompagnamento e, per posta elettronica all'indirizzo dati.combustibili@apat.it e al Ministero dell'ambiente e della tutela del territorio e del mare, per
+3.4. I dati previsti ai punti 3.1 e 3.2 sono trasmessi all'((ISPRA)) su supporto digitale, unitamente alla lettera di accompagnamento e, per posta elettronica all'indirizzo dati.combustibili@apat.it e al Ministero dell'ambiente e della tutela del territorio e del mare, per posta elettronica all'indirizzo
 
-posta elettronica all'indirizzo dati.combustibili@minambiente.it
+dati.combustibili@minambiente.it
 
-3.5. La relazione elaborata dall'APAT sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato.
+3.5. La relazione elaborata dall'((ISPRA)) sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato.
 
 Tabella I
 
@@ -192,6 +194,8 @@ Tabella II
 
 Parte di provvedimento in formato grafico
 
+((40))
+
 Tabella III
 
 Parte di provvedimento in formato grafico
@@ -199,6 +203,8 @@ Parte di provvedimento in formato grafico
 Tabella IV
 
 Parte di provvedimento in formato grafico
+
+((40))
 
 (1) Per le emulsioni e' escluso il quantitativo di acqua.
 
@@ -258,7 +264,7 @@ Combustibili solidi
 
 1. Caratteristiche e metodi di prova per i combustibili solidi [parte I, sezione 1, paragrafo 1, lettere o , p) e paragrafo 2, lettera e , paragrafo 5, lettera d)]
 
-Parte di provvedimento in formato grafico
+((Parte di provvedimento in formato grafico))
 
 (a) - per gli impianti di cui alla parte paragrafo 2
 
@@ -306,15 +312,13 @@ Caratteristiche delle biomasse combustibili e relative condizioni di utilizzo (p
 
 a) Materiale vegetale prodotto da coltivazioni dedicate;
 
-b) Materiale vegetale prodotto da trattamento esclusivamente meccanico di coltivazioni agricole non dedicate;
+((b) Materiale vegetale prodotto da trattamento esclusivamente meccanico, lavaggio con acqua o essiccazione di coltivazioni agricole non dedicate;))
 
 c) Materiale vegetale prodotto da interventi selvicolturali, da manutenzione forestale e da potatura;
 
-d) Materiale vegetale prodotto dalla lavorazione esclusivamente meccanica ((e dal trattamento con aria, vapore o acqua anche surriscaldata)) di legno vergine e costituito da cortecce, segatura, trucioli, chips, refili e tondelli di legno vergine, granulati e cascami di legno vergine, granulati e cascami di sughero vergine, tondelli, non contaminati da inquinanti;
+d) Materiale vegetale prodotto dalla lavorazione esclusivamente meccanica e dal trattamento con aria, vapore o acqua anche surriscaldata di legno vergine e costituito da cortecce, segatura, trucioli, chips, refili e tondelli di legno vergine, granulati e cascami di legno vergine, granulati e cascami di sughero vergine, tondelli, non contaminati da inquinanti;
 
-e) Materiale vegetale prodotto dalla lavorazione esclusivamente
-
-meccanica di prodotti agricoli
+(( e) Materiale vegetale prodotto da trattamento esclusivamente meccanico, lavaggio con acqua o essiccazione di prodotti agricoli));
 
 f) Sansa di oliva disolcata avente le caratteristiche riportate nella tabella seguente, ottenuta dal trattamento delle sanse vergini con n-esano per l'estrazione dell'olio di sansa destinato all'alimentazione umana, e da successivo trattamento termico, purche' i predetti trattamenti siano effettuati all'interno del medesimo impianto; tali requisiti, nel caso di impiego del prodotto al di fuori dell'impianto stesso di produzione, devono risultare da un sistema di identificazione conforme a quanto stabilito al punto 3:
 
@@ -322,9 +326,27 @@ Parte di provvedimento in formato grafico
 
 g) Liquor nero ottenuto nelle cartiere dalle operazioni di lisciviazione del legno e sottoposto ad evaporazione al fine di incrementarne il residuo solido, purche' la produzione, il trattamento e la successiva combustione siano effettuate nella medesima cartiera e purche' l'utilizzo di tale prodotto costituisca una misura per la riduzione delle emissioni e per il risparmio energetico individuata nell'autorizzazione integrata ambientale.
 
+((1-bis. Salvo il caso in cui i materiali elencati nel paragrafo 1 derivino da processi direttamente destinati alla loro produzione o ricadano nelle esclusioni dal campo di applicazione della parte quarta del presente decreto, la possibilita' di utilizzare tali biomasse secondo le disposizioni della presente parte quinta e' subordinata alla sussistenza dei requisiti previsti per i sottoprodotti dalla precedente parte quarta.))
+
 2. Condizioni di utilizzo
 
 2.1 La conversione energetica della biomasse di cui al paragrafo 1 puo' essere effettuata attraverso la combustione diretta, ovvero previa pirolisi o gassificazione.
+
+((2.2 Modalita' di combustione
+
+Al fine di garantire il rispetto dei valori limite di emissione previsti dal presente decreto, le condizioni operative devono essere assicurate, alle normali condizioni di esercizio, anche attraverso:
+
+a) l'alimentazione automatica del combustibile (non obbligatoria se la potenza termica nominale di ciascun singolo impianto di cui al titolo I o di ciascun singolo focolare di cui al titolo II e' inferiore o uguale a 1 MW);
+
+b) il controllo della combustione, anche in fase di avviamento, tramite la misura e la registrazione in continuo, nella camera di combustione, della temperatura e del tenore di ossigeno, e la regolazione automatica del rapporto aria/combustibile (non obbligatoria per gli impianti di cui al titolo II e per gli impianti di cui al titolo I se la potenza termica nominale di ciascun singolo impianto e' inferiore o uguale a 3 MW);
+
+c) l'installazione del bruciatore pilota a combustibile gassoso o liquido (non obbligatoria per gli impianti di cui al titolo II e per gli impianti di cui al titolo I se la potenza termica nominale di ciascun singolo impianto e' inferiore o uguale a 6 MW);
+
+d) la misurazione e la registrazione in continuo, nell'effluente gassoso, della temperatura e delle concentrazioni di monossido di carbonio, degli ossidi di azoto e del vapore acqueo (non obbligatoria per gli impianti di cui al titolo II e per gli impianti di cui al titolo I se la potenza termica nominale complessiva e' inferiore o uguale a 6 MW). La misurazione in continuo del tenore di vapore acqueo puo' essere omessa se l'effluente gassoso campionato viene essiccato prima dell'analisi;
+
+e) la misurazione e la registrazione in continuo, nell'effluente gassoso, delle concentrazioni di polveri totali e carbonio organico totale (non obbligatoria per gli impianti di cui al titolo II e per gli impianti di cui al titolo I se la potenza termica nominale complessiva e' inferiore o uguale a 20 MW);
+
+f) la misurazione con frequenza almeno annuale della concentrazione negli effluenti gassosi delle sostanze per cui sono fissati specifici valori limite di emissione, ove non sia prevista la misurazione in continuo.))
 
 3. Norme per l'identificazione delle biomasse di cui al paragrafo 1, lettera f)
 
@@ -374,18 +396,28 @@ Caratteristiche e condizioni di utilizzo del biogas (parte I, sezione paragrafo 
 
 1. Provenienza:
 
-Il biogas deve provenire dalla fermentazione anaerobica metanogenica di sostanze organiche non costituite da rifiuti. In particolare non deve essere prodotto da discariche, fanghi, liquami e altri rifiuti a matrice organica. Il biogas derivante dai rifiuti puo' essere utilizzato con le modalita' e alle condizioni previste dalla normativa sui rifiuti.
+Il biogas deve provenire dalla fermentazione anaerobica metanogenica di ((sostanze organiche, quali per esempio effluenti di allevamento, prodotti agricoli o borlande di distillazione, purche' tali sostanze non costituiscano rifiuti ai sensi della parte quarta del presente decreto.)) In particolare non deve essere prodotto da discariche, fanghi, liquami e altri rifiuti a matrice organica. Il biogas derivante dai rifiuti puo' essere utilizzato con le modalita' e alle condizioni previste dalla normativa sui rifiuti.
 
 2. Caratteristiche
 
 I biogas deve essere costituito prevalentemente da metano e biossido di carbonio e con un contenuto massimo di composti solforati, espressi come solfuro di idrogeno, non superiore allo 0.1% v/v.
 
-3. Condizioni di utilizzo:
+((3. Condizioni di utilizzo
 
-L'utilizzo del biogas e' consentito nel medesimo comprensorio industriale in cui tale biogas e' prodotto.
+3.1 L'utilizzo del biogas e' consentito nel medesimo comprensorio in cui tale biogas e' prodotto.
+
+3.2 Per gli impianti di cui al punto 3.1 devono essere effettuati controlli almeno annuali dei valori di emissione ad esclusione di quelli per cui e' richiesta la misurazione in continuo di cui al punto 3.3.
+
+3.3 Se la potenza termica nominale complessiva e' superiore a 6 MW, deve essere effettuata la misurazione e registrazione in continuo nell'effluente gassoso del tenore volumetrico di ossigeno, della temperatura, delle concentrazioni del monossido di carbonio, degli ossidi di azoto e del vapore acqueo (la misurazione in continuo del tenore di vapore acqueo puo' essere omessa se l'effluente gassoso campionato viene essiccato prima dell'analisi).))
 
 -------------
 
 AGGIORNAMENTO (8)
 
 Il D.Lgs. 9 novembre 2007, n. 205, ha disposto (con l'art. 2, comma 6) che "Nell'allegato X alla parte quinta del decreto legislativo 3 aprile 2006, n. 152, Parte II, sezione 1, paragrafo I, i valori relativi allo zolfo, indicati nelle colonne 2, 4, 6 e 10 della tabella, sono sostituiti dal seguente: "1"".
+
+-------------
+
+AGGIORNAMENTO (40)
+
+Il D.Lgs. 29 giugno 2010, n. 128 ha disposto (con l'art. 3, comma 29, lettera l)) che "nella parte I, sezione 3, nelle ultime tre righe delle Tabelle II e IV, ultima colonna: sostituire i tenori massimi di zolfo indicati con "1" "3" e "4" con i seguenti: "1,0" 3,0" e "4,0"".

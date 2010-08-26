@@ -4,9 +4,7 @@ Impianti termici civili
 
 Parte I
 
-Modulo di denuncia
-
-Parte di provvedimento in formato grafico
+((PARTE SOPPRESSA DAL D.LGS. 29 GIUGNO 2010, N. 128))
 
 Parte II
 
@@ -74,7 +72,7 @@ Camino e collettore dovranno essere dimensionati secondo la regola dell'arte.
 
 - avere pareti interne lisce per tutta la lunghezza;
 
-- garantire che siano evitati fenomeni di condensa ((con esclusione degli impianti termici alimentati da apparecchi a condensazione conformi ai requisiti previsti dalla direttiva 92/42/CEE del Consiglio, del 21 maggio 1992, relativa ai requisiti di rendimento, nonche' da generatori d'aria calda a condensazione a scambio diretto e caldaie affini come definite dalla norma UNI 11071));
+- garantire che siano evitati fenomeni di condensa con esclusione degli impianti termici alimentati da apparecchi a condensazione conformi ai requisiti previsti dalla direttiva 92/42/CEE del Consiglio, del 21 maggio 1992, relativa ai requisiti di rendimento, nonche' da generatori d'aria calda a condensazione a scambio diretto e caldaie affini come definite dalla norma UNI 11071;
 
 - essere adeguatamente distanziati, mediante intercapedine d'aria o isolanti idonei, da materiali combustibili o facilmente infiammabili;
 
@@ -86,7 +84,7 @@ Camino e collettore dovranno essere dimensionati secondo la regola dell'arte.
 
 2.9. Le bocche dei camini devono essere posizionate in modo tale da consentire una adeguata evacuazione e dispersione dei prodotti della combustione e da evitare la reimmissione degli stessi nell'edificio attraverso qualsiasi apertura. A tal fine le bocche dei camini devono risultare piu' alte di almeno un metro rispetto al colmo dei tetti, ai parapetti ed a qualunque altro ostacolo o struttura distante meno di 10 metri.
 
-2.10. Le bocche dei camini situati a distanza compresa fra 10 e 50 metri da aperture di locali abitati devono essere a quota non inferiore a quella del filo superiore dell'apertura piu' alta. ((Le presenti disposizioni non si applicano agli impianti termici a condensazione conformi ai requisiti previsti dalla direttiva 90/396/CE del Consiglio, del 29 giugno 1990, concernente gli apparecchi a gas)).
+2.10. Le bocche dei camini situati a distanza compresa fra 10 e 50 metri da aperture di locali abitati devono essere a quota non inferiore a quella del filo superiore dell'apertura piu' alta. Le presenti disposizioni non si applicano agli impianti termici a condensazione conformi ai requisiti previsti dalla direttiva 90/396/CE del Consiglio, del 29 giugno 1990, concernente gli apparecchi a gas.
 
 2.11. La parete interna del camino deve risultare per tutto il suo sviluppo, ad eccezione del tronco terminale emergente dalla copertura degli edifici, sempre distaccata dalle murature circostanti e deve essere circondata da una controcanna continua formante intercapedine per consentire la normale dilatazione termica. Sono ammessi nell'intercapedine elementi distanziatori o di fissaggio necessari per la stabilita del camino.
 
@@ -102,13 +100,15 @@ Camino e collettore dovranno essere dimensionati secondo la regola dell'arte.
 
 3.3. Per quanto riguarda la forma, le variazioni ed i raccordi delle sezioni dei canali da fumo e le loro pareti interne devono essere osservate le medesime norme prescritte per i camini.
 
-3.4. I canali da fumo devono essere costituiti con strutture e materiali aventi le medesime caratteristiche stabilire per i camini. ((Le presenti disposizioni non si applicano agli impianti termici alimentati da apparecchi a condensazione conformi ai requisiti previsti dalla direttiva 92/ 42/CEE del Consiglio, del 21 maggio 1992, relativa ai requisiti di rendimento, nonche' da generatori d'aria calda a condensazione a scambio diretto e caldaie affini come definite dalla norma UNI 11071)).
+3.4. I canali da fumo devono essere costituiti con strutture e materiali aventi le medesime caratteristiche stabilire per i camini.
+
+Le presenti disposizioni non si applicano agli impianti termici alimentati da apparecchi a condensazione conformi ai requisiti previsti dalla direttiva 92/ 42/CEE del Consiglio, del 21 maggio 1992, relativa ai requisiti di rendimento, nonche' da generatori d'aria calda a condensazione a scambio diretto e caldaie affini come definite dalla norma UNI 11071.
 
 3.5. I canali da fumo devono avere per tutto il loro sviluppo un efficace e duraturo rivestimento coibente tale che la temperatura delle superfici esterne non sia in nessun punto mm superiore a 50 C.
 
 E' ammesso che il rivestimento coibente venga omesso in corrispondenza dei giunti di dilatazione e degli sportelli d'ispezione dei canali da fumo nonche' dei raccordi metallici con gli apparecchi di cui fanno parte i focolari.
 
-3.6. I raccordi fra i canali da fumo e gli apparecchi di cui fanno parte i focolari devono essere (( . . . )) rimovibili con facilita' e dovranno avere spessore non inferiore ad 1/100 del loro diametro medio, nel caso di materiali ferrosi comuni, e spessore adeguato, nel caso di altri metalli.
+3.6. I raccordi fra i canali da fumo e gli apparecchi di cui fanno parte i focolari devono essere rimovibili con facilita' e dovranno avere spessore non inferiore ad 1/100 del loro diametro medio, nel caso di materiali ferrosi comuni, e spessore adeguato, nel caso di altri metalli.
 
 3.7. Sulle pareti dei canali da fumo devono essere predisposte aperture per facili ispezioni e pulizie ad intervalli non superiori a 10 metri ed una ad ogni testata di tratto rettilineo. Le aperture dovranno essere munite di sportelli di chiusura a tenuta d'aria, formati con doppia parete metallica.
 
@@ -132,19 +132,13 @@ E' ammesso che il rivestimento coibente venga omesso in corrispondenza dei giunt
 
 4.6. Tutte le operazioni di manutenzione e di pulizia devono potersi effettuare in modo tale da evitare qualsiasi accidentale dispersione del materiale raccolto.
 
-5. Apparecchi indicatori.
+((5. Apparecchi indicatori.
 
-5.1. Gli impianti termici devono essere dotati degli apparecchi indicatori di cui appresso, allo scopo di consentire il rilevamento dei principali dati caratteristici relativi alla conduzione dei focolari.
+5.1. Allo scopo di consentire il rilevamento dei principali dati caratteristici relativi alla conduzione dei focolari, gli impianti termici devono essere dotati di due apparecchi misuratori delle pressioni relative (riferite a quella atmosferica) che regnano rispettivamente nella camera di combustione ed alla base del camino, per ciascun focolare di potenzialita' superiore ad 1,16 MW.
 
-a) Un termometro indicatore della temperatura dei fumi deve essere installato stabilmente alla base di ciascun camino. Le indicazioni del termometro, nel caso di focolari, aventi potenzialita' superiore ad un milione di kcal/h, devono essere registrate con apparecchio a funzionamento continuo.
+5.2. I dati forniti dagli apparecchi indicatori a servizio degli impianti termici aventi potenzialita' superiore a 5,8 MW, anche se costituiti da un solo focolare, devono essere riportati su di un quadro raggruppante i ripetitori ed i registratori delle misure, situato in un punto riconosciuto idoneo per una lettura agevole da parte del personale addetto alla conduzione dell'impianto termico.
 
-b) Due apparecchi misuratori delle pressioni relative (riferite a quella atmosferica) che regnano rispettivamente nella camera di combustione ed alla base del camino, per ciascun focolare di potenzialita' superiore ad un milione di kcal/h.
-
-c) Un apparecchio misuratore della concentrazione volumetrica percentuale dell'anidride carbonica (CO2 ) nonche' dell'ossido di carbonio nonche' dell'ossido di carbonio e dell'idrogeno (CO + H2 ) contenuti nei fumi, inserito in un punto appropriato del loro percorso. In sostituzione dell'apparecchio misuratore della concentrazione dell'ossido di carbonio e dell'idrogeno puo' essere adottato un apparecchio misuratore dell'ossigeno in eccesso o anche un indicatore della opacita' dei fumi. E' richiesta un'apparecchiatura composta dei due dispositivi, come sopra specificato, solamente per ogni focolare di potenzialita' superiore a 1.000.000 di kcal/h; essa deve essere integrata con un dispositivo di allarme acustico riportato in un punto riconosciuto idoneo all'atto del collaudo dell'impianto termico. Le indicazioni di questi apparecchi, nel caso di focolari aventi potenzialita' superiore a due milioni di kcal/h, devono essere registrate in maniera continua.
-
-5.2. I dati forniti dagli apparecchi indicatori a servizio degli impianti termici aventi potenzialita' superiore a 5.000.000 di kcal/h, anche se costituiti da un solo focolare, devono essere riportati su di un quadro raggruppante i ripetitori ed i registratori delle misure, situato in un punto riconosciuto idoneo per una lettura agevole da parte del personale addetto alla conduzione, al collaudo dell'impianto termico.
-
-5.3. Tutti gli apparecchi indicatori, ripetitori e registratori delle misure devono essere installati in maniera stabile e devono essere tarati e riconosciuti idonei con il collaudo del relativo impianto termico e con ogni successivo controllo.
+5.3. Tutti gli apparecchi indicatori, ripetitori e registratori delle misure devono essere installati in maniera stabile e devono essere tarati.))
 
 Parte III
 
@@ -156,7 +150,7 @@ Valori limite per gli impianti che utilizzano i combustibili diversi da biomasse
 
 1. Gli impianti termici civili che utilizzano i combustibili previsti dall'allegato X diversi da biomasse e biogas devono rispettare, nelle condizioni di esercizio piu' gravose, un valore limite di emissione per le polveri totali pari a 50 mg/Nm3 riferito ad un'ora di funzionamento, esclusi i periodi di avviamento, arresto e guasti. Il tenore volumetrico di ossigeno nell'effluente gassoso anidro e' pari al 3% per i combustibili liquidi e gassosi e pari al 6% per i combustibili solidi. T valori limite sono riferiti al volume di effluente gassoso secco rapportato alle condizioni normali.
 
-2. I controlli annuali dei valori di emissione di cui all'articolo 286, comma 2, non sono richiesti se l'impianto utilizza i combustibili di cui all'allegato X, parte I, sezione II, paragrafo I, lettere a), b), c), d), e) e i) e se sono regolarmente eseguite le operazioni di manutenzione previste dal decreto del Presidente della Repubblica 26 agosto 1993, n. 412.
+2. I controlli annuali dei valori di emissione di cui all'articolo 286, comma 2, ((e le verifiche di cui all'articolo 286, comma 4,)) non sono richiesti se l'impianto utilizza i combustibili di cui all'allegato X, parte I, sezione II, paragrafo I, lettere a), b), c), d), e) e i) e se sono regolarmente eseguite le operazioni di manutenzione previste dal decreto del Presidente della Repubblica 26 agosto 1993, n. 412.
 
 Sezione 2
 
@@ -172,7 +166,9 @@ Sezione 3
 
 Valori limite per gli impianti che utilizzano biogas
 
-1. Gli impianti che utilizzano biogas di cui all'Allegato X devono rispettare i valori limite di emissione indicati nei punti seguenti, espressi in mg/Nm3 e riferiti ad un'ora di funzionamento dell'impianto nelle condizioni di esercizio piu' gravose, esclusi i periodi di avviamento, arresto e guasti. I valori limite sono riferiti al volume di effluente gassoso secco rapportato alle condizioni normali.
+1. Gli impianti che utilizzano biogas di cui all'Allegato X devono rispettare i valori limite di emissione indicati nei punti seguenti, espressi in mg/Nm3 e riferiti ad un'ora di funzionamento
+
+dell'impianto nelle condizioni di esercizio piu' gravose, esclusi i periodi di avviamento, arresto e guasti. I valori limite sono riferiti al volume di effluente gassoso secco rapportato alle condizioni normali.
 
 1.1 Per i motori a combustione interna i valori limite di emissione, riferiti a un tenore volumetrico di ossigeno pari al 5% nell'effluente gassoso anidro, sono i seguenti:
 

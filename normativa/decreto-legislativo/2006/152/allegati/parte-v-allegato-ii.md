@@ -36,7 +36,9 @@ e) ore di normale funzionamento: il numero delle ore in cui l'impianto e' in fun
 
 La richiesta di esenzione e' approvata soltanto se compatibile con le misure stabilite nei piani e nei programmi di cui al decreto legislativo n. 351 del 1999 ove tali misure siano necessarie per il conseguimento degli obiettivi di qualita' dell'aria e se compatibile con le condizioni stabilite dalla normativa vigente in materia di autorizzazione integrata ambientale. Tutti i predetti provvedimenti autorizzativi indicano le ore di normale funzionamento approvate per ogni anno del funzionamento residuo degli impianti. In caso di approvazione il gestore e' tenuto a presentare ogni anno all'autorita' competente un documento in cui e' riportata la registrazione delle ore di normale funzionamento utilizzate e quelle non utilizzate che sono state autorizzate per il restante periodo di funzionamento degli impianti.
 
-2.2 La richiesta di esenzione di cui al punto precedente decade se il gestore presenta, successivamente al rilascio dell'autorizzazione integrata ambientale e comunque non oltre il 31 maggio 2007, la relazione tecnica o il progetto di adeguamento di cui all'articolo 273, comma 6, nell'ambito di una richiesta di aggiornamento dell'autorizzazione integrata ambientale. Per gli impianti di potenza termica nominale pari a 50 MW, la richiesta di esenzione decade se il gestore trasmette all'autorita' competente, entro il 1° agosto 2007, la relazione tecnica o il progetto di adeguamento di cui all'articolo 273, comma 7. La richiesta di esenzione non si considera decaduta nel caso in cui l'autorita' competente non approvi la relazione tecnica o il progetto di adeguamento
+2.2 La richiesta di esenzione di cui al punto precedente decade se il gestore presenta, successivamente al rilascio dell'autorizzazione integrata ambientale e comunque non oltre il 31 maggio 2007, la relazione tecnica o il progetto di adeguamento di cui all'articolo 273, comma 6, nell'ambito di una richiesta di aggiornamento dell'autorizzazione integrata ambientale. Per gli impianti di potenza termica nominale pari a 50 MW, la richiesta di esenzione decade se il gestore trasmette all'autorita' competente, entro il 1° agosto 2007, la relazione tecnica o il progetto di adeguamento di cui all'articolo 273, comma 7. La richiesta di esenzione non si considera decaduta nel caso in cui l'autorita' competente non approvi la relazione tecnica o
+
+il progetto di adeguamento
 
 2.3 Gli impianti per cui l'esenzione e' stata approvata ai sensi del punto 2.1 e non e' decaduta ai sensi del punto 2.2 non possono, in alcun caso, funzionare per piu' di 20.000 ore di normale funzionamento nel periodo compreso tra il 1° gennaio 2008 e il 31 dicembre 2015.
 
@@ -64,7 +66,9 @@ d) addizione dei valori limite di emissione ponderati per combustibile.
 
 3.4. In alternativa a quanto previsto dal punto 3.3 l'autorita' competente, in sede di autorizzazione, puo':
 
-a) applicare agli impianti anteriori al 1988 e anteriori al 2006 il valore limite medio di emissione di 1000 mg/Nm3 per il biossido di zolfo; tale valore limite e' rispettato se superiore alla media, calcolata su base mensile, delle emissioni di tutti i detti impianti, indipendentemente dalla miscela di combustibili usata e qualora cio' non determini un aumento delle emissioni rispetto a quelle previste dalle autorizzazioni in atto;
+a) applicare agli impianti anteriori al 1988 e anteriori al 2006 il valore limite medio di emissione di 1000 mg/Nm3 per il biossido di
+
+zolfo; tale valore limite e' rispettato se superiore alla media, calcolata su base mensile, delle emissioni di tutti i detti impianti, indipendentemente dalla miscela di combustibili usata e qualora cio' non determini un aumento delle emissioni rispetto a quelle previste dalle autorizzazioni in atto;
 
 b) applicare agli impianti nuovi il valore limite medio di emissione di 600 mg/Nm3 per il biossido di zolfo; tale valore limite e' rispettato se superiore alla media, calcolata su base mensile, delle emissioni di tutti i detti impianti escluse le turbine a gas, indipendentemente dalla miscela di combustibili usata.
 
@@ -126,7 +130,7 @@ Tali procedure devono essere conformi alle pertinenti norme CEN o, laddove quest
 
 6.2. L'autorita' competente puo' concedere deroghe all'applicazione dei valori limite di emissione previsti dall'articolo 273, a favore degli impianti che normalmente utilizzano soltanto combustibili gassosi e che sarebbero altrimenti soggetti all'obbligo di dotarsi di un dispositivo di depurazione degli effluenti gassosi, nel caso in cui, a causa di una improvvisa interruzione della fornitura di gas, tali impianti debbano eccezionalmente ricorrere all'uso di altri combustibili per un periodo non superiore a 10 giorni o, se esiste una assoluta necessita' di continuare le forniture di energia, per un periodo piu' lungo.
 
-6.3. L'autorita' competente, se diversa dal Ministero dell'ambiente e della tutela del territorio, informa tempestivamente tale Ministero in merito a tutte le sospensioni e le deroghe concesse per i periodi di anomalo funzionamento di cui ai punti 6.1. e 6.2.
+6.3. L'autorita' competente, se diversa dal ((Ministero dell'ambiente e della tutela del territorio e del mare)), informa tempestivamente tale Ministero in merito a tutte le sospensioni e le deroghe concesse per i periodi di anomalo funzionamento di cui ai punti 6.1. e 6.2.
 
 6.4. In caso di guasti tali da non permettere il rispetto dei valori limite di emissione, il ripristino funzionale dell'impianto deve avvenire nel piu' breve tempo possibile e comunque entro le successive 24 ore. In caso di mancato ripristino funzionale l'autorita' competente puo' prescrivere la riduzione o la cessazione dell'attivita' oppure l'utilizzo di combustibili a minor impatto ambientale rispetto a quelli autorizzati. Un impianto di combustione non puo' funzionare in assenza di impianti di abbattimento per un periodo complessivo che ecceda le centoventi ore nell'arco di qualsiasi periodo di dodici mesi consecutivi preso in esame.
 
@@ -152,7 +156,9 @@ A.
 
 Parte di provvedimento in formato grafico
 
-2. In deroga al paragrafo 1, gli impianti anteriori al 1988 e gli impianti anteriori al 2006, di potenza termica nominale pari o superiore a 400 MW e che utilizzano esclusivamente combustibili solidi, i quali, a partire dal l' gennaio 2008 e fino al 31 dicembre 2015, non siano in funzione per piu' di 2000 ore annue e, a partire dal 1° gennaio 2016, non siano in funzione per piu' di 1500 ore annue, sono soggetti ad un valore limite di emissione di biossido di zolfo pari a 800 mg/Nm3 . Il numero di ore di funzionamento e' calcolato come media mobile su un periodo di 5 anni. Il gestore e' tenuto a presentare ogni anno all'autorita' competente un documento in cui sono registrate le ore annue di funzionamento degli impianti.
+2. In deroga al paragrafo 1, gli impianti anteriori al 1988 e gli impianti anteriori al 2006, di potenza termica nominale pari o superiore a 400 MW e che utilizzano esclusivamente combustibili solidi, i quali, a partire dal l' gennaio 2008 e fino al 31 dicembre 2015, non siano in funzione per piu' di 2000 ore annue e, a partire dal 1° gennaio 2016, non siano in funzione per piu' di 1500 ore annue, sono soggetti ad un valore limite di emissione di biossido di zolfo pari a 800 mg/Nm3 . Il numero di ore di funzionamento e'
+
+calcolato come media mobile su un periodo di 5 anni. Il gestore e' tenuto a presentare ogni anno all'autorita' competente un documento in cui sono registrate le ore annue di funzionamento degli impianti.
 
 B.2
 
@@ -162,7 +168,9 @@ Parte di provvedimento in formato grafico
 
 1 Per gli impianti che consumano combustibili solidi indigeni, qualora i valori limite di emissione di cui sopra non possano essere rispettati per le caratteristiche del combustibile, si dovra' ottenere un grado di desolforazione pari ad almeno il 60% nel caso di impianti aventi una potenza termica nominale inferiore o pari a 100 MW, 75% nel caso di impianti aventi una potenza termica nominale superiore a 100 MW e inferiore o pari a 300 MW e 90% per impianti di potenza superiore a 300 MW. Nel caso di impianti aventi una potenza termica nominale superiore a 500 MW, si applichera' un grado di desolforazione pari ad almeno il 94%, o ad almeno il 92% qualora sia stato stipulato un contratto relativo alla messa a punto di un sistema di desolforazione dei gas di scarico o di iniezione di calcio e i lavori di installazione dello stesso siano iniziati prima del 1° gennaio 2001.
 
-2 Per gli impianti che consumano combustibili solidi indigeni, qualora i valori limite di emissione di cui sopra non possano essere rispettati per le caratteristiche del combustibile, si dovra' ottenere per gli impianti un valore di 300 mg/Nm3 SO2 o un grado di desolforazione pari ad almeno il 92% nel caso di impianti aventi una potenza termica nominale inferiore o pari a 300 MW e, nel caso di impianti aventi una potenza termica nominale superiore a 300 MW, si applichera' un grado di desolforazione pari ad almeno il 95% oltre ad un valore limite di emissione massimo consentito pari a 400 mg/Nm3
+2 Per gli impianti che consumano combustibili solidi indigeni, qualora i valori limite di emissione di cui sopra non possano essere rispettati per le caratteristiche del combustibile, si dovra' ottenere per gli impianti un valore di 300 mg/Nm3 SO2 o un grado di
+
+desolforazione pari ad almeno il 92% nel caso di impianti aventi una potenza termica nominale inferiore o pari a 300 MW e, nel caso di impianti aventi una potenza termica nominale superiore a 300 MW, si applichera' un grado di desolforazione pari ad almeno il 95% oltre ad un valore limite di emissione massimo consentito pari a 400 mg/Nm3
 
 3 Nel caso in cui il combustibile utilizzato sia costituito da biomasse il valore limite di emissione di biossido di zolfo e' pari a 200 mg/Nm3 .
 
@@ -198,7 +206,9 @@ Parte di provvedimento in formato grafico
 
 B.
 
-Valori limite di emissione SO2 espressi in mg/Nm3 (tenore di O2 di riferimento: 3%) che devono essere applicati agli impianti nuovi:
+Valori limite di emissione SO2 espressi in mg/Nm3 (tenore di O2 di
+
+riferimento: 3%) che devono essere applicati agli impianti nuovi:
 
 Sezione 4
 
@@ -210,7 +220,11 @@ A.
 
 Parte di provvedimento in formato grafico
 
-2. In deroga al paragrafo 1, gli impianti anteriori al 1988, di potenza termica nominale superiore a 500 MW e che utilizzano esclusivamente combustibili solidi, i quali, a partire dal 1 gennaio 2008 e fino al 31 dicembre 2015, non siano in funzione per piu' di 2000 ore annue sono soggetti ad un valore limite di emissione di ossidi di azoto pari a 600 mg/Nm3 . A partire dal 1 gennaio 2016, gli impianti suddetti che non siano in funzione per piu' di 1500 ore annue, sono soggetti ad un valore limite di emissione di ossidi di azoto pari a 450 mg/Nm3 . Il numero di ore di funzionamento e' calcolato come media mobile su un periodo di 5 anni.
+2. In deroga al paragrafo 1, gli impianti anteriori al 1988, di potenza termica nominale superiore a 500 MW e che utilizzano esclusivamente combustibili solidi, i quali, a partire dal 1 gennaio 2008 e fino al 31 dicembre 2015, non siano in funzione per piu' di 2000 ore annue sono soggetti ad un valore limite di emissione di ossidi di azoto pari a 600 mg/Nm3 . A partire dal 1 gennaio 2016, gli
+
+impianti suddetti che non siano in funzione per piu' di 1500 ore annue, sono soggetti ad un valore limite di emissione di ossidi di azoto pari a 450 mg/Nm3 . Il numero di ore di funzionamento e'
+
+calcolato come media mobile su un periodo di 5 anni.
 
 Il gestore e' tenuto a presentare ogni anno all'autorita' competente un documento in cui sono registrate le ore annue di funzionamento degli impianti.
 
@@ -222,9 +236,13 @@ Parte di provvedimento in formato grafico
 
 2. Valori limite di emissione M espressi in mg/Nm3 (tenore di O2 di riferimento: 15%) che devono essere applicati alle turbine a gas, ai sensi dell'articolo 273, comma 2:
 
-4 Il gas naturale e' il metano presente in natura con non piu' del 200/, in volume di inerti ed altri costituenti.
+4 Il gas naturale e' il metano presente in natura con non piu' del
 
-5 Per i gas diversi dal gas naturale il limite e' pari a 200 mg/Nm3 indipendentemente dalla potenza termica nominale
+200/, in volume di inerti ed altri costituenti.
+
+5 Per i gas diversi dal gas naturale il limite e' pari a 200
+
+mg/Nm3 indipendentemente dalla potenza termica nominale
 
 dell'impianto
 
@@ -262,13 +280,17 @@ Modello di trasmissione informazioni a cura del gestore dell'impianto
 
 Parte di provvedimento in formato grafico
 
-12 I dati da riportare sono quelli riferiti ad un singolo camino. 13 La risposta a questa richiesta deve essere fornita
+12 I dati da riportare sono quelli riferiti ad un singolo camino.
+
+13 La risposta a questa richiesta deve essere fornita
 
 esclusivamente dai gestori dei nuovi impianti
 
 Parte di provvedimento in formato grafico
 
-14 Calcolato come il prodotto tra la quantita' di combustibile utilizzato e il potere calorifico nette del combustibile
+14 Calcolato come il prodotto tra la quantita' di combustibile
+
+utilizzato e il potere calorifico nette del combustibile
 
 stesso
 
@@ -278,7 +300,7 @@ Parte IV
 
 Determinazione delle emissioni totali di biossido di zolfo, ossidi di azoto e polveri per la elaborazione della relazione alla Commissione europea.
 
-1. Il Ministero dell'ambiente e della tutela del territorio elabora la relazione di cui all'articolo 274, comma 1, sulla base dei dati sulle emissioni totali annue di biossido di zolfo e ossidi d'azoto, trasmessi dai gestori ai sensi dell'articolo 274, comma 4. Qualora si usi il controllo continuo, il gestore dell'impianto di combustione addiziona separatamente, per ogni inquinante, la massa di inquinante emesso quotidianamente, sulla base delle portate volumetriche degli effluenti gassosi. Qualora non si usi il controllo continuo, le stime delle emissioni annue totali sono determinate dal gestore sulla base delle disposizioni di cui alla parte I, paragrafo 4, secondo quanto stabilito dalle autorita' competenti in sede di rilascio delle autorizzazioni. Ai fini della trasmissione dei dati previsti dall'articolo 274, le emissioni annue e le concentrazioni delle sostanze inquinanti negli effluenti gassosi sono determinate nel rispetto di quanto stabilito dalle disposizioni della parte I, paragrafi 4 e 5.
+1. Il ((Ministero dell'ambiente e della tutela del territorio e del mare)) elabora la relazione di cui all'articolo 274, comma 1, sulla base dei dati sulle emissioni totali annue di biossido di zolfo e ossidi d'azoto, trasmessi dai gestori ai sensi dell'articolo 274, comma 4. Qualora si usi il controllo continuo, il gestore dell'impianto di combustione addiziona separatamente, per ogni inquinante, la massa di inquinante emesso quotidianamente, sulla base delle portate volumetriche degli effluenti gassosi. Qualora non si usi il controllo continuo, le stime delle emissioni annue totali sono determinate dal gestore sulla base delle disposizioni di cui alla parte I, paragrafo 4, secondo quanto stabilito dalle autorita' competenti in sede di rilascio delle autorizzazioni. Ai fini della trasmissione dei dati previsti dall'articolo 274, le emissioni annue e le concentrazioni delle sostanze inquinanti negli effluenti gassosi sono determinate nel rispetto di quanto stabilito dalle disposizioni della parte I, paragrafi 4 e 5.
 
 Parte V
 

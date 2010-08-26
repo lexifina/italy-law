@@ -36,7 +36,9 @@ Fermi restando i valori di emissione sopra indicati, ai fini del calcolo del flu
 
 Fermi restando i valori di emissione sopra indicati, al fine del rispetto del limite in concentrazione:
 
-- in caso di presenza di piu' sostanze delle classi I e II la concentrazione totale non deve superare il limite della classe II
+- in caso di presenza di piu' sostanze delle classi I e II la
+
+concentrazione totale non deve superare il limite della classe II
 
 - in caso di presenza di piu' sostanze delle classi I, II e III, la concentrazione totale non deve superare il limite della classe III.
 
@@ -286,9 +288,13 @@ CLASSE IV
 
 CLASSE V
 
-- Ossidi di azoto (monossido e biossido), espressi come biossido di azoto
+- Ossidi di azoto (monossido e biossido), espressi come biossido di
 
-- Ossidi di zolfo (biossido e triossido), espressi come biossido di zolfo
+azoto
+
+- Ossidi di zolfo (biossido e triossido), espressi come biossido di
+
+zolfo
 
 4. Composti organici sotto forma di gas, vapori o polveri (tabella D)
 
@@ -302,7 +308,7 @@ Fermi restando i valori di emissione sopra indicati, ai fini del calcolo del flu
 
 - in caso di presenza di piu' sostanze di classi diverse, alle quantita' di sostanze di ogni classe devono essere sommate le quantita' di sostanze delle classi inferiori.
 
-A1 fine del rispetto del limite di concentrazione, in caso di presenza di piu' sostanze di classe diverse, fermo restando il limite stabilito per ciascuna, la concentrazione totale non deve superare il limite della classe piu' elevata.
+Al fine del rispetto del limite di concentrazione, in caso di presenza di piu' sostanze di classe diverse, fermo restando il limite stabilito per ciascuna, la concentrazione totale non deve superare il limite della classe piu' elevata.
 
 Per i composti organici sotto forma di polvere devono essere rispettate anche le condizioni contenute nel paragrafo 5.
 
@@ -720,11 +726,15 @@ Il presente paragrafo si applica agli impianti di combustione di potenza termica
 
 In particolare il paragrafo non si applica ai seguenti impianti:
 
-- impianti in cui i prodotti della combustione sono utilizzati prevalentemente per il riscaldamento diretto, l'essiccazione o qualsiasi altro trattamento degli oggetti o dei materiali, come forni di riscaldo e forni di trattamento termico
+- impianti in cui i prodotti della combustione sono utilizzati prevalentemente per il riscaldamento diretto, l'essiccazione o qualsiasi altro trattamento degli oggetti o dei materiali, come forni
+
+di riscaldo e forni di trattamento termico
 
 - impianti di postcombustione, cioe' qualsiasi dispositivo tecnico per la depurazione dell'effluente gassoso mediante combustione, che non sia gestito come impianto indipendente di combustione
 
-- dispositivi di rigenerazione dei catalizzatori di cracking catalitico
+- dispositivi di rigenerazione dei catalizzatori di cracking
+
+catalitico
 
 - dispositivi di conversione del solfuro di idrogeno in zolfo
 
@@ -764,7 +774,9 @@ Parte di provvedimento in formato grafico
 
 Agli impianti che utilizzano il biogas di cui all'allegato X si applicano i valori di emissione indicati alle lettere a), b) e c).
 
-a) nel caso si tratti di motori a combustione interna i valori di emissione, riferiti a un tenore volumetrico di ossigeno pari al 5% nell'effluente gassoso
+a) nel caso si tratti di motori a combustione interna i valori di emissione, riferiti a un tenore volumetrico di ossigeno pari al 5%
+
+nell'effluente gassoso
 
 anidro, sono:
 
@@ -786,7 +798,9 @@ Parte di provvedimento in formato grafico
 
 a ciascun combustibile e a ciascun inquinante
 
-- calcolando i valori di emissione ponderati per combustibile; detti valori si ottengono moltiplicando ciascuno dei valori di emissione per l'energia fornita da ciascun combustibile e dividendo il risultato di ciascuna moltiplicazione per la somma dell'energia fornita da tutti i combustibili
+- calcolando i valori di emissione ponderati per combustibile; detti valori si ottengono moltiplicando ciascuno dei valori di emissione per l'energia fornita da ciascun combustibile e dividendo il risultato di ciascuna moltiplicazione per la somma dell'energia
+
+fornita da tutti i combustibili
 
 - addizionando i valori di emissione ponderati per combustibile.
 
@@ -796,7 +810,9 @@ I valori di emissione sono quelli corrispondenti al combustibile con il piu' ele
 
 1.4.3. Per gli impianti multicombustibile a letto fluido il valore di emissione per le polveri e':
 
-- per impianti di potenza termica superiore a 5 MW 50 mg/Nm3
+- per impianti di potenza termica superiore a 5 MW 50
+
+mg/Nm3
 
 - per impianti di potenza termica uguale o inferiore a 5 MW 150 mg/Nm3 .
 
@@ -814,7 +830,7 @@ polveri
 
 ossidi di azoto
 
-200 mg/Nm(elevato)3 per i motori ad accensione spontanea di potenza uguale o superiore a 3 MW 4000 mg/Nm(elevato)3 per i motori ad accensione spontanea di potenza inferiore a 3 MW 500 mg/Nm(elevato)3 per gli altri motori a quattro tempi 800 mg/Nm(elevato)3 per gli altri motori a due tempi.
+((2000 mg/Nm(elevato)3)) per i motori ad accensione spontanea di potenza uguale o superiore a 3 MW 4000 mg/Nm(elevato)3 per i motori ad accensione spontanea di potenza inferiore a 3 MW 500 mg/Nm(elevato)3 per gli altri motori a quattro tempi 800 mg/Nm(elevato)3 per gli altri motori a due tempi.
 
 monossido di carbonio
 
@@ -912,7 +928,9 @@ Se il combustibile utilizzato e' gas da forno a coke e gas da altoforno (o d'acc
 
 - Ossidi di azoto
 
-II valore di emissione e' 600 mg/Nm3
+II valore di emissione e' 600 mg/Nm3 II valore di emissione e' 600
+
+mg/Nm
 
 Devono essere adottate tutte le misure atte a contenere le emissioni di ossidi di azoto dalle camere di combustione in base allo stato attuale della tecnica. Le emissioni di ossidi di azoto, sino alla ricostruzione del forno a coke, non devono essere superiori a 800 mg/Nm3 .
 
@@ -1024,9 +1042,7 @@ Parte di provvedimento in formato grafico
 
 Per le polveri, se il flusso di massa e' uguale o superiore a 5 g/h, si applica il valore di emissione di 0,5 mg/Nm3 .
 
-(27) Impianti per la produzione di ossidi di zolfo, acido solforico
-
-e oleum
+(27) Impianti per la produzione di ossidi di zolfo, acido solforico e oleum
 
 Negli impianti per la produzione di ossidi di zolfo allo stato liquido l'effluente gassoso deve essere convogliato ad un impianto per la produzione di acido solforico o ad altri impianti di trattamento.
 
@@ -1168,7 +1184,7 @@ Per le sostanze organiche si applicano i seguenti valori di emissione, espressi 
 
 Fatto salvo quanto previsto dall'articolo 275, si applicano i seguenti valori di emissione, espressi in grammi di solvente per metro quadrato di manufatto trattato, inclusi i solventi emessi dagli impianti in cui si effettuano i trattamenti preliminari:
 
-a) vernici a due strati 120 g/m2
+a) vernici a due strati 120 g/m2 a) vernici a due strati 120 g/m
 
 b) altre vernici 60 g/m2 .
 
@@ -1220,9 +1236,7 @@ I valori di emissione sono:
 
 Parte di provvedimento in formato grafico
 
-(53) Impianti per l'estrazione e la raffinazione di oli di semi
-
-I valori di emissione per le polveri sono i seguenti:
+(53) Impianti per l'estrazione e la raffinazione di oli di semi I valori di emissione per le polveri sono i seguenti:
 
 Parte di provvedimento in formato grafico
 
@@ -1254,9 +1268,7 @@ In tali impianti la conversione operativa dello zolfo, nelle condizioni ottimali
 
 a) 95%, se la capacita' produttiva e' inferiore o uguale a 20 ton. al giorno di zolfo
 
-b) 96% se la capacita' produttiva e' superiore a 20 ton. e
-
-inferiore o uguale a 50 ton. al giorno di zolfo
+b) 96% se la capacita' produttiva e' superiore a 20 ton. e inferiore o uguale a 50 ton. al giorno di zolfo
 
 c) 97,5% se la capacita' produttiva e' superiore a 50 ton. al giorno di zolfo.
 
@@ -1282,9 +1294,7 @@ In quest'ultimo caso il valore di emissione per le sostanze organiche volatili, 
 
 Sezione 2
 
-Impianti per la coltivazione degli idrocarburi e dei fluidi
-
-geotermici
+Impianti per la coltivazione degli idrocarburi e dei fluidi geotermici
 
 1. L'autorita' competente si avvale delle competenti Sezioni dell'Ufficio nazionale Minerario per gli Idrocarburi e la Geotermia ai fini del rilascio dell'autorizzazione alle emissioni degli impianti per la coltivazione degli idrocarburi e dei fluidi geotermici.
 
@@ -1316,7 +1326,7 @@ ossidi di zolfo (espressi come SO(base)2)
 
 ossidi di azoto (espressi come NO(base)2)
 
-3500 mg/N(elevato)3
+((350 mg/N(elevato)3))
 
 monossido di carbonio (CO)
 
