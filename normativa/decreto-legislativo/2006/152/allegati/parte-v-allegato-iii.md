@@ -10,15 +10,15 @@ Disposizioni generali
 
 1.1. Ai fini del presente allegato si intende per:
 
-a) adesivo: qualsiasi preparato, compresi tutti i solventi organici o i preparati contenenti solventi organici necessari per una sua corretta applicazione, usato per far aderire parti separate di un prodotto;
+a) adesivo: qualsiasi ((miscela)), compresi tutti i solventi organici o ((le miscele)) contenenti solventi organici necessari per una sua corretta applicazione, usato per far aderire parti separate di un prodotto;
 
-b) inchiostro: un preparato, compresi tutti i solventi organici o i preparati contenenti i solventi organici necessari per una sua corretta applicazione, usato in un'attivita' di stampa per imprimere testi o immagini su una superficie;
+b) inchiostro: un ((miscela)), compresi tutti i solventi organici o ((le miscele)) contenenti i solventi organici necessari per una sua corretta applicazione, usato in un'attivita' di stampa per imprimere testi o immagini su una superficie;
 
-c) input: la quantita' di solventi organici e la loro quantita' nei preparati utilizzati nello svolgimento di un'attivita'; sono inclusi i solventi recuperati all'interno e all'esterno del luogo in cui l'attivita' e' svolta, i quali devono essere registrati tutte le volte in cui sono riutilizzati per svolgere l'attivita';
+c) input: la quantita' di solventi organici e la loro quantita' ((nelle miscele)) utilizzati nello svolgimento di un'attivita'; sono inclusi i solventi recuperati all'interno e all'esterno del luogo in cui l'attivita' e' svolta, i quali devono essere registrati tutte le volte in cui sono riutilizzati per svolgere l'attivita';
 
-d) preparato: le miscele o le soluzioni composte di due o piu' sostanze;
+d) ((miscela)): le miscele o le soluzioni composte di due o piu' sostanze;
 
-e) rivestimento: ogni preparato, compresi Lutti i solventi organici o i preparati contenenti solventi organici necessari per una sua corretta applicazione, usato per ottenere su una superficie un effetto decorativo, protettivo o funzionale;
+e) rivestimento: ogni ((miscela)), compresi Lutti i solventi organici o ((le miscele)) contenenti solventi organici necessari per una sua corretta applicazione, usato per ottenere su una superficie un effetto decorativo, protettivo o funzionale;
 
 f) soglia di produzione: la quantita' espressa in numero di pezzi prodotti/anno di cui all'appendice 1 della parte III, riferita alla potenzialita' di prodotto per cui le attivita' sono progettate;
 
@@ -28,19 +28,21 @@ h) vernice: un rivestimento trasparente.
 
 2. Emissioni di sostanze caratterizzate da particolari rischi per la salute e l'ambiente
 
-2.1. Le sostanze o i preparati, classificati dal decreto legislativo 3 febbraio 1997, n. 52, come cancerogeni, mutageni o tossici per la riproduzione, a causa del loro tenore di COV, e ai quali sono state assegnate etichette con le frasi di rischio R45, R46, R49, R60, R61, sono sostituiti quanto prima con sostanze o preparali meno nocivi, tenendo conto delle linee guida della Commissione europea, ove emanate.
+((2.1. Le sostanze e le miscele alle quali, a causa del loro tenore di COV classificati dal regolamento 1272/2008 come cancerogeni, mutageni o tossici per la riproduzione, sono state assegnate o sulle quali devono essere apposte le indicazioni di pericolo H340, H350, H350i, H360D o H360F o le frasi di rischio R45, R46, R49, R60 o R61, sono sostituite quanto prima con sostanze e miscele meno nocive, tenendo conto delle linee guida della Commissione europea, ove emanate.))
+
+((48))
 
 2.2. Agli effluenti gassosi che emettono i COV di cui al punto 2.1 in una quantita' complessivamente uguale o superiore a 10 g/h, si applica un valore limite di 2 mg/Nm3 , riferito alla somma delle
 
 masse dei singoli COV.
 
-2.3. Agli effluenti gassosi che emettono COV alogenati ai quali sono state assegnate etichette con le frasi di rischio R40, R68, in una quantita' complessivamente uguale o superiore a 100 g/h, si applica un valore limite di emissione di 20 mg/Nm3 , riferito alla
+2.3. Agli effluenti gassosi che emettono COV alogenati ai quali sono state assegnate ((etichette con le indicazioni di pericolo H341 o H351)) in una quantita' complessivamente uguale o superiore a 100 g/h, si applica un valore limite di emissione di 20 mg/Nm3 , riferito alla
 
-somma delle masse dei singoli COV.
+somma delle masse dei singoli COV. ((48))
 
 2.4. Al fine di tutelare la salute umana e l'ambiente, le emissioni dei COV di cui ai punti 2.1 e 2.3 devono essere sempre convogliate.
 
-2.5. Alle emissioni di COV ai quali, successivamente al 12 marzo 2004, sono assegnate etichette con una delle frasi di rischio di cui ai punti 2.1 e 2.3, si applicano, quanto prima, e comunque entro un anno dall'entrata in vigore del provvedimento di attuazione delle relative disposizioni comunitarie, i valori limite di emissione previsti da tali punti. Se il provvedimento di attuazione e' anteriore al 31 ottobre 2006 tali valori limite, nei casi previsti dall'articolo 275, commi 8 c 9, si applicano a partire dal 31 ottobre 2007.
+2.5. Alle emissioni di COV ai quali, successivamente al 12 marzo 2004, sono assegnate etichette con una delle ((indicazioni di pericolo)) di cui ai punti 2.1 e 2.3, si applicano, quanto prima, e comunque entro un anno dall'entrata in vigore del provvedimento di attuazione delle relative disposizioni comunitarie, i valori limite di emissione previsti da tali punti. Se il provvedimento di attuazione e' anteriore al 31 ottobre 2006 tali valori limite, nei casi previsti dall'articolo 275, commi 8 c 9, si applicano a partire dal 31 ottobre 2007. ((48))
 
 3. Controlli
 
@@ -114,7 +116,7 @@ Qualsiasi attivita' industriale o commerciale che utilizza COV in un impianto di
 
 Qualsiasi attivita' di produzione di calzature, o di parti di esse.
 
-6. Fabbricazione di preparati per rivestimenti, vernici, inchiostri e adesivi con una soglia di consumo di solvente superiore a 100 tonnellate/anno.
+6. Fabbricazione di ((le miscele)) per rivestimenti, vernici, inchiostri e adesivi con una soglia di consumo di solvente superiore a 100 tonnellate/anno.
 
 La fabbricazione dei prodotti finali sopra indicati e di quelli intermedi se effettuata nello stesso luogo, mediante miscela di pigmenti, di resine e di materiali adesivi con solventi organici o altre basi, comprese attivita' di dispersione e di dispersione preliminare, di correzione di viscosita' e di tinta, nonche' operazioni di riempimento del contenitore con il prodotto finale.
 
@@ -189,6 +191,8 @@ Parte III
 Valori limite di emissione
 
 Parte di provvedimento in formato grafico
+
+((48))
 
 Appendice 1
 
@@ -274,9 +278,9 @@ Ai fini del calcolo del bilancio di massa necessario per l'elaborazione del pian
 
 a) Input di solventi organici [I]:
 
-I1. La quantita' di solventi organici o la loro quantita' nei preparati acquistati che sono immessi nel processo nell'arco di tempo in cui viene calcolato il bilancio di massa.
+I1. La quantita' di solventi organici o la loro quantita' ((nelle miscele)) acquistati che sono immessi nel processo nell'arco di tempo in cui viene calcolato il bilancio di massa.
 
-I2. La quantita' di solventi organici o la loro quantita' nei preparati recuperati e reimmessi come solvente nel processo (il solvente riutilizzato e' registrato ogni qualvolta sia usato per svolgere l'attivita').
+I2. La quantita' di solventi organici o la loro quantita' ((nelle miscele)) recuperati e reimmessi come solvente nel processo (il solvente riutilizzato e' registrato ogni qualvolta sia usato per svolgere l'attivita').
 
 b) Output di solventi organici [O]:
 
@@ -292,9 +296,9 @@ O5. La quantita' di solventi organici e composti organici persi a causa di reazi
 
 O6. La quantita' di solventi organici contenuti nei rifiuti raccolti.
 
-O7. La quantita' di solventi organici da soli o solventi organici contenuti in preparati che sono o saranno venduti come prodotto avente i requisiti richiesti per il relativo commercio.
+O7. La quantita' di solventi organici da soli o solventi organici contenuti ((in miscele)) che sono o saranno venduti come prodotto avente i requisiti richiesti per il relativo commercio.
 
-O8. La quantita' di solventi organici contenuti nei preparati recuperati per riuso, ma non per riutilizzo nel processo, se non sono stati considerati ai sensi del punto O7.
+O8. La quantita' di solventi organici contenuti ((nelle miscele)) recuperati per riuso, ma non per riutilizzo nel processo, se non sono stati considerati ai sensi del punto O7.
 
 O9. La quantita' di solventi organici scaricati in altro modo.
 
@@ -354,7 +358,7 @@ pellicce, e per le pulitintolavanderie a ciclo chiuso
 
 1. Caratteristiche tecnico-costruttive degli impianti
 
-Negli impianti a ciclo chiuso per la pulizia a secco di tessuti e pellami, escluse le pellicce, e nelle pulitintolavanderie a ciclo chiuso possono essere utilizzati solventi organici o solventi organici clorurati con l'esclusione delle sostanze di cui alla legge 28 dicembre 1993 n. 549 e delle sostanze o preparati classificati ai sensi del decreto legislativo 3 febbraio 1997, n. 52, come cancerogeni, mutageni o tossici per la riproduzione, ai quali sono state assegnate etichette con le frasi di rischio R45, R46, R49, R60, R61.
+Negli impianti a ciclo chiuso per la pulizia a secco di tessuti e pellami, escluse le pellicce, e nelle pulitintolavanderie a ciclo chiuso possono essere utilizzati solventi organici o solventi organici clorurati con l'esclusione delle sostanze di cui alla legge 28 dicembre 1993 n. 549 e delle sostanze o ((miscele)) classificati ai sensi del decreto legislativo 3 febbraio 1997, n. 52, come cancerogeni, mutageni o tossici per la riproduzione, ai quali sono state assegnate etichette con le frasi di rischio R45, R46, R49, R60, R61.
 
 Tali impianti lavorano secondo cicli di lavaggio che comprendono le seguenti fasi:
 
@@ -405,3 +409,23 @@ dover indica la sommatoria di tutte le registrazioni effettuate
 nell'anno solare considerato
 
 Il gestore deve conservare nella sede presso cui e' localizzato l'impianto, a disposizione dell'autorita' competente per il controllo copia della documentazione trasmessa all'autorita' competente per aderire alla presente autorizzazione, copia delle registrazioni di cui alla lettera d) e del piano di gestione dei solventi di cui alla lettera e).
+
+------------
+
+AGGIORNAMENTO (48)
+
+Il Decreto 23 marzo 2011, (in G.U.28/03/2011, n. 71), ha disposto:
+
+- (con l'art. 2, comma 1, lettera e)) che " alla parte III, punti 17, 18 e 20 della tabella 1, la parola: «preparati» e' sostituita dalla seguente: «miscele»";
+
+- (con l'art. 1, comma 1, lettera f)) che "alla parte III, punto 17 della tabella 1, la parola: «preparato» e' sostituita dalla seguente: «miscela»";
+
+- (con l'art. 2, comma 1, lettera l)) che la presente modifica si applica fino al 31 maggio 2015;
+
+- (con l'art. 2, comma 1, lettera m)) che "alla parte I, il paragrafo 2.1. e' sostituito dal seguente a decorrere dal 1° giugno 2015:
+
+«2.1. Le sostanze e le miscele alle quali, a causa del loro tenore di COV classificati dal regolamento 1272/2008 come cancerogeni, mutageni o tossici per la riproduzione, sono state assegnate o sulle quali devono essere apposte le indicazioni di pericolo H340, H350, H350i, H360D o H360F, sono sostituite quanto prima con sostanze e miscele meno nocive, tenendo conto delle linee guida della Commissione europea, ove emanate.»";
+
+- (con l'art. 2, comma 1, lettera n)) che la presente modifica decorre dal 1 giugno 2015;
+
+- (con l'art. 2, comma 1, lettera o)) che la presente modifica decorre dal 1 giugno 2015.
