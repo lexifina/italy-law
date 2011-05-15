@@ -98,9 +98,9 @@ La patente di guida non deve essere rilasciata ne' confermata ai candidati o con
 
 B. Diabete.
 
-((La patente di guida puo' essere rilasciata o rinnovata al candidato o conducente colpito da diabete mellito, con parere di un medico autorizzato e regolare controllo medico specifico per ogni caso.
+La patente di guida puo' essere rilasciata o rinnovata al candidato o conducente colpito da diabete mellito, con parere di un medico autorizzato e regolare controllo medico specifico per ogni caso.
 
-La patente di guida non deve essere ne' rilasciata ne' rinnovata al candidato o conducente di questo gruppo colpito da diabete mellito che necessiti di un trattamento con insulina, salvo casi eccezionali debitamente giustificati dal parere di un medico autorizzato e con controllo medico regolare)).
+La patente di guida non deve essere ne' rilasciata ne' rinnovata al candidato o conducente di questo gruppo colpito da diabete mellito che necessiti di un trattamento con insulina, salvo casi eccezionali debitamente giustificati dal parere di un medico autorizzato e con controllo medico regolare.
 
 C. Malattie endocrine.
 
@@ -138,4 +138,28 @@ H. Malattie dell'apparato urogenitale.
 
 La patente di guida non deve essere rilasciata ne' confermata ai candidati o conducenti che soffrono di insufficienza renale grave.
 
-Limitatamente ai candidati o conducenti per patenti delle categorie A, B, la patente di guida puo' essere rilasciata o confermata quando l'insufficienza renale risulti positivamente corretta a seguito di trattamento dialitico o di trapianto. La certificazione relativa deve essere rilasciata dalla commissione medica locale. La validita' della patente non puo' essere superiore a due anni. Per la conferma e la revisione valgono le stesse modalita'.
+Limitatamente ai candidati o conducenti per patenti delle categorie A, B, la patente di guida puo' essere rilasciata o confermata quando l'insufficienza renale risulti positivamente corretta a seguito di trattamento dialitico o di trapianto. La certificazione relativa deve essere rilasciata dalla commissione medica locale. La validita' della patente non puo' essere superiore a due anni. Per la conferma e la revisione valgono le stesse modalita'. ((41))
+
+---------------
+
+AGGIORNAMENTO (41)
+
+Il D.Lgs. 18 aprile 2011, n. 59 ha disposto (con l'Allegato III) che "Per quanto concerne le seguenti patologie:
+
+- vista,
+
+- affezioni cardiovascolari,
+
+- diabete mellito,
+
+- epilessia,
+
+- dipendenza da alcool o guida dipendente da alcool,
+
+- uso di sostanze stupefacenti o psicotrope e abuso e consumo abituale di medicinali,
+
+- turbe psichiche,
+
+si fa riferimento a quanto di seguito stabilito.
+
+Conseguentemente, nell'articolo 320, del D.P.R. 16 dicembre 1992, n. 495, appendice II le voci relative alle su elencate patologie sono soppresse".
