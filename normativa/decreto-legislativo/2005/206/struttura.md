@@ -40,7 +40,7 @@
 
 - Capo II Commercio elettronico (Art. 68.)
 
-- Titolo IV DISPOSIZIONI RELATIVE A SINGOLI CONTRATTI Capo I Contratti relativi all'acquisizione di un diritto di godimento ripartito di beni immobili (Art. 69.)
+- ((Titolo IV DISPOSIZIONI RELATIVE AI SINGOLI CONTRATTI Capo I Contratti di multiproprieta', contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio)) (Art. 69.)
 
 - Capo II Servizi turistici (Art. 82.)
 
