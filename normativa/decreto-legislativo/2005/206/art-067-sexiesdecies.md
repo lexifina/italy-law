@@ -1,8 +1,6 @@
 Art. 67-sexiesdecies.
 
-((Comunicazioni non richieste))
-
-((
+Comunicazioni non richieste
 
 1.
 
@@ -24,4 +22,4 @@ Le tecniche di comunicazione a distanza diverse da quelle indicate al comma 1, q
 
 Le misure di cui ai commi 1 e 2 non comportano costi per i consumatori.
 
-))
+((3-bis. E' fatta salva la disciplina prevista dall'articolo 130, comma 3-bis, del codice in materia di protezione dei dati personali, di cui al decreto legislativo 30 giugno 2003, n. 196, e successive modificazioni, per i trattamenti dei dati inclusi negli elenchi di abbonati a disposizione del pubblico))
