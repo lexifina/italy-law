@@ -1,4 +1,4 @@
-((ALLEGATO VIII ALLA PARTE SECONDA DEL DECRETO LEGISLATIVO N. 152/2006
+ALLEGATO VIII ALLA PARTE SECONDA DEL DECRETO LEGISLATIVO N. 152/2006
 
 Categorie di attivita' industriali di cui all'art. 6, comma 12
 
@@ -146,4 +146,8 @@ c) 750 posti scrofe.
 
 6.7. Impianti per il trattamento di superficie di materie, oggetti o prodotti utilizzando solventi organici, in particolare per apprettare, stampare, spalmare, sgrassare, impermeabilizzare, incollare, verniciare, pulire o impregnare, con una capacita' di consumo di solvente superiore a 150 kg all'ora o a 200 tonnellate all'anno.
 
-6.8. Impianti per la fabbricazione di carbonio (carbone duro) o grafite per uso elettrico mediante combustione o grafitizzazione.))
+6.8. Impianti per la fabbricazione di carbonio (carbone duro) o grafite per uso elettrico mediante combustione o grafitizzazione.
+
+((6.8-bis. Cattura di flussi di CO2 provenienti da impianti che
+
+rientrano nel presente allegato ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio.))

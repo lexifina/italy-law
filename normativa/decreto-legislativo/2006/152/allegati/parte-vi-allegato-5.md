@@ -32,4 +32,6 @@ d) biocicli definiti nell'articolo 2, paragrafo 1, lettera a) della direttiva 98
 
 12. Qualsiasi spedizione transfrontaliera di rifiuti all'interno dell'Unione europea, nonche' in entrata e in uscita dal suo territorio, che necessiti di un'autorizzazione o sia vietata ai sensi del regolamento (Cee) n. 259/93 del Consiglio, del 1 febbraio 1993, relativo alla sorveglianza e al controllo delle spedizioni di rifiuti all'interno della Comunita' europea, nonche' in entrata e in uscita dal suo territorio.
 
-((12-bis. La gestione dei rifiuti di estrazione ai sensi della direttiva 2006/21/CE del Parlamento europeo e del Consiglio, del 15 marzo 2006, relativa alla gestione dei rifiuti delle industrie estrattive.))
+12-bis. La gestione dei rifiuti di estrazione ai sensi della direttiva 2006/21/CE del Parlamento europeo e del Consiglio, del 15 marzo 2006, relativa alla gestione dei rifiuti delle industrie estrattive.
+
+((12-ter. Gestione dei siti di stoccaggio a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio.))

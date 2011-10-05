@@ -102,9 +102,9 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 7) Prospezione, ricerca e coltivazione di idrocarburi in mare.
 
-((7-bis) Impianti eolici per la produzione di energia elettrica ubicati in mare))
+7-bis) Impianti eolici per la produzione di energia elettrica ubicati in mare (28)
 
-((28))
+((7-ter) Attivita' di esplorazione in mare e sulla terraferma per lo stoccaggio geologico di biossido di carbonio a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico.))
 
 8) Stoccaggio:
 
@@ -118,7 +118,11 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 - di prodotti combustibili solidi con capacita' complessiva superiore a 150.000 t.
 
-9) oleodotti, gasdotti o condutture per prodotti chimici di lunghezza superiore a 40 km e diametro superiore o uguale a 800 mm.
+((9) Condutture di diametro superiore a 800 mm e di lunghezza superiore a 40 km;
+
+per il trasporto di gas, petrolio e prodotti chimici, e;
+
+per il trasporto dei flussi di biossido di carbonio (CO2 ) ai fini dello stoccaggio geologico, comprese le relative stazioni di spinta intermedie.))
 
 10) Opere relative a
 
@@ -153,6 +157,10 @@ destinati a trattenere, regolare o accumulare le acque a fini energetici in modo
 16) Opere ed interventi relativi a trasferimenti d'acqua che prevedano o possano prevedere trasferimento d'acqua tra regioni diverse e cio' travalichi i comprensori di riferimento dei bacini idrografici istituiti a norma della legge 18 maggio 1989, n. 183.
 
 17) Stoccaggio di gas combustibile e di CO2 in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi.
+
+((17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari
+
+ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;))
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 

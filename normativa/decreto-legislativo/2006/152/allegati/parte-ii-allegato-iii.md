@@ -8,7 +8,7 @@ b) Utilizzo non energetico di acque superficiali nei casi in cui la derivazione 
 
 c) Impianti termici per la produzione di energia elettrica, vapore e acqua calda con potenza termica complessiva superiore a 150 MW;
 
-c bis) Impianti eolici per la produzione di energia elettrica ((sulla terraferma)), con procedimento nel quale e' prevista la partecipazione obbligatoria del rappresentante del Ministero per i beni e le attivita' culturali;
+c bis) Impianti eolici per la produzione di energia elettrica sulla terraferma, con procedimento nel quale e' prevista la partecipazione obbligatoria del rappresentante del Ministero per i beni e le attivita' culturali;
 
 d) Impianti industriali destinati:
 
@@ -60,7 +60,7 @@ u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera
 
 v) Attivita' di coltivazione sulla terraferma degli idrocarburi liquidi e gassosi e delle risorse geotermiche.
 
-z) Elettrodotti ((aerei)) per il trasporto di energia elettrica con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
+z) Elettrodotti aerei per il trasporto di energia elettrica con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
 
 aa) Impianti di smaltimento di rifiuti mediante operazioni di iniezione in profondita', lagunaggio, scarico di rifiuti solidi nell'ambiente idrico, compreso il seppellimento nel sottosuolo marino, deposito permanente (operazioni di cui all'allegato B, lettere D3, D4, D6, D7 e Dl2, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 
@@ -79,5 +79,7 @@ ad) Impianti destinati a ricavare metalli grezzi non ferrosi da minerali, nonche
 ae) Sistemi di ricarica artificiale delle acque freatiche in cui il volume annuale dell'acqua ricaricata sia superiore a 10 milioni di metri cubi.
 
 af) Opere per il trasferimento di risorse idriche tra bacini imbriferi inteso a prevenire un'eventuale penuria di acqua, per un volume di acque trasferite superiore a 100 milioni di metri cubi all'anno. In tutti gli altri casi, opere per il trasferimento di risorse idriche tra bacini imbriferi con un'erogazione media pluriennale del bacino in questione superiore a 2000 milioni di metri cubi all'anno e per un volume di acque trasferite superiore al 5% di detta erogazione. In entrambi i casi sono esclusi i trasferimenti di acqua potabile convogliata in tubazioni.
+
+((af-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato.))
 
 ag) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
