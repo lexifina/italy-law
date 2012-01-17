@@ -1,8 +1,6 @@
 Art. 67-terdecies.
 
-((Pagamento del servizio fornito prima del recesso))
-
-((
+Pagamento del servizio fornito prima del recesso
 
 1.
 
@@ -26,14 +24,12 @@ Il fornitore non puo' esigere dal consumatore il pagamento di un importo in base
 
 4.
 
-Il fornitore e' tenuto a rimborsare al consumatore, entro quindici giorni, tutti gli importi da questo versatigli in conformita' del contratto a distanza, ad eccezione dell'importo di cui al comma 1. Il periodo decorre dal giorno in cui il fornitore riceve la comunicazione di recesso. L'impresa di assicurazione deve adempiere alle obbligazioni derivanti dal contratto, concernenti il periodo in cui il contratto medesimo ha avuto effetto.
+Il fornitore e' tenuto a rimborsare al consumatore, ((entro e non oltre trenta giorni)), tutti gli importi da questo versatigli in conformita' del contratto a distanza, ad eccezione dell'importo di cui al comma 1. Il periodo decorre dal giorno in cui il fornitore riceve la comunicazione di recesso. L'impresa di assicurazione deve adempiere alle obbligazioni derivanti dal contratto, concernenti il periodo in cui il contratto medesimo ha avuto effetto.
 
 5.
 
-Il consumatore paga al fornitore il corrispettivo di cui al comma 1 e gli restituisce qualsiasi bene o importo che abbia ricevuto da quest'ultimo entro quindici giorni dall'invio della comunicazione di recesso. Non sono ripetibili gli indennizzi e le somme eventualmente corrisposte dall'impresa agli assicurati e agli altri aventi diritto a prestazioni assicurative.
+Il consumatore paga al fornitore il corrispettivo di cui al comma 1 e gli restituisce qualsiasi bene o importo che abbia ricevuto da quest'ultimo ((entro e non oltre trenta giorni)) dall'invio della comunicazione di recesso. Non sono ripetibili gli indennizzi e le somme eventualmente corrisposte dall'impresa agli assicurati e agli altri aventi diritto a prestazioni assicurative.
 
 6.
 
 Per i finanziamenti diretti principalmente a permettere di acquistare o mantenere diritti di proprieta' su terreni o edifici esistenti o progettati, o di rinnovare o ristrutturare edifici, l'efficacia del recesso e' subordinata alla restituzione di cui al comma 5.
-
-))

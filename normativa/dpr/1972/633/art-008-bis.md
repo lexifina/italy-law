@@ -2,27 +2,25 @@ Art. 8-bis.
 
 Operazioni assimilate alle cessioni alla esportazione.
 
-Sono assimilate alle cessioni all'esportazione , se non comprese
+Sono assimilate alle cessioni all'esportazione , se non comprese nell'articolo 8:
 
-nell'articolo 8:
+a) le cessioni di navi ((adibite alla navigazione in alto mare e)) destinate all'esercizio di attivita' commerciali o della pesca ((nonche' le cessioni di navi adibite alla pesca costiera)) o ad operazioni di salvataggio o di assistenza in mare, ovvero alla demolizione, escluse le unita' da diporto di cui alla legge 11 febbraio 1971, n. 50;
 
-a) le cessioni di navi destinate all'esercizio di attivita' commerciali o della pesca o ad operazioni di salvataggio o di assistenza in mare, ovvero alla demolizione, escluse le unita' da
+((a-bis) le cessioni di navi di cui agli articoli 239 e 243 del codice dell'ordinamento militare, di cui al decreto legislativo 15 marzo 2010, n. 66)).
 
-diporto di cui alla legge 11 febbraio 1971, n. 50;
-
-b) le cessioni di navi e di aeromobili, compresi i satelliti, ad organi dello Stato ancorche' dotati di personalita' giuridica;
+b) le cessioni ((...)) di aeromobili, compresi i satelliti, ad organi dello Stato ancorche' dotati di personalita' giuridica;
 
 c) le cessioni di aeromobili destinati a imprese di navigazione aerea che effettuano prevalentemente trasporti internazionali;
 
-d) le cessioni di apparati motori e loro componenti e di parti di ricambio degli stessi e delle navi e degli aeromobili di cui alle lettere precedenti, le cessioni di beni destinati a loro dotazione di bordo e le forniture destinate al loro rifornimento e vettovagliamento, comprese le somministrazioni di alimenti e di bevande a bordo ed escluso, per le navi adibite alla pesca costiera locale, il vettovagliamento; (29)
+d) le cessioni di apparati motori e loro componenti e di parti di ricambio degli stessi e delle navi e degli aeromobili di cui alle lettere precedenti, le cessioni di beni destinati a loro dotazione di bordo e le forniture destinate al loro rifornimento e vettovagliamento, comprese le somministrazioni di alimenti e di bevande a bordo ed ((escluse, per le navi adibite alla pesca costiera, le provviste di bordo)); (29)
 
-e) le prestazioni di servizi, compreso l'uso di bacini di carenaggio, relativi alla costruzione, manutenzione, riparazione, modificazione, trasformazione, assiemaggio, allestimento, arredamento, locazione e noleggio delle navi e degli aeromobili di cui alle lettere a), b) e c), degli apparati motori e loro componenti e ricambi e delle dotazioni di bordo, nonche' le prestazioni di servizi relativi alla demolizione delle navi di cui alle lettere a) e
+e) le prestazioni di servizi, compreso l'uso di bacini di carenaggio, relativi alla costruzione, manutenzione, riparazione, modificazione, trasformazione, assiemaggio, allestimento, arredamento, locazione e noleggio delle navi e degli aeromobili (( di cui alle lettere a), a-bis), b) e c) )), degli apparati motori e loro componenti e ricambi e delle dotazioni di bordo, nonche' le prestazioni di servizi relativi alla demolizione delle navi (( di cui alle lettere a), a-bis) e b) )).
 
-b).
+((e-bis) le prestazioni di servizi diverse da quelle di cui alla lettera e) direttamente destinate a sopperire ai bisogni delle navi e degli aeromobili di cui alle lettere a), a-bis) e c) e del loro carico)).
 
-Le disposizioni ((...)) del secondo e terzo comma dell'articolo 8 si applicano, con riferimento all'ammontare complessivo dei corrispettivi delle operazioni indicate nel precedente comma, anche per gli acquisti di beni, diversi dai fabbricati e dalle aree edificabili, e di servizi fatti dai soggetti che effettuano le operazioni stesse nell'esercizio dell'attivita' propria dell'impresa.
+Le disposizioni del secondo e terzo comma dell'articolo 8 si applicano, con riferimento all'ammontare complessivo dei corrispettivi delle operazioni indicate nel precedente comma, anche per gli acquisti di beni, diversi dai fabbricati e dalle aree edificabili, e di servizi fatti dai soggetti che effettuano le operazioni stesse nell'esercizio dell'attivita' propria dell'impresa.
 
-((152))
+(152)
 
 (20) (21) (27)
 

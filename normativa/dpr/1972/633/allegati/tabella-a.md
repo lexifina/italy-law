@@ -484,7 +484,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 123-bis) NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248;
 
-123-ter) ((NUMERO SOPPRESSO DAL D.L. 29 NOVEMBRE 2008, N. 185, CONVERTITO CON MODIFICAZIONI DALLA L. 28 GENNAIO 2009, N. 2));
+123-ter) NUMERO SOPPRESSO DAL D.L. 29 NOVEMBRE 2008, N. 185, CONVERTITO CON MODIFICAZIONI DALLA L. 28 GENNAIO 2009, N. 2;
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -506,7 +506,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-septies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);
 
-127-octies) prestazioni dei servizi di assistenza per la stipula di accordi in deroga previsti dall'articolo 11, comma 2, del decreto- legge 11 luglio 1992, n. 333, convertito, con modificazioni, dalla legge 8 agosto 1992, n. 359, resi dalle organizzazioni della proprieta' edilizia e dei conduttori per il tramite delle loro organizzazioni provinciali;
+127-octies) ((NUMERO ABROGATO DALLA L. 15 DICEMBRE 2011, N. 217));
 
 127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90)
 

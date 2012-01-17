@@ -1,8 +1,6 @@
 Art. 67-duodecies.
 
-((Diritto di recesso))
-
-((
+Diritto di recesso
 
 1.
 
@@ -58,7 +56,7 @@ alle polizze di assicurazione viaggio e bagagli o alle analoghe polizze assicura
 
 c)
 
-ai contratti interamente eseguiti da entrambe le parti su esplicita richiesta scritta del consumatore prima che quest'ultimo eserciti il suo diritto di recesso, nonche' ai contratti di assicurazione obbligatoria della responsabilita' civile per i danni derivanti dalla circolazione dei veicoli a motore e dei natanti, per i quali si sia verificato l'evento assicurato;
+ai contratti interamente eseguiti da entrambe le parti su esplicita richiesta scritta del consumatore prima che quest'ultimo eserciti il suo diritto di recesso ((...));
 
 d)
 
@@ -75,5 +73,3 @@ Il presente articolo non si applica alla risoluzione dei contratti di credito di
 8.
 
 Se ad un contratto a distanza relativo ad un determinato servizio finanziario e' aggiunto un altro contratto a distanza riguardante servizi finanziari prestati da un fornitore o da un terzo sulla base di un accordo tra il terzo e il fornitore, questo contratto aggiuntivo e' risolto, senza alcuna penale, qualora il consumatore eserciti il suo diritto di recesso secondo le modalita' fissate dal presente articolo.
-
-))
