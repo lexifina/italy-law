@@ -2,9 +2,7 @@ Art. 146-bis
 
 (Partecipazione al dibattimento a distanza).
 
-1. Quando si procede per taluno dei delitti indicati nell'articolo 51, comma 3-bis, ((nonche' nell'articolo 407, comma 2, lettera a), n.
-
-4)) del codice, nei confronti di persona che si trova, a qualsiasi
+1. Quando si procede per taluno dei delitti indicati nell'articolo 51, comma 3-bis, nonche' nell'articolo 407, comma 2, lettera a), n. 4)) del codice, nei confronti di persona che si trova, a qualsiasi
 
 titolo, in stato di detenzione in carcere, la partecipazione al
 
@@ -24,11 +22,13 @@ c) LETTERA SOPPRESSA DAL D.L. 24 NOVEMBRE 2000, N. 341,
 
 CONVERTITO CON MODIFICAZIONI DALLA L. 19 GENNAIO 2001, N. 4.
 
-1-bis. Fuori dei casi previsti dal comma 1, la partecipazione al dibattimento avviene a distanza anche quando si procede nei confronti di detenuto al quale sono state applicate le misure di cui
+((1-bis. Fuori dai casi previsti dal comma 1, la partecipazione al dibattimento avviene a distanza anche quando si procede nei confronti di detenuto al quale sono state applicate le misure di cui all'articolo 41-bis, comma 2, della legge 26 luglio 1975, n. 354, e successive modificazioni, nonche', ove possibile, quando si deve udire, in qualita' di testimone, persona a qualunque titolo in stato di detenzione presso un istituto penitenziario, salvo, in
 
-all'articolo 41-bis, comma 2, della legge 26 luglio 1975, n. 354, e successive modificazioni.
+quest'ultimo caso, diversa motivata disposizione del giudice)).
 
-2. La partecipazione al dibattimento a distanza e' disposta, anche d'ufficio, dal presidente del tribunale o della corte di assise con decreto motivato emesso nella fase degli atti preliminari, ovvero dal giudice con ordinanza nel corso del dibattimento. Il decreto e'
+2. La partecipazione al dibattimento a distanza e' disposta, anche d'ufficio, dal presidente del tribunale o della corte di assise con decreto motivato emesso nella fase degli atti preliminari, ovvero dal
+
+giudice con ordinanza nel corso del dibattimento. Il decreto e'
 
 comunicato alle parti e ai difensori almeno dieci giorni prima
 
@@ -48,7 +48,9 @@ consultarsi riservatamente, per mezzo di strumenti tecnici idonei.
 
 equiparato all'aula di udienza.
 
-6. Un ausiliario abilitato ad assistere il giudice in udienza designato dal giudice o, in caso di urgenza, dal presidente e' presente nel luogo ove si trova l'imputato e ne attesta l'identita' dando atto che non sono posti impedimenti o limitazioni all'esercizio dei diritti e delle facolta' a lui spettanti. Egli da' atto altresi' della osservanza delle disposizioni di cui al comma 3 ed al secondo periodo del comma 4 nonche', se ha luogo l'esame, delle cautele adottate per assicurarne la regolarita' con riferimento al luogo ove si trova. A tal fine interpella, ove occorra, l'imputato ed il suo difensore. Durante il tempo del dibattimento in cui non si procede ad esame dell'imputato il giudice o, in caso di urgenza, il presidente, puo' designare ad essere presente nel luogo ove si trova l'imputato, in vece dell'ausiliario, un ufficiale di polizia giudiziaria scelto tra coloro che non svolgono, ne' hanno svolto, attivita' di investigazione o di protezione con riferimento all'imputato o ai fatti a lui riferiti. Delle operazioni svolte l'ausiliario o
+6. Un ausiliario abilitato ad assistere il giudice in udienza designato dal giudice o, in caso di urgenza, dal presidente e' presente nel luogo ove si trova l'imputato e ne attesta l'identita' dando atto che non sono posti impedimenti o limitazioni all'esercizio dei diritti e delle facolta' a lui spettanti. Egli da' atto altresi' della osservanza delle disposizioni di cui al comma 3 ed al secondo periodo del comma 4 nonche', se ha luogo l'esame, delle cautele adottate per assicurarne la regolarita' con riferimento al luogo ove si trova. A tal fine interpella, ove occorra, l'imputato ed il suo difensore. Durante il tempo del dibattimento in cui non si procede ad esame dell'imputato il giudice o, in caso di urgenza, il presidente, puo' designare ad essere presente nel luogo ove si trova l'imputato, in vece dell'ausiliario, un ufficiale di polizia giudiziaria scelto tra coloro che non svolgono, ne' hanno svolto, attivita' di investigazione o di protezione con riferimento all'imputato o ai
+
+fatti a lui riferiti. Delle operazioni svolte l'ausiliario o
 
 l'ufficiale di polizia giudiziaria redigono verbale a norma
 
