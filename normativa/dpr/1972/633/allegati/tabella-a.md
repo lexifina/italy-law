@@ -506,7 +506,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-septies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);
 
-127-octies) ((NUMERO ABROGATO DALLA L. 15 DICEMBRE 2011, N. 217));
+127-octies) NUMERO ABROGATO DALLA L. 15 DICEMBRE 2011, N. 217;
 
 127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90)
 
@@ -520,9 +520,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;(69)
 
-127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto, nonche' prestazioni di gestione di impianti di fognatura e depurazione; (90) 127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari; (90)
+127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto, nonche' prestazioni di gestione di impianti di fognatura e depurazione; (90) 127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari. (90)
 
-127-duodevicies) locazioni di immobili di civile abitazione effettuate in esecuzione di programmi di edilizia abitativa convenzionata dalle imprese che li hanno costruiti o che hanno realizzato sugli stessi interventi di cui all'articolo 31, primo comma, lettere c), d) ed e), della legge 5 agosto 1978, n. 457.
+((127-duodevicies) locazioni di immobili di civile abitazione effettuate in esecuzione di programmi di edilizia abitativa convenzionata dalle imprese che li hanno costruiti o che hanno realizzato sugli stessi interventi di cui all'articolo 31, primo comma, lettere c), d) ed e), della legge 5 agosto 1978, n. 457; locazioni di fabbricati di civile abitazione destinati ad alloggi sociali come definiti dal decreto del Ministro delle infrastrutture e dei trasporti 22 aprile 2008, pubblicato nella Gazzetta Ufficiale n. 146 del 24 giugno 2008)).
 
 (58)
 
