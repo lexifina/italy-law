@@ -1,8 +1,6 @@
 Articolo 216-bis
 
-(( (Oli usati) ))
-
-((
+(Oli usati)
 
 1.
 
@@ -44,10 +42,8 @@ Ai fini di cui al comma 5, il Ministro dell'ambiente e della tutela del territor
 
 7.
 
-Con uno o piu' regolamenti del Ministro dell'ambiente e della tutela del territorio e del mare da adottarsi, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, di concerto con il Ministro dello sviluppo economico, entro centottanta giorni dalla data di entrata in vigore della presente disposizione, sono definite le norme tecniche per la gestione di oli usati in conformita' a quanto disposto dal presente articolo.
+Con uno o piu' regolamenti del Ministro dell'ambiente e della tutela del territorio e del mare da adottarsi, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, di concerto con il Ministro dello sviluppo economico, entro centottanta giorni dalla data di entrata in vigore della presente disposizione, sono definite le norme tecniche per la gestione di oli usati in conformita' a quanto disposto dal presente articolo.((Nelle more dell'emanazione del decreto di cui al primo periodo, le autorita' competenti possono autorizzare, nel rispetto della normativa dell'Unione europea, le operazioni di rigenerazione degli oli usati anche in deroga all'allegato A, tabella 3, del decreto ministeriale 16 maggio 1996, n. 392, fermi restando i limiti stabiliti dalla predetta tabella in relazione al parametro PCB/PCT.))
 
 8.
 
 I composti usati fluidi o liquidi solo parzialmente formati di olio minerale o sintetico, compresi i residui oleosi di cisterna, i miscugli di acqua e olio, le emulsioni ed altre miscele oleose sono soggette alla disciplina sugli oli usati.
-
-))

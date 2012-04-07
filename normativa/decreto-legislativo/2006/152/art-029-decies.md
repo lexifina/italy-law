@@ -1,12 +1,10 @@
 Articolo 29-decies
 
-((Rispetto delle condizioni dell'autorizzazione integrata ambientale ))
-
-((
+Rispetto delle condizioni dell'autorizzazione integrata ambientale
 
 1.
 
-Il gestore, prima di dare attuazione a quanto previsto dall'autorizzazione integrata ambientale, ne da' comunicazione all'autorita' competente.
+Il gestore, prima di dare attuazione a quanto previsto dall'autorizzazione integrata ambientale, ne da' comunicazione all'autorita' competente. ((Per gli impianti localizzati in mare, l'Istituto superiore per la protezione e la ricerca ambientale esegue i controlli di cui al comma 3, coordinandosi con gli uffici di vigilanza del Ministero dello sviluppo economico.))
 
 2.
 
@@ -71,5 +69,3 @@ In caso di inosservanza delle prescrizioni autorizzatorie, l'autorita' competent
 11.
 
 L'Istituto Superiore per la Protezione e la Ricerca ambientale esegue i controlli di cui al comma 3 anche avvalendosi delle agenzie regionali e provinciali per la protezione dell'ambiente territorialmente competenti, nel rispetto di quanto disposto all'articolo 03, comma 5, del decreto-legge 4 dicembre 1993, n. 496, convertito, con modificazioni, dalla legge 21 gennaio 1994, n. 61.
-
-))
