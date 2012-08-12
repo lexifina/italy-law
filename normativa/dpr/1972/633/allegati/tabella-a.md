@@ -168,7 +168,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;(62)
 
-21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
+21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota;(65)
 
 21-bis) costruzioni rurali destinate ad uso abitativo del proprietario del terreno o di altri addetti alle coltivazioni dello stesso o all'allevamento del bestiame e alle attivita' connesse, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione, sempre che ricorrano le condizioni di cui all'articolo 9, comma 3, lettere c) ed e), del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133;
 
@@ -176,7 +176,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 23) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984; (69)
+24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984;(69)
 
 25) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -522,7 +522,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, previste dall'articolo 6, comma 1, lettere d), l) e m), del decreto legislativo 5 febbraio 1997, n. 22, di rifiuti urbani di cui all'articolo 7, comma 2, e di rifiuti speciali di cui all'articolo 7, comma 3, lettera g), del medesimo decreto, nonche' prestazioni di gestione di impianti di fognatura e depurazione; (90) 127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari. (90)
 
-((127-duodevicies) locazioni di immobili di civile abitazione effettuate in esecuzione di programmi di edilizia abitativa convenzionata dalle imprese che li hanno costruiti o che hanno realizzato sugli stessi interventi di cui all'articolo 31, primo comma, lettere c), d) ed e), della legge 5 agosto 1978, n. 457; locazioni di fabbricati di civile abitazione destinati ad alloggi sociali come definiti dal decreto del Ministro delle infrastrutture e dei trasporti 22 aprile 2008, pubblicato nella Gazzetta Ufficiale n. 146 del 24 giugno 2008)).
+((127-duodevicies) locazioni di fabbricati abitativi effettuate dalle imprese costruttrici degli stessi o dalle imprese che vi hanno eseguito gli interventi di cui all'articolo 3, comma 1, lettere c), d) ed f), del Testo Unico dell'edilizia di cui al decreto del Presidente della Repubblica 6 giugno 2001, n. 380, e locazioni di fabbricati abitativi destinati ad alloggi sociali come definiti dal decreto del Ministro delle infrastrutture 22 aprile 2008, pubblicato nella Gazzetta Ufficiale n. 146 del 24 giugno 2008)).
 
 (58)
 

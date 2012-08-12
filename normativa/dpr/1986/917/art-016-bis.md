@@ -1,26 +1,54 @@
 Art. 16-bis.
 
-(( (Detrazione delle spese per interventi di recupero del patrimonio edilizio e di riqualificazione energetica degli edifici) ))
+(Detrazione delle spese per interventi di recupero del patrimonio edilizio e di riqualificazione energetica degli edifici)
 
-((1. Dall'imposta lorda si detrae un importo pari al 36 per cento delle spese documentate, fino ad un ammontare complessivo delle stesse non superiore a 48.000 euro per unita' immobiliare, sostenute ed effettivamente rimaste a carico dei contribuenti che possiedono o detengono, sulla base di un titolo idoneo, l'immobile sul quale sono effettuati gli interventi:
+1.
 
-a) di cui alle lett. a) b), c) e d) dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle parti comuni di edificio residenziale di cui all'articolo 1117 del codice civile;
+Dall'imposta lorda si detrae un importo pari al 36 per cento delle spese documentate, fino ad un ammontare complessivo delle stesse non superiore a 48.000 euro per unita' immobiliare, sostenute ed effettivamente rimaste a carico dei contribuenti che possiedono o detengono, sulla base di un titolo idoneo, l'immobile sul quale sono effettuati gli interventi:
 
-b) di cui alle lettere b),c) ed) dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle singole unita' immobiliari residenziali di qualsiasi categoria catastale, anche rurali, e sulle loro pertinenze;
+a)
+
+di cui alle lett. a) b), c) e d) dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle parti comuni di edificio residenziale di cui all'articolo 1117 del codice civile;
+
+b)
+
+di cui alle lettere b),
+
+c)
+
+e
+
+d)
+
+dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, effettuati sulle singole unita' immobiliari residenziali di qualsiasi categoria catastale, anche rurali, e sulle loro pertinenze;
 
 c) necessari alla ricostruzione o al ripristino dell'immobile danneggiato a seguito di eventi calamitosi, ancorche' non rientranti nelle categorie di cui alle lettere a) e b) del presente comma, sempreche' sia stato dichiarato lo stato di emergenza, anche anteriormente alla data di entrata in vigore della presente disposizione;
 
 d) relativi alla realizzazione di autorimesse o posti auto pertinenziali anche a proprieta' comune;
 
-e) finalizzati alla eliminazione delle barriere architettoniche, aventi ad oggetto ascensori e montacarichi, alla realizzazione di ogni strumento che, attraverso la comunicazione, la robotica e ogni altro mezzo di tecnologia piu' avanzata, sia adatto a favorire la mobilita' interna ed esterna all'abitazione per le persone portatrici di handicap in situazione di gravita', ai sensi dell'articolo 3, comma 3, della legge 5 febbraio 1992, n. 104;
+e)
 
-f) relativi all'adozione di misure finalizzate a prevenire il rischio del compimento di atti illeciti da parte di terzi;
+finalizzati alla eliminazione delle barriere architettoniche, aventi ad oggetto ascensori e montacarichi, alla realizzazione di ogni strumento che, attraverso la comunicazione, la robotica e ogni altro mezzo di tecnologia piu' avanzata, sia adatto a favorire la mobilita' interna ed esterna all'abitazione per le persone portatrici di handicap in situazione di gravita', ai sensi dell'articolo 3, comma 3, della legge 5 febbraio 1992, n. 104;
 
-g) relativi alla realizzazione di opere finalizzate alla cablatura degli edifici, al contenimento dell'inquinamento acustico;
+f)
 
-h) relativi alla realizzazione di opere finalizzate al conseguimento di risparmi energetici con particolare riguardo all'installazione di impianti basati sull'impiego delle fonti rinnovabili di energia. Le predette opere possono essere realizzate anche in assenza di opere edilizie propriamente dette, acquisendo idonea documentazione attestante il conseguimento di risparmi energetici in applicazione della normativa vigente in materia; ((147))
+relativi all'adozione di misure finalizzate a prevenire il rischio del compimento di atti illeciti da parte di terzi;
 
-((152))
+g)
+
+relativi alla realizzazione di opere finalizzate alla cablatura degli edifici, al contenimento dell'inquinamento acustico;
+
+h)
+
+relativi alla realizzazione di opere finalizzate al conseguimento di risparmi energetici con particolare riguardo all'installazione di impianti basati sull'impiego delle fonti rinnovabili di energia. Le predette opere possono essere realizzate anche in assenza di opere edilizie propriamente dette, acquisendo idonea documentazione attestante il conseguimento di risparmi energetici in applicazione della normativa vigente in materia; (147) (152)
+
+i)
+
+relativi all'adozione di misure antisismiche con particolare riguardo all'esecuzione di opere per la messa in sicurezza statica, in particolare sulle parti strutturali, per la redazione della documentazione obbligatoria atta a comprovare la sicurezza statica del patrimonio edilizio, nonche' per la realizzazione degli interventi necessari al rilascio della suddetta documentazione. Gli interventi relativi all'adozione di misure antisismiche e all'esecuzione di opere per la messa in sicurezza statica devono essere realizzati sulle parti strutturali degli edifici o complessi di edifici collegati strutturalmente e comprendere interi edifici e, ove riguardino i centri storici, devono essere eseguiti sulla base di progetti unitari e non su singole unita' immobiliari;
+
+l)
+
+di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. ((152))
 
 2.
 
@@ -56,7 +84,7 @@ Si applicano le disposizioni di cui al decreto del Ministro delle finanze di con
 
 10.
 
-Con successivo decreto del Ministro dell'economia e delle finanze possono essere stabilite ulteriori modalita' di attuazione delle disposizioni di cui al presente articolo.))
+Con successivo decreto del Ministro dell'economia e delle finanze possono essere stabilite ulteriori modalita' di attuazione delle disposizioni di cui al presente articolo.
 
 -----------
 
@@ -75,3 +103,5 @@ Il D.L. 6 dicembre 2011, n. 201, convertito con modificazioni dalla L. 22 dicemb
 AGGIORNAMENTO (152)
 
 Il D.L. 6 dicembre 2011, n. 201, convertito con modificazioni dalla L. 22 dicembre 2011, n. 214, come modificato dal D.L. 22 giugno 2012, n. 83, convertito con modificazioni dalla L. 7 agosto 2012, n. 134, non prevede piu' (con l'art. 4, comma 4) che la detrazione prevista dal comma 1, lettera h) del presente articolo si applichi alle spese effettuate a decorrere dal 1° gennaio 2013.
+
+Il D.L. 22 giugno 2012, n. 83, convertito, con modificazioni, dalla L. 7 agosto 2012, n. 134, ha disposto (con l'art. 11, comma 1) che "Per le spese documentate, sostenute dalla data di entrata in vigore del presente decreto e fino al 30 giugno 2013, relative agli interventi di cui all'articolo 16-bis, comma 1 del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, spetta una detrazione dall'imposta lorda pari al 50 per cento, fino ad un ammontare complessivo delle stesse non superiore a 96.000 euro per unita' immobiliare. Restano ferme le ulteriori disposizioni contenute nel citato articolo 16-bis".
