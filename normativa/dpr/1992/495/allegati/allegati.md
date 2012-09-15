@@ -34,7 +34,7 @@ Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
-(6)
+(6) ((42))
 
 TITOLO III
 
@@ -288,7 +288,7 @@ Segue
 
 ------------------------------------------------------------------
 
-TABELLA III 2 ART. 250 -CARATTERI PER LE TARGHE DEI CICLOMOTORI
+TABELLA III 2 ART. 250 - CARATTERI PER LE TARGHE DEI CICLOMOTORI
 
 Parte di provvedimento in formato grafico
 
@@ -342,7 +342,7 @@ ___________________________________________________________________ |ESAMI DI ID
 
 | DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita' | | |della professione |
 
-|o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida| | | |
+|o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida | | | |
 
 |di filoveicoli (Art.| |Architetto |Diploma di Laurea | |118 CdS, Comma 1), | |Direttore |in Architettura | |per il rilascio del | | |ed abilitazione | |certificato di | | |all'esercizio | |abilitazione al cari| | |della professione | |co ed allo scarico |_________|_________________|__________________| |delle merci pericolo| | | | |se (Art. 168 CdS, | | | | |Comma 2). | |Ingegnere |Diploma di Laurea | | | | |in Ingegneria ed | | | | |abilitazione | | | | |all'esercizio | | | | |della professione | | | VII |_________________|__________________| | | | | | | | |Architetto |Diploma di Laurea | | | | |in Architettura | | | | |ed abilitazione | | | | |all'esercizio | | | | |della professione | |____________________|_________|_________________|__________________| | | | |Diploma di Laurea | |Esami per la patente|DIRIGENTI| |o di istruzione | |di guida delle |AMM.VI | |Secondaria di | |categorie A e B | | |secondo grado. | |(Art. 116 CdS, Comma| | |Abilitazione agli | |3) e relativi esami | | |esami di idoneita' |
 
@@ -428,17 +428,11 @@ ___________________________________________________________________ | | | | | CO
 
 |___________________________________________________________________|
 
-Modello IV 4 Art. 331
-
-_____________________________________________________________________ COMUNICAZIONE
-
 Modello IV 5 Art. 331
 
 CERTIFICATO MEDICO
 
-___________________________________________________________________
-
-| _________ | | |Marca | | | |da bollo | CERTIFICATO MEDICO | | |annullata| | | |L. 15000 | per ............................ (1) della patente di| | |_________| guida | | _______________ ___ ___ ___ ___ ___ | | | | della categoria | A | B | C | D | E | (2) | | | Foto 35x42 mm | |___|___|___|___|___| | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | medico che | | | | rilascia il | | | | documento (3) | | | | | | | |_______________| | | | | Si certifica che il signor. ..................................... | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | _________________________________________________________________ | | Non presenta sintomi che lo rivelino fare abuso di bevande | | alcooliche od essere in stato di dipendenza da sostanze | | stupefacenti, psicotrope o che comunque alterino lo stato psico- | | fisico della persona. | | E' esente da anomalie della conformazione o dello sviluppo |
+___________________________________________________________________ | _________ | | |Marca | | | |da bollo | CERTIFICATO MEDICO | | |annullata| | | |L. 15000 | per ............................ (1) della patente di| | |_________| guida | | _______________ ___ ___ ___ ___ ___ | | | | della categoria | A | B | C | D | E | (2) | | | Foto 35x42 mm | |___|___|___|___|___| | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | medico che | | | | rilascia il | | | | documento (3) | | | | | | | |_______________| | | | | Si certifica che il signor. ..................................... | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | _________________________________________________________________ | | Non presenta sintomi che lo rivelino fare abuso di bevande | | alcooliche od essere in stato di dipendenza da sostanze | | stupefacenti, psicotrope o che comunque alterino lo stato psico- | | fisico della persona. | | E' esente da anomalie della conformazione o dello sviluppo |
 
 | somatico, e da malattie fisiche o psichiche, deficienze organiche | | o minorazioni anatomiche e/o funzionali che possono comunque | | pregiudicare la sicurezza della guida di quei determinati tipi di | | veicoli ai quali la patente abilita. | | _________________________________________________________________ | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (4) protesi acustica | | senza | | monoaurale | | ----------- (4) | | binaurale | | | | a destra a ........... m a sinistra ............. m | | | | _________________________________________________________________ | | | | possiede tempi di reazione a stimoli semplici (misura in decili) | | | | stimoli luminosi rapidita'........... regolarita'....... |
 
@@ -472,7 +466,7 @@ ___________________________________________________________________ | _________ 
 
 | | | (misura in decili) acustici rapidita'....... regolarita'....... |
 
-| | | a stimoli multipli, a scelta, sufficientemente rapidi | | anche agli effetti del __________________ (2) e | | comportamento in situazione insufficientemente regolari| | sperimentale di allarme | | | | _________________________________________________________________ | | | | presenta reazioni della personalita' normali - inadeguate(2) |
+| | | a stimoli multipli, a scelta, sufficientemente rapidi | | anche agli effetti del __________________ (2) e | | comportamento in situazione insufficientemente regolari| | sperimentale di allarme | | | | _________________________________________________________________ | | | | presenta reazioni della personalita' normali - inadeguate(2)|
 
 | _________________________________________________________________ | | ___ ___ | | presenta minorazioni | | (3) ascrivibili alla | | (4) | | invalidanti |___| classe |___| | | | | osservazioni .................................................... | | | | _________________________________________________________________ | | | | e' idoneo |
 
@@ -494,7 +488,7 @@ TITOLO V
 
 Parte di provvedimento in formato grafico
 
-(6)
+(6) ((42))
 
 TITOLO VI
 
@@ -514,67 +508,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€((79,84))
+€79,84
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€((159,69))
+€159,69
 
 C
 
 Come al punto A per gare fuori programma
 
-€((159,69))
+€159,69
 
 D
 
 Come al punto B per gare fuori programma
 
-€((319,38))
+€319,38
 
 E
 
 Approvazione dispositivi segnaletici
 
-€((399,22))
+€399,22
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€((199,61))
+€199,61
 
 G
 
 Omologazione dispositivi segnaletici
 
-€((798,44))
+€798,44
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€((399,22))
+€399,22
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((798,44))
+€798,44
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((798,44))
+€798,44
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€((798,44))
+€798,44
 
 N
 
@@ -586,15 +580,15 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€((399,22))
+€399,22
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€((1.197,66))
+€1.197,66
 
-(3)(7)(16)(22)(25)(30)(35)(39)((40))
+(3)(7)(16)(22)(25)(30)(35)(39)(40)
 
 --------------
 
@@ -995,3 +989,17 @@ Il Decreto 23 aprile 2009 (in G.U. 22/09/2009, n. 220) ha disposto (con l'art. 1
 AGGIORNAMENTO (40)
 
 Il Decreto 27 dicembre 2010 (in G.U. 11/02/2011, n. 34), ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata successivamente al 31 dicembre 2010".
+
+-------------
+
+AGGIORNAMENTO (42)
+
+Il D.P.R. 30 luglio 2012, n. 151 ha disposto:
+
+- (con l'art. 2, comma 1) che gli allegati al titolo II del presente decreto sono modificati come segue:
+
+Parte di provvedimento in formato grafico
+
+- (con l'art. 2, comma 2) che gli allegati al titolo V del presente decreto sono modificati come segue:
+
+Parte di provvedimento in formato grafico
