@@ -48,7 +48,7 @@ relativi all'adozione di misure antisismiche con particolare riguardo all'esecuz
 
 l)
 
-di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. ((152))
+di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) ((155))
 
 2.
 
@@ -105,3 +105,9 @@ AGGIORNAMENTO (152)
 Il D.L. 6 dicembre 2011, n. 201, convertito con modificazioni dalla L. 22 dicembre 2011, n. 214, come modificato dal D.L. 22 giugno 2012, n. 83, convertito con modificazioni dalla L. 7 agosto 2012, n. 134, non prevede piu' (con l'art. 4, comma 4) che la detrazione prevista dal comma 1, lettera h) del presente articolo si applichi alle spese effettuate a decorrere dal 1° gennaio 2013.
 
 Il D.L. 22 giugno 2012, n. 83, convertito, con modificazioni, dalla L. 7 agosto 2012, n. 134, ha disposto (con l'art. 11, comma 1) che "Per le spese documentate, sostenute dalla data di entrata in vigore del presente decreto e fino al 30 giugno 2013, relative agli interventi di cui all'articolo 16-bis, comma 1 del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, spetta una detrazione dall'imposta lorda pari al 50 per cento, fino ad un ammontare complessivo delle stesse non superiore a 96.000 euro per unita' immobiliare. Restano ferme le ulteriori disposizioni contenute nel citato articolo 16-bis".
+
+-------------
+
+AGGIORNAMENTO (155)
+
+Il D.L. 10 ottobre 2012, n. 174, convertito con modificazioni dalla L. 7 dicembre 2012, n. 213, ha disposto (con l'art. 11, comma 13-ter) che "Al fine di garantire la corretta applicazione delle agevolazioni di cui all'articolo 16-bis, comma 1, del testo unico di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n.917, e di cui all'articolo 11, comma 1, del decreto-legge 22 giugno 2012, n. 83, convertito, con modificazioni, dalla legge 7 agosto 2012, n. 134, le citate norme si interpretano nel senso che esse sono applicabili anche ai soggetti danneggiati dagli eventi sismici del 20 e 29 maggio 2012, beneficiari del contributo di cui all'articolo 1, comma 3, del decreto del Presidente del Consiglio dei ministri 4 luglio 2012, pubblicato nella Gazzetta Ufficiale n. 156 del 6 luglio 2012, relativamente alla quota delle spese di ricostruzione sostenuta dai medesimi".
