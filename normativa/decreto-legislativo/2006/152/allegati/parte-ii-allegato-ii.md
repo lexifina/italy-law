@@ -30,6 +30,10 @@ Progetti di competenza statale
 
 4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri".
 
+((4-bis) Elettrodotti aerei per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri, facenti parte della rete elettrica di trasmissione nazionale;
+
+4-ter) Elettrodotti aerei esterni per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 Km, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20)).
+
 5) Acciaierie integrate di prima fusione della ghisa e dell'acciaio.
 
 6) Impianti chimici integrati, ossia impianti per la produzione su scala industriale, mediante processi di trasformazione chimica, di sostanze, in cui si trovano affiancate varie unita' produttive funzionalmente connesse tra di loro:
@@ -104,7 +108,7 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 7-bis) Impianti eolici per la produzione di energia elettrica ubicati in mare (28)
 
-((7-ter) Attivita' di esplorazione in mare e sulla terraferma per lo stoccaggio geologico di biossido di carbonio a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico.))
+7-ter) Attivita' di esplorazione in mare e sulla terraferma per lo stoccaggio geologico di biossido di carbonio a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico.
 
 8) Stoccaggio:
 
@@ -118,11 +122,11 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 - di prodotti combustibili solidi con capacita' complessiva superiore a 150.000 t.
 
-((9) Condutture di diametro superiore a 800 mm e di lunghezza superiore a 40 km;
+9) Condutture di diametro superiore a 800 mm e di lunghezza superiore a 40 km;
 
 per il trasporto di gas, petrolio e prodotti chimici, e;
 
-per il trasporto dei flussi di biossido di carbonio (CO2 ) ai fini dello stoccaggio geologico, comprese le relative stazioni di spinta intermedie.))
+per il trasporto dei flussi di biossido di carbonio (CO2 ) ai fini dello stoccaggio geologico, comprese le relative stazioni di spinta intermedie.
 
 10) Opere relative a
 
@@ -158,9 +162,9 @@ destinati a trattenere, regolare o accumulare le acque a fini energetici in modo
 
 17) Stoccaggio di gas combustibile e di CO2 in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi.
 
-((17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari
+17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari
 
-ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;))
+ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 
