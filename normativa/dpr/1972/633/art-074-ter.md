@@ -38,9 +38,11 @@ Se le operazioni sono effettuate tramite intermediari, la fattura puo' essere em
 
 8.
 
-Le agenzie organizzatrici per le prestazioni di intermediazione emettono una fattura riepilogativa mensile per le provvigioni corrisposte a ciascun intermediario, da annotare nei registri di cui agli articoli 23 e 25 entro il mese successivo, inviandone copia, ai sensi e per gli effetti previsti dal primo comma, secondo periodo, dell'articolo 21, al rappresentante, il quale le annota ai sensi dell'articolo 23 senza la contabilizzazione della relativa imposta.
+Le agenzie organizzatrici per le prestazioni di intermediazione emettono una fattura riepilogativa mensile per le provvigioni corrisposte a ciascun intermediario, da annotare nei registri di cui agli articoli 23 e 25 entro il mese successivo, inviandone copia, ai sensi e per gli effetti previsti ((dall'articolo 21, comma 1, quarto periodo)), al rappresentante, il quale le annota ai sensi dell'articolo 23 senza la contabilizzazione della relativa imposta.((144))
 
-((8-bis. Le agenzie di viaggi e turismo possono, per le prestazioni di organizzazione di convegni, congressi e simili, applicare il regime ordinario dell'imposta. In tali casi le agenzie di viaggi e turismo possono detrarre l'imposta dovuta o versata per i servizi da esse acquistati dai loro fornitori, se si tratta di operazioni effettuate a diretto vantaggio del cliente. Il diritto alla detrazione sorge nel momento in cui diventa esigibile l'imposta per la prestazione in relazione alla quale le agenzie di viaggi e turismo optano per il regime ordinario dell'imposta. Qualora applichino sia il regime ordinario dell'imposta sia il regime speciale d'imposizione sul margine, le agenzie di viaggi e turismo devono registrare separatamente nella propria contabilita' le operazioni che rientrano in ciascuno di tali regimi))
+8-bis.
+
+Le agenzie di viaggi e turismo possono, per le prestazioni di organizzazione di convegni, congressi e simili, applicare il regime ordinario dell'imposta. In tali casi le agenzie di viaggi e turismo possono detrarre l'imposta dovuta o versata per i servizi da esse acquistati dai loro fornitori, se si tratta di operazioni effettuate a diretto vantaggio del cliente. Il diritto alla detrazione sorge nel momento in cui diventa esigibile l'imposta per la prestazione in relazione alla quale le agenzie di viaggi e turismo optano per il regime ordinario dell'imposta. Qualora applichino sia il regime ordinario dell'imposta sia il regime speciale d'imposizione sul margine, le agenzie di viaggi e turismo devono registrare separatamente nella propria contabilita' le operazioni che rientrano in ciascuno di tali regimi.
 
 9.
 
@@ -51,3 +53,9 @@ Con decreto del Ministro delle finanze, da adottare ai sensi dell'articolo 17, c
 AGGIORNAMENTO (79)
 
 Il D. Lgs. 23 marzo 1998, n.56 ha disposto (con l'art. 7, comma 1) che le modifiche al presente articolo hanno effetto a decorrere dal 1 gennaio 1998.
+
+--------------
+
+AGGIORNAMENTO (144)
+
+La L. 24 dicembre 2012, n. 228 ha disposto (con l'art. 1, comma 335) che la presente modifica si applica alle operazioni effettuate a partire dal 1° gennaio 2013.
