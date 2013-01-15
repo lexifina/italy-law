@@ -1,8 +1,6 @@
 Art. 186-bis.
 
-(( (Guida sotto l'influenza dell'alcool per conducenti di eta' inferiore a ventuno anni, per i neo-patentati e per chi esercita professionalmente l'attivita' di trasporto di persone o di cose). ))
-
-((
+Guida sotto l'influenza dell'alcool per conducenti di eta' inferiore a ventuno anni, per i neo-patentati e per chi esercita professionalmente l'attivita' di trasporto di persone o di cose).
 
 1.
 
@@ -26,7 +24,7 @@ i conducenti di autoveicoli di massa complessiva a pieno carico superiore a 3,5 
 
 2.
 
-I conducenti di cui al comma 1 che guidino dopo aver assunto bevande alcoliche e sotto l'influenza di queste sono puniti con la sanzione amministrativa del pagamento di una somma da euro 155 a euro 624, qualora sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a O (zero) e non superiore a 0,5 grammi per litro (gli). Nel caso in cui il conducente, nelle condizioni di cui al periodo precedente, provochi un incidente, le sanzioni di cui al medesimo periodo sono raddoppiate.
+I conducenti di cui al comma 1 che guidino dopo aver assunto bevande alcoliche e sotto l'influenza di queste sono puniti con la sanzione amministrativa del pagamento di una somma ((da € 163 a € 658)), qualora sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a O (zero) e non superiore a 0,5 grammi per litro (gli). Nel caso in cui il conducente, nelle condizioni di cui al periodo precedente, provochi un incidente, le sanzioni di cui al medesimo periodo sono raddoppiate. ((114))
 
 3.
 
@@ -44,4 +42,12 @@ La patente di guida e' sempre revocata, ai sensi del capo II, sezione II, del ti
 
 Si applicano le disposizioni di cui ai commi da 3 a 6, 8 e 9 dell'articolo 186. Salvo che il fatto costituisca piu' grave reato, in caso di rifiuto dell'accertamento di cui ai commi 3, 4 o 5 dell'articolo 186, il conducente e' punito con le pene previste dal comma 2, lettera c), del medesimo articolo, aumentate da un terzo alla meta'. La condanna per il reato di cui al periodo precedente comporta la sanzione amministrativa accessoria della sospensione della patente di guida per un periodo da sei mesi a due anni e della confisca del veicolo con le stesse modalita' e procedure previste dal citato articolo 186, comma 2, lettera c), salvo che il veicolo appartenga a persona estranea al reato. Se il veicolo appartiene a persona estranea al reato, la durata della sospensione della patente di guida e' raddoppiata. Con l'ordinanza con la quale e' disposta la sospensione della patente di guida, il prefetto ordina che il conducente si sottoponga a visita medica secondo le disposizioni del comma 8 del citato articolo 186. Se il fatto e' commesso da soggetto gia' condannato nei due anni precedenti per il medesimo reato, e' sempre disposta la sanzione amministrativa accessoria della revoca della patente di guida ai sensi del capo II, sezione II, del titolo VI.
 
-7. Il conducente di eta' inferiore a diciotto anni, per il quale sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a O (zero) e non superiore a 0,5 grammi per litro (g/1), non puo' conseguire la patente di guida di categoria B prima del compimento del diciannovesimo anno di eta'. Il conducente di eta' inferiore a diciotto anni, per il quale sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a 0,5 grammi per litro (g/l), non puo' conseguire la patente di guida di categoria B prima del compimento del ventunesimo anno di eta'". Il conducente di eta' inferiore a diciotto anni, per il quale sia stato accertatoun valore corrispondente ad un tasso alcolemico superiore a 0,5 grammi per litro (g/l), non puo' conseguire la patente di guida di categoria B prima del compimento del ventunesimo anno di eta'))
+7.
+
+Il conducente di eta' inferiore a diciotto anni, per il quale sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a O (zero) e non superiore a 0,5 grammi per litro (g/1), non puo' conseguire la patente di guida di categoria B prima del compimento del diciannovesimo anno di eta'. Il conducente di eta' inferiore a diciotto anni, per il quale sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a 0,5 grammi per litro (g/l), non puo' conseguire la patente di guida di categoria B prima del compimento del ventunesimo anno di eta'". Il conducente di eta' inferiore a diciotto anni, per il quale sia stato accertatoun valore corrispondente ad un tasso alcolemico superiore a 0,5 grammi per litro (g/l), non puo' conseguire la patente di guida di categoria B prima del compimento del ventunesimo anno di eta'.
+
+---------------
+
+AGGIORNAMENTO (114)
+
+Il Decreto 19 dicembre 2012 (in G.U. 31/12/2012, n. 303) ha disposto (con l'art. 1, comma 2) che la presente modifica avra' effetto a decorrere dal 1 gennaio 2013.
