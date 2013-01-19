@@ -1,8 +1,6 @@
 Art. 47-bis.
 
-(( (Sospensione di atti volti al recupero di aiuti di Stato e definizione delle relative controversie). ))
-
-((
+Sospensione di atti volti al recupero di aiuti di Stato e definizione delle relative controversie).
 
 1.
 
@@ -40,4 +38,10 @@ La sentenza e' depositata nella segreteria della Commissione tributaria provinci
 
 In caso di impugnazione della sentenza pronunciata sul ricorso avverso uno degli atti di cui al comma 1, tutti i termini del giudizio di appello davanti alla Commissione tributaria regionale, ad eccezione di quello stabilito per la proposizione del ricorso, sono ridotti alla meta'. Nel processo di appello le controversie relative agli atti di cui al comma 1 hanno priorita' assoluta nella trattazione. Si applicano le disposizioni di cui ai commi 4, terzo e quarto periodo, 5 e 6.
 
-))
+((40))
+
+-------------
+
+AGGIORNAMENTO (40)
+
+La L. 24 dicembre 2012, n. 234 ha disposto (con l'art. 61, comma 5) che "L'articolo 47-bis del decreto legislativo 31 dicembre 1992, n. 546, continua ad applicarsi ai soli giudizi in corso alla data di entrata in vigore della presente legge".
