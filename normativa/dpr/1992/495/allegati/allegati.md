@@ -34,7 +34,7 @@ Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
-(6) ((42))
+(6) (42)
 
 TITOLO III
 
@@ -466,7 +466,7 @@ ___________________________________________________________________ | _________ 
 
 | | | (misura in decili) acustici rapidita'....... regolarita'....... |
 
-| | | a stimoli multipli, a scelta, sufficientemente rapidi | | anche agli effetti del __________________ (2) e | | comportamento in situazione insufficientemente regolari| | sperimentale di allarme | | | | _________________________________________________________________ | | | | presenta reazioni della personalita' normali - inadeguate(2)|
+| | | a stimoli multipli, a scelta, sufficientemente rapidi | | anche agli effetti del __________________ (2) e | | comportamento in situazione insufficientemente regolari| | sperimentale di allarme | | | | _________________________________________________________________ | | | | presenta reazioni della personalita' normali - inadeguate(2) |
 
 | _________________________________________________________________ | | ___ ___ | | presenta minorazioni | | (3) ascrivibili alla | | (4) | | invalidanti |___| classe |___| | | | | osservazioni .................................................... | | | | _________________________________________________________________ | | | | e' idoneo |
 
@@ -488,7 +488,7 @@ TITOLO V
 
 Parte di provvedimento in formato grafico
 
-(6) ((42))
+(6) (42)
 
 TITOLO VI
 
@@ -508,67 +508,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€79,84
+€((84,44))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€159,69
+€((168,88))
 
 C
 
 Come al punto A per gare fuori programma
 
-€159,69
+€((168,88))
 
 D
 
 Come al punto B per gare fuori programma
 
-€319,38
+€((337,76))
 
 E
 
 Approvazione dispositivi segnaletici
 
-€399,22
+€((422,20))
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€199,61
+€((211,10))
 
 G
 
 Omologazione dispositivi segnaletici
 
-€798,44
+€((844,41))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€399,22
+€((422,20))
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€798,44
+€((844,41))
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€798,44
+€((844,41))
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€798,44
+€((844,41))
 
 N
 
@@ -580,15 +580,15 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€399,22
+€((422,20))
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€1.197,66
+€((1266,61))
 
-(3)(7)(16)(22)(25)(30)(35)(39)(40)
+(3)(7)(16)(22)(25)(30)(35)(39)(40)((45))
 
 --------------
 
@@ -946,8 +946,6 @@ AGGIORNAMENTO (24)
 
 Il D.P.R. 24 novembre 2001, n. 474 ha disposto (con l'art. 4, comma 1, lettera b)) che dalla data di entrata in vigore del medesimo D.P.R., sono abrogate le figure III 4/o, III 4/p, III 4/q e III 4/r degli allegati relativi al titolo III.
 
----------------
-
 AGGIORNAMENTO (25)
 
 Il Decreto 7 gennaio 2003 (in G.U. 24/03/2003, n. 69), ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata a decorrere dal 1 gennaio 2003".
@@ -1003,3 +1001,9 @@ Parte di provvedimento in formato grafico
 - (con l'art. 2, comma 2) che gli allegati al titolo V del presente decreto sono modificati come segue:
 
 Parte di provvedimento in formato grafico
+
+-------------
+
+AGGIORNAMENTO (45)
+
+Il Decreto 27 dicembre 2012 (in G.U. 25/01/2013, n. 21) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata successivamente al 31 dicembre 2012".
