@@ -212,7 +212,7 @@ Rosso | 1 | Post. | 25 |(Piu' o Meno)|30 | 20 | 12
 
 | | | |-------------|-------------
 
-| | | |(Piu' o Meno)| 6 | 3 | 2
+| | | |(Piu' o Meno)| 6| 3 | 2
 
 | | | | 2 | | |
 
@@ -1496,7 +1496,7 @@ dei veicoli a motore e dei rimorchi)
 
 1. I criteri per la formazione dei dati sono:
 
-a) targa anteriore e posteriore degli autoveicoli (figg. III.4/a,
+a) targa anteriore e posteriore degli autoveicoli, nonche' quella posteriore dei loro rimorchi (figg. III.4/a,
 
 III.4/b, III.4/c): riporta, nell'ordine una zona rettangolare a
 
@@ -1508,9 +1508,9 @@ tre caratteri numerici e due caratteri alfabetici; una zona
 
 rettangolare a destra, a fondo blu, destinata ad ospitare i
 
-talloncini di cui al comma 3 dell'articolo 260.
+talloncini di cui al comma 3 dell'articolo 260. ((44))
 
-b) targa dei rimorchi degli autoveicoli (fig. III.4/d): riporta, nell'ordine, la scritta "Rimorchio", due caratteri alfabetici, il marchio ufficiale della Repubblica italiana e cinque caratteri numerici;
+b) LETTERA SOPPRESSA DAL D.P.R. 28 SETTEMBRE 2012, N. 198; ((44))
 
 c) targa dei motoveicoli (fig. III 4/e): riporta nell'ordine,
 
@@ -1532,9 +1532,9 @@ f) targa dei rimorchi agricoli (fig. III.4/h): riporta, nell'ordine, la scritta 
 
 g) targa delle macchine operatrici trainate (fig. III.4/i): riporta, nell'ordine, la scritta "Macc. Op.", due caratteri alfabetici, il marchio ufficiale della Repubblica italiana, un carattere alfabetico e tre caratteri numerici;
 
-h) targa ripetitrice per rimorchi e carrelli appendice (fig.
+h) targa ripetitrice per carrelli appendice (fig. III.4/l): riporta, nell'ordine, due caratteri alfabetici, la lettera
 
-III.4/l): riporta, nell'ordine, due caratteri alfabetici, la lettera "R", e sei caratteri alfanumerici;
+"R", e sei caratteri alfanumerici;((44))
 
 i) targa ripetitrice per rimorchi agricoli e per macchine operatrici trainate (fig. III.4/m): riporta, nell'ordine, due
 
@@ -1550,17 +1550,15 @@ n) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
 
 o) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
 
-p) targa EE anteriore e posteriore per autoveicoli (fig.
+p) targa EE anteriore e posteriore per autoveicoli e targhe di immatricolazione dei loro rimorchi (fig. III.4/r): riporta, nell'ordine, il marchio ufficiale della Repubblica italiana, il rettangolo destinato a contenere il talloncino di scadenza, la sigla dello Stato italiano, la scritta "EE", tre caratteri numerici e due caratteri alfabetici; ((44))
 
-III.4/r): riporta, nell'ordine, il marchio ufficiale della Repubblica italiana, il rettangolo destinato a contenere il talloncino di scadenza, la sigla dello Stato italiano, la scritta "EE", tre caratteri numerici e due caratteri alfabetici;
+q) LETTERA SOPPRESSA DAL D.P.R. 28 SETTEMBRE 2012, N. 198; ((44))
 
-q) targa EE per rimorchi degli autoveicoli (fig. III.4/s): riporta, nell'ordine, la sigla dello Stato italiano, la scritta "Rimorchio", il rettangolo destinato a contenere il talloncino di scadenza, la scritta "EE", il marchio ufficiale della Repubblica italiana e cinque caratteri numerici;
-
-r) targa ripetitrice per rimorchi e carrelli appendice di autoveicoli con targa EE (fig. III.4/t): riporta, nell'ordine, la
+r) targa ripetitrice per carrelli appendice di autoveicoli con targa EE (fig. III.4/t): riporta, nell'ordine, la
 
 scritta "EE", la lettera "R", cinque
 
-caratteri alfanumerici;
+caratteri alfanumerici; ((44))
 
 s) targa EE per motoveicoli (fig. III.4/u): riporta, nell'ordine, la sigla "EE", il marchio ufficiale della Repubblica italiana, la sigla dello Stato italiano, il rettangolo destinato a contenere il talloncino di scadenza, tre caratteri numerici ed un carattere alfabetico.
 
@@ -1578,9 +1576,11 @@ caratteri alfabetici utilizzabili sono: A, B, C, D, E, F, G, H, J, K,
 
 L, M, N, P, R, S, T,V, W, X, Y, Z (tabelle da III.3/a a III.3/d che fanno parte integrante del presente regolamento).
 
-3. Le targhe ripetitrici relative ai veicoli rimorchiati, ivi compresi i carrelli appendice, hanno le medesime caratteristiche e dimensioni previste dal presente regolamento per le targhe dei veicoli trainanti (nel caso degli autoveicoli riferite alla targa posteriore di formato A). Esse hanno fondo retroriflettente di colore giallo e contengono soltanto la lettera "R" in rosso, senza il marchio ufficiale della Repubblica italiana. In luogo delle cifre e delle lettere costituenti il numero o il contrassegno di
+3. Le targhe ripetitrici relative ai veicoli rimorchiati che ne devono essere dotati, ivi compresi i carrelli appendice, hanno le medesime caratteristiche e dimensioni previste dal presente regolamento per le targhe dei veicoli trainanti (nel caso degli autoveicoli riferite alla targa posteriore di formato A). Esse hanno fondo retroriflettente di colore giallo e contengono soltanto la lettera "R" in rosso, senza il marchio ufficiale della Repubblica italiana. In luogo delle cifre e
 
-immatricolazione, le targhe ripetitrici sono dotate di riquadri rettangolari, aventi dimensioni di 80 x 40 o 60 x 30 o 65 x 31 millimetri, rispettivamente per i veicoli trainati da autoveicoli, o da macchine agricole od operatrici, o da autoveicoli "Escursionisti Esteri", realizzati a rilievo con le stesse caratteristiche previste per i simboli alfanumerici, ciascuno dei quali e' riservato a ricevere un carattere alfabetico o numerico. Gli interessati avranno cura di riprodurre su dette targhe, con caratteri neri autoadesivi o impressi con sistemi equivalenti, il numero o il contrassegno di immatricolazione della motrice cui il veicolo viene agganciato, non impegnando la prima o le prime caselle eventualmente eccedenti rispetto alla quantita' di caratteri costituenti il numero d'immatricolazione. Nel caso in cui la targa del veicolo traente contenga la parola Roma essa viene riportata sulla targa ripetitrice mediante la sigla RM. I caratteri devono avere le medesime caratteristiche dimensionali di quelli previsti dal presente regolamento per le targhe del veicolo trattore.
+delle lettere costituenti il numero o il contrassegno di
+
+immatricolazione, le targhe ripetitrici sono dotate di riquadri rettangolari, aventi dimensioni di 80 x 40 o 60 x 30 o 65 x 31 millimetri, rispettivamente per i carrelli appendice trainati da autoveicoli, per i veicoli trainati da macchine agricole od operatrici e per i carrelli appendice trainati da autoveicoli "Escursionisti Esteri", realizzati a rilievo con le stesse caratteristiche previste per i simboli alfanumerici, ciascuno dei quali e' riservato a ricevere un carattere alfabetico o numerico. Gli interessati avranno cura di riprodurre su dette targhe, con caratteri neri autoadesivi o impressi con sistemi equivalenti, il numero o il contrassegno di immatricolazione della motrice cui il veicolo viene agganciato, non impegnando la prima o le prime caselle eventualmente eccedenti rispetto alla quantita' di caratteri costituenti il numero d'immatricolazione. Nel caso in cui la targa del veicolo traente contenga la parola Roma essa viene riportata sulla targa ripetitrice mediante la sigla RM. I caratteri devono avere le medesime caratteristiche dimensionali di quelli previsti dal presente regolamento per le targhe del veicolo trattore.((44))
 
 APPENDICE XIII - Art. 260
 
@@ -1648,7 +1648,7 @@ i) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
 
 l) LETTERA ABROGATA DAL D.P.R. 24 NOVEMBRE 2001, N. 474.
 
-m) le targhe ripetitrici per tutti i veicoli trainati.
+m) le targhe ripetitrici dei veicoli trainati per i quali sono previste. ((44))
 
 Le prescrizioni cromatiche relative ai colori bianco, giallo
 
@@ -2217,3 +2217,9 @@ b) preessiccazione (80 µC) 11 min;
 c) essiccazione (120 µC) 20 min.
 
 All'uscita dell'impianto la vernice dovra' apparire completamente secca ed i pezzi, distaccati dai ganci ed impilati, non dovranno dar luogo ad adesione tra loro.
+
+---------------
+
+AGGIORNAMENTO (44)
+
+Il D.P.R. 28 settembre 2012, n. 198, ha disposto (con l'art. 8, comma 1) che "Le disposizioni di cui agli articoli da 2 a 7 entrano in vigore a decorrere dal novantesimo giorno successivo alla data di pubblicazione del presente decreto e, per effetto dell'articolo 11, comma 8, della legge 29 luglio 2010, n. 120, si applicano ai soli rimorchi immatricolati successivamente alla predetta data di entrata in vigore, fatta salva la facolta' di immatricolare nuovamente quelli gia' immessi in circolazione."

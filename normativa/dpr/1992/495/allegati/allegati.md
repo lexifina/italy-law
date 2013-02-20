@@ -292,11 +292,11 @@ TABELLA III 2 ART. 250 - CARATTERI PER LE TARGHE DEI CICLOMOTORI
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/a ART. 257 - CARATTERI PER TARGHE PER RIMORCHI TRAINATI DA AUTOVEICOLI, PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, PER RIMORCHI "ESCURSIONISTI ESTERI"
+TABELLA III 3/a ART. 257 - CARATTERI PER TARGHE ((PER CARRELLI APPENDICE TRAINATI DA AUTOVEICOLI)), PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, ((PER CARRELLI APPENDICE "ESCURSIONISTI ESTERI"))
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/b ART. 257 - CARATTERI PER TARGHE RIPETITRICI PER VEICOLI TRAINATI DA AUTOVEICOLI E PROVA AUTOVEICOLI E LORO RIMORCHI
+TABELLA III 3/b ART. 257 - CARATTERI PER TARGHE RIPETITRICI PER ((CARRELLI APPENDICE)) TRAINATI DA AUTOVEICOLI E PROVA AUTOVEICOLI E LORO RIMORCHI
 
 Parte di provvedimento in formato grafico
 
@@ -308,9 +308,7 @@ TABELLA III 3/d ART. 257 - CARATTERI PER TARGHE PER AUTOVEICOLI "ESCURSIONISTI E
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/e ART. 257 - CARATTERI PER
-
-TARGHE POSTERIORI PER AUTOVEICOLI
+TABELLA III 3/e ART. 257 - CARATTERI PER TARGHE POSTERIORI PER AUTOVEICOLI ((E LORO RIMORCHI))
 
 Parte di provvedimento in formato grafico
 
@@ -328,7 +326,7 @@ FIGURE
 
 Parte di provvedimento in formato grafico
 
-(6) (13) (24) (33)
+(6) (13) (24) (33) ((44))
 
 TITOLO IV
 
@@ -508,67 +506,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€((84,44))
+€84,44
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€((168,88))
+€168,88
 
 C
 
 Come al punto A per gare fuori programma
 
-€((168,88))
+€168,88
 
 D
 
 Come al punto B per gare fuori programma
 
-€((337,76))
+€337,76
 
 E
 
 Approvazione dispositivi segnaletici
 
-€((422,20))
+€422,20
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€((211,10))
+€211,10
 
 G
 
 Omologazione dispositivi segnaletici
 
-€((844,41))
+€844,41
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€((422,20))
+€422,20
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((844,41))
+€844,41
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((844,41))
+€844,41
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€((844,41))
+€844,41
 
 N
 
@@ -580,15 +578,15 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€((422,20))
+€422,20
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€((1266,61))
+€1266,61
 
-(3)(7)(16)(22)(25)(30)(35)(39)(40)((45))
+(3)(7)(16)(22)(25)(30)(35)(39)(40)(45)
 
 --------------
 
@@ -946,6 +944,8 @@ AGGIORNAMENTO (24)
 
 Il D.P.R. 24 novembre 2001, n. 474 ha disposto (con l'art. 4, comma 1, lettera b)) che dalla data di entrata in vigore del medesimo D.P.R., sono abrogate le figure III 4/o, III 4/p, III 4/q e III 4/r degli allegati relativi al titolo III.
 
+---------------
+
 AGGIORNAMENTO (25)
 
 Il Decreto 7 gennaio 2003 (in G.U. 24/03/2003, n. 69), ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata a decorrere dal 1 gennaio 2003".
@@ -1007,3 +1007,29 @@ Parte di provvedimento in formato grafico
 AGGIORNAMENTO (45)
 
 Il Decreto 27 dicembre 2012 (in G.U. 25/01/2013, n. 21) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata successivamente al 31 dicembre 2012".
+
+-------------
+
+AGGIORNAMENTO (44)
+
+Il D.P.R. 28 settembre 2012, n. 198 ha disposto (con l'art. 7, comma 1) che "Agli allegati al titolo III del decreto del Presidente della Repubblica 16 dicembre 1992, n. 495, sono apportate le seguenti modificazioni:
+
+[...]
+
+d) alla figura III 4/b Art. 258, e' inserita la seguente didascalia: «TARGA DI IMMATRICOLAZIONE POSTERIORE PER AUTOVEICOLI E LORO RIMORCHI (formato A)»;
+
+e) alla figura III 4/c Art. 258, e' inserita la seguente didascalia: «TARGA DI IMMATRICOLAZIONE POSTERIORE PER AUTOVEICOLI E LORO RIMORCHI (formato B)»;
+
+f) la figura III 4/d Art. 258 e' soppressa;
+
+g) alla figura III 4/l Art. 258, nella didascalia, le parole: «VEICOLI TRAINATI DA AUTOVEICOLI» sono sostituite dalle seguenti: «CARRELLI APPENDICE»;
+
+h) alla figura III 4/m Art. 258, nella didascalia, le parole: «VEICOLI TRAINATI DA AUTOVEICOLI» sono sostituite dalle seguenti: «CARRELLI APPENDICE»;
+
+i) alla figura III 4/s Art. 258, nella didascalia, dopo le parole: « "ESCURSIONISTI ESTERI" » sono aggiunte, in fine, le seguenti: «E PER I LORO RIMORCHI»;
+
+l) la figura III 4/t Art. 258 e' soppressa;
+
+m) alla figura III 4/u Art. 258, nella didascalia, la parola: «VEICOLI» e' sostituita dalle seguenti: «CARRELLI APPENDICE»".
+
+Ha inoltre disposto (con l'art. 8, comma 1) che "Le disposizioni di cui agli articoli da 2 a 7 entrano in vigore a decorrere dal novantesimo giorno successivo alla data di pubblicazione del presente decreto e, per effetto dell'articolo 11, comma 8, della legge 29 luglio 2010, n. 120, si applicano ai soli rimorchi immatricolati successivamente alla predetta data di entrata in vigore, fatta salva la facolta' di immatricolare nuovamente quelli gia' immessi in circolazione".
