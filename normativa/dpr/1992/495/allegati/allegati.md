@@ -28,13 +28,15 @@ TABELLA I 3 ART. 18-DEFINIZIONE DEI TIPI DI ASSE CONSIDERATI NELLA TABELLA I 2
 
 Parte di provvedimento in formato grafico
 
+(42)
+
 TITOLO II
 
 Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
-(6) (42)
+(6) (42)((46))
 
 TITOLO III
 
@@ -292,11 +294,11 @@ TABELLA III 2 ART. 250 - CARATTERI PER LE TARGHE DEI CICLOMOTORI
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/a ART. 257 - CARATTERI PER TARGHE ((PER CARRELLI APPENDICE TRAINATI DA AUTOVEICOLI)), PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, ((PER CARRELLI APPENDICE "ESCURSIONISTI ESTERI"))
+TABELLA III 3/a ART. 257 - CARATTERI PER TARGHE PER CARRELLI APPENDICE TRAINATI DA AUTOVEICOLI, PER RIMORCHI AGRICOLI, PER MACCHINE OPERATRICI TRAINATE, PER CARRELLI APPENDICE "ESCURSIONISTI ESTERI"
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/b ART. 257 - CARATTERI PER TARGHE RIPETITRICI PER ((CARRELLI APPENDICE)) TRAINATI DA AUTOVEICOLI E PROVA AUTOVEICOLI E LORO RIMORCHI
+TABELLA III 3/b ART. 257 - CARATTERI PER TARGHE RIPETITRICI PER CARRELLI APPENDICE TRAINATI DA AUTOVEICOLI E PROVA AUTOVEICOLI E LORO RIMORCHI
 
 Parte di provvedimento in formato grafico
 
@@ -308,7 +310,7 @@ TABELLA III 3/d ART. 257 - CARATTERI PER TARGHE PER AUTOVEICOLI "ESCURSIONISTI E
 
 Parte di provvedimento in formato grafico
 
-TABELLA III 3/e ART. 257 - CARATTERI PER TARGHE POSTERIORI PER AUTOVEICOLI ((E LORO RIMORCHI))
+TABELLA III 3/e ART. 257 - CARATTERI PER TARGHE POSTERIORI PER AUTOVEICOLI E LORO RIMORCHI
 
 Parte di provvedimento in formato grafico
 
@@ -326,7 +328,7 @@ FIGURE
 
 Parte di provvedimento in formato grafico
 
-(6) (13) (24) (33) ((44))
+(6) (13) (24) (33) (44)
 
 TITOLO IV
 
@@ -653,8 +655,6 @@ grande
 50
 
 3
-
-"
 
 II) La TABELLA II.13 e' sostituita dalle seguenti tabelle:
 
@@ -1033,3 +1033,15 @@ l) la figura III 4/t Art. 258 e' soppressa;
 m) alla figura III 4/u Art. 258, nella didascalia, la parola: «VEICOLI» e' sostituita dalle seguenti: «CARRELLI APPENDICE»".
 
 Ha inoltre disposto (con l'art. 8, comma 1) che "Le disposizioni di cui agli articoli da 2 a 7 entrano in vigore a decorrere dal novantesimo giorno successivo alla data di pubblicazione del presente decreto e, per effetto dell'articolo 11, comma 8, della legge 29 luglio 2010, n. 120, si applicano ai soli rimorchi immatricolati successivamente alla predetta data di entrata in vigore, fatta salva la facolta' di immatricolare nuovamente quelli gia' immessi in circolazione".
+
+---------------
+
+AGGIORNAMENTO (46)
+
+Il D.P.R. 12 febbraio 2013, n. 31 ha disposto (con l'art. 15, comma 1, lettera a)) che "All'allegato al Titolo I del decreto del Presidente della Repubblica 16 dicembre 1992, n. 495, sono apportate le seguenti modificazioni:
+
+a) nella Tabella I.3, nella parte relativa agli assi tandem e quadrupli, tutte le misure: "1,30" sono sostituite dalla seguente: "1,80", e tutte le misure: "1,00" sono sostituite dalla seguente: "1,40"."
+
+Ha inoltre disposto (con l'art. 16, comma 1, lettera a)) che "All'allegato al Titolo II del decreto del Presidente della Repubblica 16 dicembre 1992, n. 495, sono apportate le seguenti modificazioni:
+
+a) nella didascalia delle figure II 87, II 181, II 330, II 332, II 333, II 335 e II 336 le parole: "pneumatici da neve" sono sostituite dalle seguenti: "pneumatici invernali"."
