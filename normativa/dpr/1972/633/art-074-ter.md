@@ -1,6 +1,6 @@
 Art. 74-ter.
 
-(Disposizioni per le agenzie di viaggio e turismo).
+(Disposizioni per le agenzie di viaggio e turismo)
 
 1.
 
@@ -12,7 +12,7 @@ Ai fini della determinazione dell'imposta sulle operazioni indi- cate nel comma 
 
 3.
 
-Non e' ammessa in detrazione l'imposta relativa ai costi di cui al comma 2.
+Non e' ammessa in detrazione l'imposta relativa ai costi di cui al comma 2. ((147))
 
 4.
 
@@ -38,7 +38,7 @@ Se le operazioni sono effettuate tramite intermediari, la fattura puo' essere em
 
 8.
 
-Le agenzie organizzatrici per le prestazioni di intermediazione emettono una fattura riepilogativa mensile per le provvigioni corrisposte a ciascun intermediario, da annotare nei registri di cui agli articoli 23 e 25 entro il mese successivo, inviandone copia, ai sensi e per gli effetti previsti ((dall'articolo 21, comma 1, quarto periodo)), al rappresentante, il quale le annota ai sensi dell'articolo 23 senza la contabilizzazione della relativa imposta.((144))
+Le agenzie organizzatrici per le prestazioni di intermediazione emettono una fattura riepilogativa mensile per le provvigioni corrisposte a ciascun intermediario, da annotare nei registri di cui agli articoli 23 e 25 entro il mese successivo, inviandone copia, ai sensi e per gli effetti previsti dall'articolo 21, comma 1, quarto periodo, al rappresentante, il quale le annota ai sensi dell'articolo 23 senza la contabilizzazione della relativa imposta.(144)
 
 8-bis.
 
@@ -59,3 +59,9 @@ Il D. Lgs. 23 marzo 1998, n.56 ha disposto (con l'art. 7, comma 1) che le modifi
 AGGIORNAMENTO (144)
 
 La L. 24 dicembre 2012, n. 228 ha disposto (con l'art. 1, comma 335) che la presente modifica si applica alle operazioni effettuate a partire dal 1° gennaio 2013.
+
+--------------
+
+AGGIORNAMENTO (147)
+
+Il D.L. 21 giugno 2013, n. 69, convertito con modificazioni dalla L. 9 agosto 2013, n. 98, ha disposto (con l'art. 55, comma 1) che "Alla luce di quanto previsto dall'articolo 310 della direttiva 2006/112/CE del Consiglio, del 28 novembre 2006, relativa al sistema comune d'imposta sul valore aggiunto, come interpretata dalla Corte di giustizia dell'Unione europea, l'articolo 74-ter, comma 3, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, si interpreta nel senso che l'imposta assolta sulle cessioni di beni e sulle prestazioni di servizi, di cui al comma 2 dello stesso articolo, effettuate da terzi nei confronti delle agenzie di viaggio stabilite fuori dell'Unione europea a diretto vantaggio dei viaggiatori non e' rimborsabile. Fermo restando quanto previsto in materia di risorse proprie del bilancio dell'Unione europea, sono comunque fatti salvi i rimborsi che, alla data di entrata in vigore del presente decreto, siano stati eventualmente effettuati; altresi' non si da' luogo alla restituzione delle somme che, alla data di entrata in vigore del presente decreto, risultino gia' rimborsate e successivamente recuperate dagli uffici dell'amministrazione finanziaria".
