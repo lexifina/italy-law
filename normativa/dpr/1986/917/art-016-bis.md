@@ -48,7 +48,7 @@ relativi all'adozione di misure antisismiche con particolare riguardo all'esecuz
 
 l)
 
-di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) ((155))
+di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) ((158))
 
 2.
 
@@ -111,3 +111,11 @@ Il D.L. 22 giugno 2012, n. 83, convertito, con modificazioni, dalla L. 7 agosto 
 AGGIORNAMENTO (155)
 
 Il D.L. 10 ottobre 2012, n. 174, convertito con modificazioni dalla L. 7 dicembre 2012, n. 213, ha disposto (con l'art. 11, comma 13-ter) che "Al fine di garantire la corretta applicazione delle agevolazioni di cui all'articolo 16-bis, comma 1, del testo unico di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n.917, e di cui all'articolo 11, comma 1, del decreto-legge 22 giugno 2012, n. 83, convertito, con modificazioni, dalla legge 7 agosto 2012, n. 134, le citate norme si interpretano nel senso che esse sono applicabili anche ai soggetti danneggiati dagli eventi sismici del 20 e 29 maggio 2012, beneficiari del contributo di cui all'articolo 1, comma 3, del decreto del Presidente del Consiglio dei ministri 4 luglio 2012, pubblicato nella Gazzetta Ufficiale n. 156 del 6 luglio 2012, relativamente alla quota delle spese di ricostruzione sostenuta dai medesimi".
+
+------------
+
+AGGIORNAMENTO (158)
+
+Il D.L. 22 giugno 2012, n. 83, convertito con modificazioni dalla L. 7 agosto 2012, n. 134, come modificato dal D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90, ha disposto (con l'art. 11, comma 1) che "Per le spese documentate, sostenute dalla data di entrata in vigore del presente decreto e fino al 31 dicembre 2013, relative agli interventi di cui all'articolo 16-bis, comma 1 del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, spetta una detrazione dall'imposta lorda pari al 50 per cento, fino ad un ammontare complessivo delle stesse non superiore a 96.000 euro per unita' immobiliare. Restano ferme le ulteriori disposizioni contenute nel citato articolo 16-bis".
+
+Il D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90, nel modificare l'art. 11, comma 1, del D.L. 22 giugno 2012, n. 83, convertito con modificazioni dalla L. 7 agosto 2012, n. 134, ha conseguentemente disposto (con l'art. 16, comma 2) che "Ai contribuenti che fruiscono della detrazione di cui al comma 1 e' altresi' riconosciuta una detrazione dall'imposta lorda, fino a concorrenza del suo ammontare, nella misura del 50 per cento delle ulteriori spese documentate e sostenute dalla data di entrata in vigore del presente decreto per l'acquisto di mobili e di grandi elettrodomestici di classe non inferiore alla A+, nonche' A per i forni, per le apparecchiature per le quali sia prevista l'etichetta energetica, finalizzati all'arredo dell'immobile oggetto di ristrutturazione. La detrazione di cui al presente comma, da ripartire tra gli aventi diritto in dieci quote annuali di pari importo, e' calcolata su un ammontare complessivo non superiore a 10.000 euro".
