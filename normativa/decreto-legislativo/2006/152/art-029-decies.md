@@ -4,7 +4,7 @@ Rispetto delle condizioni dell'autorizzazione integrata ambientale
 
 1.
 
-Il gestore, prima di dare attuazione a quanto previsto dall'autorizzazione integrata ambientale, ne da' comunicazione all'autorita' competente. ((Per gli impianti localizzati in mare, l'Istituto superiore per la protezione e la ricerca ambientale esegue i controlli di cui al comma 3, coordinandosi con gli uffici di vigilanza del Ministero dello sviluppo economico.))
+Il gestore, prima di dare attuazione a quanto previsto dall'autorizzazione integrata ambientale, ne da' comunicazione all'autorita' competente. Per gli impianti localizzati in mare, l'Istituto superiore per la protezione e la ricerca ambientale esegue i controlli di cui al comma 3, coordinandosi con gli uffici di vigilanza del Ministero dello sviluppo economico.
 
 2.
 
@@ -60,7 +60,7 @@ alla diffida e contestuale sospensione dell'attivita' autorizzata per un tempo d
 
 c)
 
-alla revoca dell'autorizzazione integrata ambientale e alla chiusura dell'impianto, in caso di mancato adeguamento alle prescrizioni imposte con la diffida e in caso di reiterate violazioni che determinino situazioni di pericolo e di danno per l'ambiente.
+alla revoca dell'autorizzazione integrata ambientale e alla chiusura dell'impianto, in caso di mancato adeguamento alle prescrizioni imposte con la diffida e in caso di reiterate violazioni che determinino situazioni di pericolo e di danno per l'ambiente. ((65))
 
 10.
 
@@ -69,3 +69,9 @@ In caso di inosservanza delle prescrizioni autorizzatorie, l'autorita' competent
 11.
 
 L'Istituto Superiore per la Protezione e la Ricerca ambientale esegue i controlli di cui al comma 3 anche avvalendosi delle agenzie regionali e provinciali per la protezione dell'ambiente territorialmente competenti, nel rispetto di quanto disposto all'articolo 03, comma 5, del decreto-legge 4 dicembre 1993, n. 496, convertito, con modificazioni, dalla legge 21 gennaio 1994, n. 61.
+
+-------------
+
+AGGIORNAMENTO (65)
+
+Il D.L. 4 giugno 2013, n. 61, convertito con modificazioni dalla L. 3 agosto 2013, n. 89, ha disposto (con l'art. 1, comma 1-ter) che "Il commissariamento di cui al comma 1, fermo restando quanto disposto dall'articolo 29-decies, comma 10, del decreto legislativo 3 aprile 2006, n. 152, costituisce deroga all'articolo 29-decies, comma 9, del medesimo decreto, qualora siano compiuti gli adempimenti previsti dal comma 9 del presente articolo".
