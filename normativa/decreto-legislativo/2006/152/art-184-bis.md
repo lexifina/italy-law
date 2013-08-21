@@ -1,8 +1,6 @@
 Articolo 184-bis
 
-(( (Sottoprodotto) ))
-
-((
+(Sottoprodotto)
 
 1.
 
@@ -27,5 +25,11 @@ l'ulteriore utilizzo e' legale, ossia la sostanza o l'oggetto soddisfa, per l'ut
 2.
 
 Sulla base delle condizioni previste al comma 1, possono essere adottate misure per stabilire criteri qualitativi o quantitativi da soddisfare affinche' specifiche tipologie di sostanze o oggetti siano considerati sottoprodotti e non rifiuti. All'adozione di tali criteri si provvede con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, in conformita' a quanto previsto dalla disciplina comunitaria.
+
+((
+
+2-bis.
+
+Il decreto del Ministro dell'ambiente e della tutela del territorio e del mare di concerto con il Ministro delle infrastrutture e dei trasporti 10 agosto 2012, n. 161, adottato in attuazione delle previsioni di cui all'articolo 49 del decreto-legge 24 gennaio 2012, n. 1, convertito, con modificazioni, dalla legge 24 marzo 2012, n. 27, si applica solo alle terre e rocce da scavo che provengono da attivita' o opere soggette a valutazione d'impatto ambientale o ad autorizzazione integrata ambientale. Il decreto di cui al periodo precedente non si applica comunque alle ipotesi disciplinate dall'articolo 109 del presente decreto.
 
 ))

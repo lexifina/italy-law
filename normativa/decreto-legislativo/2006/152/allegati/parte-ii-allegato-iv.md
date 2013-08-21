@@ -20,7 +20,7 @@ f) progetti di ricomposizione fondiaria che interessano una superficie superiore
 
 a) impianti termici per la produzione di energia elettrica, vapore e acqua calda con potenza termica complessiva superiore a 50 MW;
 
-b) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche, incluse le relative attivita' minerarie;
+b) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche ((con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni)), incluse le relative attivita' minerarie;
 
 c) impianti industriali non termici per la produzione di energia, vapore ed acqua calda con potenza complessiva superiore a 1 MW;
 
@@ -40,7 +40,7 @@ i) agglomerazione industriale di carbon fossile e lignite;
 
 l) impianti di superficie dell'industria di estrazione di carbon fossile, di petrolio, di gas naturale e di minerali metallici nonche' di scisti bituminose;
 
-((m) impianti per la produzione di energia idroelettrica con potenza nominale di concessione superiore a 100 kW e, per i soli impianti idroelettrici che rientrano nella casistica di cui all'articolo 166 del presente decreto ed all'articolo 4, punto 3.b, lettera i), del decreto del Ministro dello sviluppo economico in data 6 luglio 2012, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale n. 159 del 2012, con potenza nominale di concessione superiore a 250 kW;))
+m) impianti per la produzione di energia idroelettrica con potenza nominale di concessione superiore a 100 kW e, per i soli impianti idroelettrici che rientrano nella casistica di cui all'articolo 166 del presente decreto ed all'articolo 4, punto 3.b, lettera i), del decreto del Ministro dello sviluppo economico in data 6 luglio 2012, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale n. 159 del 2012, con potenza nominale di concessione superiore a 250 kW;
 
 n) impianti di gassificazione e liquefazione del carbone;
 
@@ -48,9 +48,7 @@ n-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che non 
 
 3. Lavorazione dei metalli e dei prodotti minerali
 
-a) impianti di arrostimento o sinterizzazione di minerali metalliferi che superino 5.000 m2 di superficie impegnata o 50.000 m3
-
-di volume;
+a) impianti di arrostimento o sinterizzazione di minerali metalliferi che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
 
 b) impianti di produzione di ghisa o acciaio (fusione primaria o secondaria) compresa la relativa colata continua di capacita' superiore a 2,5 tonnellate all'ora;
 
@@ -72,9 +70,7 @@ g) impianti di costruzione e montaggio di auto e motoveicoli e costruzione dei r
 
 h) cantieri navali di superficie complessiva superiore a 2 ettari;
 
-i) imbutitura di fondo con esplosivi che superino 5.000 m2 di
-
-superficie impegnata o 50.000 m3 di volume;
+i) imbutitura di fondo con esplosivi che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
 
 l) cokerie (distillazione a secco di carbone);
 
@@ -102,9 +98,7 @@ f) macelli aventi una capacita' di produzione di carcasse superiori a 50 tonnell
 
 g) impianti per la produzione di farina di pesce o di olio di pesce con capacita' di lavorazione superiore a 50.000 q/anno di prodotto lavorato;
 
-h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2
-
-di superficie impegnata o 50.000 m3 di volume;
+h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
 
 i) zuccherifici, impianti per la produzione di lieviti con capacita' di produzione o raffinazione superiore a 10.000 t/giorno di barbabietole.
 
@@ -158,9 +152,7 @@ r) impianti di smaltimento di rifiuti urbani non pericolosi, mediante operazioni
 
 s) impianti di smaltimento di rifiuti speciali non pericolosi, con capacita' complessiva superiore a 10 t/giorno, mediante operazioni di incenerimento o di trattamento (operazioni di cui all'allegato B, lettere D2 e da D8 a D11, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
-t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno
-
-(operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
+t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno (operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
 u) discariche di rifiuti urbani non pericolosi con capacita' complessiva inferiore ai 100.000 m3 (operazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 

@@ -1,6 +1,6 @@
 ALLEGATO IV
 
-((Impianti e attivita' in deroga
+Impianti e attivita' in deroga
 
 Parte I
 
@@ -40,7 +40,7 @@ k) Autorimesse e officine meccaniche di riparazioni veicoli, escluse quelle in c
 
 l) Autolavaggi.
 
-m) Silos per materiali da costruzione ad esclusione di quelli asserviti ad altri impianti.
+m) Silos per materiali da costruzione ad esclusione di quelli asserviti ad altri impianti ((nonche' silos per i materiali vegetali)).
 
 n) Macchine per eliografia.
 
@@ -60,13 +60,15 @@ u) Trasformazione e conservazione, esclusa la surgelazione, di carne con produzi
 
 v) Molitura di cereali con produzione giornaliera massima non superiore a 500 kg.
 
+((v-bis) impianti di essiccazione di materiali vegetali impiegati da imprese agricole o a servizio delle stesse con potenza termica nominale, per corpo essiccante, uguale o inferiore a 1 MW, se alimentati a bio-masse o a biodiesel o a gasolio come tale o in emulsione con biodiesel, e uguale o inferiore a 3 MW, se alimentati a metano o a gpl o a biogas)).
+
 w) Lavorazione e conservazione, esclusa surgelazione, di pesce ed altri prodotti alimentari marini con produzione giornaliera massima non superiore a 350 kg.
 
 x) Lavorazioni manifatturiere alimentari con utilizzo giornaliero di materie prime non superiore a 350 kg.
 
 y) Trasformazioni lattiero-casearie con produzione giornaliera massima non superiore a 350 kg.
 
-z) Allevamenti effettuati in ambienti confinati in cui il numero di capi potenzialmente presenti e' inferiore a quello indicato, per le diverse categorie di animali, nella seguente tabella. Per allevamento effettuato in ambiente confinato si intende l'allevamento il cui ciclo produttivo prevede il sistematico utilizzo di una struttura coperta per la stabulazione degli animali.
+z) Allevamenti effettuati in ambienti confinati in cui il numero di capi ((. . .)) presenti e' inferiore a quello indicato, per le diverse categorie di animali, nella seguente tabella. Per allevamento effettuato in ambiente confinato si intende l'allevamento il cui ciclo produttivo prevede il sistematico utilizzo di una struttura coperta per la stabulazione degli animali.
 
 Categoria animale e tipologia di allevamento N° capi
 
@@ -148,6 +150,10 @@ jj) Laboratori di analisi e ricerca, impianti pilota per prove, ricerche, sperim
 
 kk) Dispostivi mobili utilizzati all'interno di uno stabilimento da un gestore diverso da quello dello stabilimento o non utilizzati all'interno di uno stabilimento.
 
+((kk-bis) Cantine che trasformano fino a 600 tonnellate l'anno di uva nonche' stabilimenti di produzione di aceto o altre bevande fermentate, con una produzione annua di 250 ettolitri per i distillati e di 1.000 ettolitri per gli altri prodotti. Sono comunque sempre escluse, indipendentemente dalla produzione annua, le fasi di fermentazione, movimentazione, travaso, addizione, trattamento meccanico, miscelazione, confezionamento e stoccaggio delle materie prime e dei residui effettuate negli stabilimenti di cui alla presente lettera.
+
+kk-ter) Frantoi)).
+
 Parte II
 
 Impianti ed attivita' di cui all'articolo 272, comma 2
@@ -193,6 +199,8 @@ t) Trasformazione e conservazione, esclusa la surgelazione, di frutta, ortaggi, 
 u) Trasformazione e conservazione, esclusa la surgelazione, di carne con produzione non superiore a 1000 kg/g.
 
 v) Molitura cereali con produzione non superiore a 1500 kg/g.
+
+((v-bis) impianti di essiccazione di materiali vegetali impiegati o a servizio di imprese agricole non ricompresi nella parte I del presente allegato)).
 
 z) Lavorazione e conservazione, esclusa la surgelazione, di pesce ed altri prodotti alimentari marini con produzione non superiore a 1000 kg/g.
 
@@ -284,4 +292,6 @@ Equini (peso vivo medio: 550 kg/capo) Da 250 a 500
 
 Struzzi Da 700 a 1.500
 
-oo) Lavorazioni meccaniche dei metalli con consumo complessivo di olio (come tale o come frazione oleosa delle emulsioni) uguale o superiore a 500 kg/anno.))
+oo) Lavorazioni meccaniche dei metalli con consumo complessivo di olio (come tale o come frazione oleosa delle emulsioni) uguale o superiore a 500 kg/anno.
+
+((oo-bis) Stabilimenti di produzione di vino, aceto o altre bevande fermentate non ricompresi nella parte I del presente allegato)).

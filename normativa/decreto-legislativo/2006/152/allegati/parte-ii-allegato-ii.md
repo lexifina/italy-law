@@ -30,9 +30,9 @@ Progetti di competenza statale
 
 4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri".
 
-((4-bis) Elettrodotti aerei per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri, facenti parte della rete elettrica di trasmissione nazionale;
+4-bis) Elettrodotti aerei per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri, facenti parte della rete elettrica di trasmissione nazionale;
 
-4-ter) Elettrodotti aerei esterni per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 Km, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20)).
+4-ter) Elettrodotti aerei esterni per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 Km, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20.
 
 5) Acciaierie integrate di prima fusione della ghisa e dell'acciaio.
 
@@ -110,6 +110,8 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 7-ter) Attivita' di esplorazione in mare e sulla terraferma per lo stoccaggio geologico di biossido di carbonio a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico.
 
+((7- quater) Impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni)).
+
 8) Stoccaggio:
 
 - di prodotti chimici, petrolchimici con capacita' complessiva superiore a 80.000 m3 ;
@@ -123,6 +125,8 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 - di prodotti combustibili solidi con capacita' complessiva superiore a 150.000 t.
 
 9) Condutture di diametro superiore a 800 mm e di lunghezza superiore a 40 km;
+
+per il trasporto di gas, petrolio e prodotti chimici, e;
 
 per il trasporto di gas, petrolio e prodotti chimici, e;
 

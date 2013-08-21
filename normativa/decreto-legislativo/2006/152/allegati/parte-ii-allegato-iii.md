@@ -60,9 +60,9 @@ t) Dighe ed altri impianti destinati a trattenere, regolare o accumulare le acqu
 
 u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2 del R.D. 29 luglio 1927, n. 1443.
 
-v) Attivita' di coltivazione sulla terraferma degli idrocarburi liquidi e gassosi e delle risorse geotermiche.
+v) Attivita' di coltivazione sulla terraferma degli idrocarburi liquidi e gassosi e delle risorse geotermiche ((, con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni)).
 
-z) Elettrodotti aerei per il trasporto di energia elettrica ((, non facenti parte della rete elettrica di trasmissione nazionale,)) con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
+z) Elettrodotti aerei per il trasporto di energia elettrica, non facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
 
 aa) Impianti di smaltimento di rifiuti mediante operazioni di iniezione in profondita', lagunaggio, scarico di rifiuti solidi nell'ambiente idrico, compreso il seppellimento nel sottosuolo marino, deposito permanente (operazioni di cui all'allegato B, lettere D3, D4, D6, D7 e Dl2, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 
