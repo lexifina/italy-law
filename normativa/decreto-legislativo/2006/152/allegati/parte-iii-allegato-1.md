@@ -1,20 +1,14 @@
-((ALLEGATO 1
+ALLEGATO 1
 
-MONITORAGGIO E CLASSIFICAZIONE DELLE ACQUE IN FUNZIONE DEGLI
+MONITORAGGIO E CLASSIFICAZIONE DELLE ACQUE IN FUNZIONE DEGLI OBIETTIVI DI QUALITA' AMBIENTALE
 
-OBIETTIVI DI QUALITA' AMBIENTALE
-
-Il presente allegato stabilisce i criteri per il monitoraggio e la
-
-classificazione dei corpi idrici superficiali e sotterranei
+Il presente allegato stabilisce i criteri per il monitoraggio e la classificazione dei corpi idrici superficiali e sotterranei
 
 1. CARATTERIZZAZIONE DEI CORPI IDRICI
 
 1.1 CORPI IDRICI SUPERFICIALI
 
-I corpi idrici superficiali vengono caratterizzati e individuati
-
-secondo quanto riportato in Allegato 3
+I corpi idrici superficiali vengono caratterizzati e individuati secondo quanto riportato in Allegato 3
 
 1.2 CORPI IDRICI SOTTERRANEI
 
@@ -72,9 +66,7 @@ L'identificazione degli acquiferi viene effettuata sulla base di criteri idrogeo
 
 La complessita' ed il dettaglio del modello aumentano gradualmente all'aumentare delle conoscenze e vengono approfondite nel tempo durante le fasi di caratterizzazione e di monitoraggio.
 
-L'identificazione degli acquiferi deve comunque soddisfare 2 criteri:
-
-flusso significativo e quantita' significativa.
+L'identificazione degli acquiferi deve comunque soddisfare 2 criteri: flusso significativo e quantita' significativa.
 
 Se uno o entrambi i criteri sono soddisfatti, le unita' stratigrafiche sono da considerarsi acquifero.
 
@@ -132,33 +124,23 @@ Parte di provvedimento in formato grafico
 
 Fig. 2 - Procedura suggerita per l'identificazione dei corpi idrici sotterranei
 
-2. MODALITA' PER LA CLASSIFICAZIONE DELLO STATO DI QUALITA' DEI CORPI
-
-IDRICI
+2. MODALITA' PER LA CLASSIFICAZIONE DELLO STATO DI QUALITA' DEI CORPI IDRICI
 
 A - STATO DELLE ACQUE SUPERFICIALI
 
-A.1. Elementi qualitativi per la classificazione dello stato
-
-ecologico
+A.1. Elementi qualitativi per la classificazione dello stato ecologico
 
 A.1.1 - Elementi qualitativi per la classificazione dello stato ecologico per fiumi, laghi, acque di transizione e acque marino-costiere.
 
 Parte di provvedimento in formato grafico
 
-A.1.2 Corpi idrici superficiali artificiali e corpi idrici fortemente
-
-modificati
+A.1.2 Corpi idrici superficiali artificiali e corpi idrici fortemente modificati
 
 Per i corpi idrici superficiali artificiali e fortemente modificati si utilizzano gli elementi di qualita' applicabili a quella delle suesposte quattro categorie di acque superficiali naturali che piu' si accosta al corpo idrico artificiale o fortemente modificato in questione.
 
-A.2. Definizioni normative per la classificazione dello stato
+A.2. Definizioni normative per la classificazione dello stato ecologico
 
-ecologico
-
-Tabella A.2. Definizione generale per fiumi, laghi, acque di
-
-transizione e acque costiere
+Tabella A.2. Definizione generale per fiumi, laghi, acque di transizione e acque costiere
 
 Il testo seguente fornisce una definizione generale della qualita' ecologica. Ai fini della classificazione i valori degli elementi di qualita' dello stato ecologico per ciascuna categoria di acque superficiali sono quelli indicati nelle tabelle da A.2.1 a A.2.4 in appresso.
 
@@ -170,33 +152,23 @@ Le acque che presentano alterazioni considerevoli dei valori degli elementi di q
 
 Le acque che presentano gravi alterazioni dei valori degli elementi di qualita' biologica del tipo di corpo idrico superficiale e nelle quali mancano ampie porzioni di comunita' biologiche interessate di norma associate al tipo di corpo idrico superficiale inalterato, sono classificate come aventi stato cattivo.
 
-A.2.1. Definizioni dello stato ecologico elevato, buono e sufficiente
-
-dei fiumi
+A.2.1. Definizioni dello stato ecologico elevato, buono e sufficiente dei fiumi
 
 Parte di provvedimento in formato grafico
 
-A.2.2. Definizioni dello stato ecologico elevato, buono e sufficiente
-
-dei laghi
+A.2.2. Definizioni dello stato ecologico elevato, buono e sufficiente dei laghi
 
 Parte di provvedimento in formato grafico
 
-A.2.3. Definizioni di stato ecologico elevato, buono e sufficiente
-
-nelle acque di transizione
+A.2.3. Definizioni di stato ecologico elevato, buono e sufficiente nelle acque di transizione
 
 Parte di provvedimento in formato grafico
 
-A.2.4. Definizioni dello stato ecologico elevato, buono e sufficiente
-
-delle acque costiere
+A.2.4. Definizioni dello stato ecologico elevato, buono e sufficiente delle acque costiere
 
 Parte di provvedimento in formato grafico
 
-A.2.5. Definizioni del potenziale ecologico massimo, buono e
-
-sufficiente dei corpi idrici fortemente modificati o artificiali
+A.2.5. Definizioni del potenziale ecologico massimo, buono e sufficiente dei corpi idrici fortemente modificati o artificiali
 
 Parte di provvedimento in formato grafico
 
@@ -218,9 +190,7 @@ Tab. 1/A Standard di qualita' nella colonna d'acqua per le sostanze dell'elenco 
 
 Parte di provvedimento in formato grafico
 
-A.2.6.1 Standard di qualita' dei sedimenti nei corpi idrici
-
-marino-costieri e di transizione
+A.2.6.1 Standard di qualita' dei sedimenti nei corpi idrici marino-costieri e di transizione
 
 Entro 90 giorni dalla pubblicazione del presente decreto, le Regioni, che non abbiano gia' adempiuto nel corso del 2008 ad attuare programmi di monitoraggio conformemente alle disposizioni del presente Allegato e dell'Allegato 3 e loro modifiche ed integrazioni, provvedono in tal senso, garantendo in 2 mesi consecutivi 2 campionamenti nella colonna d'acqua ed uno nei sedimenti per le sostanze di cui alla tabella 2/A al fine di fornire elementi di supporto per la notifica alla Commissione europea, secondo la procedura prevista dalle norme comunitarie. In caso di non superamento per entrambe le matrici si prosegue, al fine della classificazione dello stato chimico limitatamente ai citati parametri, con un campionamento annuale sul sedimento.
 
@@ -254,17 +224,13 @@ I risultati del monitoraggio effettuato, compreso quello d'indagine e le misure 
 
 Parte di provvedimento in formato grafico
 
-A.2.7. Standard di qualita' ambientale nella colonna d'acqua per
-
-alcune delle sostanze non appartenenti all'elenco di priorita'
+A.2.7. Standard di qualita' ambientale nella colonna d'acqua per alcune delle sostanze non appartenenti all'elenco di priorita'
 
 Nella tabella 1/B sono definiti standard di qualita' ambientale per alcune delle sostanze appartenenti alle famiglie di cui all'Allegato 8 del presente decreto legislativo. La selezione delle sostanze da monitorare e' riportata ai punti A.3.2.5 e A.3.3.4 del presente Allegato.
 
 Parte di provvedimento in formato grafico
 
-A.2.7.1 Standard di qualita' ambientale per altre sostanze, non appartenenti all'elenco di priorita', nei sedimenti per i corpi
-
-idrici marino-costieri e di transizione
+A.2.7.1 Standard di qualita' ambientale per altre sostanze, non appartenenti all'elenco di priorita', nei sedimenti per i corpi idrici marino-costieri e di transizione
 
 Nella tabella 3/B sono riportati standard di qualita' ambientale per la matrice sedimenti per alcune delle sostanze diverse da quelle dell'elenco di priorita', appartenenti alle famiglie di cui all'Allegato 8 del presente decreto legislativo. In quest'ultimo caso il monitoraggio e' effettuato almeno 1 volta nell'arco di un anno. Se sono effettuati ulteriori campionamenti nel corso dell'anno la conformita' viene valutata sulla media dei campionamenti effettuati.
 
@@ -272,17 +238,13 @@ Per le sostanze PCB, Diossine, Ipa Totali e cromo esavalente resta comunque l'ob
 
 Parte di provvedimento in formato grafico
 
-A.2.8. Applicazione degli standard di qualita' ambientale per la
-
-valutazione dello stato chimico ed ecologico
+A.2.8. Applicazione degli standard di qualita' ambientale per la valutazione dello stato chimico ed ecologico
 
 1 SQA-MA (standard di qualita' ambientale-media annua): rappresenta, ai fini della classificazione del buono stato chimico ed ecologico, la concentrazione da rispettare. Il valore viene calcolato sulla base della media aritmetica delle concentrazioni rilevate nei diversi mesi dell'anno.
 
 2 SQA-CMA (standard di qualita' ambientale-massima concentrazione ammissibile): rappresenta la concentrazione da non superare mai in ciascun sito di monitoraggio.
 
-3 Per quanto riguarda le acque territoriali si effettua solo la valutazione dello stato chimico. Pertanto le sostanze riportate in tabella 1/A sono monitorate qualora vengano scaricate e/o rilasciate e/o immesse in queste acque a seguito di attivita' antropiche (ad es.
-
-piattaforme offshore) o a seguito di sversamenti causati da incidenti.
+3 Per quanto riguarda le acque territoriali si effettua solo la valutazione dello stato chimico. Pertanto le sostanze riportate in tabella 1/A sono monitorate qualora vengano scaricate e/o rilasciate e/o immesse in queste acque a seguito di attivita' antropiche (ad es. piattaforme offshore) o a seguito di sversamenti causati da incidenti.
 
 4 Gli standard di qualita' ambientale (SQA) nella colonna d'acqua sono espressi sotto forma di concentrazioni totali nell'intero campione d'acqua. Per i metalli invece l'SQA si riferisce alla concentrazione disciolta, cioe' alla fase disciolta di un campione di acqua ottenuto per filtrazione con un filtro da 0,45 µm o altro pretrattamento equivalente.
 
@@ -312,9 +274,7 @@ Tali metodi sono tratti da raccolte di metodi standardizzati pubblicati a livell
 
 18 I risultati delle attivita' di monitoraggio pregresse, per le sostanze inquinanti di cui al punto 17, sono utilizzati a titolo conoscitivo in attesa della definizione di protocolli analitici, che saranno resi disponibili da CNR-IRSA, ISPRA e ISS. Fino all'adeguamento di tali metodi, lo standard si identifica con il limite di quantificazione dei metodi utilizzati che rispondono ai riportati al punto 17.
 
-A.3. Monitoraggio dello stato ecologico e chimico delle acque
-
-superficiali
+A.3. Monitoraggio dello stato ecologico e chimico delle acque superficiali
 
 A.3.1. Parte generale
 
@@ -346,9 +306,9 @@ L'obiettivo del monitoraggio e' quello di stabilire un quadro generale coerente 
 
 Le autorita' competenti nel definire i programmi di monitoraggio assicurano all'interno di ciascun bacino idrografico:
 
-o la scelta dei corpi idrici da sottoporre al monitoraggio di sorveglianza e/o operativo in relazione alle diverse finalita' dei due tipi di controllo;
+- la scelta dei corpi idrici da sottoporre al monitoraggio di sorveglianza e/o operativo in relazione alle diverse finalita' dei due tipi di controllo;
 
-o l'individuazione di siti di monitoraggio in numero sufficiente ed in posizione adeguata per la valutazione dello stato ecologico e chimico, tenendo conto ai fini dello stato ecologico delle indicazioni minime riportate nei protocolli di campionamento.
+- l'individuazione di siti di monitoraggio in numero sufficiente ed in posizione adeguata per la valutazione dello stato ecologico e chimico, tenendo conto ai fini dello stato ecologico delle indicazioni minime riportate nei protocolli di campionamento.
 
 In particolari corpi idrici per alcuni elementi di qualita' con grande variabilita' naturale o a causa di pressioni antropiche, puo' essere necessario un monitoraggio piu' intensivo (per numero di siti e frequenze di campionamento) al fine di ottenere livelli alti o comunque sufficienti di attendibilita' e precisione nella valutazione dello stato di un corpo idrico.
 
@@ -362,23 +322,21 @@ Sulla base di quanto disposto nell'Allegato 3 al presente decreto legislativo ne
 
 Tab. 3.1. Categorie del rischio
 
----------------------------------------------------------------------
+Categoria del rischio
 
-Categoria
+Definizione
 
-del rischio Definizione
+a
 
----------------------------------------------------------------------
+Corpi idrici a rischio
 
-a Corpi idrici a rischio
+b
 
-b Corpi idrici probabilmente a rischio
+Corpi idrici probabilmente a rischio (in base ai dati disponibili non e' possibile assegnare la categoria di rischio sono pertanto necessarie ulteriori informazioni)
 
-(in base ai dati disponibili non e' possibile assegnare la categoria di rischio sono pertanto necessarie ulteriori informazioni)
+c
 
-c Corpi idrici non a rischio
-
----------------------------------------------------------------------
+Corpi idrici non a rischio
 
 Il monitoraggio di sorveglianza e' realizzato nei corpi idrici rappresentativi per ciascun bacino idrografico, e fondamentalmente appartenenti alle categorie "b" e "c" salvo le eccezioni di siti in corpi idrici a rischio importanti per la valutazione delle variazioni a lungo termine risultanti da una diffusa attivita' di origine antropica o particolarmente significativi su scala di bacino o laddove le Regioni ritengano opportuno effettuarlo, sulla base delle peculiarita' del proprio territorio.
 
@@ -436,9 +394,7 @@ Contestualmente, al fine di completare il processo dell'analisi puntuale delle p
 
 I corpi idrici che a seguito della suddetta attivita' vengono identificati come a rischio sono inseriti nell'elenco dei corpi idrici gia' identificati come a rischio e come tali assoggettati al programma di monitoraggio operativo.
 
-A.3.2.4. Valutazione delle variazioni a lungo termine in condizioni naturali o risultanti da una diffusa attivita' antropica: definizione
-
-della rete nucleo
+A.3.2.4. Valutazione delle variazioni a lungo termine in condizioni naturali o risultanti da una diffusa attivita' antropica: definizione della rete nucleo
 
 Il monitoraggio di sorveglianza e' finalizzato altresi' a fornire valutazioni delle variazioni a lungo termine dovute sia a fenomeni naturali sia a una diffusa attivita' antropica.
 
@@ -514,13 +470,9 @@ Nelle seguenti tabelle 3.2, 3.3, 3.4 e 3.5 vengono riportati, a titolo indicativ
 
 Tra le sostanze chimiche quelle da monitorare sono da individuare, come nel monitoraggio di sorveglianza, sulla base dell'analisi delle pressioni e degli impatti. Le sostanze dell'elenco di priorita' di cui al punto A.2.6 del presente Allegato sono monitorate qualora vengano scaricate, immesse o vi siano perdite nel corpo idrico indagato. Le altre sostanze riportate all'Allegato 8 del presente decreto legislativo sono monitorate qualora tali scarichi, immissioni o perdite nel corpo idrico siano in quantita' significativa da poter essere un rischio per il raggiungimento o mantenimento degli obiettivi di cui all'articolo 77 e seguenti del presente decreto legislativo.
 
-Tab. 3.2. Elementi di qualita' piu' sensibili alle pressioni che
+Tab. 3.2. Elementi di qualita' piu' sensibili alle pressioni che incidono sui fiumi
 
-incidono sui fiumi
-
-Tab. 3.3. Elementi di qualita' piu' sensibili alle pressioni che
-
-incidono sui laghi
+Tab. 3.3. Elementi di qualita' piu' sensibili alle pressioni che incidono sui laghi
 
 Tab. 3.4. Elementi di qualita' sensibili alle pressioni che incidono sulle acque di transizione
 
@@ -552,9 +504,7 @@ La classe di qualita' risultante dai dati di monitoraggio effettuato sul/i corpo
 
 Per le caratteristiche fisiografiche delle acque lacustri italiane si ritiene non appropriata l'applicazione del raggruppamento per il monitoraggio di questa categoria di corpi idrici.
 
-A.3.4. Ulteriori indicazioni per la selezione dei siti di
-
-monitoraggio
+A.3.4. Ulteriori indicazioni per la selezione dei siti di monitoraggio
 
 All'interno di un corpo idrico selezionato per il monitoraggio, sono individuati uno o piu' siti di monitoraggio. Per sito si intende una stazione di monitoraggio, individuata da due cooordinate geografiche, rappresentativa di un'area del corpo idrico. Qualora non sia possibile monitorare nel sito individuato tutti gli elementi di qualita', si individuano sotto-siti, all'interno della stessa area, i cui dati di monitoraggio si integrano con quelli rilevati nel sito principale.
 
@@ -586,9 +536,7 @@ L'Autorita' competente, per ulteriori situazioni locali specifiche, puo' prevede
 
 Al contrario, per le sostanze chimiche dell'elenco di priorita' e per tutte le altre sostanze chimiche per le quali nel primo monitoraggio di sorveglianza vengono riscontrate concentrazioni che garantiscono il rispetto dello standard di qualita', le frequenze di campionamento nei successivi monitoraggi di sorveglianza possono essere ridotte. In tal caso le modalita' e le motivazioni delle riduzioni sono riportate nel piano di gestione e nel piano di tutela delle acque.
 
-Tab. 3.6. Monitoraggio di sorveglianza e operativo. Frequenze di
-
-campionamento nell'arco di un anno per fiumi e laghi
+Tab. 3.6. Monitoraggio di sorveglianza e operativo. Frequenze di campionamento nell'arco di un anno per fiumi e laghi
 
 Tab. 3.7. Monitoraggio di sorveglianza e operativo. Frequenze di campionamento nell'arco di un anno per acque di transizione e marino-costiere.
 
@@ -626,19 +574,21 @@ Nel monitoraggio si applicano i valori di parametro previsti dall'Allegato 1 del
 
 Tab. 3.8. Frequenza di campionamento
 
-----------------------------------------
+Comunita' servita
 
-Comunita' servita Frequenza
+Frequenza
 
-----------------------------------------
+< 10.000
 
-< 10.000 4 volte l'anno
+4 volte l'anno
 
-Da 10.000 a 30.000 8 volte l'anno
+Da 10.000 a 30.000
 
-> 30.000 12 volte l'anno
+8 volte l'anno
 
-----------------------------------------
+> 30.000
+
+12 volte l'anno
 
 Il monitoraggio supplementare non si effettua qualora siano gia' soddisfatti tutti i seguenti requisiti:
 
@@ -676,17 +626,17 @@ Al fine del raggiungimento di un adeguato livello di precisione ed attendibilita
 
 Per quanto riguarda i metodi sia di natura chimica che biologica, l'affidabilita' e la precisione dei risultati devono essere assicurati dalle procedure di qualita' interne ai laboratori che effettuano le attivita' di campionamento ed analisi. Per assicurare che i dati prodotti dai laboratori siano affidabili, rappresentativi ed assicurino una corretta valutazione dello stato dei corpi idrici, i laboratori coinvolti nelle attivita' di monitoraggio sono accreditati od operano in modo conforme a quanto richiesto dalla UNI CEN EN ISO 17025. I laboratori devono essere accreditati almeno per i parametri di maggiore rilevanza od operare secondo un programma di garanzia della qualita'/controllo della qualita' per i seguenti aspetti:
 
-o campionamento, trasporto, stoccaggio e trattamento del campione;
+- campionamento, trasporto, stoccaggio e trattamento del campione;
 
-o documentazione relativa alle procedure analitiche che devono essere basate su norme tecniche riconosciute a livello internazionale (CEN, ISO, EPA) o nazionale (UNI, metodi proposti dall'ISPRA o da CNR-IRSA per i corpi idrici fluviali e lacustri e metodi proposti dall'ISPRA per le acque marino-costiere e di transizione);
+- documentazione relativa alle procedure analitiche che devono essere basate su norme tecniche riconosciute a livello internazionale (CEN, ISO, EPA) o nazionale (UNI, metodi proposti dall'ISPRA o da CNR-IRSA per i corpi idrici fluviali e lacustri e metodi proposti dall'ISPRA per le acque marino-costiere e di transizione);
 
-o procedure per il controllo di qualita' interno ai laboratori e partecipazione a prove valutative organizzati da istituzioni conformi alla ISO Guide 43-1;
+- procedure per il controllo di qualita' interno ai laboratori e partecipazione a prove valutative organizzati da istituzioni conformi alla ISO Guide 43-1;
 
-o convalida dei metodi analitici, determinazione dei limiti di rivelabilita' e di quantificazione, calcolo dell'incertezza;
+- convalida dei metodi analitici, determinazione dei limiti di rivelabilita' e di quantificazione, calcolo dell'incertezza;
 
-o piani di formazione del personale;
+- piani di formazione del personale;
 
-o procedure per la predisposizione dei rapporti di prova, gestione delle informazioni.
+- procedure per la predisposizione dei rapporti di prova, gestione delle informazioni.
 
 Per i metodi per il campionamento degli elementi di qualita' biologica si fa riferimento al manuale APAT 46/2007, quaderni e notiziari CNR-IRSA per le acque dolci e manuali ISPRA ed ICRAM per le acque marino-costiere e di transizione.
 
@@ -1012,9 +962,7 @@ Macrotipi fluviali per la classificazione
 
 Ai fini della classificazione, per i macroinvertebrati bentonici e le diatomee i tipi fluviali di cui all'Allegato 3 del presente Decreto legislativo sono aggregati in 8 gruppi (macrotipi) come indicati alla Tab. 4.1/a.
 
-Tab. 4.1/a - Macrotipi fluviali e rapporto tra tipi fluviali per
-
-Macroinvertebrati e Diatomee
+Tab. 4.1/a - Macrotipi fluviali e rapporto tra tipi fluviali per Macroinvertebrati e Diatomee
 
 Parte di provvedimento in formato grafico
 
@@ -1026,9 +974,7 @@ Parte di provvedimento in formato grafico
 
 L'elemento di qualita' biologica "Fauna ittica" non risulta sensibile ai descrittori utilizzati per la tipizzazione effettuata ai sensi dell'Allegato 3 del presente decreto legislativo. Pertanto, ai fini della classificazione e' sufficiente considerare tutti i tipi fluviali presenti nelle idroecoregioni, prendendo a riferimento di volta in volta la comunita' ittica attesa, in relazione alle Zone zoogeografico-ecologiche riportate nella tabella 4.1.1/h di cui alla sezione "Pesci" del paragrafo A.4.1.1 del presente Allegato.
 
-A.4.1.1 Criteri tecnici per la classificazione sulla base degli
-
-elementi di qualita' biologica
+A.4.1.1 Criteri tecnici per la classificazione sulla base degli elementi di qualita' biologica
 
 Macroinvertebrati
 
@@ -1048,43 +994,41 @@ Limiti di classe e classificazione
 
 In tab. 4.1.1/b sono riportati i valori di RQE relativi ai limiti di classe validi sia per lo STAR ICMi sia per la media ponderata tra STAR ICMi e MTS, nel caso di fiumi molto grandi e/o non accessibili, per i macrotipi fluviali. L'attribuzione a una delle cinque classi di qualita' per il sito in esame e' da effettuarsi sulla base del valore medio dei valori dell'indice utilizzato relativi alle diverse stagioni di campionamento.
 
-Tab. 4.1.1/b - Limiti di classe fra gli stati per i diversi macrotipi
-
-fluviali
+Tab. 4.1.1/b - Limiti di classe fra gli stati per i diversi macrotipi fluviali
 
 ---------------------------------------------------------------------
 
-Macrotipo Limiti di classe
+Macrotipo| Limiti di classe
 
-fluviale -----------------------------------------------------------
+fluviale |-----------------------------------------------------------
 
-Elevato Buono Sufficiente Scarso
+| Elevato | Buono | Sufficiente | Scarso
 
-/Buono /Sufficiente /Scarso /Cattivo
-
----------------------------------------------------------------------
-
-A1 0,97 0,73 0,49 0,24
+| /Buono | /Sufficiente | /Scarso | /Cattivo
 
 ---------------------------------------------------------------------
 
-A2 0,95 0,71 0,48 0,24
+A1 | 0,97 | 0,73 | 0,49 | 0,24
 
 ---------------------------------------------------------------------
 
-C 0,96 0,72 0,48 0,24
+A2 | 0,95 | 0,71 | 0,48 | 0,24
 
 ---------------------------------------------------------------------
 
-M1 0,97 0,72 0,48 0,24
+C | 0,96 | 0,72 | 0,48 | 0,24
 
 ---------------------------------------------------------------------
 
-M2-M3-M4 0,94 0,70 0,47 0,24
+M1 | 0,97 | 0,72 | 0,48 | 0,24
 
 ---------------------------------------------------------------------
 
-M5 0,97 0,73 0,49 0,24
+M2-M3-M4| 0,94 | 0,70 | 0,47 | 0,24
+
+---------------------------------------------------------------------
+
+M5 | 0,97 | 0,73 | 0,49 | 0,24
 
 ---------------------------------------------------------------------
 
@@ -1106,33 +1050,33 @@ Tab. 4.1.1/c Limiti di classe fra gli stati per i diversi macrotipi fluviali.
 
 ---------------------------------------------------------------------
 
-Macrotipi Limiti di classe
+| Limiti di classe
 
------------------------------------------------------------
+Macrotipi |---------------------------------------------------------
 
-Elevato Buono Sufficiente Scarso
+| Elevato | Buono | Sufficiente | Scarso
 
-/Buono /Sufficiente /Scarso /Cattivo
-
----------------------------------------------------------------------
-
-A1 0,87 0,70 0,60 0,30
+| /Buono | /Sufficiente | /Scarso | /Cattivo
 
 ---------------------------------------------------------------------
 
-A2 0,85 0,64 0,54 0,27
+A1 | 0,87 | 0,70 | 0,60 | 0,30
 
 ---------------------------------------------------------------------
 
-C 0,84 0,65 0,55 0,26
+A2 | 0,85 | 0,64 | 0,54 | 0,27
 
 ---------------------------------------------------------------------
 
-M1-M2-M3-M4 0,80 0,61 0,51 0,25
+C | 0,84 | 0,65 | 0,55 | 0,26
 
 ---------------------------------------------------------------------
 
-M5 0,88 0,65 0,55 0,26
+M1-M2-M3-M4| 0,80 | 0,61 | 0,51 | 0,25
+
+---------------------------------------------------------------------
+
+M5 | 0,88 | 0,65 | 0,55 | 0,26
 
 ---------------------------------------------------------------------
 
@@ -1144,43 +1088,43 @@ Tab. 4.1.1/d - Valori di riferimento degli indici IPS e TI per i macrotipi fluvi
 
 --------------------------------------------------
 
-Macrotipo Valori di riferimento
+Macrotipo| Valori di riferimento
 
-Fluviale ----------------------------------------
+Fluviale |----------------------------------------
 
-IPS TI
-
---------------------------------------------------
-
-A1 18,4 1,7
+| IPS | TI
 
 --------------------------------------------------
 
-A2 19,6 1,2
+A1 | 18,4 | 1,7
 
 --------------------------------------------------
 
-C 16,7 2,4
+A2 | 19,6 | 1,2
 
 --------------------------------------------------
 
-M1 17,15 1,2
+C | 16,7 | 2,4
 
 --------------------------------------------------
 
-M2 14,8 2,8
+M1 | 17,15 | 1,2
 
 --------------------------------------------------
 
-M3 16,8 2,8
+M2 | 14,8 | 2,8
 
 --------------------------------------------------
 
-M4 17,8 1,7
+M3 | 16,8 | 2,8
 
 --------------------------------------------------
 
-M5 16,9 2,0
+M4 | 17,8 | 1,7
+
+--------------------------------------------------
+
+M5 | 16,9 | 2,0
 
 --------------------------------------------------
 
@@ -1194,75 +1138,59 @@ Limiti di classe e classificazione
 
 Nella tabella 4.1.1/e si riportano i valori di RQE IBMR relativi ai limiti di classe differenziati per Area geografica.
 
-Tab. 4.1.1/e - Valori di RQE IBMR relativi ai limiti tra le classi
-
-Elevata, Buona e Sufficiente
+Tab. 4.1.1/e - Valori di RQE IBMR relativi ai limiti tra le classi Elevata, Buona e Sufficiente
 
 ---------------------------------------------------------------------
 
-Area Limiti di classe
+Area | Limiti di classe
 
-geografica-----------------------------------------------------------
+geografica |--------------------------------------------------------
 
-Elevato Buono Sufficiente Scarso
+| Elevato Buono Sufficiente Scarso
 
-/Buono /Sufficiente /Scarso /Cattivo
-
----------------------------------------------------------------------
-
-Alpina 0,85 0,70 0,60 0,50
+| /Buono /Sufficiente /Scarso /Cattivo
 
 ---------------------------------------------------------------------
 
-Centrale 0,90 0,80 0,65 0,50
+Alpina | 0,85 0,70 0,60 0,50
 
 ---------------------------------------------------------------------
 
-Mediterranea 0,90 0,80 0,65 0,50
+Centrale | 0,90 0,80 0,65 0,50
+
+---------------------------------------------------------------------
+
+Mediterranea| 0,90 0,80 0,65 0,50
 
 ---------------------------------------------------------------------
 
 In tabella 4.1.1/f sono riportati i valori di riferimento da utilizzare per il calcolo di RQE IBMR per i macrotipi definiti in tabella 4.1/b.
 
-Tab. 4.1.1/f - Valori di riferimento dell'IBMR per i macrotipi
+Tab. 4.1.1/f - Valori di riferimento dell'IBMR per i macrotipi fluviali
 
-fluviali
+Area geografica
 
--------------------------------------------------------
+Macrotipi
 
-Area geografica Macrotipi Valore di riferimento
+Valore di riferimento
 
--------------------------------------------------------
+Alpina
 
-Alpina Aa 14,5
+Aa Ab
 
-Ab 14
+14,5 14
 
--------------------------------------------------------
+Centrale
 
-Centrale Ca 12,5
+Ca Cb Cc
 
-Cb 11,5
+12,5 11,5 10,5
 
-Cc 10,5
+Mediterranea
 
--------------------------------------------------------
+Ma Mb Mc Md Me Mf Mg
 
-Mediterranea Ma 12,5
-
-Mb 10,5
-
-Mc 10
-
-Md 10,5
-
-Me 10
-
-Mf 11,5
-
-Mg 11
-
--------------------------------------------------------
+12,5 10,5 10 10,5 10 11,5 11
 
 Fauna ittica
 
@@ -1302,55 +1230,29 @@ Tenendo conto della zonazione ittica vengono individuate 9 zone zoogeografico-ec
 
 4.1.1/h.
 
-Tab. 4.1.1/h - Zone zoogeografico-ecologiche fluviali principali
+Tab. 4.1.1/h - Zone zoogeografico-ecologiche fluviali principali individuabili in Italia
 
-individuabili in Italia
+zone zoogeografico -ecologiche
 
--------------------------------------------------------
-
-zone
-
-zoogeografico REGIONI
-
--ecologiche
-
--------------------------------------------------------
+REGIONI
 
 REGIONE PADANA
 
--------------------------------------------------------
+I II III
 
-I ZONA DEI SALMONIDI
-
-II ZONA DEI CIPRINIDI A DEPOSIZIONE LITOFILA
-
-III ZONA DEI CIPRINIDI A DEPOSIZIONE FITOFILA
-
--------------------------------------------------------
+ZONA DEI SALMONIDI ZONA DEI CIPRINIDI A DEPOSIZIONE LITOFILA ZONA DEI CIPRINIDI A DEPOSIZIONE FITOFILA
 
 REGIONE ITALICO-PENINSULARE
 
--------------------------------------------------------
+IV V VI
 
-IV ZONA DEI SALMONIDI
-
-V ZONA DEI CIPRINIDI A DEPOSIZIONE LITOFILA
-
-VI ZONA DEI CIPRINIDI A DEPOSIZIONE FITOFILA
-
--------------------------------------------------------
+ZONA DEI SALMONIDI ZONA DEI CIPRINIDI A DEPOSIZIONE LITOFILA ZONA DEI CIPRINIDI A DEPOSIZIONE FITOFILA
 
 REGIONE DELLE ISOLE
 
--------------------------------------------------------
+VII VIII IX
 
-VII ZONA DEI SALMONIDI
-
-VIII ZONA DEI CIPRINIDI A DEPOSIZIONE LITOFILA
-
-IX ZONA DEI CIPRINIDI A DEPOSIZIONE FITOFILA
-
--------------------------------------------------------
+ZONA DEI SALMONIDI ZONA DEI CIPRINIDI A DEPOSIZIONE LITOFILA ZONA DEI CIPRINIDI A DEPOSIZIONE FITOFILA
 
 Nella sezione B dell'Appendice al presente allegato sono indicate le 9 comunita' ittiche attese che si assumono come comunita' di riferimento. Le indagini correlate alle attivita' di monitoraggio condotte dalle Regioni e dalle Province autonome possono portare all'affinamento della comunita' ittica attesa, mediante osservazioni ecologiche sugli habitat effettivamente presenti nei corsi d'acqua e l'analisi storico-bibliografica delle conoscenze sulla fauna ittica di ogni singola idroecoregione o tipo fluviale.
 
@@ -1360,23 +1262,13 @@ Ai fini della classificazione, non sono considerate eventuali specie campionate 
 
 Tab. 4.1.1/i - Limiti di classe fra gli stati per l'indice ISECI
 
----------------------------------------------------------------------
-
 Limiti di classe
 
------------------------------------------------------------
+Elevato Buono Sufficiente Scarso /Buono /Sufficiente /Scarso /Cattivo
 
-Elevato Buono Sufficiente Scarso
+Valore ISECI (i)
 
-/Buono /Sufficiente /Scarso /Cattivo
-
----------------------------------------------------------------------
-
-Valore
-
-ISECI (i) 0,8 0,6 0,4 0,2
-
----------------------------------------------------------------------
+0,8 0,6 0,4 0,2
 
 I valori riportati in Tab. 4.1.1/i corrispondono al valore piu' basso della classe superiore.
 
@@ -1410,9 +1302,7 @@ Il LIMeco di ciascun campionamento viene derivato come media tra i punteggi attr
 
 (3)Si deve valutare la percentuale di corpo idrico rappresentata da ciascuno dei siti in esame. Il valore di LIMeco calcolato per un sito va moltiplicato per la percentuale di corpo idrico che esso rappresenta; tale valore va quindi sommato al valore di LIMeco calcolato in un altro sito del medesimo corpo idrico moltiplicato per la percentuale di rappresentativita' del sito nel corpo idrico.
 
-Tab. 4.1.2/a - Soglie per l'assegnazione dei punteggi ai singoli
-
-parametri per ottenere il punteggio LIMeco
+Tab. 4.1.2/a - Soglie per l'assegnazione dei punteggi ai singoli parametri per ottenere il punteggio LIMeco
 
 Parte di provvedimento in formato grafico
 
@@ -1428,35 +1318,37 @@ Conformemente a quanto stabilito nella Direttiva 2000/60/CE, lo stato ecologico 
 
 Tab. 4.1.2/b - Classificazione di qualita' secondo i valori di LIMeco
 
-------------------------
+Stato
 
-Stato LIMeco
+LIMeco
 
-------------------------
+Elevato*
 
-Elevato* >= 0,66
+≥ 0,66
 
-Buono >= 0,50
+Buono
 
-Sufficiente >= 0,33
+≥ 0,50
 
-Scarso >= 0,17
+Sufficiente
 
-Cattivo < 0,17
+≥ 0,33
 
-------------------------
+Scarso
 
-* Il limite tra lo stato elevato e lo stato buono e' stato fissato
+≥ 0,17
 
-pari al 10° percentile dei campioni ottenuti da siti di riferimento
+Cattivo
+
+< 0,17
+
+* Il limite tra lo stato elevato e lo stato buono e' stato fissato pari al 10° percentile dei campioni ottenuti da siti di riferimento
 
 Altri parametri
 
 Gli altri parametri, temperatura, pH, alcalinita' e conducibilita', sono utilizzati esclusivamente per una migliore interpretazione del dato biologico e non per la classificazione. Ai fini della classificazione in stato elevato e' necessario che sia verificato che gli stessi non presentino segni di alterazioni antropiche e restino entro la forcella di norma associata alle condizioni territoriali inalterate. Ai fini della classificazione in stato buono, e' necessario che sia verificato che detti parametri non siano al di fuori dell'intervallo dei valori fissati per il funzionamento dell'ecosistema tipo specifico e per il raggiungimento dei corrispondenti valor per gli elementi di qualita' biologica.
 
-A.4.1.3 Criteri tecnici per la classificazione sulla base degli
-
-elementi di qualita' idromorfologica a sostegno
+A.4.1.3 Criteri tecnici per la classificazione sulla base degli elementi di qualita' idromorfologica a sostegno
 
 Nella classificazione dello stato ecologico dei corpi idrici fluviali, gli elementi idromorfologici a sostegno vengono valutati attraverso l'analisi dei seguenti aspetti (ciascuno dei quali descritto da una serie di parametri e/o indicatori):
 
@@ -1482,19 +1374,21 @@ Nella Fase 1, sulla base del valore assunto da IARI, e' individuato il corrispon
 
 Tab. 4.1.3/a- Classi di stato idrologico
 
------------------------------------
+IARI
 
-IARI STATO
+STATO
 
------------------------------------
+0 ≤ IARI ≤ 0,05
 
-0 <= IARI <= 0,05 ELEVATO
+ELEVATO
 
-0,05 < IARI <= 0,15 BUONO
+0,05 < IARI ≤ 0,15
 
-0,15 < IARI NON BUONO
+BUONO
 
------------------------------------
+0,15 < IARI
+
+NON BUONO
 
 Nel caso in cui il valore di IARI evidenzi la presenza di condizioni critiche, ossia corrispondenti ad uno stato inferiore al "BUONO" (IARI > 0,15), si procede alla Fase 2.
 
@@ -1532,17 +1426,17 @@ Sulla base del valore assunto dall'IQM, e' definita la classe di stato morfologi
 
 Tab. 4.1.3/b - Classi di stato morfologico
 
------------------------------------
+IQM
 
-IQM STATO
+STATO
 
------------------------------------
+0,85 ≤ IQM ≤ 1
 
-0,85 <= IQM <= 1 ELEVATO
+ELEVATO
 
-IQM < 0,85 NON ELEVATO
+IQM < 0,85
 
------------------------------------
+NON ELEVATO
 
 Classificazione per gli aspetti idromorfologici
 
@@ -1594,31 +1488,31 @@ I limiti di classe per l'attribuzione dello stato elevato secondo la qualita' de
 
 Tab. 4.1.3/d - Stato di qualita' dell'habitat per i corsi d'acqua temporanei e per i corsi d'acqua di pianura piccoli e molto piccoli.
 
------------------------------------
+IQH
 
-IQH QUALITA' HABITAT
+QUALITA' HABITAT
 
------------------------------------
+IQH ≥ 0,81
 
-IQH >= 0,81 ELEVATO
+ELEVATO
 
-IQH < 0,81 NON ELEVATO
+IQH < 0,81
 
------------------------------------
+NON ELEVATO
 
 Tab. 4.1.3/e - Stato di qualita' dell'habitat per tutti i rimanenti tipi fluviali.
 
------------------------------------
+IQH
 
-IQH QUALITA' HABITAT
+QUALITA' HABITAT
 
------------------------------------
+IQH ≥ 0,90
 
-IQH >= 0,90 ELEVATO
+ELEVATO
 
-IQH < 0,90 NON ELEVATO
+IQH < 0,90
 
------------------------------------
+NON ELEVATO
 
 Qualora nel medesimo corpo idrico si monitorino piu' tratti di corpo idrico candidati a sito di riferimento, per il rilevamento della qualita' dell'habitat il valore di IQH e' calcolato come media ponderata tra i diversi tratti. Occorre valutare quale percentuale del corpo idrico i diversi tratti in esame rappresentino. Il valore di IQH calcolato per un tratto andra' moltiplicato per la percentuale di corpo idrico che esso rappresenta; tale valore andra' quindi sommato al valore di IQH calcolato in un altro tratto del medesimo corpo idrico moltiplicato per la percentuale di rappresentativita' del tratto nel corpo idrico.
 
@@ -1662,91 +1556,65 @@ Nella classificazione dello stato ecologico dei corpi idrici lacustri gli elemen
 
 Macrotipi lacustri per la classificazione
 
-Ai fini della classificazione, i tipi lacustri di cui all'Allegato 3 del presente Decreto legislativo sono aggregati nei macrotipi come
-
-indicati alla Tab. 4.2/a
+Ai fini della classificazione, i tipi lacustri di cui all'Allegato 3 del presente Decreto legislativo sono aggregati nei macrotipi come indicati alla Tab. 4.2/a
 
 Tab. 4.2/a - Accorpamento dei tipi lacustri italiani in macrotipi
 
----------------------------------------------------------------------
+Macrotipo
 
-Tipi di cui alla lettera A2
+Descrizione
 
-Macrotipo Descrizione dell'allegato 3 del presente
+Tipi di cui alla lettera A2 dell'allegato 3 del presente Decreto legislativo
 
-Decreto legislativo
+L1
 
----------------------------------------------------------------------
+Laghi con profondita' massima maggiore di 125 m
 
-L1 Laghi con profondita' AL-3
+AL-3
 
-massima maggiore di
+L2
 
-125 m
+Altri laghi con profondita' media maggiore di 15 m
 
----------------------------------------------------------------------
+Laghi appartenenti ai tipi ME-4/5/7, AL-6/9/10 e AL-1/2, limitatamente a quelli profondi piu' di 15 m.
 
-L2 Altri laghi con Laghi appartenenti ai tipi
+L3
 
-profondita' media ME-4/5/7, AL-6/9/10 e AL-1/2,
+Laghi con profondita' media minore di 15 m, non polimittici
 
-maggiore di 15 m limitatamente a quelli profondi
+Laghi appartenenti ai tipi ME-2/3/6, AL-5/7/8, S e AL-1/2, limitatamente a quelli profondi meno di 15 m.
 
-piu' di 15 m.
+L4
 
----------------------------------------------------------------------
+Laghi polimittici
 
-L3 Laghi con profondita' Laghi appartenenti ai tipi
+Laghi appartenenti ai tipi ME-1, AL-4
 
-media minore di 15 m, ME-2/3/6, AL-5/7/8, S e AL-1/2,
+I1
 
-non polimittici limitatamente a quelli profondi
+Invasi dell'ecoregione mediterranea con profondita' media maggiore di 15 m
 
-meno di 15 m.
+Invasi appartenenti ai tipi ME-4/5
 
----------------------------------------------------------------------
+I2
 
-L4 Laghi polimittici Laghi appartenenti ai tipi ME-1, AL-4
+Invasi con profondita' media maggiore di 15 m
 
----------------------------------------------------------------------
+Invasi appartenenti ai tipi ME-7, AL-6/9/10 e AL-1/2, limitatamente a quelli profondi piu' di 15 m.
 
-I1 Invasi dell'ecoregione Invasi appartenenti ai tipi
+I3
 
-mediterranea con ME-4/5
+Invasi con profondita' media minore di 15 m, non polimittici
 
-profondita' media
+Invasi appartenenti ai tipi ME-2/3/6, AL-5/7/8, S e AL-1/2, limitatamente a quelli profondi meno di 15 m.
 
-maggiore di 15 m
+I4
 
----------------------------------------------------------------------
+Invasi polimittici
 
-I2 Invasi con profondita' Invasi appartenenti ai tipi
+Invasi appartenenti ai tipi ME-1, AL-4
 
-media maggiore di 15 m ME-7, AL-6/9/10 e AL-1/2,
-
-limitatamente a quelli profondi piu' di 15 m.
-
----------------------------------------------------------------------
-
-I3 Invasi con profondita' Invasi appartenenti ai tipi
-
-media minore di 15 m, ME-2/3/6, AL-5/7/8, S e AL-1/2,
-
-non polimittici limitatamente a quelli profondi
-
-meno di 15 m.
-
----------------------------------------------------------------------
-
-I4 Invasi polimittici Invasi appartenenti ai tipi
-
-ME-1, AL-4
-
----------------------------------------------------------------------
-
-A.4.2.1 Criteri tecnici per la classificazione sulla base degli
-
-elementi di qualita' biologica
+A.4.2.1 Criteri tecnici per la classificazione sulla base degli elementi di qualita' biologica
 
 Fitoplancton
 
@@ -1762,19 +1630,13 @@ L'Indice complessivo per il fitoplancton (ICF), determinato sulla base dei dati 
 
 Per la classificazione nel caso di monitoraggio operativo si utilizza il valore medio dei tre ICF calcolati annualmente.
 
-Tab. 4.2.1/a - Componenti degli indici da mediare per il calcolo
-
-dell'Indice finale di classificazione
+Tab. 4.2.1/a - Componenti degli indici da mediare per il calcolo dell'Indice finale di classificazione
 
 Parte di provvedimento in formato grafico
 
-* Calcolato come media degli RQE normalizzati degli indici componenti
+* Calcolato come media degli RQE normalizzati degli indici componenti sottostanti
 
-sottostanti
-
-** Corrispondente all'RQE normalizzato del singolo indice componente sottostante, o calcolato come media degli RQE normalizzati dei due
-
-indici componenti sottostanti per il solo macrotipo I1
+** Corrispondente all'RQE normalizzato del singolo indice componente sottostante, o calcolato come media degli RQE normalizzati dei due indici componenti sottostanti per il solo macrotipo I1
 
 Limiti di classe e classificazione
 
@@ -1782,23 +1644,25 @@ In tabella 4.2.1/b sono riportati i valori di RQE relativi ai limiti di classe d
 
 Tab. 4.2.1/b - Limiti di classe, espressi come rapporti di qualita' ecologica (RQE), dell'Indice complessivo per il fitoplancton
 
-----------------------------------------
+Stato
 
-Limiti di classe
+Limiti di classe (RQE)
 
-Stato (RQE)
+Elevato/Buono
 
-----------------------------------------
+0,8
 
-Elevato/Buono 0,8
+Buono/Sufficiente
 
-Buono/Sufficiente 0,6
+0,6
 
-Sufficiente/Scarso 0,4
+Sufficiente/Scarso
 
-Scarso/Cattivo 0,2
+0,4
 
-----------------------------------------
+Scarso/Cattivo
+
+0,2
 
 Nelle tabelle seguenti si riportano i valori di RQE relativi ai limiti di classe ed ai valori di riferimento degli indici componenti.
 
@@ -1860,23 +1724,25 @@ Tab. 4.2.1/r - Limiti di classe RQEtot per la valutazione dello stato
 
 della fauna ittica nei laghi con superficie > 0,5km2
 
-----------------------------------------
+Stato
 
-Limiti di classe
+Limiti di classe (RQE tot)
 
-Stato (RQE tot)
+Elevato/Buono
 
-----------------------------------------
+0,8
 
-Elevato/Buono 0,8
+Buono/Sufficiente
 
-Buono/Sufficiente 0,6
+0,6
 
-Sufficiente/Scarso 0,4
+Sufficiente/Scarso
 
-Scarso/Cattivo 0,2
+0,4
 
-----------------------------------------
+Scarso/Cattivo
+
+0,2
 
 Tab. 4.2.1/s - Limiti di classe RQE1 per la metrica 1
 
@@ -1920,31 +1786,39 @@ Ai fini della classificazione, il fosforo totale, la trasparenza e l'ossigeno di
 
 I livelli per il fosforo totale, di cui alla tab. 4.2.2/a, sono riferiti alla concentrazione media, ottenuta come media ponderata rispetto ai volumi o all'altezza degli strati, nel periodo di piena circolazione alla fine della stagione invernale, anche per i laghi e gli invasi meromittici.
 
-Tab. 4.2.2/a - Individuazione dei livelli per il Fosforo
+Tab. 4.2.2/a - Individuazione dei livelli per il Fosforo Totale (µg/l)
 
-Totale (µg/l)
+Valore di fosforo per macrotipi
 
-------------------------------------------------------------
+Livello 1
 
-Valore di
+Livello 2
 
-fosforo per Livello Livello Livello
+Livello 3
 
-macrotipi 1 2 3
+Punteggio
 
-------------------------------------------------------------
+5
 
-Punteggio 5 4 3
+4
 
-------------------------------------------------------------
+3
 
-L1, L2, I1, I2 <= 8(*) <= 15 > 15
+L1, L2, I1, I2
 
-------------------------------------------------------------
+≤8(*)
 
-L3, L4, I3, I4 <= 12(**) <= 20 > 20
+≤15
 
-------------------------------------------------------------
+> 15
+
+L3, L4, I3, I4
+
+≤12(**)
+
+≤20
+
+> 20
 
 (*) Valori di riferimento < 5 µg/l
 
@@ -1952,31 +1826,39 @@ L3, L4, I3, I4 <= 12(**) <= 20 > 20
 
 I valori di trasparenza per l'individuazione dei livelli, di cui alla tab. 4.2.2/b, sono ricavati mediante il calcolo della media dei valori riscontrati nel corso dell'anno di monitoraggio.
 
-Tab. 4.2.2/b - Individuazione dei livelli per la
+Tab. 4.2.2/b - Individuazione dei livelli per la trasparenza (metri)
 
-trasparenza (metri)
+Valore di trasparenza per macrotipi
 
-------------------------------------------------------------
+Livello 1
 
-Valore di
+Livello 2
 
-trasparenza Livello Livello Livello
+Livello 3
 
-per macrotipi 1 2 3
+Punteggio
 
-------------------------------------------------------------
+5
 
-Punteggio 5 4 3
+4
 
-------------------------------------------------------------
+3
 
-L1, L2, I1, I2 >= 10(*) >= 5,5 < 5,5
+L1, L2, I1, I2
 
-------------------------------------------------------------
+≥10(*)
 
-L3, L4, I3, I4 >= 6(**) >= 3 < 3
+≥5,5
 
-------------------------------------------------------------
+< 5,5
+
+L3, L4, I3, I4
+
+≥6(**)
+
+≥3
+
+< 3
 
 (*) Valori di riferimento > 15 m
 
@@ -1984,31 +1866,31 @@ L3, L4, I3, I4 >= 6(**) >= 3 < 3
 
 La concentrazione dell'Ossigeno ipolimnico e' ottenuta come media ponderata rispetto al volume degli strati. In assenza dei volumi possono essere utilizzate le altezze degli strati considerati. I valori di saturazione dell'ossigeno da utilizzare per la classificazione sono quelli misurati nell'ipolimnio alla fine del periodo di stratificazione. In tab. 4.2.2/c, sono riportati i valori per l'individuazione dei livelli dell'ossigeno disciolto.
 
-Tab. 4.2.2/c - Individuazione dei livelli per l'Ossigeno
+Tab. 4.2.2/c - Individuazione dei livelli per l'Ossigeno disciolto (% saturazione)
 
-disciolto (% saturazione)
+Valore di ossigeno disciolto per macrotipo
 
-------------------------------------------------------------
+Livello 1
 
-Valore di
+Livello 2
 
-ossigeno
+Livello 3
 
-disciolto Livello Livello Livello
+Punteggio
 
-per macrotipo 1 2 3
+5
 
-------------------------------------------------------------
+4
 
-Punteggio 5 4 3
+3
 
-------------------------------------------------------------
+Tutti
 
-Tutti > 80 %(*) > 40 % <= 40 %
+>80%(*)
 
-< 80 %
+>40% <80%
 
-------------------------------------------------------------
+≤40%
 
 (*) Valori di riferimento >90 %
 
@@ -2016,27 +1898,29 @@ La somma dei punteggi ottenuti per i singoli parametri (fosforo totale, traspare
 
 Tab. 4.2.2/d - Limiti di classe in termini di LTLeco
 
------------------------------------------------------------------
+Classificazione stato
 
 Limiti di classe
 
-Classificazione in caso di trasparenza
+Limiti di classe in caso di trasparenza ridotta per cause naturali
 
-stato Limiti di classe ridotta per cause naturali
+Elevato
 
------------------------------------------------------------------
+15
 
-Elevato 15 10
+10
 
------------------------------------------------------------------
+Buono
 
-Buono 12-14 8-9
+12-14
 
------------------------------------------------------------------
+8-9
 
-Sufficiente < 12 < 8
+Sufficiente
 
------------------------------------------------------------------
+< 12
+
+< 8
 
 Nel caso di monitoraggio operativo, per la classificazione si utilizzano le medie dei valori misurati nei tre anni per ogni singolo parametro. Nel caso di monitoraggio di sorveglianza si fa riferimento ai valori o di un singolo anno o alla media dei valori misurati negli anni di monitoraggio. Qualora nel medesimo corpo idrico si monitorino piu' siti per il rilevamento dei parametri fisico-chimici, ai fini della classificazione del corpo idrico si considera lo stato piu' basso tra quelli attribuiti alle singole stazioni.
 
@@ -2060,9 +1944,7 @@ Altri parametri
 
 Per quanto riguarda temperatura, pH, alcalinita', conducibilita' e ammonio (nell'epilimnio) deve essere verificato che, ai fini della classificazione in stato elevato, non presentino segni di alterazioni antropiche e restino entro la variabilita' di norma associata alle condizioni inalterate con particolare attenzione agli equilibri legati ai processi fotosintetici. Ai fini della classificazione in stato buono, deve essere verificato che essi non raggiungano livelli superiori alla forcella fissata per assicurare il funzionamento dell'ecosistema tipico specifico e il raggiungimento dei corrispondenti valori per gli elementi di qualita' biologica. I suddetti parametri chimico-fisici ed altri non qui specificati, sono utilizzati esclusivamente per una migliore interpretazione del dato biologico, ma non sono da utilizzarsi per la classificazione.
 
-A.4.2.3 Criteri tecnici per la classificazione dei laghi e dei corpi idrici lacustri naturali-ampliati o soggetti a regolazione sulla base
-
-degli elementi di qualita' idromorfologica a sostegno
+A.4.2.3 Criteri tecnici per la classificazione dei laghi e dei corpi idrici lacustri naturali-ampliati o soggetti a regolazione sulla base degli elementi di qualita' idromorfologica a sostegno
 
 Nella classificazione dello stato ecologico dei laghi e dei corpi idrici lacustri naturali-ampliati o soggetti a regolazione gli elementi idromorfologici a sostegno del biologico da utilizzare sono:
 
@@ -2078,25 +1960,23 @@ La sintesi annuale Sa e' definita come la media pesata dei valori ricavati per c
 
 Tab. 4.2.3/a - Limiti di classe espressi come Sa
 
------------------------------------------
+Classificazione stato
 
-Classificazione stato Limiti di classe
+Limiti di classe
 
------------------------------------------
+Elevato(*)
 
-Elevato(*) Sa <= 1,25
+Sa ≤ 1,25
 
-Buono 1,25 < Sa <= 1,5
+Buono
 
------------------------------------------
+1,25 < Sa ≤ 1,5
 
-(*) Sa <= 1 rappresentano le condizioni di riferimento
+(*) Sa ≤ 1 rappresentano le condizioni di riferimento
 
 Si definisce il valore mensile di livello (Im) come:
 
-Im=(delta)H mensile misurato/(delta)H di riferimento
-
-( (delta)H = variazione di livello)
+Im=ΔH mensile misurato/ΔH di riferimento ( ΔH = variazione di livello)
 
 La valutazione di qualita' del livello mensile deve essere distinta per condizione di piovosita' (bassa, media o elevata) e per macrotipi.
 
@@ -2110,101 +1990,71 @@ mm), nel mese precedente a quello di misura. In alternativa utilizzare SPI;
 
 - condizione elevata: piovosita', nel mese precedente a quello di misura, al di sopra (+ 30%) delle piogge medie mensili calcolate su almeno 10 anni di osservazione. In alternativa utilizzare SPI.
 
-Nella successiva tab. 4.2.3/b si riportano i (delta)H di riferimento per le diverse condizioni di piovosita' (bassa, media o elevata).
+Nella successiva tab. 4.2.3/b si riportano i ΔH di riferimento per le diverse condizioni di piovosita' (bassa, media o elevata).
 
-Tab. 4.2.3/b - (delta)H di riferimento
-
----------------------------------------------------------------------
-
-Macrotipi
-
-------------------------------------
-
-(delta)H L3, L4, I3*, I4* L1, L2, I1*, I2*
+Tab. 4.2.3/b - ΔH di riferimento
 
 ---------------------------------------------------------------------
 
-Valore di riferimento in
+| Macrotipi
 
-condizioni di piovosita' bassa
+|--------------------------------------------
 
-(delta)H (cm) 15 30
-
----------------------------------------------------------------------
-
-Valore di riferimento in
-
-condizioni di piovosita' media
-
-(delta)H (cm) 10 20
+ΔH |L3, L4, I3*, I4* |L1, L2, I1*, I2*
 
 ---------------------------------------------------------------------
 
-Valore di riferimento in
+Valore di riferimento in| |
 
-condizioni di piovosita' elevata
+condizioni di piovosita'| |
 
-(delta)H (cm) 25 80
-
----------------------------------------------------------------------
-
-* in questo caso sono da intendersi solo invasi identificati come
-
-corpi idrici lacustri naturali-ampliati o soggetti a regolazione
-
-In alternativa alla classificazione con Sa, per casi specifici, le Regioni possono classificare attraverso la variazione di livello
-
-(delta)H giornaliera come riportato in tabella 4.2.3/c
-
-Tab. 4.2.3/c - Classificazione secondo i valori di (delta)H
-
-giornalieri
+bassa ΔH (cm) |15 |30
 
 ---------------------------------------------------------------------
 
-Classificazione
+Valore di riferimento in| |
 
-Stato Descrizione Limiti di classe
+condizioni di piovosita'| |
 
----------------------------------------------------------------------
-
-Elevato (*) Si ammette un utilizzo (delta)H <= 10%/giorno
-
-antropico incidente profondita' media (calcolata
-
-per un 5% in piu' su 15-20 gg consecutivi,
-
-rispetto alle precedenti l'abbassamento)
-
-condizioni di (delta)H < 25 cm/giorno
-
-riferimento (abbassamento sotto il
-
-livello medio pluriennale)
+media ΔH (cm) |10 |20
 
 ---------------------------------------------------------------------
 
-Buono Si ammette un utilizzo 10% < (delta)H <= 15%/giorno
+Valore di riferimento in| |
 
-antropico incidente profondita' media (calcolata
+condizioni di piovosita'| |
 
-per un 10% in piu' su 15-20 gg consecutivi,
-
-rispetto alle precedenti l'abbassamento)
-
-condizioni di 25 <= (delta)H < 30
-
-riferimento cm/giorno (abbassamento
-
-sotto il livello medio
-
-pluriennale)
+elevata ΔH (cm) |25 |80
 
 ---------------------------------------------------------------------
 
-(*)(delta)H <= 5%/giorno profondita' media (calcolata su 15-20 gg
+* in questo caso sono da intendersi solo invasi identificati come corpi idrici lacustri naturali-ampliati o soggetti a regolazione
 
-consecutivi, precedenti l'abbassamento) (delta)H < 20 cm/giorno
+In alternativa alla classificazione con Sa, per casi specifici, le Regioni possono classificare attraverso la variazione di livello ΔH giornaliera come riportato in tabella 4.2.3/c
+
+Tab. 4.2.3/c - Classificazione secondo i valori di ΔH giornalieri
+
+Classificazione Stato
+
+Descrizione
+
+Limiti di classe
+
+Elevato (*)
+
+Si ammette un utilizzo antropico incidente per un 5% in piu' rispetto alle condizioni di riferimento
+
+ΔH ≤ 10%/giorno profondita' media (calcolata su 15-20 gg consecutivi, precedenti l'abbassamento) ΔH < 25 cm/giorno (abbassamento sotto il livello medio pluriennale)
+
+Buono
+
+Si ammette un utilizzo antropico incidente per un 10% in piu' rispetto alle condizioni di riferimento
+
+10% < Δ H ≤ 15%/giorno profondita' media (calcolata su 15-20 gg consecutivi, precedenti l'abbassamento) 25 ≤ ΔH < 30 cm/giorno (abbassamento sotto il livello medio pluriennale)
+
+(*)ΔH <= 5%/giorno profondita' media (calcolata su 15-20 gg
+
+consecutivi, precedenti l'abbassamento) ΔH < 20 cm/giorno
 
 (abbassamento sotto il livello medio pluriennale) rappresentano le condizioni di riferimento per il parametro livello.
 
@@ -2228,9 +2078,7 @@ Tale metodo, mediante l'indice di alterazione morfologica (LHMS), permette di es
 
 In tab. 4.2.3/d si riportano i parametri da analizzare e una sintesi delle pressioni insistenti sul corpo idrico, ciascuna con diversi intervalli e relativi punteggi indicativi del passaggio da uno stato morfologico all'altro.
 
-Tab. 4.2.3/d - Parametri da valutare e sintesi delle attivita'
-
-antropiche
+Tab. 4.2.3/d - Parametri da valutare e sintesi delle attivita' antropiche
 
 Parte di provvedimento in formato grafico
 
@@ -2238,27 +2086,23 @@ Effettuando un'analisi incrociata dei parametri e delle pressioni di cui alla ta
 
 Tab. 4.2.3/e - Classificazione secondo i punteggi del LHMS
 
----------------------------------------
+Classificazione stato
 
-Classificazione stato Punteggio
+Punteggio
 
----------------------------------------
+Elevato(*)
 
-Elevato(*) LHMS <= 2
+LHMS ≤ 2
 
----------------------------------------
+Buono
 
-Buono 2 < LHMS <= 4
-
----------------------------------------
+2 < LHMS ≤ 4
 
 (*)Il punteggio = 0 rappresenta un valore indice di condizioni di riferimento morfologiche.
 
 Classificazione degli elementi idromorfologici a sostegno
 
-La classificazione idromorfologica del corpo idrico e' data dal
-
-peggiore tra gli indici idrologico Sa e quello morfologico LHMS
+La classificazione idromorfologica del corpo idrico e' data dal peggiore tra gli indici idrologico Sa e quello morfologico LHMS
 
 A.4.3 Acque marino costiere
 
@@ -2284,55 +2128,47 @@ Per cio' che riguarda le Angiosperme (Posidonia oceanica) si fa riferimento al s
 
 Per l'EQB Macroalghe la tipo-specificita' e' caratterizzata dal criterio di tipizzazione morfologico, le condizioni di riferimento sono in relazione alle differenti condizioni geomorfologiche, ai fini della classificazione per questo EQB i tipi delle acque marino-costiere sono aggregati nei 2 gruppi (macrotipi) indicati nella successiva Tab. 4.3/b.
 
-Tab. 4.3/a - Macrotipi marino-costieri per fitoplancton e
+Tab. 4.3/a - Macrotipi marino-costieri per fitoplancton e macroinvertebrati bentonici
 
-macroinvertebrati bentonici
+Macrotipi
 
----------------------------------------------------------------------
+Stabilita'
 
-Macrotipi Stabilita' Descrizione
+Descrizione
 
----------------------------------------------------------------------
+1
 
-1 Alta Siti costieri fortemente influenzati da
+Alta
 
-apporti d'acqua dolce di origine fluviale;
+Siti costieri fortemente influenzati da apporti d'acqua dolce di origine fluviale;
 
----------------------------------------------------------------------
+2
 
-2 Media Siti costieri moderatamente influenzati da
+Media
 
-apporti d'acqua dolce (influenza
+Siti costieri moderatamente influenzati da apporti d'acqua dolce (influenza continentale);
 
-continentale);
+3
 
----------------------------------------------------------------------
+Bassa
 
-3 Bassa Siti costieri non influenzati da apporti
-
-d'acqua dolce continentale.
-
----------------------------------------------------------------------
+Siti costieri non influenzati da apporti d'acqua dolce continentale.
 
 Tab. 4.3/b - Macrotipi marino-costieri per macroalghe
 
--------------------------------
+Macrotipi
 
-Macrotipi Descrizione
+Descrizione
 
--------------------------------
+A
 
-A rilievi montuosi
+rilievi montuosi
 
--------------------------------
+B
 
-B terrazzi
+terrazzi
 
--------------------------------
-
-A.4.3.1 Criteri tecnici per la classificazione sulla base degli
-
-elementi di qualita' biologica
+A.4.3.1 Criteri tecnici per la classificazione sulla base degli elementi di qualita' biologica
 
 Fitoplancton
 
@@ -2346,9 +2182,7 @@ Per il calcolo del valore del parametro "clorofilla a" si applicano 2 tipi di me
 
 - per i tipi ricompresi nei macrotipi 2 e 3 il valore del 90° percentile per la distribuzione normalizzata dei dati(5)
 
-- il valore della media geometrica, per i tipi ricompresi nel
-
-macrotipo 1
+- il valore della media geometrica, per i tipi ricompresi nel macrotipo 1
 
 ----------
 
@@ -2396,15 +2230,15 @@ Tab. 4.3.1/b - Limiti di classe e valori di riferimento per l'M-AMBI
 
 ---------------------------------------------------------------------
 
-Macrotipo Valori di riferimento RQE
+Macrotipo| Valori di riferimento RQE
 
----------------------------------------------------------
+|-----------------------------------------------------------
 
-AMBI H' S Elevato/Buono Buono/Sufficiente
+|AMBI |H' |S |Elevato/Buono |Buono/Sufficiente
 
 ---------------------------------------------------------------------
 
-3 0,5 4 30 0,81 0,61
+3 |0,5 |4 |30 |0,81 |0,61
 
 ---------------------------------------------------------------------
 
@@ -2418,29 +2252,37 @@ La tipo-specificita' per le macroalghe e' definita dal criterio geomorfologico d
 
 Modalita' di calcolo del CARLIT, condizioni di riferimento e limiti di classe
 
-Sulla base dei diversi elementi morfologici precedentemente citati sono individuate alcune situazioni geomorfologiche rilevanti, a ciascuna delle quali e' assegnato un Valore di Qualita' Ecologica di riferimento (EQVrif) come riportato nella tab. 4.3.1/c.
+Sulla base dei diversi elementi morfologici precedentemente citati sono individuate alcune situazioni geomorfologiche rilevanti, a ciascuna delle quali e' assegnato un Valore di Qualita' Ecologica di riferimento (EQVrif ) come riportato nella tab. 4.3.1/c.
 
 Tab. 4.3.1/c - Valori di riferimento per il CARLIT
 
------------------------------------------------
+Situazione geomorfologica rilevante
 
-Situazione geomorfologica rilevante EQVrif
+EQVrif
 
------------------------------------------------
+Blocchi naturali
 
-Blocchi naturali 12,2
+12,2
 
-Scogliera bassa naturale 16,6
+Scogliera bassa naturale
 
-Falesia alta naturale 15,3
+16,6
 
-Blocchi artificiali 12,1
+Falesia alta naturale
 
-Struttura bassa artificiale 11,9
+15,3
 
-Struttura alta artificiale 8,0
+Blocchi artificiali
 
------------------------------------------------
+12,1
+
+Struttura bassa artificiale
+
+11,9
+
+Struttura alta artificiale
+
+8,0
 
 L'indice CARLIT si basa su una prima valutazione del Valore di Qualita' Ecologica (VQE), in ogni sito e per ogni categoria geomorfologica rilevante.
 
@@ -2448,21 +2290,21 @@ Il risultato finale dell'applicazione del CARLIT non fornisce un valore assoluto
 
 La tabella seguente riporta i limiti di classe, espressi in termini di RQE, tra lo stato elevato e lo stato buono, e tra lo stato buono e lo stato sufficiente.
 
-Tab. 4.3.1/d - Limiti di classe per Elemento di qualita' biologica
-
-"MACROALGHE" secondo il metodo CARLIT espresso in termini di RQE
+Tab. 4.3.1/d - Limiti di classe per Elemento di qualita' biologica "MACROALGHE" secondo il metodo CARLIT espresso in termini di RQE
 
 ---------------------------------------------------------------------
 
-Rapporti di qualita' ecologica RQE CARLIT
+| | Rapporti di qualita' ecologica
 
-Sistema di -------------------------------- classificazione
+Sistema di | | RQE CARLIT
 
-adottato Macrotipi Elevato/Buono Buono/Sufficiente
+classificazione| |-------------------------------------------
+
+adottato |Macrotipi| Elevato/Buono | Buono/Sufficiente
 
 ---------------------------------------------------------------------
 
-CARLIT A e B 0,75 0,60
+CARLIT | A e B | 0,75 | 0,60
 
 ---------------------------------------------------------------------
 
@@ -2476,4 +2318,4 @@ L'Indice PREI include il calcolo di cinque descrittori: la densita' della prater
 
 La densita' della prateria, la superficie fogliare fascio ed il rapporto tra la biomassa degli epifiti e la biomassa fogliare vengono valutati alla profondita' standard di 15 m, su substrato sabbia o matte; nei casi in cui lo sviluppo batimetrico della prateria non consenta il campionamento alla profondita' standard, puo' essere individuata, motivandone la scelta, una profondita' idonea al caso specifico.
 
-Le praterie a P.oceanica vengono monitorate nel piano infralitorale non influenzato da apporti d'acqua dolce significativi, ovvero nel macrotipo 3: bassa stabilita', siti costieri non influenzati da apporti d'acqua dolce e continentale.))
+Le praterie a P.oceanica vengono monitorate nel piano infralitorale non influenzato da apporti d'acqua dolce significativi, ovvero nel macrotipo 3: bassa stabilita', siti costieri non influenzati da apporti d'acqua dolce e continentale.
