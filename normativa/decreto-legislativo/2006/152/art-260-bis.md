@@ -38,8 +38,6 @@ Il trasportatore che accompagna il trasporto di rifiuti con una copia cartacea d
 
 Se le condotte di cui al comma 7 non pregiudicano la tracciabilita' dei rifiuti, si applica la sanzione amministrativa pecuniaria da euro duecentosessanta ad euro millecinquecentocinquanta.
 
-((
-
 9-bis.
 
 Chi con un'azione od omissione viola diverse disposizioni di cui al presente articolo ovvero commette piu' violazioni della stessa disposizione soggiace alla sanzione amministrativa prevista per la violazione piu' grave, aumentata sino al doppio. La stessa sanzione si applica a chi con piu' azioni od omissioni, esecutive di un medesimo disegno, commette anche in tempi diversi piu' violazioni della stessa o di diverse disposizioni di cui al presente articolo.
@@ -48,4 +46,10 @@ Chi con un'azione od omissione viola diverse disposizioni di cui al presente art
 
 Non risponde delle violazioni amministrative di cui al presente articolo chi, entro trenta giorni dalla commissione del fatto, adempie agli obblighi previsti dalla normativa relativa al sistema informatico di controllo di cui al comma 1. Nel termine di sessanta giorni dalla contestazione immediata o dalla notificazione della violazione, il trasgressore puo' definire la controversia, previo adempimento degli obblighi di cui sopra, con il pagamento di un quarto della sanzione prevista. La definizione agevolata impedisce l'irrogazione delle sanzioni accessorie.
 
-))
+((68a))
+
+---------------
+
+AGGIORNAMENTO (68a)
+
+Il D.L. 31 agosto 2013, n. 101, convertito con modificazioni dalla L. 30 ottobre 2013, n. 125, ha disposto (con l'art. 11, comma 3-bis) che "Nei dieci mesi successivi alla data del 1º ottobre 2013 [...] le sanzioni relative al SISTRI di cui agli articoli 260-bis e 260-ter del decreto legislativo 3 aprile 2006, n. 152, e successive modificazioni, non si applicano".

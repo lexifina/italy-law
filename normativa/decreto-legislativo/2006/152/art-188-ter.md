@@ -1,76 +1,26 @@
 Articolo 188-ter
 
-(( (Sistema di controllo della tracciabilita' dei rifiuti (SISTRI) ) ))
+(Sistema di controllo della tracciabilita' dei rifiuti (SISTRI) )
 
 ((
 
 1.
 
-Sono tenuti ad aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all´articolo 188-bis, comma 2, lett. a):
-
-a)
-
-gli enti e le imprese produttori di rifiuti speciali pericolosi - ivi compresi quelli di cui all'articolo 212, comma 8;
-
-b)
-
-le imprese e gli enti produttori di rifiuti speciali non pericolosi, di cui all'articolo 184, comma 3, lettere c), d) e g) con piu' di dieci dipendenti, nonche' le imprese e gli enti che effettuano operazioni di smaltimento o recupero di rifiuti e che producano per effetto di tale attivita' rifiuti non pericolosi, indipendentemente dal numero di dipendenti;
-
-c)
-
-i commercianti e gli intermediari di rifiuti;
-
-d)
-
-i consorzi istituiti per il recupero o il riciclaggio di particolari tipologie di rifiuti che organizzano la gestione di tali rifiuti per conto dei consorziati;
-
-e)
-
-le imprese e gli enti che effettuano operazioni di recupero o smaltimento di rifiuti;
-
-f)
-
-gli enti e le imprese che raccolgono o trasportano rifiuti speciali a titolo professionale. Nel caso di trasporto navale, l'armatore o il noleggiatore che effettuano il trasporto o il raccomandatario marittimo di cui alla legge 4 aprile 1977, n. 135, delegato per gli adempimenti relativi al SISTRI dall'armatore o noleggiatore medesimi;
-
-g)
-
-in caso di trasporto intermodale, i soggetti ai quali sono affidati i rifiuti speciali in attesa della presa in carico degli stessi da parte dell'impresa navale o ferroviaria o dell'impresa che effettua il successivo trasporto.
+Sono tenuti ad aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-bis, comma 2, lettera a), gli enti e le imprese produttori iniziali di rifiuti speciali pericolosi e gli enti o le imprese che raccolgono o trasportano rifiuti speciali pericolosi a titolo professionale compresi i vettori esteri che operano sul territorio nazionale, o che effettuano operazioni di trattamento, recupero, smaltimento, commercio e intermediazione di rifiuti urbani e speciali pericolosi, inclusi i nuovi produttori che trattano o producono rifiuti pericolosi. Sono altresi' tenuti ad aderire al SISTRI, in caso di trasporto intermodale, i soggetti ai quali sono affidati i rifiuti speciali pericolosi in attesa della presa in carico degli stessi da parte dell'impresa navale o ferroviaria o dell'impresa che effettua il successivo trasporto. Entro sessanta giorni dalla data di entrata in vigore della presente disposizione, con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, sentiti il Ministro dello sviluppo economico e il Ministro delle infrastrutture e dei trasporti, sono definite le modalita' di applicazione a regime del SISTRI al trasporto intermodale.
 
 2.
 
-Possono aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all´articolo 188-bis, comma 2, lett. a), su base volontaria:
+Possono aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-bis, comma 2, lettera a), su base volontaria i produttori, i gestori e gli intermediari e i commercianti dei rifiuti diversi da quelli di cui al comma 1.
 
-a)
-
-le imprese e gli enti produttori di rifiuti speciali non pericolosi di cui all'articolo 184, comma 3, lettere c), d) e g) che non hanno piu' di dieci dipendenti;
-
-b)
-
-gli enti e le imprese che raccolgono e trasportano i propri rifiuti speciali non pericolosi di cui all'articolo 212, comma 8;
-
-c)
-
-gli imprenditori agricoli di cui all'articolo 2135 del codice civile che producono rifiuti speciali non pericolosi;
-
-d)
-
-le imprese e gli enti produttori di rifiuti speciali non pericolosi derivanti da attivita' diverse da quelle di cui all'articolo 184, comma 3, lettere c), d) e g);
-
-e)
-
-i comuni, i centri di raccolta e le imprese di raccolta e trasporto dei rifiuti urbani nel territorio di regioni diverse dalla regione Campania.
-
-3.
-
-Ai fini del presente articolo il numero dei dipendenti e' calcolato con riferimento al numero delle persone occupate nell'unita' locale dell'ente o dell'impresa con una posizione di lavoro indipendente o dipendente (a tempo pieno, a tempo parziale, con contratto di apprendistato o contratto di inserimento), anche se temporaneamente assenti (per servizio, ferie, malattia, sospensione dal lavoro, cassa integrazione guadagni, eccetera). I lavoratori stagionali sono considerati come frazioni di unita' lavorative annue con riferimento alle giornate effettivamente retribuite.
+3. Con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, sentiti il Ministro dello sviluppo economico e il Ministro delle infrastrutture e dei trasporti, possono essere specificate le categorie di soggetti di cui al comma 1 e sono individuate, nell'ambito degli enti o imprese che effettuano il trattamento dei rifiuti, ulteriori categorie di soggetti a cui e' necessario estendere il sistema di tracciabilita' dei rifiuti di cui all'articolo 188-bis))
 
 4.
 
-Sono tenuti ad aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all´articolo 188-bis, comma 2, lett. a), i comuni e le imprese di trasporto dei rifiuti urbani del territorio della regione Campania.
+Sono tenuti ad aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all´articolo 188-bis, comma 2, lett. a), i comuni e le imprese di trasporto dei rifiuti urbani del territorio della regione Campania. ((68a))
 
 5.
 
-Con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, di concerto con il Ministro delle infrastrutture e dei trasporti, puo' essere esteso l'obbligo di iscrizione al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all´articolo 188-bis, comma 2, lett. a), alle categorie di soggetti di cui al comma 2 ai produttori di rifiuti speciali pericolosi che non sono inquadrati in un'organizzazione di ente o di impresa, nonche' ai soggetti di cui al decreto previsto dall'articolo 6, comma 1-bis, del decreto legislativo 25 luglio 2005, n. 151, recante modalita' semplificate di gestione dei rifiuti di apparecchiature elettriche ed elettroniche (RAEE) da parte dei distributori e degli installatori di apparecchiature elettriche ed elettroniche (AEE), nonche' dei gestori dei centri di assistenza tecnica di tali apparecchiature.
+((COMMA ABROGATO DAL D.L. 31 AGOSTO 2013, N. 101, CONVERTITO CON MODIFICAZIONI DALLA L. 30 OTTOBRE 2013, N. 125)).
 
 6.
 
@@ -88,12 +38,20 @@ In relazione alle esigenze organizzative e operative delle Forze armate, delle F
 
 Con decreto del Ministro dell'ambiente e della tutela del territorio e del mare potranno essere individuate modalita' semplificate per l'iscrizione dei produttori di rifiuti pericolosi al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-bis, comma 2, lett. a).
 
-10. Nel caso di produzione accidentale di rifiuti pericolosi il produttore e' tenuto a procedere alla richiesta di adesione al SISTRI entro tre giorni lavorativi dall'accertamento della pericolosita' dei rifiuti.))
+10.
 
-((41))
+Nel caso di produzione accidentale di rifiuti pericolosi il produttore e' tenuto a procedere alla richiesta di adesione al SISTRI entro tre giorni lavorativi dall'accertamento della pericolosita' dei rifiuti.
+
+(41)
 
 ---------------
 
 AGGIORNAMENTO (41)
 
 Il D.Lgs. 3 dicembre 2010, n. 205 ha disposto (con l'art. 16, comma 2) che "Le disposizioni del presente articolo entrano in vigore a decorrere dal giorno successivo alla scadenza del termine di cui all'articolo 12, comma 2 del decreto del Ministro dell'ambiente e della tutela del territorio e del mare in data 17 dicembre 2009, pubblicato nel S.O. alla Gazzetta Ufficiale n. 9 del 13 gennaio 2010, e successive modificazioni".
+
+---------------
+
+AGGIORNAMENTO (68a)
+
+Il D.L. 31 agosto 2013, n. 101, convertito con modificazioni dalla L. 30 ottobre 2013, n. 125, ha disposto (con l'art. 11, comma 3) che "Per i produttori iniziali di rifiuti pericolosi, nonche' per i comuni e le imprese di trasporto dei rifiuti urbani del territorio della regione Campania di cui al comma 4 dell'articolo 188-ter, del d.lgs. n. 152 del 2006, il termine iniziale di operativita' e' fissato al 3 marzo 2014, fatto salvo quanto disposto dal comma 8."

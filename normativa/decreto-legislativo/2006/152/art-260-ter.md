@@ -4,7 +4,7 @@ Articolo 260-ter
 
 1.
 
-All'accertamento delle violazioni di cui ai commi ((7 e 8)) dell'articolo 260-bis, consegue obbligatoriamente la sanzione accessoria del fermo amministrativo del veicolo utilizzato per l'attivita' di trasporto dei rifiuti di mesi 12, nel caso in cui il responsabile si trovi nelle situazioni di cui all'art. 99 c.p. o all'articolo 8-bis della legge 24 novembre 1981, n. 689, o abbia commesso in precedenza illeciti amministrativi con violazioni della stessa indole o comunque abbia violato norme in materia di rifiuti.
+All'accertamento delle violazioni di cui ai commi 7 e 8 dell'articolo 260-bis, consegue obbligatoriamente la sanzione accessoria del fermo amministrativo del veicolo utilizzato per l'attivita' di trasporto dei rifiuti di mesi 12, nel caso in cui il responsabile si trovi nelle situazioni di cui all'art. 99 c.p. o all'articolo 8-bis della legge 24 novembre 1981, n. 689, o abbia commesso in precedenza illeciti amministrativi con violazioni della stessa indole o comunque abbia violato norme in materia di rifiuti.
 
 2.
 
@@ -23,3 +23,11 @@ In caso di trasporto non autorizzato di rifiuti pericolosi, e' sempre disposta l
 5.
 
 Il fermo di cui al comma 1 e la confisca di cui al comma 4 conseguono obbligatoriamente anche all'accertamento delle violazioni di cui al comma 1 dell'articolo 256.
+
+((68a))
+
+---------------
+
+AGGIORNAMENTO (68a)
+
+Il D.L. 31 agosto 2013, n. 101, convertito con modificazioni dalla L. 30 ottobre 2013, n. 125, ha disposto (con l'art. 11, comma 3-bis) che "Nei dieci mesi successivi alla data del 1º ottobre 2013 [...] le sanzioni relative al SISTRI di cui agli articoli 260-bis e 260-ter del decreto legislativo 3 aprile 2006, n. 152, e successive modificazioni, non si applicano".
