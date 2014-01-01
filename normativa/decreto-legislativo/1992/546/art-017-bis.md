@@ -1,16 +1,14 @@
 Art. 17-bis.
 
-(( (Il reclamo e la mediazione) ))
-
-((
+(Il reclamo e la mediazione)
 
 1.
 
 Per le controversie di valore non superiore a ventimila euro, relative ad atti emessi dall'Agenzia delle entrate, chi intende proporre ricorso e' tenuto preliminarmente a presentare reclamo secondo le disposizioni seguenti ed e' esclusa la conciliazione giudiziale di cui all'articolo 48.
 
-2.
+((2. La presentazione del reclamo e' condizione di procedibilita' del ricorso. In caso di deposito del ricorso prima del decorso del termine di novanta giorni di cui al comma 9, l'Agenzia delle entrate, in sede di rituale costituzione in giudizio, puo' eccepire l'improcedibilita' del ricorso e il presidente, se rileva l'improcedibilita', rinvia la trattazione per consentire la mediazione))
 
-La presentazione del reclamo e' condizione di ammissibilita' del ricorso. L'inammissibilita' e' rilevabile d'ufficio in ogni stato e grado del giudizio.
+((41))
 
 3.
 
@@ -34,12 +32,30 @@ Il reclamo puo' contenere una motivata proposta di mediazione, completa della ri
 
 8.
 
-L'organo destinatario, se non intende accogliere il reclamo volto all'annullamento totale o parziale dell'atto, ne' l'eventuale proposta di mediazione, formula d'ufficio una proposta di mediazione avuto riguardo all'eventuale incertezza delle questioni controverse, al grado di sostenibilita' della pretesa e al principio di economicita' dell'azione amministrativa. Si applicano le disposizioni dell'articolo 48, in quanto compatibili.
+L'organo destinatario, se non intende accogliere il reclamo volto all'annullamento totale o parziale dell'atto, ne' l'eventuale proposta di mediazione, formula d'ufficio una proposta di mediazione avuto riguardo all'eventuale incertezza delle questioni controverse, al grado di sostenibilita' della pretesa e al principio di economicita' dell'azione amministrativa. ((L'esito del procedimento rileva anche per i contributi previdenziali e assistenziali la cui base imponibile e' riconducibile a quella delle imposte sui redditi.
+
+Sulle somme dovute a titolo di contributi previdenziali e assistenziali non si applicano sanzioni e interessi)).Si applicano le disposizioni dell'articolo 48, in quanto compatibili. ((41))
 
 9.
 
-Decorsi novanta giorni senza che sia stato notificato l'accoglimento del reclamo o senza che sia stata conclusa la mediazione, il reclamo produce gli effetti del ricorso. I termini di cui agli articoli 22 e 23 decorrono dalla predetta data. Se l'Agenzia delle entrate respinge il reclamo in data antecedente, i predetti termini decorrono dal ricevimento del diniego. In caso di accoglimento parziale del reclamo, i predetti termini decorrono dalla notificazione dell'atto di accoglimento parziale.
+Decorsi novanta giorni senza che sia stato notificato l'accoglimento del reclamo o senza che sia stata conclusa la mediazione, il reclamo produce gli effetti del ricorso. I termini di cui agli articoli 22 e 23 decorrono dalla predetta data. ((Ai fini del computo del termine di novanta giorni, si applicano le disposizioni sui termini processuali)).((41))
 
-10. Nelle controversie di cui al comma 1 la parte soccombente e' condannata a rimborsare, in aggiunta alle spese di giudizio, una somma pari al 50 per cento delle spese di giudizio a titolo di rimborso delle spese del procedimento disciplinato dal presente articolo. Nelle medesime controversie, fuori dei casi di soccombenza reciproca, la commissione tributaria, puo' compensare parzialmente o per intero le spese tra le parti solo se ricorrono giusti motivi, esplicitamente indicati nella motivazione, che hanno indotto la parte soccombente a disattendere la proposta di mediazione.))
+((9-bis. La riscossione e il pagamento delle somme dovute in base all'atto oggetto di reclamo sono sospesi fino alla data dalla quale decorre il termine di cui all'articolo 22, fermo restando che in assenza di mediazione sono dovuti gli interessi previsti dalle singole leggi d'imposta. La sospensione non si applica nel caso di improcedibilita' di cui al comma 2))
 
-((31))
+((41))
+
+10.
+
+Nelle controversie di cui al comma 1 la parte soccombente e' condannata a rimborsare, in aggiunta alle spese di giudizio, una somma pari al 50 per cento delle spese di giudizio a titolo di rimborso delle spese del procedimento disciplinato dal presente articolo. Nelle medesime controversie, fuori dei casi di soccombenza reciproca, la commissione tributaria, puo' compensare parzialmente o per intero le spese tra le parti solo se ricorrono giusti motivi, esplicitamente indicati nella motivazione, che hanno indotto la parte soccombente a disattendere la proposta di mediazione. (31)
+
+-------------
+
+AGGIORNAMENTO (31)
+
+Il D.L. 6 luglio 2011, n. 98, convertito con modificazioni dalla L. 15 luglio 2011, n. 111, ha disposto (con l'art. 39, comma 11) che "Le disposizioni di cui al comma 9 si applicano con riferimento agli atti suscettibili di reclamo notificati a decorrere dal 1° aprile 2012. "
+
+-------------
+
+AGGIORNAMENTO (41)
+
+La L. 27 dicembre 2013, n. 147 ha disposto (con l'art. 1, comma 611, lettera b)) che le presenti modifiche si applicano agli atti notificati a decorrere dal sessantesimo giorno successivo all'entrata in vigore della presente legge.
