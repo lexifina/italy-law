@@ -110,7 +110,7 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 7-ter) Attivita' di esplorazione in mare e sulla terraferma per lo stoccaggio geologico di biossido di carbonio a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico.
 
-((7- quater) Impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni)).
+7- quater) Impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni.
 
 8) Stoccaggio:
 
@@ -126,11 +126,9 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 9) Condutture di diametro superiore a 800 mm e di lunghezza superiore a 40 km;
 
-per il trasporto di gas, petrolio e prodotti chimici, e;
+per il trasporto di gas, petrolio e prodotti chimici, e; per il trasporto dei flussi di biossido di carbonio (CO2 ) ai fini dello
 
-per il trasporto di gas, petrolio e prodotti chimici, e;
-
-per il trasporto dei flussi di biossido di carbonio (CO2 ) ai fini dello stoccaggio geologico, comprese le relative stazioni di spinta intermedie.
+stoccaggio geologico, comprese le relative stazioni di spinta intermedie.
 
 10) Opere relative a
 
@@ -156,7 +154,9 @@ per il trasporto dei flussi di biossido di carbonio (CO2 ) ai fini dello stoccag
 
 13) impianti destinati a trattenere, regolare o accumulare le acque in modo durevole, di altezza superiore a 15 m o che determinano un volume d'invaso superiore ad 1.000.000 m3 , nonche' impianti
 
-destinati a trattenere, regolare o accumulare le acque a fini energetici in modo durevole, di altezza superiore a 10 m o che determinano un volume d'invaso superiore a 100.000 m3 .
+destinati a trattenere, regolare o accumulare le acque a fini energetici in modo durevole, di altezza superiore a 10 m o che determinano un volume d'invaso superiore a 100.000 m3 ((, con
+
+esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati)).
 
 14) Trivellazioni in profondita' per lo stoccaggio dei residui nucleari.
 

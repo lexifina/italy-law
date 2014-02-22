@@ -54,13 +54,15 @@ q) Impianti di smaltimento di rifiuti non pericolosi mediante operazioni di depo
 
 r) Impianti di depurazione delle acque con potenzialita' superiore a 100.000 abitanti equivalenti.
 
-s) Cave e torbiere con piu' di 500.000 m3 /a di materiale estratto o di un'area interessata superiore a 20 ettari.
+s) Cave e torbiere con piu' di 500.000 m3 /a di materiale estratto
 
-t) Dighe ed altri impianti destinati a trattenere, regolare o accumulare le acque in modo durevole, ai fini non energetici, di altezza superiore a 10 m e/o di capacita' superiore a 100.000 m3 .
+o di un'area interessata superiore a 20 ettari.
+
+t) Dighe ed altri impianti destinati a trattenere, regolare o accumulare le acque in modo durevole, ai fini non energetici, di altezza superiore a 10 m e/o di capacita' superiore a 100.000 m3 ((, con esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati)).
 
 u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2 del R.D. 29 luglio 1927, n. 1443.
 
-v) Attivita' di coltivazione sulla terraferma degli idrocarburi liquidi e gassosi e delle risorse geotermiche ((, con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni)).
+v) Attivita' di coltivazione sulla terraferma degli idrocarburi liquidi e gassosi e delle risorse geotermiche, con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni.
 
 z) Elettrodotti aerei per il trasporto di energia elettrica, non facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
 
@@ -82,6 +84,8 @@ ae) Sistemi di ricarica artificiale delle acque freatiche in cui il volume annua
 
 af) Opere per il trasferimento di risorse idriche tra bacini imbriferi inteso a prevenire un'eventuale penuria di acqua, per un volume di acque trasferite superiore a 100 milioni di metri cubi all'anno. In tutti gli altri casi, opere per il trasferimento di risorse idriche tra bacini imbriferi con un'erogazione media pluriennale del bacino in questione superiore a 2000 milioni di metri cubi all'anno e per un volume di acque trasferite superiore al 5% di detta erogazione. In entrambi i casi sono esclusi i trasferimenti di acqua potabile convogliata in tubazioni.
 
-af-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato.
+af-bis) Impianti per la cattura di flussi di CO2 provenienti da
+
+impianti che rientrano nel presente allegato.
 
 ag) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.

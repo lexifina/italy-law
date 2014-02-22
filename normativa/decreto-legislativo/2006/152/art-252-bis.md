@@ -1,83 +1,103 @@
 Art. 252-bis.
 
-((Siti di preminente interesse pubblico per la riconversione
-
-Industriale ))
+((Siti inquinati nazionali di preminente interesse pubblico per la riconversione industriale))
 
 ((
 
 1.
 
-Con uno o piu' decreti del Ministro per lo sviluppo economico, di concerto con il Ministro dell'ambiente e della tutela del territorio e del mare e previa intesa con la Conferenza permanente per i rapporti tra lo Stato, le Regioni e le province autonome di Trento e Bolzano, sono individuati i siti di interesse pubblico ai fini dell'attuazione di programmi ed interventi di riconversione industriale e di sviluppo economico produttivo, contaminati da eventi antecedenti al 30 aprile 2006, anche non compresi nel Programma Nazionale di bonifica di cui al decreto ministeriale 18 settembre 2001, n. 468 e successive modifiche ed integrazioni, nonche' il termine, compreso fra novanta e trecentosessanta giorni, per la conclusione delle conferenze di servizi di cui al comma 5. In tali siti sono attuati progetti di riparazione dei terreni e delle acque contaminate assieme ad interventi mirati allo sviluppo economico produttivo. Nei siti con aree demaniali e acque di falda contaminate tali progetti sono elaborati ed approvati, entro dodici mesi dall'adozione del decreto di cui al presente comma, con appositi accordi di programma stipulati tra i soggetti interessati, i Ministri per lo sviluppo economico, dell'ambiente e della tutela del territorio e del mare e della salute e il Presidente della Regione territorialmente competente, sentiti il Presidente della Provincia e il Sindaco del Comune territorialmente competenti. Gli interventi di riparazione sono approvati in deroga alle procedure di bonifica di cui alla parte IV del titolo V del presente decreto.
+Il Ministro dell'ambiente e della tutela del territorio e del mare e il Ministro dello sviluppo economico, d'intesa con la regione territorialmente interessata e, per le materie di competenza, con il Ministro del lavoro e delle politiche sociali, nonche' con il Ministro dei beni e delle attivita' culturali e del turismo per gli aspetti di competenza in relazione agli eventuali specifici vincoli di tutela insistenti sulle aree e sugli immobili, possono stipulare accordi di programma con uno o piu' proprietari di aree contaminate o altri soggetti interessati ad attuare progetti integrati di messa in sicurezza o bonifica, e di riconversione industriale e sviluppo economico in siti di interesse nazionale individuati entro il 30 aprile 2007 ai sensi della legge 9 dicembre 1998, n. 426, al fine di promuovere il riutilizzo di tali siti in condizioni di sicurezza sanitaria e ambientale, e di preservare le matrici ambientali non contaminate. Sono escluse le aree interessate dalle misure di cui al decreto-legge 4 giugno 2013, n. 61, convertito, con modificazioni, dalla legge 3 agosto 2013, n. 89, e successive modificazioni.
 
 2.
 
-Gli oneri connessi alla messa in sicurezza e alla bonifica nonche' quelli conseguenti all'accertamento di ulteriori danni ambientali sono a carico del soggetto responsabile della contaminazione, qualora sia individuato, esistente e solvibile. Il proprietario del sito contaminato e' obbligato in via sussidiaria previa escussione del soggetto responsabile dell'inquinamento.
-
-3.
-
-Gli accordi di programma assicurano il coordinamento delle azioni per determinarne i tempi, le modalita', il finanziamento ed ogni altro connesso e funzio-nale adempimento per l'attuazione dei programmi di cui al comma 1 e disciplinano in particolare:
+Gli accordi di programma di cui al comma 1 assicurano il coordinamento delle azioni per determinare i tempi, le modalita', il finanziamento e ogni altro connesso e funzionale adempimento per l'attuazione dei progetti e disciplinano in particolare:
 
 a)
 
-gli obiettivi di reindustrializzazione e di sviluppo economico produttivo e il piano economico finanziario degli investimenti da parte di ciascuno dei proprietari delle aree comprese nel sito contaminato al fine di conseguire detti obiettivi;
+l'individuazione degli interventi di messa in sicurezza e bonifica da attuare, sulla base dei risultati della caratterizzazione validati dalle agenzie regionali per la protezione dell'ambiente;
 
 b)
 
-il coordinamento delle risultanze delle caratterizzazioni eseguite e di quelle che si intendono svolgere;
+l'individuazione degli interventi di riconversione industriale e di sviluppo economico anche attraverso studi e ricerche appositamente condotti da universita' ed enti di ricerca specializzati;
 
 c)
 
-gli obiettivi degli interventi di bonifica e riparazione, i relativi obblighi dei responsabili della contaminazione e del proprietario del sito, l'eventuale costituzione di consorzi pubblici o a partecipazione mista per l'attuazione di tali obblighi nonche' le iniziative e le azioni che le pubbliche amministrazioni si impegnano ad assumere ed a finanziare;
+il piano economico finanziario dell'investimento e la durata del relativo programma;
 
 d)
 
-la quantificazione degli effetti temporanei in termini di perdita di risorse e servizi causati dall'inquinamento delle acque;
+i tempi di attuazione degli interventi e le relative garanzie;
 
 e)
 
-le azioni idonee a compensare le perdite temporanee di risorse e servizi, sulla base dell'Allegato II della direttiva 2004/35/CE; a tal fine sono preferite le misure di miglioramento della sostenibilita' ambientale degli impianti esistenti, sotto il profilo del miglioramento tecnologico produttivo e dell'implementazione dell'efficacia dei sistemi di depurazione e abbattimento delle emissioni.
+i contributi pubblici e le altre misure di sostegno economico finanziario disponibili e attribuiti;
 
 f)
 
-la prestazione di idonee garanzie finanziarie da parte dei privati per assicurare l'adempimento degli impegni assunti;
+la causa di revoca dei contributi e delle altre misure di sostegno, e di risoluzione dell'accordo;
 
 g)
 
-l'eventuale finanziamento di attivita' di ricerca e di sperimentazione di tecniche e metodologie finalizzate al trattamento delle matrici ambientali contaminate e all'abbattimento delle concentrazioni di contaminazione, nonche' ai sistemi di misurazione e analisi delle sostanze contaminanti e di monitoraggio della qualita' ecologica del sito;
+l'individuazione del soggetto attuatore degli interventi di messa in sicurezza e di bonifica, e delle attivita' di monitoraggio, controllo e gestione degli interventi di messa in sicurezza che restano a carico del soggetto interessato;
 
 h)
 
+i tempi di presentazione e approvazione degli interventi di messa in sicurezza e di bonifica;
+
+i)
+
+la previsione di interventi di formazione, riqualificazione e aggiornamento delle competenze dei lavoratori degli impianti dismessi da reimpiegare nei lavori di bonifica previsti dai medesimi accordi di programma, mediante il ricorso a fondi preliminarmente individuati a livello nazionale e regionale.
+
+i-bis)
+
 le modalita' di monitoraggio per il controllo dell'adempimento degli impegni assunti e della realizzazione dei progetti.
+
+3.
+
+La stipula dell'accordo di programma costituisce riconoscimento dell'interesse pubblico generale alla realizzazione degli impianti, delle opere e di ogni altro intervento connesso e funzionale agli obiettivi di risanamento e di sviluppo economico e dichiarazione di pubblica utilita'.
 
 4.
 
-La stipula dell'accordo di programma costituisce riconoscimento dell'interesse pubblico generale alla realizzazione degli impianti, delle opere e di ogni altro intervento connesso e funzionale agli obiettivi di risanamento e di sviluppo economico e produttivo.
+Ad eccezione di quanto previsto al comma 5, i soggetti interessati di cui al comma 1 non devono essere responsabili della contaminazione del sito oggetto degli interventi di messa in sicurezza e bonifica, riconversione industriale e di sviluppo economico, tenuto conto anche dei collegamenti societari e di cariche direttive ricoperte nelle societa' interessate o ad esse collegate. A tal fine sono soggetti interessati non responsabili i proprietari e i gestori di siti inquinati che non hanno cagionato la contaminazione del sito e hanno assolto gli obblighi imposti dall'articolo 245, comma 2.
 
 5.
 
-I provvedimenti relativi agli interventi di cui al comma 3 sono approvati ai sensi del comma 6 previo svolgimento di due conferenze di servizi, aventi ad oggetto rispettivamente l'intervento di bonifica e l'intervento di reindustrializzazione. La conferenza di servizi relativa all'intervento di bonifica e' indetta dal Ministero dell'ambiente e della tutela del territorio e del mare, che costituisce l'amministrazione procedente. La conferenza di servizi relativa all'intervento di reindustrializzazione e' indetta dal Ministero dello sviluppo economico, che costituisce l'amministrazione procedente. Le due conferenze di servizi sono indette ai sensi dell'articolo 14 e seguenti della legge 7 agosto 1990, n. 241 e ad esse partecipano i soggetti pubblici coinvolti nell'accordo di programma di cui al comma 1 e i soggetti privati proponenti le opere e gli interventi nei siti di cui al medesimo comma 1. L'assenso espresso dai rappresentanti degli enti locali, sulla base delle determinazioni a provvedere degli organi competenti, sostituisce ogni atto di pertinenza degli enti medesimi. Alle conferenze dei servizi sono ammessi gli enti, le associazioni e le organizzazioni sindacali interessati alla realizzazione del programma.
+Gli Accordi di Programma di cui al comma 1 possono essere stipulati anche con soggetti che non soddisfano i requisiti di cui al comma 4 alle seguenti ulteriori condizioni:
+
+a)
+
+i fatti che hanno causato l'inquinamento devono essere antecedenti al 30 aprile 2007;
+
+b)
+
+oltre alle misure di messa in sicurezza e bonifica, devono essere individuati gli interventi di riparazione del danno ambientale disciplinati dall'allegato 3 alla Parte VI del presente;
+
+c)
+
+termine finale per il completamento degli interventi di riparazione del danno ambientale e' determinato in base ad uno specifico piano finanziario presentato dal soggetto interessato tenendo conto dell'esigenza di non pregiudicare l'avvio e lo sviluppo dell'iniziativa economica e di garantire la sostenibilita' economica di detti interventi, comunque in misura non inferiore a dieci anni.
 
 6.
 
-Fatta salva l'applicazione delle norme in materia di valutazione di impatto ambientale e di autorizzazione ambientale integrata, all'esito delle due conferenze di servizi, con decreto del Ministro dell'ambiente e della tutela del territorio e del mare e del Ministro dello sviluppo economico, d'intesa con la regione interessata, si autorizzano la bonifica e la eventuale messa in sicurezza nonche' la costruzione e l'esercizio degli impianti e delle opere annesse.
+L'attuazione da parte dei soggetti interessati degli impegni di messa in sicurezza, bonifica, monitoraggio, controllo e relativa gestione, e di riparazione, individuati dall'accordo di programma esclude per tali soggetti ogni altro obbligo di bonifica e riparazione ambientale e fa venir meno l'onere reale per tutti i fatti antecedenti all'accordo medesimo. La revoca dell'onere reale per tutti i fatti antecedenti all'accordo di programma previsto dalle misure volte a favorire la realizzazione delle bonifiche dei siti di interesse nazionale e' subordinata, nel caso di soggetto interessato responsabile della contaminazione, al rilascio della certificazione dell'avvenuta bonifica e messa in sicurezza dei siti inquinati ai sensi dell'articolo 248. Nel caso di soggetto interessato responsabile della contaminazione, i contributi e le misure di cui alla lettera e) del comma 2 non potranno riguardare le attivita' di messa in sicurezza, di bonifica e di riparazione del danno ambientale di competenza dello stesso soggetto, ma esclusivamente l'acquisto di beni strumentali alla riconversione industriale e allo sviluppo economico dell'area.
 
 7.
 
-In considerazione delle finalita' di tutela e ripristino ambientale perseguite dal presente articolo, l'attuazione da parte dei privati degli impegni assunti con l'accordo di programma costituisce anche attuazione degli obblighi di cui alla direttiva 2004/35/CE e delle relative disposizioni di attuazione di cui alla parte VI del presente decreto.
+Al di fuori dei casi che rientrano nel campo di applicazione del comma 5, la pubblica amministrazione puo' agire autonomamente nei confronti del responsabile della contaminazione per la ripetizione delle spese sostenute per gli interventi di messa in sicurezza e di bonifica individuati dall'accordo nonche' per gli ulteriori interventi di bonifica e riparazione del danno ambientale nelle forme e nei modi previsti dalla legge.
 
 8.
 
-Gli obiettivi di bonifica dei suoli e delle acque sono stabiliti dalla Tabella I dell'Allegato 5 al titolo V del presente decreto.
-
-Qualora il progetto preliminare dimostri che tali limiti non possono essere raggiunti nonostante l'applicazione, secondo i principi della normativa comunitaria, delle migliori tecnologie disponibili a costi sopportabili, la Conferenza di Servizi indetta dal Ministero dell'Ambiente e della Tutela del Territorio e del Mare puo' autorizzare interventi di bonifica e ripristino ambientale con misure di sicurezza che garantiscano, comunque, la tutela ambientale e sanitaria anche se i valori di concentrazione residui previsti nel sito risultano superiori a quelli stabiliti dalla Tabella I dell'Allegato 5 al titolo V del presente decreto. Tali valori di concentrazione residui sono determinati in base ad una metodologia di analisi di rischio riconosciuta a livello internazionale.
+Gli interventi per l'attuazione del progetto integrato sono autorizzati e approvati con decreto del Ministro dell'ambiente e della tutela del territorio e del mare e del Ministro dello sviluppo economico sulla base delle determinazioni assunte in Conferenza di Servizi indetta dal Ministero dell'ambiente e della tutela del territorio e del mare ai sensi dell'articolo 14 e seguenti della legge 7 agosto 1990, n. 241. Alla Conferenza di Servizi partecipano tutti i soggetti pubblici firmatari dell'accordo di programma o titolari dei procedimenti di approvazione e autorizzazione, comunque denominati, aventi ad oggetto gli interventi, le opere e le attivita' previste dall'accordo medesimo, nonche' i soggetti interessati proponenti. L'assenso espresso dai rappresentanti degli enti locali sulla base delle determinazioni a provvedere degli organi competenti, sostituisce ogni atto di competenza di detti enti.
 
 9.
 
-In caso di mancata partecipazione all'accordo di programma di cui al comma 1 di uno o piu' responsabili della contaminazione, gli interventi sono progettati ed effettuati d'ufficio dalle amministrazioni che hanno diritto di rivalsa nei confronti dei soggetti che hanno determinato l'inquinamento, ciascuno per la parte di competenza. La presente disposizione si applica anche qualora il responsabile della contaminazione non adempia a tutte le obbligazioni assunte in base all'accordo di programma.
+Fatta salva l'applicazione delle norme in materia di valutazione di impatto ambientale e di autorizzazione ambientale integrata, i decreti di cui al comma 8 autorizzano gli interventi di messa in sicurezza e di bonifica nonche' la costruzione e l'esercizio degli impianti e delle opere connesse.
 
 10.
 
-Restano ferme la titolarita' del procedimento di bonifica e le altre competenze attribuite alle Regioni per i siti contaminati che non rientrano fra quelli di interesse nazionale di cui all'articolo 252.
+Alla progettazione, al coordinamento e al monitoraggio dei progetti integrati di bonifica, riconversione industriale e sviluppo economico in siti inquinati di interesse nazionale di cui al comma 1 sono preposte, con oneri posti a carico delle risorse stanziate a legislazione vigente, una o piu' societa' "in house" individuate nell'accordo di programma, di intesa tra il Ministero dello sviluppo economico ed il Ministero dell'ambiente e della tutela del territorio e del mare, che vi provvedono con le risorse umane, strumentali e finanziarie disponibili a legislazione vigente. Sulle aree di proprieta' pubblica ovvero nel caso di attivazione degli interventi a iniziativa pubblica, i predetti soggetti sono tenuti ad attivare procedure a evidenza pubblica per l'attuazione degli interventi, salvo quanto previsto dalle disposizioni vigenti per la gestione in house in conformita' ai requisiti prescritti dalla normativa e dalla giurisprudenza europea.
+
+11.
+
+Il Ministero dell'istruzione, dell'universita' e della ricerca d'intesa con il Ministero dello sviluppo economico, il Ministero del lavoro e delle politiche sociali, e le Regioni e Province Autonome, adotta misure volte a favorire la formazione di nuove competenze professionali, anche in ambito degli Istituti tecnici superiori, in materia di bonifica ambientale, finanziate, nell'ambito delle risorse stanziate a legislazione vigente nonche' a valere sulle risorse della programmazione 2014-2020, previamente incluse negli Accordi di programma di cui al comma 1 del presente articolo.
 
 ))
