@@ -24,10 +24,16 @@ In caso di trasporto non autorizzato di rifiuti pericolosi, e' sempre disposta l
 
 Il fermo di cui al comma 1 e la confisca di cui al comma 4 conseguono obbligatoriamente anche all'accertamento delle violazioni di cui al comma 1 dell'articolo 256.
 
-((68a))
+(68a)((72))
 
 ---------------
 
 AGGIORNAMENTO (68a)
 
 Il D.L. 31 agosto 2013, n. 101, convertito con modificazioni dalla L. 30 ottobre 2013, n. 125, ha disposto (con l'art. 11, comma 3-bis) che "Nei dieci mesi successivi alla data del 1º ottobre 2013 [...] le sanzioni relative al SISTRI di cui agli articoli 260-bis e 260-ter del decreto legislativo 3 aprile 2006, n. 152, e successive modificazioni, non si applicano".
+
+---------------
+
+AGGIORNAMENTO (72)
+
+Il D.L. 31 agosto 2013, n. 101, convertito con modificazioni dalla L. 30 ottobre 2013, n. 125, come modificato dal D.L. 30 dicembre 2013, n. 150, convertito con modificazioni dalla L. 27 febbraio 2014, n. 15, ha disposto (con l'art. 11, comma 3-bis) che "Fino al 31 dicembre 2014 [...] le sanzioni relative al SISTRI di cui agli articoli 260-bis e 260-ter del decreto legislativo 3 aprile 2006, n. 152, e successive modificazioni, non si applicano".
