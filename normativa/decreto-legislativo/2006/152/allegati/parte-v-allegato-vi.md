@@ -10,15 +10,15 @@ a) misura diretta: misura effettuata con analizzatori che forniscono un segnale 
 
 b) misura indiretta: misura effettuata con analizzatori che forniscono un segnale di risposta direttamente proporzionale ad un parametro da correlare, tramite ulteriori misure, alle concentrazioni dell'inquinante, come, ad esempio, la misura di trasmittanza o di estinzione effettuata dagli analizzatori di tipo ottico;
 
-c) periodo di osservazione: intervallo temporale a cui si riferisce il limite di emissione da rispettare. Tale periodo, a seconda della norma da applicare, puo' essere orario, giornaliero, di 48 ore, di sette giorni, di un mese, di un anno. In relazione a ciascun periodo di osservazione, devono essere considerate le ore di normale funzionamento;
+c) periodo di osservazione: intervallo temporale a cui si riferisce il limite di emissione da rispettare. Tale periodo, a seconda della norma da applicare, puo' essere orario, giornaliero, di 48 ore, di sette giorni, di un mese, di un anno. In relazione a ciascun periodo di osservazione, devono essere considerate le ore di normale funzionamento; ((76))
 
-d) ore di normale funzionamento: il numero delle ore in cui l'impianto e' in funzione, con l'esclusione dei periodi di avviamento e di arresto e dei periodi di guasto, salvo diversamente stabilito dal presente decreto, dalle normative adottate ai sensi dell'articolo 271, comma 3, o dall'autorizzazione;
+d) ore di normale funzionamento: il numero delle ore in cui l'impianto e' in funzione, con l'esclusione dei periodi di avviamento e di arresto e dei periodi di guasto, salvo diversamente stabilito dal presente decreto, dalle normative adottate ai sensi dell'articolo 271, comma 3, o dall'autorizzazione; ((76))
 
 e) valore medio orario o media oraria: media aritmetica delle misure istantanee valide effettuate nel corso di un'ora solare;
 
 f) valore medio giornaliero o media di 24 ore: media aritmetica dei valori medi orari validi rilevati dalle ore 00:00:01 alle ore 24:00:00;
 
-g) valore di 48 ore o media di 48 ore: media aritmetica dei valori medi orari validi rilevati nel corso di 48 ore di normale funzionamento, anche non consecutive;
+g) valore di 48 ore o media di 48 ore: media aritmetica dei valori medi orari validi rilevati nel corso di 48 ore di normale funzionamento, anche non consecutive; ((76))
 
 h) valore medio mensile: media aritmetica dei valori medi orari validi rilevati nel corso del mese; per mese, salvo diversamente specificato, si intende il mese di calendario;
 
@@ -220,17 +220,17 @@ La correttezza delle operazioni di misura e' verificata se l'indice di accuratez
 
 5.1.1. Salvo diversamente disposto dall'autorizzazione, i valori medi su periodi di osservazione diversi dall'ora sono calcolati, ai fini del confronto con i pertinenti valori limite, a partire dal valore medio orario.
 
-5.1.2. I valori medi orari calcolati sono utilizzabili nelle elaborazioni successive ai fini della verifica dei valori limite se, oltre ad essere validi relativamente alla disponibilita' dei dati elementari, si riferiscono ad ore di normale funzionamento. Il sistema di acquisizione o elaborazione dei dati deve essere pertanto in grado di determinare automaticamente, durante il calcolo delle medie per periodi di osservazione superiori all'ora, la validita' del valore medio orario. I valori di concentrazione devono essere riportati alle condizioni di riferimento e sono ritenuti validi se sono valide le misure, effettuate contemporaneamente, di tutte le grandezze necessarie alla determinazione di tali valori, fatto salvo quanto previsto dal punto 3.8.2.
+5.1.2. I valori medi orari calcolati sono utilizzabili nelle elaborazioni successive ai fini della verifica dei valori limite se, oltre ad essere validi relativamente alla disponibilita' dei dati elementari, si riferiscono ad ore di normale funzionamento. Il sistema di acquisizione o elaborazione dei dati deve essere pertanto in grado di determinare automaticamente, durante il calcolo delle medie per periodi di osservazione superiori all'ora, la validita' del valore medio orario. I valori di concentrazione devono essere riportati alle condizioni di riferimento e sono ritenuti validi se sono valide le misure, effettuate contemporaneamente, di tutte le grandezze necessarie alla determinazione di tali valori, fatto salvo quanto previsto dal punto 3.8.2. ((76))
 
 5.2. Salvo diversamente disposto nell'autorizzazione, i limiti alle emissioni si intendono riferiti alle concentrazioni mediate sui periodi temporali (medie mobili di 7 giorni, mensili, giornaliere ecc.) indicati, per le diverse tipologie di impianto, nel presente decreto.
 
-5.2.1. Qualora i valori limite di emissione si applichino alle concentrazioni medie giornaliere, allo scadere di ogni giorno devono essere calcolati ed archiviati i valori di concentrazione medi giornalieri secondo quanto indicato al punto 5.1.1. Nel caso in cui la disponibilita' delle medie orarie riferite al giorno sia inferiore al 70% il valore medio giornaliero e' invalidato. In questi casi la verifica del rispetto del limite giornaliero deve essere effettuata con le procedure previste nel punto 5.5.1. Il valore medio giornaliero non deve essere calcolato nel caso in cui le ore di normale funzionamento nel giorno siano inferiori a 6. In tali casi si ritiene non significativo il valore medio giornaliero. Ove prescritto nell'autorizzazione o richiesto dall'autorita' competente per il controllo, nel caso in cui l'autorizzazione stabilisca un valore limite di emissione riferito ad un periodo di osservazione inferiore al mese, allo scadere di ogni giorno devono essere registrati i casi in cui il valore medio giornaliero e' risultato superiore al valore limite; tale superamento deve essere espresso come incremento percentuale rispetto al valore limite.
+5.2.1. Qualora i valori limite di emissione si applichino alle concentrazioni medie giornaliere, allo scadere di ogni giorno devono essere calcolati ed archiviati i valori di concentrazione medi giornalieri secondo quanto indicato al punto 5.1.1. Nel caso in cui la disponibilita' delle medie orarie riferite al giorno sia inferiore al 70% il valore medio giornaliero e' invalidato. In questi casi la verifica del rispetto del limite giornaliero deve essere effettuata con le procedure previste nel punto 5.5.1. Il valore medio giornaliero non deve essere calcolato nel caso in cui le ore di normale funzionamento nel giorno siano inferiori a 6. In tali casi si ritiene non significativo il valore medio giornaliero. Ove prescritto nell'autorizzazione o richiesto dall'autorita' competente per il controllo, nel caso in cui l'autorizzazione stabilisca un valore limite di emissione riferito ad un periodo di osservazione inferiore al mese, allo scadere di ogni giorno devono essere registrati i casi in cui il valore medio giornaliero e' risultato superiore al valore limite; tale superamento deve essere espresso come incremento percentuale rispetto al valore limite. ((76))
 
-5.2.2. Qualora i valori limite di emissione si applichino alle concentrazioni medie mobili di 7 giorni, allo scadere di ogni giorno devono essere calcolati ed archiviati i valori di concentrazione media degli ultimi sette giorni trascorsi (media mobile di sette giorni). Nel caso in cui la disponibilita' delle medie orarie calcolate nei sette giorni sia inferiore al 70% il valore medio e' invalidato. La media dei sette giorni non deve essere calcolata nel caso in cui le ore di normale funzionamento nei sette giorni sono inferiori a 42. In tali casi si ritiene non significativo il valore della media.
+5.2.2. Qualora i valori limite di emissione si applichino alle concentrazioni medie mobili di 7 giorni, allo scadere di ogni giorno devono essere calcolati ed archiviati i valori di concentrazione media degli ultimi sette giorni trascorsi (media mobile di sette giorni). Nel caso in cui la disponibilita' delle medie orarie calcolate nei sette giorni sia inferiore al 70% il valore medio e' invalidato. La media dei sette giorni non deve essere calcolata nel caso in cui le ore di normale funzionamento nei sette giorni sono inferiori a 42. In tali casi si ritiene non significativo il valore della media. ((76))
 
-5.2.3. Qualora i valori limite di emissione si applichino alle concentrazioni medie mensili, allo scadere di ogni mese civile devono essere calcolati ed archiviati il valore limite relativo al mese trascorso (nel caso di impianti multicombustibile) ed il valore medio di emissione relativo allo stesso periodo. Il valore medio mensile non deve essere calcolato nel caso in cui le ore di normale funzionamento nel mese civile siano inferiori a 144. In tali casi si ritiene non significativo il valore medio mensile. Nel caso in cui la disponibilita' delle medie orarie nel mese, calcolata secondo quanto indicato al punto 5.5, sia inferiore all'80%, il valore medio mensile calcolato automaticamente non deve essere considerato direttamente utilizzabile per la verifica del rispetto del valore limite. In questi casi la verifica del rispetto del limite mensile deve essere effettuata ai sensi del punto 5.5.1.
+5.2.3. Qualora i valori limite di emissione si applichino alle concentrazioni medie mensili, allo scadere di ogni mese civile devono essere calcolati ed archiviati il valore limite relativo al mese trascorso (nel caso di impianti multicombustibile) ed il valore medio di emissione relativo allo stesso periodo. Il valore medio mensile non deve essere calcolato nel caso in cui le ore di normale funzionamento nel mese civile siano inferiori a 144. In tali casi si ritiene non significativo il valore medio mensile. Nel caso in cui la disponibilita' delle medie orarie nel mese, calcolata secondo quanto indicato al punto 5.5, sia inferiore all'80%, il valore medio mensile calcolato automaticamente non deve essere considerato direttamente utilizzabile per la verifica del rispetto del valore limite. In questi casi la verifica del rispetto del limite mensile deve essere effettuata ai sensi del punto 5.5.1. ((76))
 
-5.2.4. Fermo restando quanto stabilito al punto 5.3, per gli impianti di cui all'allegato I, parte IV, sezione 1, il mese, salvo diversa prescrizione autorizzativa, e' inteso come una sequenza di 720 ore di normale funzionamento. Il valore medio mensile e' la media aritmetica dei valori medi orari validi rilevati nel corso di ognuna delle sequenze consecutive di 720 ore considerate.
+5.2.4. Fermo restando quanto stabilito al punto 5.3, per gli impianti di cui all'allegato I, parte IV, sezione 1, il mese, salvo diversa prescrizione autorizzativa, e' inteso come una sequenza di 720 ore di normale funzionamento. Il valore medio mensile e' la media aritmetica dei valori medi orari validi rilevati nel corso di ognuna delle sequenze consecutive di 720 ore considerate. ((76))
 
 5.2.5 I valori medi mensili calcolati ai sensi del punto 5.2.4. sono archiviati e, ove richiesto dall'autorita' competente per il controllo, trasmessi alla stessa unitamente ai riferimenti di inizio e fine periodo del calcolo nonche' al numero dei dati validi che concorrono al calcolo stesso. Nel caso in cui la disponibilita' delle medie orarie valide nelle 720 ore considerate sia inferiore alt 80%, il valore medio mensile calcolato automaticamente non e' considerato direttamente utilizzabile per la verifica del rispetto del valore limite. In questi casi la verifica del rispetto del limite deve essere effettuata con le procedure previste nel punto 5.5.1.
 
@@ -242,11 +242,11 @@ polveri, allo scadere di ogni mese civile sono calcolati ed archiviati i seguent
 
 - il valore medio di emissione relativo allo stesso periodo.
 
-Fermo restando il calcolo delle medie di 48 ore per gli impianti di combustione anteriori al 1988 e anteriori al 2006 e salvo diversa disposizione autorizzativa o data dall'autorita' competente per il controllo, il valore medio mensile non viene calcolato nel caso in cui le ore di normale funzionamento nel mese civile siano inferiori a 240. In tali casi si ritiene non significativo il valore medio mensile. Nel caso in cui la disponibilita' delle medie orarie nel mese calcolate ai sensi del punto 5.5. sia inferiore all'80%, il valore medio mensile calcolato automaticamente non e considerato direttamente utilizzabile per la verifica del rispetto del valore limite. In questi casi la verifica del rispetto del limite mensile e' effettuata ai sensi del punto 5.5.1.
+Fermo restando il calcolo delle medie di 48 ore per gli impianti di combustione anteriori al 1988 e anteriori al 2006 e salvo diversa disposizione autorizzativa o data dall'autorita' competente per il controllo, il valore medio mensile non viene calcolato nel caso in cui le ore di normale funzionamento nel mese civile siano inferiori a 240. In tali casi si ritiene non significativo il valore medio mensile. Nel caso in cui la disponibilita' delle medie orarie nel mese calcolate ai sensi del punto 5.5. sia inferiore all'80%, il valore medio mensile calcolato automaticamente non e considerato direttamente utilizzabile per la verifica del rispetto del valore limite. In questi casi la verifica del rispetto del limite mensile e' effettuata ai sensi del punto 5.5.1. ((76))
 
 5.3.1 Il calcolo delle medie di 48 ore si riferisce a sequenze consecutive di 48 ore di normale funzionamento. Ogni media e' archiviata allo scadere del periodo a cui il calcolo si riferisce.
 
-Contestualmente deve essere calcolato, ai sensi dell'allegato II, parte I, paragrafo 3, e archiviato il valore limite relativo alle stesse 48 ore di normale funzionamento, Nel caso in cui la disponibilita' delle medie orarie nelle 48 ore considerate sia inferiore al 70% il valore medio non e' considerato valido ai fini della verifica del rispetto del limite sulle medie di 48 ore. Allo scadere di ognuno dei periodi di calcolo si provvede ad aggiornare e archiviare l'elenco dei casi in cui le medie di 48 ore hanno superato il 110% del limite corrispondente ed il numero delle medie di 48 ore valide dall'inizio dell'anno. Nel calcolare le percentuali delle medie di 48 ore da sottoporre a verifica si fa riferimento alle medie di 48 ore valide e si approssima il numero risultante per eccesso o per difetto al numero intero piu' vicino.
+Contestualmente deve essere calcolato, ai sensi dell'allegato II, parte I, paragrafo 3, e archiviato il valore limite relativo alle stesse 48 ((ore operative)), Nel caso in cui la disponibilita' delle medie orarie nelle 48 ore considerate sia inferiore al 70% il valore medio non e' considerato valido ai fini della verifica del rispetto del limite sulle medie di 48 ore. Allo scadere di ognuno dei periodi di calcolo si provvede ad aggiornare e archiviare l'elenco dei casi in cui le medie di 48 ore hanno superato il 110% del limite corrispondente ed il numero delle medie di 48 ore valide dall'inizio dell'anno. Nel calcolare le percentuali delle medie di 48 ore da sottoporre a verifica si fa riferimento alle medie di 48 ore valide e si approssima il numero risultante per eccesso o per difetto al numero intero piu' vicino. ((76))
 
 5.4. Il gestore e' tenuto a conservare e a mettere a disposizione dell'autorita' competente per il controllo, per un periodo minimo di cinque anni, salvo diversa disposizione autorizzativa, i dati rilevati ed elaborati secondo quanto previsto ai punti 5.1, 5.2. e 5.3 utilizzando, per l'archiviazione, appositi formati predisposti dall'autorita' competente per il controllo, sentito il gestore. Si riporta in appendice 4 un esempio di tale formato relativo ai grandi impianti di combustione.
 
@@ -258,7 +258,7 @@ dove:
 
 - Ns e' il numero delle medie orarie valide registrate dal sistema di acquisizione.
 
-- Onf sono le ore di normale funzionamento dell'impianto nel mese.
+- Onf sono le ore di normale funzionamento dell'impianto nel mese. ((76))
 
 Il gestore e' tenuto a riportare nella documentazione di cui al punto 5.4 le cause di indisponibilita' dei dati.
 
@@ -292,7 +292,7 @@ Tabella dei dati giornalieri
 
 Dati di riferimento:
 
-- numero delle ore di normale funzionamento nelle 48 ore trascorse (dalle 24 del giorno corrente alle ore 0 del giorno precedente);
+- numero delle ore di normale funzionamento nelle 48 ore trascorse (dalle 24 del giorno corrente alle ore 0 del giorno precedente); ((76))
 
 - frazione della potenza media generata (elettrica o termica) con i diversi combustibili nel giorno e nelle 48 ore trascorse (proporzione in ragione del calore prodotto dai diversi combustibili);
 
@@ -314,7 +314,7 @@ La tabella riporta i valori medi mensili di consuntivo e i dati di sintesi per i
 
 Dati di riferimento:
 
-- numero delle ore di normale funzionamento nel mese;
+- numero delle ore di normale funzionamento nel mese; ((76))
 
 - tenore di ossigeno di riferimento (puo' essere variabile nel caso di impianti multicombustibile);
 
@@ -340,8 +340,14 @@ La tabella riporta il riepilogo di tutti i valori mensili consuntivati ed il con
 
 Doti su base annuale:
 
-- numero delle ore di normale funzionamento nell'anno;
+- numero delle ore di normale funzionamento nell'anno; ((76))
 
 - numero delle 48 ore caratterizzate da media valida ed il calcolo del 5% o del 3% di tale numero (cioe' del complemento al 95 e al 97%);
 
 - numero delle medie di 48 ore che nell'anno hanno superato il 110% del limite corrispondente.
+
+---------------
+
+AGGIORNAMENTO (76)
+
+Il D.Lgs. 4 marzo 2014, n. 46 ha disposto (con l'art. 28, comma 1) che "All'Allegato VI alla Parte Quinta del decreto legislativo 3 aprile 2006, n. 152, i riferimenti alle "ore di normale funzionamento" devono essere intesi, relativamente ai grandi impianti di combustione, come riferimenti alle "ore operative"".

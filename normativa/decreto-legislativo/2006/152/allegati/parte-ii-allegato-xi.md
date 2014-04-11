@@ -1,4 +1,4 @@
-((ALLEGATO XI ALLA PARTE SECONDA DEL DECRETO LEGISLATIVO N. 152/2006
+ALLEGATO XI ALLA PARTE SECONDA DEL DECRETO LEGISLATIVO N. 152/2006
 
 Considerazioni da tenere presenti in generale o in un caso particolare nella determinazione delle migliori tecniche disponibili, secondo quanto definito all'art. 5, comma 1, lettera 1 ter), tenuto conto dei costi e dei benefici che possono risultare da un'azione e del principio di precauzione e prevenzione.
 
@@ -24,4 +24,4 @@ Considerazioni da tenere presenti in generale o in un caso particolare nella det
 
 11. Necessita' di prevenire gli incidenti e di ridurne le conseguenze per l'ambiente.
 
-12. Informazioni pubblicate dalla Commissione europea ai sensi dell'art. 16, paragrafo 2, della direttiva 96/61/CE, o da organizzazioni internazionali.))
+((12 Indicazioni dei documenti di riferimento sulle BAT (BREF) gia' pubblicati, informazioni diffuse ai sensi dell'articolo 29-tedecies, comma 4, nonche' altre informazioni pubblicate dalla Commissione europea ai sensi dell'articolo 16, paragrafo 2, della direttiva 96/61/CE, o da organizzazioni internazionali pubbliche)).

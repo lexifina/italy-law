@@ -10,15 +10,15 @@ Disposizioni generali
 
 1.1. Ai fini del presente allegato si intende per:
 
-a) adesivo: qualsiasi ((miscela)), compresi tutti i solventi organici o ((le miscele)) contenenti solventi organici necessari per una sua corretta applicazione, usato per far aderire parti separate di un prodotto;
+a) adesivo: qualsiasi miscela, compresi tutti i solventi organici o le miscele contenenti solventi organici necessari per una sua corretta applicazione, usato per far aderire parti separate di un prodotto;
 
-b) inchiostro: un ((miscela)), compresi tutti i solventi organici o ((le miscele)) contenenti i solventi organici necessari per una sua corretta applicazione, usato in un'attivita' di stampa per imprimere testi o immagini su una superficie;
+b) inchiostro: un miscela, compresi tutti i solventi organici o le miscele contenenti i solventi organici necessari per una sua corretta applicazione, usato in un'attivita' di stampa per imprimere testi o immagini su una superficie;
 
-c) input: la quantita' di solventi organici e la loro quantita' ((nelle miscele)) utilizzati nello svolgimento di un'attivita'; sono inclusi i solventi recuperati all'interno e all'esterno del luogo in cui l'attivita' e' svolta, i quali devono essere registrati tutte le volte in cui sono riutilizzati per svolgere l'attivita';
+c) input: la quantita' di solventi organici e la loro quantita' nelle miscele utilizzati nello svolgimento di un'attivita'; sono inclusi i solventi recuperati all'interno e all'esterno del luogo in cui l'attivita' e' svolta, i quali devono essere registrati tutte le volte in cui sono riutilizzati per svolgere l'attivita';
 
-d) ((miscela)): le miscele o le soluzioni composte di due o piu' sostanze;
+d) miscela: le miscele o le soluzioni composte di due o piu' sostanze;
 
-e) rivestimento: ogni ((miscela)), compresi Lutti i solventi organici o ((le miscele)) contenenti solventi organici necessari per una sua corretta applicazione, usato per ottenere su una superficie un effetto decorativo, protettivo o funzionale;
+e) rivestimento: ogni miscela, compresi Lutti i solventi organici o le miscele contenenti solventi organici necessari per una sua corretta applicazione, usato per ottenere su una superficie un effetto decorativo, protettivo o funzionale;
 
 f) soglia di produzione: la quantita' espressa in numero di pezzi prodotti/anno di cui all'appendice 1 della parte III, riferita alla potenzialita' di prodotto per cui le attivita' sono progettate;
 
@@ -28,21 +28,17 @@ h) vernice: un rivestimento trasparente.
 
 2. Emissioni di sostanze caratterizzate da particolari rischi per la salute e l'ambiente
 
-((2.1. Le sostanze e le miscele alle quali, a causa del loro tenore di COV classificati dal regolamento 1272/2008 come cancerogeni, mutageni o tossici per la riproduzione, sono state assegnate o sulle quali devono essere apposte le indicazioni di pericolo H340, H350, H350i, H360D o H360F o le frasi di rischio R45, R46, R49, R60 o R61, sono sostituite quanto prima con sostanze e miscele meno nocive, tenendo conto delle linee guida della Commissione europea, ove emanate.))
-
-((48))
+2.1. Le sostanze e le miscele alle quali, a causa del loro tenore di COV classificati dal regolamento 1272/2008 come cancerogeni, mutageni o tossici per la riproduzione, sono state assegnate o sulle quali devono essere apposte le indicazioni di pericolo H340, H350, H350i, H360D o H360F o le frasi di rischio R45, R46, R49, R60 o R61, sono sostituite quanto prima con sostanze e miscele meno nocive, tenendo conto delle linee guida della Commissione europea, ove emanate.
 
 2.2. Agli effluenti gassosi che emettono i COV di cui al punto 2.1 in una quantita' complessivamente uguale o superiore a 10 g/h, si applica un valore limite di 2 mg/Nm3 , riferito alla somma delle
 
 masse dei singoli COV.
 
-2.3. Agli effluenti gassosi che emettono COV alogenati ai quali sono state assegnate ((etichette con le indicazioni di pericolo H341 o H351)) in una quantita' complessivamente uguale o superiore a 100 g/h, si applica un valore limite di emissione di 20 mg/Nm3 , riferito alla
-
-somma delle masse dei singoli COV. ((48))
+((2.3. Agli effluenti gassosi che emettono COV ai quali sono state assegnate o sui quali devono essere apposte le indicazioni di pericolo H341 o H351 o ai quali sono state assegnate etichette con le frasi di rischio R40, R68, in una quantita' complessivamente uguale o superiore a 100 g/h, si applica un valore limite di emissione di 20 mg/Nm³, riferito alla somma delle masse dei singoli COV.))
 
 2.4. Al fine di tutelare la salute umana e l'ambiente, le emissioni dei COV di cui ai punti 2.1 e 2.3 devono essere sempre convogliate.
 
-2.5. Alle emissioni di COV ai quali, successivamente al 12 marzo 2004, sono assegnate etichette con una delle ((indicazioni di pericolo)) di cui ai punti 2.1 e 2.3, si applicano, quanto prima, e comunque entro un anno dall'entrata in vigore del provvedimento di attuazione delle relative disposizioni comunitarie, i valori limite di emissione previsti da tali punti. Se il provvedimento di attuazione e' anteriore al 31 ottobre 2006 tali valori limite, nei casi previsti dall'articolo 275, commi 8 c 9, si applicano a partire dal 31 ottobre 2007. ((48))
+2.5. Alle emissioni di COV ai quali, successivamente al 12 marzo 2004, sono assegnate etichette con una delle indicazioni di pericolo di cui ai punti 2.1 e 2.3, si applicano, quanto prima, e comunque entro un anno dall'entrata in vigore del provvedimento di attuazione delle relative disposizioni comunitarie, i valori limite di emissione previsti da tali punti. Se il provvedimento di attuazione e' anteriore al 31 ottobre 2006 tali valori limite, nei casi previsti dall'articolo 275, commi 8 c 9, si applicano a partire dal 31 ottobre 2007. (48)
 
 3. Controlli
 
@@ -67,6 +63,8 @@ c) alle disposizioni di cui all'articolo 275, comma 12 e 13, ove applicabili.
 4.2. Ai fini dell'applicazione del punto 4.1, il gestore effettua, secondo le prescrizioni dell'autorizzazione e secondo i punti 3.2, 3.3. e 3.4, misurazioni di COV continue o periodiche nelle emissioni convogliate ed elabora e aggiorna, con la periodicita' prevista dall'autorizzazione, e comunque almeno una volta all'anno, un piano di gestione dei solventi, secondo le indicazioni contenute nella parte V.
 
 4.3. La conformita' delle emissioni ai valori limite del paragrafo 2 e' verificata sulla base della somma delle concentrazioni di massa dei singoli COV interessati. In tutti gli altri casi, la conformita' delle emissioni ai valori limite di cui all'articolo 275, comma 2, ove non altrimenti previsto nella parte III, e' verificata sulla base della massa totale di carbonio organico emesso.
+
+((4.3-bis Nel determinare la concentrazione di massa dell'inquinante nell'effluente gassoso non sono presi in considerazione i volumi di gas che possono essere aggiunti, ove tecnicamente giustificato, per scopi di raffreddamento o di diluizione.))
 
 Parte II
 
@@ -116,7 +114,7 @@ Qualsiasi attivita' industriale o commerciale che utilizza COV in un impianto di
 
 Qualsiasi attivita' di produzione di calzature, o di parti di esse.
 
-6. Fabbricazione di ((le miscele)) per rivestimenti, vernici, inchiostri e adesivi con una soglia di consumo di solvente superiore a 100 tonnellate/anno.
+6. Fabbricazione di (( miscele)) per rivestimenti, vernici, inchiostri e adesivi con una soglia di consumo di solvente superiore a 100 tonnellate/anno.
 
 La fabbricazione dei prodotti finali sopra indicati e di quelli intermedi se effettuata nello stesso luogo, mediante miscela di pigmenti, di resine e di materiali adesivi con solventi organici o altre basi, comprese attivita' di dispersione e di dispersione preliminare, di correzione di viscosita' e di tinta, nonche' operazioni di riempimento del contenitore con il prodotto finale.
 
@@ -192,7 +190,7 @@ Valori limite di emissione
 
 Parte di provvedimento in formato grafico
 
-((48))
+(48)
 
 Appendice 1
 
@@ -236,7 +234,7 @@ Sulla base dei paragrafi che seguono il gestore ha la possibilita' di conseguire
 
 La presente parte si applica altresi' alle attivita' di cui all'articolo 275, comma 13. Per scenario emissivo di riferimento si intende il livello di emissioni totali dell'attivita' che corrisponde il piu' fedelmente possibile a quello che si avrebbe in assenza di interventi e di impianti di abbattimento e con l'uso di materie prime ad alto contenuto di solvente, in funzione della potenzialita' di prodotto per cui l'attivita' e' progettata.
 
-A tal fine i progetti di cui all'articolo 275, comma 8, e le richieste di autorizzazione di cui all'articolo 275, comma 9, indicano le emissioni bersaglio da rispettare e tutti gli elementi necessari a valutarne l'equivalenza.
+((PERIODO SOPPRESSO DAL D.LGS. 4 MARZO 2014, N. 46)).
 
 2. Procedura
 
@@ -262,6 +260,8 @@ In caso di applicazione dei paragrafi che precedono, l'adeguamento degli impiant
 
 Parte di provvedimento in formato grafico
 
+3. ((PARAGRAFO SOPPRESSO DAL D.LGS. 4 MARZO 2014, N. 46)).
+
 Parte V
 
 Piano di gestione dei solventi
@@ -278,9 +278,9 @@ Ai fini del calcolo del bilancio di massa necessario per l'elaborazione del pian
 
 a) Input di solventi organici [I]:
 
-I1. La quantita' di solventi organici o la loro quantita' ((nelle miscele)) acquistati che sono immessi nel processo nell'arco di tempo in cui viene calcolato il bilancio di massa.
+I1. La quantita' di solventi organici o la loro quantita' nelle miscele acquistati che sono immessi nel processo nell'arco di tempo in cui viene calcolato il bilancio di massa.
 
-I2. La quantita' di solventi organici o la loro quantita' ((nelle miscele)) recuperati e reimmessi come solvente nel processo (il solvente riutilizzato e' registrato ogni qualvolta sia usato per svolgere l'attivita').
+I2. La quantita' di solventi organici o la loro quantita' nelle miscele recuperati e reimmessi come solvente nel processo (il solvente riutilizzato e' registrato ogni qualvolta sia usato per svolgere l'attivita').
 
 b) Output di solventi organici [O]:
 
@@ -296,9 +296,9 @@ O5. La quantita' di solventi organici e composti organici persi a causa di reazi
 
 O6. La quantita' di solventi organici contenuti nei rifiuti raccolti.
 
-O7. La quantita' di solventi organici da soli o solventi organici contenuti ((in miscele)) che sono o saranno venduti come prodotto avente i requisiti richiesti per il relativo commercio.
+O7. La quantita' di solventi organici da soli o solventi organici contenuti in miscele che sono o saranno venduti come prodotto avente i requisiti richiesti per il relativo commercio.
 
-O8. La quantita' di solventi organici contenuti ((nelle miscele)) recuperati per riuso, ma non per riutilizzo nel processo, se non sono stati considerati ai sensi del punto O7.
+O8. La quantita' di solventi organici contenuti nelle miscele recuperati per riuso, ma non per riutilizzo nel processo, se non sono stati considerati ai sensi del punto O7.
 
 O9. La quantita' di solventi organici scaricati in altro modo.
 
@@ -358,7 +358,7 @@ pellicce, e per le pulitintolavanderie a ciclo chiuso
 
 1. Caratteristiche tecnico-costruttive degli impianti
 
-Negli impianti a ciclo chiuso per la pulizia a secco di tessuti e pellami, escluse le pellicce, e nelle pulitintolavanderie a ciclo chiuso possono essere utilizzati solventi organici o solventi organici clorurati con l'esclusione delle sostanze di cui alla legge 28 dicembre 1993 n. 549 e delle sostanze o ((miscele)) classificati ai sensi del decreto legislativo 3 febbraio 1997, n. 52, come cancerogeni, mutageni o tossici per la riproduzione, ai quali sono state assegnate etichette con le frasi di rischio R45, R46, R49, R60, R61.
+Negli impianti a ciclo chiuso per la pulizia a secco di tessuti e pellami, escluse le pellicce, e nelle pulitintolavanderie a ciclo chiuso possono essere utilizzati solventi organici o solventi organici clorurati con l'esclusione delle sostanze di cui alla legge 28 dicembre 1993 n. 549 e delle sostanze o miscele classificati ai sensi del decreto legislativo 3 febbraio 1997, n. 52, come cancerogeni, mutageni o tossici per la riproduzione, ai quali sono state assegnate etichette con le frasi di rischio R45, R46, R49, R60, R61.
 
 Tali impianti lavorano secondo cicli di lavaggio che comprendono le seguenti fasi:
 

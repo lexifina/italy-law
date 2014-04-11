@@ -1,4 +1,4 @@
-((ALLEGATO L
+ALLEGATO L
 
 Esempi di misure di prevenzione dei rifiuti
 
@@ -18,7 +18,11 @@ Misure che possono incidere sulla fase di progettazione e produzione e di distri
 
 6. Organizzazione di attivita' di formazione delle autorita' competenti per quanto riguarda l'integrazione delle prescrizioni in materia di prevenzione dei rifiuti nelle autorizzazioni rilasciate a norma della presente direttiva e della direttiva 96/61/CE.
 
-7. Introduzione di misure per prevenire la produzione di rifiuti negli impianti non soggetti alla direttiva 96/61/CE. Tali misure potrebbero eventualmente comprendere valutazioni o piani di prevenzione dei rifiuti.
+7. Introduzione di misure per prevenire la produzione di rifiuti negli impianti non soggetti ((al Titolo III-bis alla Parte Seconda)).
+
+Tali misure potrebbero eventualmente comprendere valutazioni o piani di prevenzione dei rifiuti.
+
+((7-bis Introduzione delle misure indicate nei documenti di riferimento sulle BAT per prevenire la produzione di rifiuti da installazioni soggette al Titolo III-bis alla Parte Seconda. Sono a tal fine pertinenti le operazioni di riutilizzo, riciclo, ricupero effettuate all'interno delle stesse installazioni in cui si generano i materiali)).
 
 8. Campagne di sensibilizzazione o interventi per sostenere le imprese a livello finanziario, decisionale o in altro modo.
 
@@ -44,4 +48,4 @@ consumatori di un pagamento obbligatorio per un determinato articolo o elemento 
 
 15. Nell'ambito degli appalti pubblici e privati, integrazione dei criteri ambientali e di prevenzione dei rifiuti nei bandi di gara e nei contratti, coerentemente con quanto indicato nel manuale sugli appalti pubblici ecocompatibili pubblicato dalla Commissione il 29 ottobre 2004.
 
-16. Promozione del riutilizzo e/o della riparazione di determinati prodotti scartati, o loro componenti in particolare attraverso misure educative, economiche, logistiche o altro, ad esempio il sostegno o la creazione di centri e reti accreditati di riparazione/riutilizzo, specialmente in regioni densamente popolate.))
+16. Promozione del riutilizzo e/o della riparazione di determinati prodotti scartati, o loro componenti in particolare attraverso misure educative, economiche, logistiche o altro, ad esempio il sostegno o la creazione di centri e reti accreditati di riparazione/riutilizzo, specialmente in regioni densamente popolate.
