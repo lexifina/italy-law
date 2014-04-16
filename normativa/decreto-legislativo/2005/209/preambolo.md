@@ -78,6 +78,8 @@ Visto il decreto legislativo 28 febbraio 2005, n. 38, di esercizio delle opzioni
 
 Visto il decreto legislativo 30 maggio 2005, n. 142, di attuazione della direttiva 2002/87/CE del Parlamento europeo e del Consiglio, del 16 dicembre 2002, relativa alla vigilanza supplementare sugli enti creditizi, sulle imprese di assicurazione e sulle imprese di investimento appartenenti ad un conglomerato finanziario, nonche' all'istituto della consultazione preliminare in tema di assicurazioni;
 
+((Visto il decreto-legge 6 luglio 2012, n. 95, convertito, con modificazioni, dalla legge 7 agosto 2012, n. 135, istitutivo dell'IVASS, Istituto per la vigilanza sulle assicurazioni, succeduto all'ISVAP in tutti i poteri, funzioni e competenze;))
+
 Vista la direttiva 2002/92/CE del Parlamento europeo e del Consiglio, del 9 dicembre 2002, sull'intermediazione assicurativa;
 
 Vista la preliminare deliberazione del Consiglio dei Ministri, adottata nella riunione del 16 luglio 2004;
