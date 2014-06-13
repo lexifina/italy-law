@@ -1,8 +1,6 @@
 Art. 144-bis.
 
-(( (Cooperazione tra le autorita' nazionali per la tutela dei consumatori) ))
-
-((
+(Cooperazione tra le autorita' nazionali per la tutela dei consumatori)
 
 1.
 
@@ -10,11 +8,11 @@ Il Ministero dello sviluppo economico, salve le disposizioni in materia bancaria
 
 a)
 
-servizi turistici, di cui alla parte III, titolo IV, capo II;
+((LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21)); ((24))
 
 b)
 
-clausole abusive nei contratti stipulati con i consumatori, di cui alla parte III, titolo I;
+((LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21)); ((24))
 
 c)
 
@@ -30,15 +28,15 @@ commercio elettronico, di cui alla parte III, titolo III, capo II;
 
 f)
 
-contratti negoziati fuori dai locali commerciali, di cui alla parte III, titolo III, capo I, sezione I;
+((LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21)); ((24))
 
 g)
 
-contratti a distanza, di cui alla parte III, titolo III, capo I, sezione II;
+((LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21)); ((24))
 
 h)
 
-contratti relativi all'acquisizione di un diritto di godimento ripartito di beni immobili, di cui alla parte III, titolo IV, capo I.
+((contratti di multiproprieta', contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio, di cui alla parte III, titolo IV, capo I)). ((24))
 
 2.
 
@@ -72,4 +70,8 @@ Ai sensi degli articoli 3, lettera c), e 4, del citato regolamento (CE) n. 2006/
 
 Il Ministero dello sviluppo economico designa l'ufficio unico di collegamento responsabile dell'applicazione del citato regolamento (CE) n. 2006/2004.
 
-))
+-------------
+
+AGGIORNAMENTO (24)
+
+Il D.Lgs. 21 febbraio 2014, n. 21 ha disposto (con l'art. 2, comma 1) che le modifiche apportate al presente articolo si applicano ai contratti conclusi dopo il 13 giugno 2014.

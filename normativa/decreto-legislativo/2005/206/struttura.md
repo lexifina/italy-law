@@ -28,13 +28,15 @@
 
 - Titolo III MODALITA' CONTRATTUALI (Art. 44.)
 
-- Capo I Particolari modalita' di conclusione del contratto Sezione I Contratti negoziati fuori dei locali commerciali (Art. 45.)
+- Capo I ((Dei diritti dei consumatori nei contratti)) (Art. 45.)
 
-- Sezione II Contratti a distanza (Art. 50.)
+- Sezione I ((Informazioni precontrattuali per i consumatori nei contratti diversi dai contratti a distanza o negoziati fuori dei locali commerciali)) (Art. 48.)
 
-- Sezione III Disposizioni comuni (Art. 62.)
+- Sezione II ((Informazioni precontrattuali per il consumatore e diritto di recesso nei contratti a distanza e nei contratti negoziati fuori dei locali commerciali)) (Art. 49.)
 
-- Sezione IV Diritto di recesso (Art. 64.)
+- Sezione III ((Altri diritti del consumatore)) (Art. 60.)
+
+- Sezione IV ((Disposizioni generali)) (Art. 66.)
 
 - ((Sezione IVbis Commercializzazione a distanza di servizi finanziari ai consumatori)) (Art. 67-bis.)
 
