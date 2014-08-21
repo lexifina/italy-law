@@ -6,9 +6,7 @@ Articolo 216-bis
 
 Fatti salvi gli obblighi riguardanti la gestione dei rifiuti pericolosi, gli oli usati sono gestiti in base alla classificazione attribuita ad essi ai sensi e per gli effetti dell´articolo 184, nel rispetto delle disposizioni della parte IV del presente decreto e, in particolare, secondo l´ordine di priorita' di cui all'articolo 179, comma 1.
 
-2.
-
-Fermo quanto previsto dall'articolo 187, il deposito temporaneo, la raccolta e il trasporto degli oli usati sono realizzati in modo da tenere costantemente separate, per quanto tecnicamente possibile, tipologie di oli usati da destinare, secondo l´ordine di priorita' di cui all'articolo 179, comma 1, a processi di trattamento diversi fra loro. E' fatto comunque divieto di miscellare gli oli minerali usati con altri tipi di rifiuti o di sostanze.
+((2. In deroga a quanto previsto dall'articolo 187, comma 1, fatti salvi i requisiti di cui al medesimo articolo 187, comma 2, lettere a), b) e c), il deposito temporaneo e le fasi successive della gestione degli oli usati sono realizzati, anche miscelando gli stessi, in modo da tenere costantemente separati, per quanto tecnicamente possibile, gli oli usati da destinare, secondo l'ordine di priorita' di cui all'articolo 179, comma 1, a processi di trattamento diversi fra loro. E' fatto comunque divieto di miscelare gli oli usati con altri tipi di rifiuti o di sostanze))
 
 3.
 
@@ -42,7 +40,7 @@ Ai fini di cui al comma 5, il Ministro dell'ambiente e della tutela del territor
 
 7.
 
-Con uno o piu' regolamenti del Ministro dell'ambiente e della tutela del territorio e del mare da adottarsi, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, di concerto con il Ministro dello sviluppo economico, entro centottanta giorni dalla data di entrata in vigore della presente disposizione, sono definite le norme tecniche per la gestione di oli usati in conformita' a quanto disposto dal presente articolo.((Nelle more dell'emanazione del decreto di cui al primo periodo, le autorita' competenti possono autorizzare, nel rispetto della normativa dell'Unione europea, le operazioni di rigenerazione degli oli usati anche in deroga all'allegato A, tabella 3, del decreto ministeriale 16 maggio 1996, n. 392, fermi restando i limiti stabiliti dalla predetta tabella in relazione al parametro PCB/PCT.))
+Con uno o piu' regolamenti del Ministro dell'ambiente e della tutela del territorio e del mare da adottarsi, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, di concerto con il Ministro dello sviluppo economico, entro centottanta giorni dalla data di entrata in vigore della presente disposizione, sono definite le norme tecniche per la gestione di oli usati in conformita' a quanto disposto dal presente articolo.Nelle more dell'emanazione del decreto di cui al primo periodo, le autorita' competenti possono autorizzare, nel rispetto della normativa dell'Unione europea, le operazioni di rigenerazione degli oli usati anche in deroga all'allegato A, tabella 3, del decreto ministeriale 16 maggio 1996, n. 392, fermi restando i limiti stabiliti dalla predetta tabella in relazione al parametro PCB/PCT.
 
 8.
 

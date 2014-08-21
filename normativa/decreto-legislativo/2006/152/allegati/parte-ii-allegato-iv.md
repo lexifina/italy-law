@@ -20,7 +20,7 @@ f) progetti di ricomposizione fondiaria che interessano una superficie superiore
 
 a) impianti termici per la produzione di energia elettrica, vapore e acqua calda con potenza termica complessiva superiore a 50 MW;
 
-b) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche ((con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni)), incluse le relative attivita' minerarie;
+b) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni, incluse le relative attivita' minerarie;
 
 c) impianti industriali non termici per la produzione di energia, vapore ed acqua calda con potenza complessiva superiore a 1 MW;
 
@@ -48,7 +48,9 @@ n-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che non 
 
 3. Lavorazione dei metalli e dei prodotti minerali
 
-a) impianti di arrostimento o sinterizzazione di minerali metalliferi che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
+a) impianti di arrostimento o sinterizzazione di minerali metalliferi che superino 5.000 m2 di superficie impegnata o 50.000 m3
+
+di volume;
 
 b) impianti di produzione di ghisa o acciaio (fusione primaria o secondaria) compresa la relativa colata continua di capacita' superiore a 2,5 tonnellate all'ora;
 
@@ -70,7 +72,9 @@ g) impianti di costruzione e montaggio di auto e motoveicoli e costruzione dei r
 
 h) cantieri navali di superficie complessiva superiore a 2 ettari;
 
-i) imbutitura di fondo con esplosivi che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
+i) imbutitura di fondo con esplosivi che superino 5.000 m2 di
+
+superficie impegnata o 50.000 m3 di volume;
 
 l) cokerie (distillazione a secco di carbone);
 
@@ -98,7 +102,9 @@ f) macelli aventi una capacita' di produzione di carcasse superiori a 50 tonnell
 
 g) impianti per la produzione di farina di pesce o di olio di pesce con capacita' di lavorazione superiore a 50.000 q/anno di prodotto lavorato;
 
-h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
+h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2
+
+di superficie impegnata o 50.000 m3 di volume;
 
 i) zuccherifici, impianti per la produzione di lieviti con capacita' di produzione o raffinazione superiore a 10.000 t/giorno di barbabietole.
 
@@ -132,7 +138,7 @@ f) porti e impianti portuali marittimi, fluviali e lacuali, compresi i porti di 
 
 g) strade extraurbane secondarie;
 
-h) costruzione di strade di scorrimento in area urbana o potenziamento di esistenti a quattro o piu' corsie con lunghezza, in area urbana o extraurbana, superiore a 1500 metri;
+((h) costruzione di strade urbane di scorrimento o di quartiere ovvero potenziamento di strade esistenti a quattro o piu' corsie con lunghezza, in area urbana o extraurbana, superiore a 1500 metri));
 
 i) linee ferroviarie a carattere regionale o locale;
 
@@ -142,7 +148,7 @@ m) acquedotti con una lunghezza superiore ai 20 km;
 
 n) opere costiere destinate a combattere l'erosione e lavori marittimi volti a modificare la costa, mediante la costruzione di dighe, moli ed altri lavori di difesa del mare;
 
-o) opere di regolazione del corso dei fiumi e dei torrenti, canalizzazione e interventi di bonifica ed altri simili destinati ad incidere sul regime delle acque, compresi quelli di estrazione di materiali litoidi dal demanio fluviale e lacuale;
+((o) opere di canalizzazione e di regolazione dei corsi d'acqua));
 
 p) aeroporti;
 
@@ -152,13 +158,15 @@ r) impianti di smaltimento di rifiuti urbani non pericolosi, mediante operazioni
 
 s) impianti di smaltimento di rifiuti speciali non pericolosi, con capacita' complessiva superiore a 10 t/giorno, mediante operazioni di incenerimento o di trattamento (operazioni di cui all'allegato B, lettere D2 e da D8 a D11, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
-t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno (operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
+t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno
+
+(operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
 u) discariche di rifiuti urbani non pericolosi con capacita' complessiva inferiore ai 100.000 m3 (operazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
 v) impianti di depurazione delle acque con potenzialita' superiore a 10.000 abitanti equivalenti;
 
-z) elettrodotti aerei esterni per il trasporto di energia elettrica ((, non facenti parte della rete elettrica di trasmissione nazionale,)) con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 km.
+z) elettrodotti aerei esterni per il trasporto di energia elettrica, non facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 km.
 
 z.a) Impianti di smaltimento e recupero di rifiuti pericolosi, mediante operazioni di cui all'allegato B, lettere D2, D8 e da D13 a D15, ed all'allegato C, lettere da R2 a R9, della parte quarta del decreto legislativo 3 aprile 2006, n. 152.
 
@@ -188,7 +196,7 @@ l) trattamento di prodotti intermedi e fabbricazione di prodotti chimici per una
 
 m) produzione di pesticidi, prodotti farmaceutici, pitture e vernici, elastomeri e perossidi, per insediamenti produttivi di capacita' superiore alle 10.000 t/anno in materie prime lavorate;
 
-n) depositi di fanghi diversi da quelli disciplinati dal decreto legislativo 3 aprile 2006, n. 152, con capacita' superiore a 10.000 metri cubi;
+((n) depositi di fanghi, compresi quelli provenienti dagli impianti di trattamento delle acque reflue urbane, con capacita' superiore a 10.000 metri cubi));
 
 o) impianti per il recupero o la distruzione di sostanze esplosive;
 

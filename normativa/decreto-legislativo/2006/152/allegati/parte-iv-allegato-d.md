@@ -4,6 +4,42 @@ Elenco dei rifiuti istituito dalla Decisione della Commissione
 
 2000/532/CE del 3 maggio 2000.
 
+((Classificazione dei rifiuti:
+
+1. La classificazione dei rifiuti e' effettuata dal produttore assegnando ad essi il competente codice CER, applicando le disposizioni contenute nella decisione 2000/532/CE.
+
+2. Se un rifiuto e' classificato con codice CER pericoloso 'assoluto', esso e' pericoloso senza alcuna ulteriore specificazione.
+
+Le proprieta' di pericolo, definite da H1 ad H15, possedute dal rifiuto, devono essere determinate al fine di procedere alla sua gestione.
+
+3. Se un rifiuto e' classificato con codice CER non pericoloso 'assoluto', esso e' non pericoloso senza ulteriore specificazione.
+
+4. Se un rifiuto e' classificato con codici CER speculari, uno pericoloso ed uno non pericoloso, per stabilire se il rifiuto e' pericoloso o non pericoloso debbono essere determinate le proprieta' di pericolo che esso possiede. Le indagini da svolgere per determinare le proprieta' di pericolo che un rifiuto possiede sono le seguenti:
+
+a) individuare i composti presenti nel rifiuto attraverso:
+
+la scheda informativa del produttore;
+
+la conoscenza del processo chimico;
+
+il campionamento e l'analisi del rifiuto;
+
+b) determinare i pericoli connessi a tali composti attraverso:
+
+la normativa europea sulla etichettatura delle sostanze e dei preparati pericolosi;
+
+le fonti informative europee ed internazionali;
+
+la scheda di sicurezza dei prodotti da cui deriva il rifiuto;
+
+c) stabilire se le concentrazioni dei composti contenuti comportino che il rifiuto presenti delle caratteristiche di pericolo mediante comparazione delle concentrazioni rilevate all'analisi chimica con il limite soglia per le frasi di rischio specifiche dei componenti, ovvero effettuazione dei test per verificare se il rifiuto ha determinate proprieta' di pericolo.
+
+5. Se i componenti di un rifiuto sono rilevati dalle analisi chimiche solo in modo aspecifico, e non sono percio' noti i composti specifici che lo costituiscono, per individuare le caratteristiche di pericolo del rifiuto devono essere presi come riferimento i composti peggiori, in applicazione del principio di precauzione.
+
+6. Quando le sostanze presenti in un rifiuto non sono note o non sono determinate con le modalita' stabilite nei commi precedenti, ovvero le caratteristiche di pericolo non possono essere determinate, il rifiuto si classifica come pericoloso.
+
+7. La classificazione in ogni caso avviene prima che il rifiuto sia allontanato dal luogo di produzione)). ((78))
+
 Introduzione
 
 Il presente elenco armonizzato di rifiuti verra' rivisto periodicamente, sulla base delle nuove conoscenze ed in particolare di quelle prodotte dall'attivita' di ricerca, e se necessario modificato in conformita' dell'articolo 39 della direttiva 2008/98/CE. L'inclusione di una sostanza o di un oggetto nell'elenco non significa che esso sia un rifiuto in tutti i casi. Una sostanza o un oggetto e' considerato un rifiuto solo se rientra nella definizione di cui all'articolo 3, punto 1 della direttiva 2008/98/CE.
@@ -54,7 +90,7 @@ Il presente elenco armonizzato di rifiuti verra' rivisto periodicamente, sulla b
 
 Ai fini del presente Allegato per "sostanza pericolosa" si intende qualsiasi sostanza che e' o sara' classificata come pericolosa ai sensi della direttiva 67/548/CEE e successive modifiche; per "metallo pesante" si intende qualunque composto di antimonio, arsenico, cadmio, cromo (VI), rame, piombo, mercurio, nichel, selenio, tellurio, tallio e stagno, anche quando tali metalli appaiono in forme metalliche classificate come pericolose.
 
-((5. Se un rifiuto e' identificato come pericoloso mediante riferimento specifico o generico a sostanze pericolose, esso e' classificato come pericoloso solo se le sostanze raggiungono determinate concentrazioni (ad esempio, percentuale in peso), tali da conferire al rifiuto in questione una o piu' delle proprieta' di cui all'allegato I. Per le caratteristiche da H3 a H8, H10 e H11, di cui all'allegato I, si applica quanto previsto al punto 3.4 del presente allegato. Per le caratteristiche H1, H2, H9, H12, H13 e H14, di cui all'allegato I, la decisione 2000/532/CE non prevede al momento alcuna specifica. Nelle more dell'adozione, da parte del Ministero dell'ambiente e della tutela del territorio e del mare, di uno specifico decreto che stabilisca la procedura tecnica per l'attribuzione della caratteristica H14, sentito il parere dell'ISPRA, tale caratteristica viene attribuita ai rifiuti secondo le modalita' dell'accordo ADR per la classe 9 - M6 e M7)).
+5. Se un rifiuto e' identificato come pericoloso mediante riferimento specifico o generico a sostanze pericolose, esso e' classificato come pericoloso solo se le sostanze raggiungono determinate concentrazioni (ad esempio, percentuale in peso), tali da conferire al rifiuto in questione una o piu' delle proprieta' di cui all'allegato I. Per le caratteristiche da H3 a H8, H10 e H11, di cui all'allegato I, si applica quanto previsto al punto 3.4 del presente allegato. Per le caratteristiche H1, H2, H9, H12, H13 e H14, di cui all'allegato I, la decisione 2000/532/CE non prevede al momento alcuna specifica. Nelle more dell'adozione, da parte del Ministero dell'ambiente e della tutela del territorio e del mare, di uno specifico decreto che stabilisca la procedura tecnica per l'attribuzione della caratteristica H14, sentito il parere dell'ISPRA, tale caratteristica viene attribuita ai rifiuti secondo le modalita' dell'accordo ADR per la classe 9 - M6 e M7.
 
 6. Uno Stato membro puo' considerare come pericolosi i rifiuti che, pur non figurando come tali nell'elenco dei rifiuti, presentano una o piu' caratteristiche fra quelle elencate nell'allegato III. Lo Stato membro notifica senza indugio tali casi alla Commissione. Esso li iscrive nella relazione di cui all'articolo 37, paragrafo 1, fornendole tutte le informazioni pertinenti. Alla luce delle notifiche ricevute, l'elenco e' riesaminato per deciderne l'eventuale adeguamento.
 
@@ -1985,3 +2021,9 @@ dei fumi, contenenti sostanze pericolose
 20 03 07 rifiuti ingombranti
 
 20 03 99 rifiuti urbani non specificati altrimenti
+
+-------------
+
+AGGIORNAMENTO (78)
+
+Il D.L. 24 giugno 2014, n. 91, convertito con modificazioni dalla L. 11 agosto 2014, n. 116, ha disposto (con l'art. 13, comma 5-bis) che le modifiche apportate al presente allegato si applicano decorsi centottanta giorni dalla data di entrata in vigore della legge di conversione del suddetto decreto.

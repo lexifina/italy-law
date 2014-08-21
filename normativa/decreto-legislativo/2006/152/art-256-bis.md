@@ -1,8 +1,6 @@
 Art. 256-bis.
 
-(( (Combustione illecita di rifiuti). ))
-
-((
+(Combustione illecita di rifiuti).
 
 1.
 
@@ -26,6 +24,4 @@ I mezzi utilizzati per il trasporto di rifiuti oggetto del reato di cui al comma
 
 6.
 
-Si applicano le sanzioni di cui all'articolo 255 se le condotte di cui al comma 1 hanno a oggetto i rifiuti di cui all'articolo 184, comma 2, lettera e).
-
-))
+Si applicano le sanzioni di cui all'articolo 255 se le condotte di cui al comma 1 hanno a oggetto i rifiuti di cui all'articolo 184, comma 2, lettera e). ((Fermo restando quanto previsto dall'articolo 182, comma 6-bis, le disposizioni del presente articolo non si applicano all'abbruciamento di materiale agricolo o forestale naturale, anche derivato da verde pubblico o privato)).
