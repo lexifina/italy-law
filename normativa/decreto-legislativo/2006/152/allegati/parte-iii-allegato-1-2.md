@@ -132,33 +132,33 @@ Pertanto ai fini della classificazione i corpi idrici di transizione sono distin
 
 Tab. 4.4/a - Macrotipi ai fini della definizione delle condizioni di riferimento per gli elementi di qualita' biologica macroalghe, fanerogame e macroinvertebrati bentonici.
 
-+------------+------------------+-------------------------------------+
+---------------------------------------------------------------------
 
-| marea | non tidale | microtidale |
+marea | non tidale | microtidale
 
-+------------+------------------+-------------------------------------+
+---------------------------------------------------------------------
 
-| salinita' | oligo/meso/poli/ | oligo/meso/ | /eu/iperalino |
+salinita' | oligo/meso/poli/ | oligo/meso/ | /eu/iperalino
 
-| | eu/iperalino | polialino | |
+| eu/iperalino | polialino |
 
-+------------+------------------+-----------------+-------------------+
+---------------------------------------------------------------------
 
-| Codice DM | AT01/AT02/AT03/ | T11/AT12/AT13/ |AT14/AT15/AT19/AT20|
+Codice DM | AT01/AT02/AT03/ | T11/AT12/AT13/ |AT14/AT15/AT19/AT20
 
-|trasmissione| AT04/AT05 | AT16/AT17/AT18 | |
+trasmissione| AT04/AT05 | AT16/AT17/AT18 |
 
-| dati | AT06/AT07/AT08/ | | |
+dati | AT06/AT07/AT08/ | |
 
-| | AT09/AT10 | | |
+| AT09/AT10 | |
 
-+------------+------------------+-----------------+-------------------+
+---------------------------------------------------------------------
 
-|Macrotipo | M-AT-1 | M-AT-2 | M-AT-3 |
+Macrotipo | M-AT-1 | M-AT-2 | M-AT-3
 
-+------------+------------------+-----------------+-------------------+
+---------------------------------------------------------------------
 
-I sistemi di classificazione dello stato ecologico per le acque di transizione definiti nel presente decreto non si applicano al tipo foci fluviali - delta.
+I sistemi di classificazione dello stato ecologico per le acque di transizione definiti nel presente decreto non si applicano al tipo foci fluviali-delta.
 
 Tali corpi idrici devono comunque essere tipizzati, secondo quanto previsto dall'allegato 3, sezione A del presente decreto e monitorati secondo quanto previsto dalla lettera A.3 del punto 2 del presente allegato
 
@@ -1630,7 +1630,7 @@ La rete per il monitoraggio quantitativo deve essere progettata prevedendo un nu
 
 La rete si articola in sufficienti siti di monitoraggio rappresentativi per stimare il livello delle acque sotterranee di ciascun corpo idrico o gruppi di corpi idrici, tenuto conto delle variazioni del ravvenamento a breve e a lungo termine ed in particolare:
 
-a) per i corpi idrici sotterranei che si ritiene rischino di non conseguire gli obiettivi ambientali, bisogna assicurare una densita' dei punti di monitoraggio sufficiente a valutare l'impatto delle estrazioni ((e degli scarichi)) sulle variazioni dello stato quantitativo delle acque sotterranee;
+a) per i corpi idrici sotterranei che si ritiene rischino di non conseguire gli obiettivi ambientali, bisogna assicurare una densita' dei punti di monitoraggio sufficiente a valutare l'impatto delle estrazioni e degli scarichi sulle variazioni dello stato quantitativo delle acque sotterranee;
 
 b) per i corpi idrici sotterranei le cui acque fluiscono attraverso la frontiera tra l'Italia ed altri Paesi, e' necessario designare sufficienti punti di monitoraggio per stimare la direzione e la portata delle acque sotterranee attraverso la frontiera.
 
@@ -1652,7 +1652,7 @@ Frequenza di monitoraggio
 
 La frequenza dei rilevamenti deve essere sufficiente a permettere di stimare lo stato quantitativo di ciascun corpo idrico o gruppo di corpi idrici sotterranei, tenuto conto delle variazioni del ravvenamento a breve e lungo termine. In particolare:
 
-a) per i corpi idrici sotterranei che si ritiene rischino di non conseguire gli obiettivi ambientali, e' fissata una frequenza delle misurazioni sufficiente a valutare l'impatto delle estrazioni ((e degli scarichi)) sul livello delle acque sotterranee;
+a) per i corpi idrici sotterranei che si ritiene rischino di non conseguire gli obiettivi ambientali, e' fissata una frequenza delle misurazioni sufficiente a valutare l'impatto delle estrazioni e degli scarichi sul livello delle acque sotterranee;
 
 b) per i corpi idrici sotterranei le cui acque fluiscono attraverso la frontiera tra l'Italia ed altri Paesi, e' fissata una frequenza delle misurazioni sufficiente a stimare la direzione e la portata delle acque sotterranee attraverso la frontiera.
 

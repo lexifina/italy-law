@@ -562,7 +562,7 @@ Il monitoraggio d'indagine non e' usato per classificare direttamente, ma contri
 
 A.3.7. Aree protette
 
-Per le aree protette, i programmi di monitoraggio tengono conto di quanto gia' riportato al punto A.3.1.1 del presente Allegato. I programmi di monitoraggio esistenti ai fini del controllo delle acque per la vita dei pesci e dei molluschi di cui all'articolo 79 del presente decreto legislativo costituiscono fino al 22 dicembre 2013 parte integrante del monitoraggio di cui dal presente Allegato.
+Per le aree protette, i programmi di monitoraggio tengono conto di quanto gia' riportato al punto A.3.1.1 del presente Allegato. I programmi di monitoraggio esistenti ai fini del controllo delle acque per la vita dei pesci e dei molluschi di cui all'articolo 79 del presente decreto legislativo costituiscono ((...)) parte integrante del monitoraggio di cui dal presente Allegato.
 
 A.3.8. Acque utilizzate per l'estrazione di acqua potabile
 
@@ -1690,9 +1690,7 @@ Parte di provvedimento in formato grafico
 
 Pesci
 
-La classificazione dei laghi per l'elemento biologico pesci e' effettuata attraverso l'applicazione dell'indice LFI (Lake Fish Index - LFI). Tale indice e' composto da cinque metriche. Il LFI e' applicabile ad ogni lago con superficie >0,5 km2 dell'Ecoregione
-
-Alpina e dell'Ecoregione Mediterranea.
+La classificazione dei laghi per l'elemento biologico pesci e' effettuata attraverso l'applicazione dell'indice LFI (Lake Fish Index - LFI). Tale indice e' composto da cinque metriche. Il LFI e' applicabile ad ogni lago con superficie >0,5 km2 dell'Ecoregione Alpina e dell'Ecoregione Mediterranea.
 
 Per ogni bacino lacustre sono definite delle specie indicatrici (specie chiave e tipo-specifiche) per la valutazione dello stato della fauna ittica.
 
@@ -1758,11 +1756,13 @@ Parte di provvedimento in formato grafico
 
 Per quanto riguarda l'EQB "pesci" ogni lago e' considerato come un unico corpo idrico.
 
-Nei laghi con superficie superiore a 50km2 - il cui campionamento presuppone la suddivisione in sottobacini - il valore finale degli RQE e' calcolato come media aritmetica degli RQE calcolati per ogni sottobacino.
+Nei laghi con superficie superiore a 50km2 - il cui campionamento
+
+presuppone la suddivisione in sottobacini - il valore finale degli RQE e' calcolato come media aritmetica degli RQE calcolati per ogni sottobacino.
 
 A.4.2.2 Criteri tecnici per la classificazione sulla base degli elementi di qualita' fisico -chimica a sostegno
 
-Ai fini della classificazione dello stato ecologico dei corpi idrici lacustri gli elementi fisico -chimici a sostegno del biologico da utilizzare sono i seguenti:
+Ai fini della classificazione dello stato ecologico dei corpi idrici lacustri gli elementi fisico-chimici a sostegno del biologico da utilizzare sono i seguenti:
 
 - fosforo totale;
 
@@ -1976,7 +1976,7 @@ Buono
 
 Si definisce il valore mensile di livello (Im) come:
 
-Im=ΔH mensile misurato/ΔH di riferimento ( ΔH = variazione di livello)
+Im=ΔH mensile misurato/ΔH di riferimento (ΔH = variazione di livello)
 
 La valutazione di qualita' del livello mensile deve essere distinta per condizione di piovosita' (bassa, media o elevata) e per macrotipi.
 
@@ -2048,9 +2048,9 @@ Si ammette un utilizzo antropico incidente per un 5% in piu' rispetto alle condi
 
 Buono
 
-Si ammette un utilizzo antropico incidente per un 10% in piu' rispetto alle condizioni di riferimento
+Si ammette un utilizzo per un 10% in piu' rispetto alle condizioni di riferimento
 
-10% < Δ H ≤ 15%/giorno profondita' media (calcolata su 15-20 gg consecutivi, precedenti l'abbassamento) 25 ≤ ΔH < 30 cm/giorno (abbassamento sotto il livello medio pluriennale)
+10% < Δ H ≤ 15%/giorno su 15-20 gg consecutivi, precedenti l'abbassamento) 25 ≤ ΔH < 30 cm/giorno (abbassamento sotto il livello medio pluriennale)
 
 (*)ΔH <= 5%/giorno profondita' media (calcolata su 15-20 gg
 
@@ -2314,7 +2314,11 @@ Sistema di classificazione
 
 Per l'EQB Posidonia oceanica si applica l'Indice PREI.
 
-L'Indice PREI include il calcolo di cinque descrittori: la densita' della prateria (fasci m-2); la superficie fogliare fascio, (cm2 fascio-1); il rapporto tra la biomassa degli epifiti (mg fascio-1) e la biomassa fogliare fascio (mg fascio-1); la profondita' del limite inferiore e la tipologia del limite inferiore.
+L'Indice PREI include il calcolo di cinque descrittori: la densita' della prateria (fasci m-2 ); la superficie fogliare fascio, (cm2
+
+fascio-1 ); il rapporto tra la biomassa degli epifiti (mg fascio-1 ) e la biomassa fogliare fascio (mg fascio-1 ); la profondita' del
+
+limite inferiore e la tipologia del limite inferiore.
 
 La densita' della prateria, la superficie fogliare fascio ed il rapporto tra la biomassa degli epifiti e la biomassa fogliare vengono valutati alla profondita' standard di 15 m, su substrato sabbia o matte; nei casi in cui lo sviluppo batimetrico della prateria non consenta il campionamento alla profondita' standard, puo' essere individuata, motivandone la scelta, una profondita' idonea al caso specifico.
 
