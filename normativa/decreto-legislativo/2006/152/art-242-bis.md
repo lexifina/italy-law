@@ -1,14 +1,12 @@
 Art. 242-bis.
 
-(( (Procedura semplificata per le operazioni di bonifica).))
-
-((
+(Procedura semplificata per le operazioni di bonifica).
 
 1.
 
-L'operatore interessato a effettuare, a proprie spese, interventi di bonifica del suolo con riduzione della contaminazione ad un livello uguale o inferiore ai valori di concentrazione soglia di contaminazione, puo' presentare all'amministrazione di cui agli articoli 242 o 252 uno specifico progetto completo degli interventi programmati sulla base dei dati dello stato di contaminazione del sito, nonche' del cronoprogramma di svolgimento dei lavori.
+L'operatore interessato a effettuare, a proprie spese, interventi di bonifica del suolo con riduzione della contaminazione ad un livello uguale o inferiore ai valori di concentrazione soglia di contaminazione, puo' presentare all'amministrazione di cui agli articoli 242 o 252 uno specifico progetto completo degli interventi programmati sulla base dei dati dello stato di contaminazione del sito, nonche' del cronoprogramma di svolgimento dei lavori. ((La caratterizzazione e il relativo progetto di bonifica non sono sottoposti alle procedure di approvazione di cui agli articoli 242 e 252, bensi' a controllo ai sensi dei commi 3 e 4 del presente articolo per la verifica del conseguimento dei valori di concentrazione soglia di contaminazione nei suoli per la specifica destinazione d'uso)). L'operatore e' responsabile della veridicita' dei dati e delle informazioni forniti, ai sensi e per gli effetti dell'articolo 21 della legge 7 agosto 1990, n. 241.
 
-L'operatore e' responsabile della veridicita' dei dati e delle informazioni forniti, ai sensi e per gli effetti dell'articolo 21 della legge 7 agosto 1990, n. 241.
+((1-bis. Qualora il progetto di bonifica di cui al comma 1 riguardi un sito di estensione superiore a 15.000 metri quadrati, esso puo' essere attuato in non piu' di tre fasi, ciascuna delle quali e' soggetta al termine di esecuzione di cui al comma 2. Nel caso di bonifica di un sito avente estensione superiore a 400.000 metri quadrati, il numero delle fasi o dei lotti funzionali in cui si articola il progetto e' stabilito dallo specifico crono-programma ivi annesso, la cui definizione deve formare oggetto di intesa con l'autorita' competente. Il crono-programma deve precisare, in particolare, gli interventi per la bonifica e le misure di prevenzione e messa in sicurezza relativi all'intera area, con specifico riferimento anche alle acque di falda))
 
 2.
 
@@ -32,9 +30,9 @@ Resta fermo l'obbligo di adottare le misure di prevenzione, messa in sicurezza e
 
 6.
 
-Conseguiti i valori di concentrazione soglia di contaminazione del suolo, il sito puo' essere utilizzato in conformita' alla destinazione d'uso prevista secondo gli strumenti urbanistici vigenti, salva la valutazione di eventuali rischi sanitari per i fruitori del sito derivanti dai contaminanti volatili presenti nelle acque di falda.))
+Conseguiti i valori di concentrazione soglia di contaminazione del suolo, il sito puo' essere utilizzato in conformita' alla destinazione d'uso prevista secondo gli strumenti urbanistici vigenti, salva la valutazione di eventuali rischi sanitari per i fruitori del sito derivanti dai contaminanti volatili presenti nelle acque di falda.
 
-((78))
+(78)
 
 ------------
 

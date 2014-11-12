@@ -28,7 +28,7 @@ Progetti di competenza statale
 
 - esclusivamente allo stoccaggio (previsto per piu' di dieci anni) di combustibile nucleare irradiato o di residui radioattivi in un sito diverso da quello di produzione;
 
-((- al trattamento e allo stoccaggio di residui radioattivi (impianti non compresi tra quelli gia' individuati nel presente punto), qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20)).
+- al trattamento e allo stoccaggio di residui radioattivi (impianti non compresi tra quelli gia' individuati nel presente punto), qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20.
 
 4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri".
 
@@ -106,11 +106,11 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 - per la fabbricazione di fertilizzanti a base di fosforo, azoto, potassio (fertilizzanti semplici o composti) con capacita' produttiva complessiva annua superiore a 300 milioni di chilogrammi (intesa come somma delle capacita' produttive relative ai singoli composti elencati nella presente classe di prodotto).
 
-7) Prospezione, ricerca e coltivazione di idrocarburi in mare.
+7) Prospezione, ricerca e coltivazione di idrocarburi ((sulla terraferma e)) in mare.
 
 7-bis) Impianti eolici per la produzione di energia elettrica ubicati in mare (28)
 
-((7-ter) Attivita' di esplorazione in mare e sulla terraferma per lo stoccaggio geologico di biossido di carbonio di cui all'articolo 3, comma 1, lettera h), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio)).
+7-ter) Attivita' di esplorazione in mare e sulla terraferma per lo stoccaggio geologico di biossido di carbonio di cui all'articolo 3, comma 1, lettera h), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio.
 
 7-quater) Impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni.
 
@@ -138,7 +138,7 @@ stoccaggio geologico, comprese le relative stazioni di spinta intermedie.
 
 - autostrade e strade riservate alla circolazione automobilistica o tratti di esse, accessibili solo attraverso svincoli o intersezioni controllate e sulle quali sono vietati tra l'altro l'arresto e la sosta di autoveicoli;
 
-- strade ((...)) a quattro o piu' corsie o raddrizzamento e/o allargamento di strade esistenti a due corsie al massimo per renderle a quattro o piu' corsie, sempre che la nuova strada o il tratto di strada raddrizzato e/o allargato abbia una lunghezza ininterrotta di almeno 10 km;
+- strade a quattro o piu' corsie o raddrizzamento e/o allargamento di strade esistenti a due corsie al massimo per renderle a quattro o piu' corsie, sempre che la nuova strada o il tratto di strada raddrizzato e/o allargato abbia una lunghezza ininterrotta di almeno 10 km;
 
 - parcheggi interrati che interessano superfici superiori ai 5ha, localizzati nei centri storici o in aree soggette a vincoli paesaggistici decretati con atti ministeriali o facenti parte dei siti UNESCO.
 
@@ -166,9 +166,11 @@ esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezz
 
 16) Opere ed interventi relativi a trasferimenti d'acqua che prevedano o possano prevedere trasferimento d'acqua tra regioni diverse e cio' travalichi i comprensori di riferimento dei bacini idrografici istituiti a norma della legge 18 maggio 1989, n. 183.
 
-((17) Stoccaggio di gas combustibile in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi, nonche' siti per lo stoccaggio geologico del biossido di carbonio di cui all'articolo 3, comma 1, lettera c), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio)).
+17) Stoccaggio di gas combustibile in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi, nonche' siti per lo stoccaggio geologico del biossido di carbonio di cui all'articolo 3, comma 1, lettera c), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio.
 
-17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
+17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari
+
+ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 

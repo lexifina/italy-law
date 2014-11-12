@@ -1,10 +1,10 @@
-((ALLEGATO XII ALLA PARTE SECONDA DEL DECRETO LEGISLATIVO N. 152/2006
+ALLEGATO XII ALLA PARTE SECONDA DEL DECRETO LEGISLATIVO N. 152/2006
 
 Categorie di impianti relativi alle attivita' industriali di cui all'allegato 8, soggetti ad autorizzazione integrata ambientale statale
 
 1) Raffinerie di petrolio greggio (escluse le imprese che producono soltanto lubrificanti dal petrolio greggio), nonche' impianti di gassificazione e di liquefazione di almeno 500 tonnellate (Mg) al giorno di carbone o di scisti bituminosi;
 
-2) Centrali termiche ed altri impianti di combustione con potenza termica di almeno 300 MW;
+2) Centrali termiche ed altri impianti di combustione con potenza termica di almeno 300 MW ((nonche' quelli facenti parte della rete nazionale dei gasdotti con potenza termica di almeno 50 MW));
 
 3) Acciaierie integrate di prima fusione della ghisa e dell'acciaio;
 
@@ -86,4 +86,4 @@ riportati in un'unica riga.
 
 5) Impianti funzionalmente connessi a uno degli impianti di cui ai punti precedenti, localizzati nel medesimo sito e gestiti dal medesimo gestore, che non svolgono attivita' di cui all'allegato VIII;
 
-6) Altri impianti rientranti nelle categorie di cui all'allegato VIII localizzati interamente in mare.))
+6) Altri impianti rientranti nelle categorie di cui all'allegato VIII localizzati interamente in mare.
