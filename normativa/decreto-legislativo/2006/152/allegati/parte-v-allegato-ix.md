@@ -4,7 +4,7 @@ Impianti termici civili
 
 Parte I
 
-((PARTE SOPPRESSA DAL D.LGS. 29 GIUGNO 2010, N. 128))
+PARTE SOPPRESSA DAL D.LGS. 29 GIUGNO 2010, N. 128
 
 Parte II
 
@@ -62,9 +62,11 @@ r) viscosita': la proprieta' dei fluidi di opporsi al moto relativo delle loro p
 
 Camino e collettore dovranno essere dimensionati secondo la regola dell'arte.
 
-2.7. Oli impianti installati o che hanno subito una modifica relativa ai camini successivamente all'entrata in vigore della parte quinta del presente decreto devono essere dotati di camini realizzati con prodotti su cui sia stata apposta la marcatura "CE". In particolare, tali camini devono:
+2.7. Oli impianti installati o che hanno subito una modifica relativa ai camini successivamente all'entrata in vigore della parte quinta del presente decreto devono essere dotati di camini realizzati con prodotti ((idonei all'uso in conformita' ai seguenti requisiti: .
 
-- essere realizzati con materiali incombustibili;
+. .))
+
+- ((essere realizzati con materiali aventi caratteristiche di incombustibilita', in conformita' alle disposizioni nazionali di recepimento del sistema di classificazione europea di reazione al fuoco dei prodotti da costruzione));
 
 - avere andamento verticale e il piu' breve e diretto possibile tra l'apparecchio e la quota di sbocco;
 
@@ -132,13 +134,13 @@ E' ammesso che il rivestimento coibente venga omesso in corrispondenza dei giunt
 
 4.6. Tutte le operazioni di manutenzione e di pulizia devono potersi effettuare in modo tale da evitare qualsiasi accidentale dispersione del materiale raccolto.
 
-((5. Apparecchi indicatori.
+5. Apparecchi indicatori.
 
 5.1. Allo scopo di consentire il rilevamento dei principali dati caratteristici relativi alla conduzione dei focolari, gli impianti termici devono essere dotati di due apparecchi misuratori delle pressioni relative (riferite a quella atmosferica) che regnano rispettivamente nella camera di combustione ed alla base del camino, per ciascun focolare di potenzialita' superiore ad 1,16 MW.
 
 5.2. I dati forniti dagli apparecchi indicatori a servizio degli impianti termici aventi potenzialita' superiore a 5,8 MW, anche se costituiti da un solo focolare, devono essere riportati su di un quadro raggruppante i ripetitori ed i registratori delle misure, situato in un punto riconosciuto idoneo per una lettura agevole da parte del personale addetto alla conduzione dell'impianto termico.
 
-5.3. Tutti gli apparecchi indicatori, ripetitori e registratori delle misure devono essere installati in maniera stabile e devono essere tarati.))
+5.3. Tutti gli apparecchi indicatori, ripetitori e registratori delle misure devono essere installati in maniera stabile e devono essere tarati.
 
 Parte III
 
@@ -150,7 +152,7 @@ Valori limite per gli impianti che utilizzano i combustibili diversi da biomasse
 
 1. Gli impianti termici civili che utilizzano i combustibili previsti dall'allegato X diversi da biomasse e biogas devono rispettare, nelle condizioni di esercizio piu' gravose, un valore limite di emissione per le polveri totali pari a 50 mg/Nm3 riferito ad un'ora di funzionamento, esclusi i periodi di avviamento, arresto e guasti. Il tenore volumetrico di ossigeno nell'effluente gassoso anidro e' pari al 3% per i combustibili liquidi e gassosi e pari al 6% per i combustibili solidi. T valori limite sono riferiti al volume di effluente gassoso secco rapportato alle condizioni normali.
 
-2. I controlli annuali dei valori di emissione di cui all'articolo 286, comma 2, ((e le verifiche di cui all'articolo 286, comma 4,)) non sono richiesti se l'impianto utilizza i combustibili di cui all'allegato X, parte I, sezione II, paragrafo I, lettere a), b), c), d), e) e i) e se sono regolarmente eseguite le operazioni di manutenzione previste dal decreto del Presidente della Repubblica 26 agosto 1993, n. 412.
+2. I controlli annuali dei valori di emissione di cui all'articolo 286, comma 2, e le verifiche di cui all'articolo 286, comma 4, non sono richiesti se l'impianto utilizza i combustibili di cui all'allegato X, parte I, sezione II, paragrafo I, lettere a), b), c), d), e) e i) e se sono regolarmente eseguite le operazioni di manutenzione previste dal decreto del Presidente della Repubblica 26 agosto 1993, n. 412.
 
 Sezione 2
 
