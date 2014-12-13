@@ -24,7 +24,7 @@ l'imposta relativa all'acquisto o all'importazione di carburanti e lubrificanti 
 
 e)
 
-salvo che formino oggetto dell'attivita' propria dell'impresa, non e' ammessa in detrazione l'imposta relativa ((...)), a prestazioni di trasporto di persone;(144)(146)((147))
+salvo che formino oggetto dell'attivita' propria dell'impresa, non e' ammessa in detrazione l'imposta relativa, a prestazioni di trasporto di persone;(144)(146)(147)
 
 f)
 
@@ -36,7 +36,7 @@ LETTERA ABROGATA DALLA L. 24 DICEMBRE 2007, N. 244;(146)
 
 h)
 
-non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, come definite ai fini delle imposte sul reddito,tranne quelle sostenute per l'acquisto di beni di costo unitario non superiore a lire cinquantamila;
+non e' ammessa in detrazione l'imposta relativa alle spese di rappresentanza, come definite ai fini delle imposte sul reddito,tranne quelle sostenute per l'acquisto di beni di costo unitario non superiore ((ad euro cinquanta));
 
 i)
 

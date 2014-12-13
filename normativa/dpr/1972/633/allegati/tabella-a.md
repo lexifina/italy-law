@@ -168,7 +168,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;(62)
 
-21) case di abitazione non di lusso secondo i criteri di cui al decreto del Ministro dei lavori pubblici 2 agosto 1969, pubblicato nella Gazzetta Ufficiale n. 218 del 27 agosto 1969, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
+21) case di abitazione ((ad eccezione di quelle di categoria catastale A1, A8 e A9)), ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
 
 21-bis) costruzioni rurali destinate ad uso abitativo del proprietario del terreno o di altri addetti alle coltivazioni dello stesso o all'allevamento del bestiame e alle attivita' connesse, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione, sempre che ricorrano le condizioni di cui all'articolo 9, comma 3, lettere c) ed e), del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133;
 
@@ -198,13 +198,13 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 34) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-35) prestazioni relative alla composizione, montaggio, duplicazione, legatoria e stampa, anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti,)) dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; (90)
+35) prestazioni relative alla composizione, montaggio, duplicazione, legatoria e stampa, anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti, dei giornali e notiziari quotidiani, libri, periodici, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa, carte geografiche, atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; (90)
 
 36) canoni di abbonamento alle radiodiffusioni circolari con esclusione di quelle trasmesse in forma codificata (**); prestazioni di servizi delle radiodiffusioni con esclusione di quelle trasmesse in forma codificata aventi carattere prevalentemente politico, sindacale, culturale, religioso, sportivo, didattico o ricreativo effettuate ai sensi dell'art. 19, lettere b) e c), della legge 14 aprile 1975, n. 103;(49)(77)
 
 37) somministrazioni di alimenti e bevande effettuate nelle mense aziendali ed interaziendali, nelle mense delle scuole di ogni ordine e grado, nonche' nelle mense per indigenti anche se le somministrazioni sono eseguite sulla base di contratti di appalto o di apposite convenzioni;(114)
 
-38) NUMERO ABROGATO DAL D.L. 4 GIUGNO 2013, N. 63, CONVERTITO CON MODIFICAZIONI DALLA L. 3 AGOSTO 2013, N. 90; (164)((166))
+38) NUMERO ABROGATO DAL D.L. 4 GIUGNO 2013, N. 63, CONVERTITO CON MODIFICAZIONI DALLA L. 3 AGOSTO 2013, N. 90;(164)(166)
 
 39) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, effettuate nei confronti di soggetti che svolgono l'attivita' di costruzione di immobili per la successiva vendita ,ivi comprese le cooperative edilizie e loro consorzi, anche se a proprieta' indivisa, o di soggetti per i quali ricorrono le condizioni richiamate nel numero 21), nonche' alla realizzazione delle costruzioni rurali di cui al numero 21-bis);(69)
 
@@ -212,7 +212,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 41) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-41-bis NUMERO ABROGATO DALLA L. 24 DICEMBRE 2012, N. 228;((166))
+41-bis NUMERO ABROGATO DALLA L. 24 DICEMBRE 2012, N. 228;(166)
 
 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche;
 
@@ -478,7 +478,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
-121) somministrazioni di alimenti e bevande, effettuate anche mediante distributori automatici; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande; (90)(164)((166))
+121) somministrazioni di alimenti e bevande, effettuate anche mediante distributori automatici; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande; (90)(164)(166)
 
 122) prestazioni di servizi e forniture di apparecchiature e materiali relativi alla fornitura di energia termica per uso domestico attraverso reti pubbliche di teleriscaldamento o nell'ambito del contratto servizio energia, come definito nel decreto interministeriale di cui all'articolo 11, comma 1, del regolamento di cui al decreto del Presidente della Repubblica 26 agosto 1993, n. 412, e successive modificazioni; sono incluse le forniture di energia prodotta da fonti rinnovabili o da impianti di cogenerazione ad alto rendimento; alle forniture di energia da altre fonti, sotto qualsiasi forma, si applica l'aliquota ordinaria;
 
@@ -518,7 +518,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodecies) prestazioni di servizi aventi ad oggetto la realizzazione di interventi di manutenzione straordinaria di cui all'articolo 31, primo comma, lettera b), della legge 5 agosto 1978, n. 457, agli edifici di edilizia residenziale pubblica;
 
-127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo; (69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
+127-terdecies) beni, escluse le materie prime e semilavorate, forniti per la realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69) 127-quaterdicies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione di case di abitazione di cui al numero 127-undecies) e alla realizzazione degli interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo;(69)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;(69)
 
@@ -526,7 +526,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-duodevicies) locazioni di fabbricati abitativi effettuate dalle imprese costruttrici degli stessi o dalle imprese che vi hanno eseguito gli interventi di cui all'articolo 3, comma 1, lettere c), d) ed f), del Testo Unico dell'edilizia di cui al decreto del Presidente della Repubblica 6 giugno 2001, n. 380, e locazioni di fabbricati abitativi destinati ad alloggi sociali come definiti dal decreto del Ministro delle infrastrutture 22 aprile 2008, pubblicato nella Gazzetta Ufficiale n. 146 del 24 giugno 2008;
 
-127-undevicies) le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi in esecuzione di contratti di appalto e di convenzioni in generale. (162)((166))
+127-undevicies) le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi in esecuzione di contratti di appalto e di convenzioni in generale. (162)(166)
 
 (58)
 
