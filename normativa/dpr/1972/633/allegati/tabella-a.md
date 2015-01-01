@@ -162,13 +162,13 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 17) crusche, stacciature ed altri residui della vagliatura, della molitura o di altre lavorazioni dei cereali e dei legumi (v.d. 23.02);
 
-18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica; (90)
+18) giornali e notiziari quotidiani, dispacci delle agenzie di stampa, libri, periodici, anche in scrittura braille e su supporti audio-magnetici per non vedenti e ipovedenti, ad esclusione dei giornali e periodici pornografici e dei cataloghi diversi da quelli di informazione libraria, edizioni musicali a stampa e carte geografiche, compresi i globi stampati; carta occorrente per la stampa degli stessi e degli atti e pubblicazioni della Camera dei deputati e del Senato della Repubblica; materiale tipografico e simile attinente alle campagne elettorali se commissionato dai candidati o dalle liste degli stessi o dai partiti o dai movimenti di opinione politica; (90)((170))
 
 19) fertilizzanti di cui alla legge 19 ottobre 1984, n. 748; organismi considerati utili per la lotta biologica in agricoltura; (90)
 
 20) mangimi semplici di origine vegetale; mangimi integrati contenenti cereali e/o relative farine e/o zucchero; mangimi composti semplici contenenti, in misura superiore al 50%, cereali compresi nella presente parte della tabella;(62)
 
-21) case di abitazione ((ad eccezione di quelle di categoria catastale A1, A8 e A9)), ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
+21) case di abitazione ad eccezione di quelle di categoria catastale A1, A8 e A9, ancorche' non ultimate, purche' permanga l'originaria destinazione, in presenza delle condizioni di cui alla nota II-bis) all'articolo 1 della tariffa, parte prima, allegata al testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131. In caso di dichiarazione mendace nell'atto di acquisto, ovvero di rivendita nel quinquennio dalla data dell'atto, si applicano le disposizioni indicate nella predetta nota; (65)
 
 21-bis) costruzioni rurali destinate ad uso abitativo del proprietario del terreno o di altri addetti alle coltivazioni dello stesso o all'allevamento del bestiame e alle attivita' connesse, cedute da imprese costruttrici, ancorche' non ultimate, purche' permanga l'originaria destinazione, sempre che ricorrano le condizioni di cui all'articolo 9, comma 3, lettere c) ed e), del decreto-legge 30 dicembre 1993, n. 557, convertito, con modificazioni, dalla legge 26 febbraio 1994, n. 133;
 
@@ -176,7 +176,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 23) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984; (69)
+24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984;(69)
 
 25) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -217,8 +217,6 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 41-ter. Prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto la realizzazione delle opere direttamente finalizzate al superamento o alla eliminazione delle barriere architettoniche;
 
 41-quater) protesi e ausili inerenti a menomazioni di tipo funzionale permanenti. (90)
-
-(58)
 
 -------
 
@@ -432,7 +430,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 97) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura (v.d. 44.01);
+98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura ((, esclusi i pellet))(v.d. 44.01);
 
 99) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
@@ -502,9 +500,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
-127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni;(69)
+127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni;
 
-127-sexies) beni, escluse materie prime e semilavorate, forniti per la costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);
+127-sexies) beni, escluse materie prime e semilavorate, forniti per la costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);(69)
 
 127-septies) prestazioni di servizi dipendenti da contratti di appalto relativi alla costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);
 
@@ -739,3 +737,9 @@ AGGIORNAMENTO (166)
 Il D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90 come modificato dalla L. 27 dicembre 2013, n. 147 ha disposto (con l'art. 20, comma 3) che "Le disposizioni di cui al presente articolo si applicano alle operazioni effettuate a partire dal 1º gennaio 2014. A decorrere dal 1º gennaio 2014, i prezzi delle operazioni effettuate in attuazione dei contratti di somministrazione di cui al comma 2, stipulati entro la data di entrata in vigore della legge di conversione del presente decreto, possono essere rideterminati in aumento al solo fine di adeguarli all'incremento dell'aliquota dell'imposta sul valore aggiunto, come risultante dalle diposizioni di cui ai commi 1 e 2".
 
 La L. 24 dicembre 2012, n. 228, come modificata dalla L. 27 dicembre 2013, n. 147, ha disposto (con l'art. 1, comma 488) che "In vista della riforma dei regimi IVA speciali dell'Unione europea previsti dalla direttiva 112/2006/CE del Consiglio, del 28 novembre 2006, il numero 41-bis) della tabella A, parte II, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, non si applica alle societa' cooperative e loro consorzi diversi da quelli di cui alla legge 8 novembre 1991, n. 381".
+
+---------------
+
+AGGIORNAMENTO (170)
+
+La L. 23 dicembre 2014, n. 190 ha disposto (con l'art. 1, comma 667) che "Ai fini dell'applicazione della tabella A, parte II, numero 18), allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, sono da considerare libri tutte le pubblicazioni identificate da codice ISBN e veicolate attraverso qualsiasi supporto fisico o tramite mezzi di comunicazione elettronica".

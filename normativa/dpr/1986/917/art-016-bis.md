@@ -48,7 +48,7 @@ relativi all'adozione di misure antisismiche con particolare riguardo all'esecuz
 
 l)
 
-di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) ((161))
+di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) (161) ((169))
 
 2.
 
@@ -56,7 +56,7 @@ Tra le spese sostenute di cui al comma 1 sono comprese quelle di progettazione e
 
 3.
 
-La detrazione di cui al comma 1 spetta anche nel caso di interventi di restauro e risanamento conservativo e di ristrutturazione edilizia di cui di cui alle lettere c) e d) del comma 1 dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, riguardanti interi fabbricati, eseguiti da imprese di costruzione o ristrutturazione immobiliare e da cooperative edilizie, che provvedano entro sei mesi dalla data di termine dei lavori alla successiva alienazione o assegnazione dell'immobile. La detrazione spetta al successivo acquirente o assegnatario delle singole unita' immobiliari, in ragione di un'aliquota del 36 per cento del valore degli interventi eseguiti, che si assume in misura pari al 25 per cento del prezzo dell'unita' immobiliare risultante nell'atto pubblico di compravendita o di assegnazione e, comunque, entro l'importo massimo di 48.000 euro.
+La detrazione di cui al comma 1 spetta anche nel caso di interventi di restauro e risanamento conservativo e di ristrutturazione edilizia di cui di cui alle lettere c) e d) del comma 1 dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, riguardanti interi fabbricati, eseguiti da imprese di costruzione o ristrutturazione immobiliare e da cooperative edilizie, che provvedano ((entro diciotto mesi)) dalla data di termine dei lavori alla successiva alienazione o assegnazione dell'immobile. La detrazione spetta al successivo acquirente o assegnatario delle singole unita' immobiliari, in ragione di un'aliquota del 36 per cento del valore degli interventi eseguiti, che si assume in misura pari al 25 per cento del prezzo dell'unita' immobiliare risultante nell'atto pubblico di compravendita o di assegnazione e, comunque, entro l'importo massimo di 48.000 euro.
 
 4.
 
@@ -133,3 +133,13 @@ a) 50 per cento, per le spese sostenute dal 26 giugno 2012 al 31 dicembre 2014;
 b) 40 per cento, per le spese sostenute dal 1º gennaio 2015 al 31 dicembre 2015".
 
 - (con l'art. 16, comma 2) che "Ai contribuenti che fruiscono della detrazione di cui al comma 1 e' altresi' riconosciuta una detrazione dall'imposta lorda, fino a concorrenza del suo ammontare, per le ulteriori spese documentate sostenute per l'acquisto di mobili e di grandi elettrodomestici di classe non inferiore alla A+, nonche' A per i forni, per le apparecchiature per le quali sia prevista l'etichetta energetica, finalizzati all'arredo dell'immobile oggetto di ristrutturazione. La detrazione di cui al presente comma, da ripartire tra gli aventi diritto in dieci quote annuali di pari importo, spetta nella misura del 50 per cento delle spese sostenute dal 6 giugno 2013 al 31 dicembre 2014 ed e' calcolata su un ammontare complessivo non superiore a 10.000 euro".
+
+------------
+
+AGGIORNAMENTO (169)
+
+Il D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90, come modificato dalla L. 23 dicembre 2014, n. 190, ha disposto:
+
+- (con l'art. 16, comma 1) che "Ferme restando le ulteriori disposizioni contenute nell'articolo 16-bis del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, per le spese documentate, relative agli interventi indicati nel comma 1 del citato articolo 16-bis, spetta una detrazione dall'imposta lorda fino ad un ammontare complessivo delle stesse non superiore a 96.000 euro per unita' immobiliare. La detrazione e' pari al 50 per cento per le spese sostenute dal 26 giugno 2012 al 31 dicembre 2015";
+
+- (con l'art. 16, comma 2) che "Ai contribuenti che fruiscono della detrazione di cui al comma 1 e' altresi' riconosciuta una detrazione dall'imposta lorda, fino a concorrenza del suo ammontare, per le ulteriori spese documentate sostenute per l'acquisto di mobili e di grandi elettrodomestici di classe non inferiore alla A+, nonche' A per i forni, per le apparecchiature per le quali sia prevista l'etichetta energetica, finalizzati all'arredo dell'immobile oggetto di ristrutturazione. La detrazione di cui al presente comma, da ripartire tra gli aventi diritto in dieci quote annuali di pari importo, spetta nella misura del 50 per cento delle spese sostenute dal 6 giugno 2013 al 31 dicembre 2015 ed e' calcolata su un ammontare complessivo non superiore a 10.000 euro".
