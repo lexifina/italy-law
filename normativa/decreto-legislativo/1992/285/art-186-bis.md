@@ -24,7 +24,7 @@ i conducenti di autoveicoli di massa complessiva a pieno carico superiore a 3,5 
 
 2.
 
-I conducenti di cui al comma 1 che guidino dopo aver assunto bevande alcoliche e sotto l'influenza di queste sono puniti con la sanzione amministrativa del pagamento di una somma ((da € 163 a € 658)), qualora sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a O (zero) e non superiore a 0,5 grammi per litro (gli). Nel caso in cui il conducente, nelle condizioni di cui al periodo precedente, provochi un incidente, le sanzioni di cui al medesimo periodo sono raddoppiate. ((114))
+I conducenti di cui al comma 1 che guidino dopo aver assunto bevande alcoliche e sotto l'influenza di queste sono puniti con la sanzione amministrativa del pagamento di una somma ((da € 164 a € 658)), qualora sia stato accertato un valore corrispondente ad un tasso alcolemico superiore a O (zero) e non superiore a 0,5 grammi per litro (gli). Nel caso in cui il conducente, nelle condizioni di cui al periodo precedente, provochi un incidente, le sanzioni di cui al medesimo periodo sono raddoppiate. (114) ((124))
 
 3.
 
@@ -51,3 +51,9 @@ Il conducente di eta' inferiore a diciotto anni, per il quale sia stato accertat
 AGGIORNAMENTO (114)
 
 Il Decreto 19 dicembre 2012 (in G.U. 31/12/2012, n. 303) ha disposto (con l'art. 1, comma 2) che la presente modifica avra' effetto a decorrere dal 1 gennaio 2013.
+
+---------------
+
+AGGIORNAMENTO (124)
+
+Il Decreto 16 dicembre 2014 (in G.U. 31/12/2012, n. 302) ha disposto (con l'art. 1, comma 2) che la presente modifica avra' effetto a decorrere dal 1 gennaio 2015.
