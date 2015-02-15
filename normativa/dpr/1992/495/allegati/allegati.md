@@ -36,7 +36,7 @@ Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
-(6) (42)((46))
+(6) (42)(46)
 
 TITOLO III
 
@@ -508,67 +508,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€84,44
+€((85,06))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€168,88
+€((170,12))
 
 C
 
 Come al punto A per gare fuori programma
 
-€168,88
+€((170,12))
 
 D
 
 Come al punto B per gare fuori programma
 
-€337,76
+€((320,24))
 
 E
 
 Approvazione dispositivi segnaletici
 
-€422,20
+€((425,30))
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€211,10
+€((212,65))
 
 G
 
 Omologazione dispositivi segnaletici
 
-€844,41
+€((850,60))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€422,20
+€((425,30))
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€844,41
+€((850,60))
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€844,41
+€((850,60))
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€844,41
+€((850,60))
 
 N
 
@@ -580,15 +580,15 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€422,20
+€((425,30))
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€1266,61
+€((1275,91))
 
-(3)(7)(16)(22)(25)(30)(35)(39)(40)(45)
+(3)(7)(16)(22)(25)(30)(35)(39)(40)(45)((50))
 
 --------------
 
@@ -655,6 +655,8 @@ grande
 50
 
 3
+
+"
 
 II) La TABELLA II.13 e' sostituita dalle seguenti tabelle:
 
@@ -1045,3 +1047,9 @@ a) nella Tabella I.3, nella parte relativa agli assi tandem e quadrupli, tutte l
 Ha inoltre disposto (con l'art. 16, comma 1, lettera a)) che "All'allegato al Titolo II del decreto del Presidente della Repubblica 16 dicembre 1992, n. 495, sono apportate le seguenti modificazioni:
 
 a) nella didascalia delle figure II 87, II 181, II 330, II 332, II 333, II 335 e II 336 le parole: "pneumatici da neve" sono sostituite dalle seguenti: "pneumatici invernali"."
+
+---------------
+
+AGGIORNAMENTO (50)
+
+Il Decreto 23 dicembre 2014 (in G.U. 31/1/2015, n. 25) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata successivamente al 31 dicembre 2014".
