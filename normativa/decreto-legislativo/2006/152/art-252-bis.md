@@ -1,12 +1,10 @@
 Art. 252-bis.
 
-((Siti inquinati nazionali di preminente interesse pubblico per la riconversione industriale))
-
-((
+Siti inquinati nazionali di preminente interesse pubblico per la riconversione industriale
 
 1.
 
-Il Ministro dell'ambiente e della tutela del territorio e del mare e il Ministro dello sviluppo economico, d'intesa con la regione territorialmente interessata e, per le materie di competenza, con il Ministro del lavoro e delle politiche sociali, nonche' con il Ministro dei beni e delle attivita' culturali e del turismo per gli aspetti di competenza in relazione agli eventuali specifici vincoli di tutela insistenti sulle aree e sugli immobili, possono stipulare accordi di programma con uno o piu' proprietari di aree contaminate o altri soggetti interessati ad attuare progetti integrati di messa in sicurezza o bonifica, e di riconversione industriale e sviluppo economico in siti di interesse nazionale individuati entro il 30 aprile 2007 ai sensi della legge 9 dicembre 1998, n. 426, al fine di promuovere il riutilizzo di tali siti in condizioni di sicurezza sanitaria e ambientale, e di preservare le matrici ambientali non contaminate. Sono escluse le aree interessate dalle misure di cui al decreto-legge 4 giugno 2013, n. 61, convertito, con modificazioni, dalla legge 3 agosto 2013, n. 89, e successive modificazioni.
+Il Ministro dell'ambiente e della tutela del territorio e del mare e il Ministro dello sviluppo economico, d'intesa con la regione territorialmente interessata e, per le materie di competenza, con il Ministro del lavoro e delle politiche sociali, nonche' con il Ministro dei beni e delle attivita' culturali e del turismo per gli aspetti di competenza in relazione agli eventuali specifici vincoli di tutela insistenti sulle aree e sugli immobili, possono stipulare accordi di programma con uno o piu' proprietari di aree contaminate o altri soggetti interessati ad attuare progetti integrati di messa in sicurezza o bonifica, e di riconversione industriale e sviluppo economico in siti di interesse nazionale individuati entro il 30 aprile 2007 ai sensi della legge 9 dicembre 1998, n. 426, al fine di promuovere il riutilizzo di tali siti in condizioni di sicurezza sanitaria e ambientale, e di preservare le matrici ambientali non contaminate. Sono escluse le aree interessate dalle misure di cui al decreto-legge 4 giugno 2013, n. 61, convertito, con modificazioni, dalla legge 3 agosto 2013, n. 89, e successive modificazioni. ((L'esclusione cessa di avere effetto nel caso in cui l'impresa e' ammessa alla procedura di amministrazione straordinaria di cui al decreto-legge 23 dicembre 2003, n. 347, convertito, con modificazioni, dalla legge 18 febbraio 2004, n. 39.))
 
 2.
 
@@ -99,5 +97,3 @@ Alla progettazione, al coordinamento e al monitoraggio dei progetti integrati di
 11.
 
 Il Ministero dell'istruzione, dell'universita' e della ricerca d'intesa con il Ministero dello sviluppo economico, il Ministero del lavoro e delle politiche sociali, e le Regioni e Province Autonome, adotta misure volte a favorire la formazione di nuove competenze professionali, anche in ambito degli Istituti tecnici superiori, in materia di bonifica ambientale, finanziate, nell'ambito delle risorse stanziate a legislazione vigente nonche' a valere sulle risorse della programmazione 2014-2020, previamente incluse negli Accordi di programma di cui al comma 1 del presente articolo.
-
-))
