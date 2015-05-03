@@ -1,14 +1,10 @@
 Art. 38-bis.2.
 
-(( (Esecuzione dei rimborsi a soggetti non residenti stabiliti in un altro Stato membro della Comunita'). ))
-
-((
+Esecuzione dei rimborsi a soggetti non residenti stabiliti in un altro Stato membro della Comunita').
 
 1.
 
-I soggetti stabiliti in altri Stati membri della Comunita', assoggettati all'imposta nello Stato in cui hanno il domicilio o la residenza chiedono il rimborso dell'imposta assolta sulle importazioni di beni e sugli acquisti di beni e servizi, sempre che sia detraibile a norma degli articoli 19, 19-bis1 e 19-bis2, secondo le disposizioni del presente articolo. Il rimborso non puo' essere richiesto dai soggetti che nel periodo di riferimento disponevano di una stabile organizzazione nel territorio dello Stato ovvero dai soggetti che hanno ivi effettuato operazioni diverse da quelle per le quali debitore dell'imposta e' il committente o cessionario e da quelle non imponibili di trasporto o accessorie ai trasporti.
-
-L'ammontare complessivo della richiesta di rimborso relativa a periodi infrannuali non puo' essere inferiore a quattrocento euro; se detto ammontare risulta inferiore a quattrocento euro il rimborso spetta annualmente, sempreche' di importo non inferiore a cinquanta euro.
+I soggetti stabiliti in altri Stati membri della Comunita', assoggettati all'imposta nello Stato in cui hanno il domicilio o la residenza chiedono il rimborso dell'imposta assolta sulle importazioni di beni e sugli acquisti di beni e servizi, sempre che sia detraibile a norma degli articoli 19, 19-bis1 e 19-bis2, secondo le disposizioni del presente articolo. ((Il rimborso non puo' essere richiesto dai soggetti che nel periodo di riferimento disponevano di una stabile organizzazione nel territorio dello Stato ovvero dai soggetti che hanno ivi effettuato operazioni diverse da quelle per le quali debitore dell'imposta e' il committente o cessionario, da quelle non imponibili di trasporto o accessorie ai trasporti e da quelle di servizi di telecomunicazione, teleradiodiffusione ed elettronici rese ai sensi dell'articolo 74-septies.)) L'ammontare complessivo della richiesta di rimborso relativa a periodi infrannuali non puo' essere inferiore a quattrocento euro; se detto ammontare risulta inferiore a quattrocento euro il rimborso spetta annualmente, sempreche' di importo non inferiore a cinquanta euro. ((154))
 
 2.
 
@@ -68,4 +64,8 @@ Avverso il provvedimento motivato di diniego e' ammesso ricorso secondo le dispo
 
 Con provvedimento del Direttore dell'Agenzia delle entrate, da emanarsi entro novanta giorni dall'entrata in vigore della presente disposizione, e' individuato il competente ufficio dell'Agenzia delle entrate e sono stabilite le modalita' ed i termini per la richiesta e l'esecuzione dei rimborsi nonche' per gli scambi informativi relativi al presente articolo.
 
-))
+-------------
+
+AGGIORNAMENTO (154)
+
+Il D.Lgs. 31 marzo 2015, n. 42 ha disposto (con l'art. 8, comma 1) che "Le disposizioni del presente decreto si applicano alle operazioni effettuate a partire dal 1° gennaio 2015".
