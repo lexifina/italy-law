@@ -2,6 +2,8 @@
 
 - Capo II Vigilanza sull'attivita' assicurativa e riassicurativa (Art. 3.)
 
+- ((Capo III Segreto d'ufficio e collaborazione con altre autorita' e altri soggetti)) (Art. 10.)
+
 - Titolo II ACCESSO ALL'ATTIVITA' ASSICURATIVA Capo I Disposizioni generali (Art. 11.)
 
 - Capo II Imprese aventi sede legale nel territorio della Repubblica (Art. 13.)
@@ -10,17 +12,41 @@
 
 - Capo IV Imprese aventi la sede legale in uno Stato terzo (Art. 28.)
 
-- Titolo III ESERCIZIO DELL'ATTIVITA' ASSICURATIVA Capo I Disposizioni generali (Art. 30.)
+- Titolo III ESERCIZIO DELL'ATTIVITA' ASSICURATIVA Capo I Disposizioni generali ((Sezione I Responsabilita' del consiglio di amministrazione)) (Art. 29-bis.)
 
-- Capo II Riserve tecniche dei rami vita e danni (Art. 36.)
+- ((Sezione II Sistema di governo societario)) (Art. 30.)
 
-- Capo III Attivita' a copertura delle riserve tecniche (Art. 38.)
+- ((Capo Ibis Principi generali per la valutazione degli attivi e delle passivita' per fini di vigilanza sulla solvibilita')) (Art. 35-quater.)
 
-- Capo IV Margine di solvibilita' (Art. 44.)
+- Capo II ((Calcolo delle riserve tecniche)) (Art. 36.)
+
+- ((Capo IIbis Principi generali in materia di investimenti)) (Art. 37-ter.)
+
+- Capo III ((Attivi a copertura delle riserve tecniche)) (Art. 38.)
+
+- Capo IV ((Fondi propri)) (Art. 44.)
+
+- ((Sezione I Determinazione dei fondi propri)) (Art. 44-ter.)
+
+- ((Sezione II Classificazione ed ammissibilita' dei fondi propri)) (Art. 44-septies.)
+
+- ((Capo IVbis Requisiti patrimoniali di solvibilita' Sezione I Disposizioni generali sul calcolo del requisito patrimoniale di solvibilita')) (Art. 45-bis.)
+
+- ((Sezione II Formula standard)) (Art. 45-quinquies.)
+
+- ((Sezione III Modelli interni completi o parziali)) (Art. 46-bis.)
+
+- ((Sezione IV Requisito patrimoniale minimo)) (Art. 47-bis.)
+
+- ((Capo IVter Informativa e processo di controllo prudenziale)) (Art. 47-quater.)
 
 - Capo V Imprese aventi la sede legale in uno stato terzo (Art. 48.)
 
-- Titolo IV DISPOSIZIONI RELATIVE A PARTICOLARI MUTUE ASSICURATRICI (Art. 52.)
+- Titolo IV ((IMPRESE LOCALI E PARTICOLARI MUTUE ASSICURATRICI)) ((Capo I Disposizioni generali)) (Art. 51-bis.)
+
+- ((Capo II Imprese di assicurazione locali)) (Art. 51-ter.)
+
+- ((Capo III Particolari mutue assicuratrici)) (Art. 52.)
 
 - Titolo V ACCESSO ALL'ATTIVITA' DI RIASSICURAZIONE Capo I Disposizioni generali (Art. 57.)
 
@@ -32,13 +58,13 @@
 
 - Capo II ((Imprese di riassicurazione aventi la sede legale in uno Stato terzo)) (Art. 67.)
 
-- Titolo VII ASSETTI PROPRIETARI E GRUPPO ASSICURATIVO Capo I Partecipazioni nelle imprese di assicurazione e di riassicurazione (Art. 68.)
+- Titolo VII ((ASSETTI PROPRIETARI)) Capo I Partecipazioni nelle imprese di assicurazione e di riassicurazione (Art. 68.)
 
 - Capo II Requisiti di onorabilita' professionalita' e indipendenza (Art. 76.)
 
 - Capo III Partecipazioni delle imprese di assicurazione e di riassicurazione (Art. 79.)
 
-- Capo IV Gruppo assicurativo (Art. 82.)
+- Capo IV Gruppo assicurativo ((CAPO ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74)) (Art. 82.)
 
 - Titolo VIII BILANCIO E SCRITTURE CONTABILI Capo I Disposizioni generali sul bilancio (Art. 88.)
 
@@ -94,17 +120,27 @@
 
 - Capo III Vigilanza sulle operazioni straordinarie delle imprese di assicurazione e di riassicurazione (Art. 198.)
 
-- Capo IV Cooperazione con le autorita' di vigilanza degli altri Stati membri e comunicazioni alla Commissione europea (Art. 203.)
+- Capo IV ((Cooperazione con le autorita' di vigilanza degli altri Stati membri e comunicazioni alla Commissione europea e all'AEAP)) ((Sezione I Cooperazione con le autorita' di vigilanza degli altri Stati membri per la vigilanza sulle imprese di assicurazione o di riassicurazione)) (Art. 203.)
 
-- Titolo XV VIGILANZA SUPPLEMENTARE SULLE IMPRESE DI ASSICURAZIONE Capo I Disposizioni generali (Art. 210.)
+- ((Sezione II Cooperazione per l'esercizio della vigilanza sul gruppo)) (Art. 206-bis.)
 
-- Capo II Procedure di controllo interno e poteri di vigilanza (Art. 212.)
+- ((Sezione III Comunicazioni alla Commissione europea e all'AEAP)) (Art. 208.)
 
-- Capo III Vigilanza sulle operazioni infragruppo (Art. 215.)
+- Titolo XV ((VIGILANZA SUL GRUPPO)) Capo I ((Vigilanza sul gruppo)) (Art. 210.)
 
-- Capo IV Verifica della solvibilita' corretta (Art. 217.)
+- Capo II ((Poteri dell'IVASS)) (Art. 212.)
 
-- Titolo XVI MISURE DI SALVAGUARDIA RISANAMENTO E LIQUIDAZIONE Capo I Misure di salvaguardia (Art. 221.)
+- Capo III ((Strumenti di vigilanza sul gruppo)) (Art. 215.)
+
+- Capo IV ((Gestione centralizzata del rischio)) (Art. 217.)
+
+- ((Capo IVbis Sottogruppo nazionale con societa' controllante di Stato membro)) (Art. 220-bis.)
+
+- ((Capo IVter Sottogruppo nazionale con societa' controllante di Stato terzo)) (Art. 220-quater.)
+
+- ((Capo IVquater Misure correttive)) (Art. 220-novies.)
+
+- Titolo XVI MISURE DI SALVAGUARDIA RISANAMENTO E LIQUIDAZIONE Capo I Misure di salvaguardia (Art. 220-decies.)
 
 - Capo II Misure di risanamento (Art. 229.)
 
@@ -146,9 +182,13 @@
 
 - Titolo XIX DISPOSIZIONI TRIBUTARIE TRANSITORIE E FINALI Capo I Disposizioni tributarie (Art. 332.)
 
-- Capo II Contributi di vigilanza (Art. 335.)
+- Capo II ((Contributi di vigilanza e di gestione)) (Art. 335.)
 
 - Capo III Disposizioni transitorie (Art. 338.)
+
+- ((Capo IIIbis Disposizioni transitorie relative all'entrata in vigore del regime solvibilita' II Sezione I Regime di applicazione immediata)) (Art. 344-bis.)
+
+- ((Sezione II Misure transitorie)) (Art. 344-ter.)
 
 - Capo IV Disposizioni finali (Art. 345.)
 

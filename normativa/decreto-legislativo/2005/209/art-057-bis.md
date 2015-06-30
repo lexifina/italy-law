@@ -1,12 +1,10 @@
 Art. 57-bis.
 
-(( (Societa' veicolo) ))
-
-((
+(Societa' veicolo)
 
 1.
 
-L'esercizio dell'attivita' nel territorio della Repubblica da parte di societa' veicolo aventi sede legale nel territorio della Repubblica e' subordinato alla preventiva autorizzazione dell'ISVAP.
+L'esercizio dell'attivita' nel territorio della Repubblica da parte di societa' veicolo aventi sede legale nel territorio della Repubblica e' subordinato alla preventiva autorizzazione dell'((IVASS)).
 
 2.
 
@@ -26,7 +24,7 @@ i requisiti di onorabilita' e di professionalita' dei gestori della societa' vei
 
 d)
 
-i requisiti di professionalita' ed onorabilita' degli azionisti o dei titolari di una partecipazione rilevante nella societa' veicolo;
+i requisiti di professionalita' ed onorabilita' degli azionisti o dei titolari di una partecipazione ((qualificata)) nella societa' veicolo;
 
 e)
 
@@ -38,6 +36,4 @@ i requisiti in materia di bilancio, scritture contabili e informazioni statistic
 
 g)
 
-i requisiti di solvibilita' delle societa' veicolo.
-
-))
+i requisiti di solvibilita'.
