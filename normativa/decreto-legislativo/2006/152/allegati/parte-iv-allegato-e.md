@@ -4,9 +4,7 @@ ALLEGATO E
 
 Entro il 31 dicembre 2008 almeno il 60 % in peso dei rifiuti di imballaggio sara' recuperato o sara' incenerito in impianti di incenerimento rifiuti con recupero di energia;
 
-entro il 31 dicembre 2008 sara' riciclato almeno il 55 % e fino all'80 % in peso dei rifiuti di imballaggio
-
-materiali contenuti nei rifiuti di' imballaggio:
+entro il 31 dicembre 2008 sara' riciclato almeno il 55 % e fino all'80 % in peso dei rifiuti di imballaggio ((; entro il 31 dicembre 2008 saranno raggiunti i seguenti obiettivi minimi di riciclaggio per i)) materiali contenuti nei rifiuti di' imballaggio:
 
 60 % in peso per il vetro;
 
@@ -26,7 +24,7 @@ ii) sono considerati imballaggi gli articoli progettati e destinati ad essere ri
 
 iii) i componenti dell'imballaggio e gli elementi accessori integrati nell'imballaggio sono considerati parti integranti dello stesso. Gli elementi accessori direttamente fissati o attaccati al prodotto e che svolgono funzioni di imballaggio sono considerati imballaggio a meno che non siano parte integrante del prodotto e tutti gli elementi siano destinati ad essere consumati o eliminati insieme. Esempi illustrativi per i criteri sopra citati sono:
 
-((Esempi illustrativi per il criterio i).
+Esempi illustrativi per il criterio i).
 
 Articoli considerati imballaggio.
 
@@ -82,9 +80,9 @@ Bustine solubili per detersivi.
 
 Lumini per tombe (contenitori per candele).
 
-Macinini meccanici (integrati in recipienti ricaricabili, ed es. macinapepe ricaricabile).))
+Macinini meccanici (integrati in recipienti ricaricabili, ed es. macinapepe ricaricabile).
 
-((Esempi illustrativi per il criterio ii).
+Esempi illustrativi per il criterio ii).
 
 Articoli da imballaggio progettati e destinati ad essere riempiti nel punto vendita.
 
@@ -110,9 +108,9 @@ Carta da imballaggio (venduta separatamente).
 
 Forme di carta per prodotti da forno (vendute vuote).
 
-Pizzi per torte venduti senza le torte.))
+Pizzi per torte venduti senza le torte.
 
-((Esempi illustrativi per il criterio iii).
+Esempi illustrativi per il criterio iii).
 
 Articoli considerati imballaggio.
 
@@ -134,4 +132,4 @@ Macinini meccanici (integrati in recipienti non ricaricabili, riempiti con un pr
 
 Articoli non considerati imballaggio.
 
-Etichette di identificazione a radiofrequenza (RIFID) )).
+Etichette di identificazione a radiofrequenza (RIFID).
