@@ -50,245 +50,17 @@ PROFILO PROFESSIONALE
 
 Segue
 
-------------------------------------------------------------------|
+TIPO DI DI ACCERTAMENTO
 
-| TIPO DI | REQUISITI |ACCERTAMENTI|
+REQUISITI CULTURALI E PROFESSIONALI
 
-| DI | CULTURALI E |CONSENTITI| |
+ACCERTAMENTI CONSENTITI
 
-| ACCERTAMENTO | PROFESSIONALI | |
+a) 1) Visite e prove: 1.1) di omologazione o di approvazione di veicoli, di componenti ed entita' tecniche degli stessi, di contenitori e casse mobili; 1.2) di omologazione, di approvazione in unico esemplare o per serie, nonche' accertamenti singoli, periodici e straordinari di imballaggi, grandi imballaggi per il trasporto alla rinfusa (GIR), recipienti, cisterne contenitori e casse mobili comunque destinati al trasporto di merci pericolose; 1.3) per variazione delle merci pericolose ammesse al trasporto con imballaggi, grandi imballaggi, recipienti, cisterne, contenitori e casse mobili. 2) Visite e prove di revisione dei veicoli a motore e loro rimorchi. b) Controlli di conformita' al tipo omologato o approvato per serie c) Controlli sulle officine delle imprese e dei consorzi concessionari di revisioni. d) 1) Visite e prove, qualora non richiedenti il possesso di cognizioni tecnico professionali proprie dei vari profili professionali di ingegnere: 1.1) di omologazione o di approvazione di veicoli, con esclusione degli autobus di massa superiore a 3,5 t e degli autosnodati, di componenti ed entita' tecniche degli stessi, di contenitori e casse mobili; 1.2) di omologazione, di approvazione in unico esemplare o per serie, nonche' accertamenti singoli, periodici e straordinari di imballaggi, grandi imballaggi per il trasporto alla rinfusa (GIR), recipienti, cisterne contenitori e casse mobili comunque destinati al trasporto di merci pericolose; 1.3) per variazione delle merci pericolose ammesse al trasporto con imballaggi, grandi imballaggi, recipienti, cisterne, contenitori e casse mobili. 2) Visite e prove di revisione di veicoli a motore e di rimorchi, con esclusione degli autobus di massa complessiva superiore a 3,5 t e degli autosnodati. e) Controlli di conformita' al tipo omologato o approvato per serie, qualora non necessiti il possesso di cognizioni tecnico professionali proprie dei vari profili professionali di ingegnere.
 
-| | | |
+Diploma di laurea in Ingegneria ed abilitazione all'esercizio della professione Diploma di laurea in Architettura ed abilitazione all'esercizio della professione Diploma di laurea in Ingegneria ed abilitazione all'esercizio della professione Diploma di laurea in Architettura ed abilitazione all'esercizio della professione Diploma di laurea in Ingegneria ed abilitazione all'esercizio della professione Diploma di laurea in Architettura ed abilitazione all'esercizio della professione Diploma di laurea in Ingegneria ed abilitazione all'esercizio della professione Diploma di laurea in Architettura ed abilitazione all'esercizio della professione Diploma di Perito Industriale o di Perito Nautico o di Geometra o di Maturita' Scientifica; Abilitazione agli accertamenti tecnici rilasciata dalla D.G. - M.C.T.C. Diploma di Perito Industriale o di Perito Nautico o di Geometra o di Maturita' Scientifica; Abilitazione agli accertamenti tecnici rilasciata dalla D.G. - M.C.T.C. Diploma di Perito Industriale o di Perito Nautico o di Geometra o di Maturita' Scientifica; Abilitazione agli accertamenti tecnici rilasciata dalla D.G. - M.C.T.C.
 
-|-----------------------------------------------------------------|
-
-| | | |
-
-| a) |Diploma di | Tutti |
-
-| 1) Visite e prove: |laurea in | |
-
-| |Ingegneria ed | |
-
-| 1.1) di omologazione o di |abilitazione | |
-
-| approvazione di veicoli, di |all'esercizio | |
-
-| componenti ed entita' tecniche |della | |
-
-| degli stessi, di contenitori e |professione | |
-
-| casse mobili; | | |
-
-| 1.2) di omologazione, di |Diploma di | Lettere |
-
-| approvazione in unico |laurea in | c), d), |
-
-| esemplare o per serie, nonche' |Architettura ed| e) |
-
-| accertamenti singoli, periodici e |abilitazione | |
-
-| straordinari di imballaggi, grandi |all'esercizio | |
-
-| imballaggi per il trasporto alla |della | |
-
-| rinfusa (GIR), recipienti, cisterne|professione | |
-
-| contenitori e casse mobili comunque| | |
-
-| destinati al trasporto di merci |Diploma di | Tutti |
-
-| pericolose; |laurea in | |
-
-| 1.3) per variazione delle merci |Ingegneria ed | |
-
-| pericolose ammesse al trasporto con|abilitazione | |
-
-| imballaggi, grandi imballaggi, |all'esercizio | |
-
-| recipienti, cisterne, contenitori |della | |
-
-| e casse mobili. |professione | |
-
-| | | |
-
-| |Diploma di | Lettere |
-
-| |laurea in | c), d), |
-
-| |Architettura ed| e) |
-
-| |abilitazione | |
-
-| |all'esercizio | |
-
-| |della | |
-
-| |professione | |
-
-| 2) Visite e prove di revisione | | |
-
-| dei veicoli a motore e loro |Diploma di | Tutti |
-
-| rimorchi. |laurea in | |
-
-| |Ingegneria ed | |
-
-| b) |abilitazione | |
-
-| |all'esercizio | |
-
-| Controlli di conformita' al |della | |
-
-| tipo omologato o approvato per |professione | |
-
-| serie | | |
-
-| |Diploma di | Lettere |
-
-| c) |laurea in | c), d), |
-
-| |Architettura ed| e) |
-
-| Controlli sulle officine delle |abilitazione | |
-
-| imprese e dei consorzi |all'esercizio | |
-
-| concessionari di revisioni. |della | |
-
-| |professione | |
-
-| | | |
-
-| d) |Diploma di | Tutti |
-
-| 1) Visite e prove, qualora non |laurea in | |
-
-| richiedenti il possesso di |Ingegneria ed | |
-
-| cognizioni tecnico professionali |abilitazione | |
-
-| proprie dei vari profili |all'esercizio | |
-
-| professionali di ingegnere: |della | |
-
-| |professione | |
-
-| | | |
-
-| 1.1) di omologazione o di |Diploma di | Lettere |
-
-| approvazione di veicoli, con |laurea in | c), d), |
-
-| esclusione degli autobus di massa |Architettura ed| e) |
-
-| superiore a 3,5 t e degli |abilitazione | |
-
-| autosnodati, di componenti ed |all'esercizio | |
-
-| entita' tecniche degli stessi, di |della | |
-
-| contenitori e casse mobili; |professione | |
-
-| 1.2) di omologazione, di | | |
-
-| approvazione in unico |Diploma di | Lettere |
-
-| esemplare o per serie, nonche' |Perito | d), e) |
-
-| accertamenti singoli, periodici e |Industriale o | |
-
-| straordinari di imballaggi, grandi |di Perito | |
-
-| imballaggi per il trasporto alla |Nautico o di | |
-
-| rinfusa (GIR), recipienti, cisterne|Geometra o di | |
-
-| contenitori e casse mobili comunque|Maturita' | |
-
-| destinati al trasporto di merci |Scientifica; | |
-
-| pericolose; |Abilitazione | |
-
-| |agli | |
-
-| |accertamenti | |
-
-| |tecnici | |
-
-| |rilasciata | |
-
-| |dalla D.G. - | |
-
-| |M.C.T.C. | |
-
-| | | |
-
-| 1.3) per variazione delle merci |Diploma di | Lettere |
-
-| pericolose ammesse al trasporto con|Perito | d), e) |
-
-| imballaggi, grandi imballaggi, |Industriale o | |
-
-| recipienti, cisterne, contenitori |di Perito | |
-
-| e casse mobili. |Nautico o di | |
-
-| |Geometra o di | |
-
-| 2) Visite e prove di revisione |Maturita' | |
-
-| di veicoli a motore e di rimorchi, |Scientifica; | |
-
-| con esclusione degli autobus di |Abilitazione | |
-
-| massa complessiva superiore a |agli | |
-
-| 3,5 t e degli autosnodati. |accertamenti | |
-
-| |tecnici | |
-
-| |rilasciata | |
-
-| |dalla D.G. - | |
-
-| |M.C.T.C. | |
-
-| | | |
-
-| e) |Diploma di | Lettere |
-
-| Controlli di conformita' al tipo |Perito | d), e) |
-
-| omologato o approvato per serie, |Industriale o | |
-
-| qualora non necessiti il possesso |di Perito | |
-
-| di cognizioni tecnico professionali|Nautico o di | |
-
-| proprie dei vari profili |Geometra o di | |
-
-| professionali di ingegnere. |Maturita' | |
-
-| |Scientifica; | |
-
-| |Abilitazione | |
-
-| |agli | |
-
-| |accertamenti | |
-
-| |tecnici | |
-
-| |rilasciata | |
-
-| |dalla D.G. - | |
-
-| |M.C.T.C. | |
-
-| | | |
-
-------------------------------------------------------------------
+Tutti Lettere c), d), e) Tutti Lettere c), d), e) Tutti Lettere c), d), e) Tutti Lettere c), d), e) Lettere d), e) Lettere d), e) Lettere d), e)
 
 TABELLA III 2 ART. 250 - CARATTERI PER LE TARGHE DEI CICLOMOTORI
 
@@ -374,111 +146,19 @@ Modello IV 4 Art. 331
 
 COMUNICAZIONE
 
-___________________________________________________________________ | | | | | COMUNICAZIONE AI SENSI DELL'ART. 331 DEL D.P.R. 16 DICEMBRE | | 1992, N. 495 | | | | (DA COMPILARE A MACCHINA O A STAMPATELLO) | | | | Al Sig. .......................... ............................. | | (Cognome) (Nome) | | | | nato a ................... (........) il ..../..../...... | | (Comune) (Sigla (giorno/mese/anno)| | provincia) | | | | nazionalita'.................... codice fiscale .............. |
-
-| | | residente in ............................ (..........) | | (Comune) (Sigla provincia) | | | | via ............................. n. ........ c.a.p. ......... | | ________________________________________________________________ | | | | Con visita effettuata in data ............... | | | | E' IDONEO ALLA CONFERMA DI VALIDITA' |
-
-| | | Con le seguenti prescrizioni (1) | | _ | | |_| - NESSUNA PRESCRIZIONE (N) | | _ | | |_| - OBBLIGO LENTI (L) | | _ | | N |_| - OBBLIGO LENTI A CONTATTO (C) | | O _ | | N |_| - OBBLIGO PROTESI ACUSTICA (U) | | | | P annotazioni: ................................................ | | I | | E ............................................................. | | G | | A della patente di categoria.......... numero.................. | | R | | E rilasciata dalla | | | | Motorizzazione Civile (2) di ............... il ..../...../.... | | --------------------- (giorno/mese/anno)| | Prefettura | | generalita', qualifica, e firma del |
-
-| sanitario | | || TIMBRO ----------------------------------- |
-
-| |
-
-| _________________________________________________________________ |
-
-| |
-
-| DA INVIARE ALLA DIREZIONE GENERALE DELLA MOTORIZZAZIONE CIVILE - |
-
-| ROMA - NEL TERMINE DI 5 GIORNI DECORRENTE DALLA DATA DI |
-
-| EFFETTUAZIONE DELLA VISITA MEDICA |
-
-| |
-
-| UFFICIO CHE HA EFFETTUATO L'ACCERTAMENTO |
-
-| |
-
-| Denominazione................................................ |
-
-| |
-
-| via.......................................................... |
-
-| |
-
-| ............................ ................. .............. |
-
-| (Comune) (Sigla provincia) (c.a.p.) |
-
-| |
-
-| (1) Barrare con una X la casella che interessa |
-
-| (2) Cancellare la parte che non interessa |
-
-| |
-
-| |
-
-| |
-
-| |
-
-|___________________________________________________________________|
+Parte di provvedimento in formato grafico
 
 Modello IV 5 Art. 331
 
 CERTIFICATO MEDICO
 
-___________________________________________________________________ | _________ | | |Marca | | | |da bollo | CERTIFICATO MEDICO | | |annullata| | | |L. 15000 | per ............................ (1) della patente di| | |_________| guida | | _______________ ___ ___ ___ ___ ___ | | | | della categoria | A | B | C | D | E | (2) | | | Foto 35x42 mm | |___|___|___|___|___| | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | medico che | | | | rilascia il | | | | documento (3) | | | | | | | |_______________| | | | | Si certifica che il signor. ..................................... | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | _________________________________________________________________ | | Non presenta sintomi che lo rivelino fare abuso di bevande | | alcooliche od essere in stato di dipendenza da sostanze | | stupefacenti, psicotrope o che comunque alterino lo stato psico- | | fisico della persona. | | E' esente da anomalie della conformazione o dello sviluppo |
-
-| somatico, e da malattie fisiche o psichiche, deficienze organiche | | o minorazioni anatomiche e/o funzionali che possono comunque | | pregiudicare la sicurezza della guida di quei determinati tipi di | | veicoli ai quali la patente abilita. | | _________________________________________________________________ | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (4) protesi acustica | | senza | | monoaurale | | ----------- (4) | | binaurale | | | | a destra a ........... m a sinistra ............. m | | | | _________________________________________________________________ | | | | possiede tempi di reazione a stimoli semplici (misura in decili) | | | | stimoli luminosi rapidita'........... regolarita'....... |
-
-| | | stimoli acustici rapidita'........... regolarita'....... |
-
-| _________________________________________________________________ | | e' idoneo |
-
-| in conseguenza si giudica che -------------- (4) per (1) -------- | | non e' idoneo |
-
-| __ | | della patente di guida di categoria (5) |__| | | | | | | osservazioni (6) ................................................ | | _________________________________________________________________ | | ___ | | (7) |___| - obbligo di lenti durante la guida | | ___ | | (7) |___| - obbligo di apparecchio acustico durante la guida | | | | all. n. .......... TIMBRO generalita', qualifica e |
-
-| firma del sanitario | | rilasciato il ................ | | | | _________________________________________________________________ | | | | (1) Indicare, secondo i casi, il conseguimento oppure la revisione| | oppure la conferma della validita' |
-
-| | | (2) Contrassegnare con una croce il caso che ricorre | | | | (3) Foto da applicare solo in caso di primo rilascio della patente| | | | (4) Depennare il caso che non ricorre | | | | (5) Indicare la categoria di patente per la quale si esprime il | | giudizio | | | | (6) Il giudizio di non idoneita' deve essere adeguatamente |
-
-| motivato | | | | (7) Indicare si oppure no | |___________________________________________________________________| Modello IV 5 Art. 331
-
-_____________________________________________________________________ CERTIFICATO MEDICO
+Parte di provvedimento in formato grafico
 
 Modello IV 6 Art. 331
 
 CERTIFICATO COMMISSIONE MEDICA LOCALE
 
-___________________________________________________________________ | _________ | | |Marca | | | |da bollo | COMMISSIONE MEDICA LOCALE DI ................... (1)| | |L. 15000 | | | |_________| CERTIFICATO MEDICO | | | | per ........................... (2) della patente di guida | | ___ ___ ___ ___ ___ ___ ___ ___ | | normale | A | B | C | D | E | (3) speciale | A | B | C | (3) | | |___|___|___|___|___| |___|___|___| | | | | _______________ | | | Foto 35x42 mm | | | | firmata dal | | | | richiedente e | | | | vistata dal | | | | Presidente | | | | della | | | | Commissione | | | | (4) | | | |_______________| | | | | Si certifica che .. sig. ........................................ | | | | nat a ........................... il............................ | | | | documento di riconoscimento....... n. ........................... | | | | rilasciato da .................... il............................ | | | | ha statura di m. ................. e peso di Kg. ................ | | | | | | osservazioni (5) ................................................ | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | ................................................................. | | | | (1) Indicare il capoluogo di provincia. Se nella stessa provincia | | operano piu' commissioni, far seguire dal numero romano che la |
-
-| contraddistingue. | | | | (2) Indicare, secondo i casi, il conseguimento oppure la revisione| | oppure la conferma della validita' |
-
-| | | (3) Contrassegnare con una croce il caso che ricorre | | | | (4) Foto da applicare solo in caso di primo rilascio della patente| | | | (5) Descrivere, ove ricorra il caso, le malattie di cui all'art. | | 320 del Regolamento, le minorazioni ed il livello di gravida' |
-
-| delle stesse. | | | |___________________________________________________________________| ___________________________________________________________________ | | | Possiede all'occhio destro all'occhio sinistro | | | | ad occhio nudo .............. .................... | | | | a rifrazione .............. .................... | | corretta | | | | grado di .............. .................... | | rifrazione (1) | | | | senso cromatico ..... campo visivo ...... senso stereoscopico ... | | | | visione binoculare .............. visione notturna .............. | | | | _________________________________________________________________ | | con | | percepisce la voce di conversazione -------- (2) protesi acustica | | senza | | monoaurale | | ----------- (2) | | binaurale | | | | a destra, a ......... m a sinistra, a .......... m | | | | _________________________________________________________________ | | | | ottiene i seguenti tempi di reazione | | | | a stimoli semplici luminosi rapidita'....... regolarita'....... |
-
-| | | (misura in decili) acustici rapidita'....... regolarita'....... |
-
-| | | a stimoli multipli, a scelta, sufficientemente rapidi | | anche agli effetti del __________________ (2) e | | comportamento in situazione insufficientemente regolari| | sperimentale di allarme | | | | _________________________________________________________________ | | | | presenta reazioni della personalita' normali - inadeguate(2) |
-
-| _________________________________________________________________ | | ___ ___ | | presenta minorazioni | | (3) ascrivibili alla | | (4) | | invalidanti |___| classe |___| | | | | osservazioni .................................................... | | | | _________________________________________________________________ | | | | e' idoneo |
-
-| in conseguenza si giudica che -------------- (2) per la patente | | non e' idoneo |
-
-| normale ___ | | di guida ------------ (2) categoria | | (5) | | speciale |___| | | | | osservazioni (6) ................................................ | | _________________________________________________________________ | | PRESCRIZIONI | | ___ | | (3) |___| - obbligo di lenti (a contatto) durante la guida | | ___ | | (3) |___| - obbligo di apparecchio acustico durante la guida | | ___ | | (7) |___| - protesi (ortesi) | | ___ | | (8) |___| - adattamenti del veicolo e disposizioni dei comandi | | | | osservazioni .................................................... | | _________________________________________________________________ | | | | ritirato il ...................... | rilasciato il ............ | | | La Commissione | | Firma dell'interessato | .................. | | | TIMBRO .................. | | .................................. | .................. | | | | | allegati n ........ | | | _________________________________________________________________ | | | | (1) Deve sempre essere indicato quando sussista l'obbligo di fare | | uso delle lenti durante la guida | | | | (2) Depennare il caso che non ricorre | | | | (3) Indicare si oppure no | | | | (4) Fare riferimento alla classificazione ministeriale o | | descrivere nelle osservazioni | | | | (5) Indicare la categoria di patente per la quale si esprime il | | giudizio | | | | (6) Il giudizio di non idoneita' deve essere adeguatamente |
-
-| motivato | | | | (7) Indicare si oppure no. Se si la protesi deve essere descritta | | | | (8) Fare riferimento alla codifica ministeriale oppure indicare | | nelle osservazioni i diversi adattamenti previsti indicandone i | | motivi | | | |___________________________________________________________________| Modello IV 6 Art. 331
-
-_____________________________________________________________________ CERTIFICATO COMMISSIONE MEDICA LOCALE
-
-(Questo certificato deve essere stampato su carta di colore celeste)
+Parte di provvedimento in formato grafico
 
 FIGURE
 
@@ -508,67 +188,67 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€((85,06))
+€85,06
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€((170,12))
+€170,12
 
 C
 
 Come al punto A per gare fuori programma
 
-€((170,12))
+€170,12
 
 D
 
 Come al punto B per gare fuori programma
 
-€((320,24))
+€ ((340,24))
 
 E
 
 Approvazione dispositivi segnaletici
 
-€((425,30))
+€425,30
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€((212,65))
+€212,65
 
 G
 
 Omologazione dispositivi segnaletici
 
-€((850,60))
+€850,60
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€((425,30))
+€425,30
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((850,60))
+€850,60
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((850,60))
+€850,60
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€((850,60))
+€850,60
 
 N
 
@@ -580,13 +260,13 @@ O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€((425,30))
+€425,30
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€((1275,91))
+€1275,91
 
 (3)(7)(16)(22)(25)(30)(35)(39)(40)(45)((50))
 
@@ -660,89 +340,63 @@ grande
 
 II) La TABELLA II.13 e' sostituita dalle seguenti tabelle:
 
+"TABELLA. II.13/a
+
 Parte di provvedimento in formato grafico
+
+"TABELLA. II.13/b
 
 Parte di provvedimento in formato grafico
 
 III) La "TABELLA II.14" e' sostituita dalle seguenti tabelle:
 
-Parte di provvedimento in formato grafico
+"TABELLA. II.14/a
 
 Parte di provvedimento in formato grafico
 
-IV) Alla "Tabella II.15", nella didascalia, dopo le parole:
-
-"tratto di strada" sono aggiunte le seguenti: "o le iscrizioni lunghe o bilingue";
-
-V) Nel "Modello II.1", nel "Modello II.2", nella "Figura II.97/b"
-
-e nella "Figura II.405", la parola "Km" e' sostituita dalla seguente:
-
-"km";
-
-VI) Nel "Modello II.4", in didascalia, la parola "ECCETTO" e'
-
-sostituita dalla seguente: "eccetto";
-
-VII) Nelle figure del "Modello II.6/q2" e "Modello II.8/a"
-
-l'iscrizione "Lun-Ven" e' sostituita dalla seguente: "lun-ven";
-
-VIII) Nella "Figura II.21" il titolo della didascalia: "BANCHINA
-
-CEDEVOLE" e' sostituito dal seguente: "BANCHINA PERICOLOSA";
-
-IX) Nella "Figura II.55", in didascalia, le parole "alle
-
-biciclette" sono sostituite dalle seguenti: "ai velocipedi";
-
-X) Nella "Figura II.70", in didascalia, e' aggiunto il seguente
-
-periodo: "(Il filo nero interno alla cornice serve solo per costruzione)";
-
-XI) Nella "Figura II.74", in didascalia, le parole "8.00 alle
-
-22.00" sono sostituite dalle seguenti: "8.00 alle 20.00" e dopo le parole: "con cifre" sono aggiunte le seguenti: ", simboli";
-
-XII) Nella "Figura II.75", in didascalia, sono aggiunti in fine i
-
-seguenti periodi: "In assenza di iscrizioni integrative il divieto e' permanente. E' sempre disposta la rimozione coatta del veicolo.";
-
-XIII) Nella "Figura II.88" e nella "Figura II.89", in didascalia,
-
-la parola "urbana" e' soppressa;
-
-XIV) Nella "Figura II.90" e nella "Figura II.91", in didascalia,
-
-le parole: "alle sole biciclette" sono sostituite dalle seguenti: "ai soli velocipedi";
-
-XV) Nella "Figura II.92/a", nella "Figura II.92/b", e nella
-
-"Figura II.93/b", in didascalia, le parole: "alle biciclette" sono sostituite dalle seguenti: "ai velocipedi";
-
-XVI) La "Figura II.110" e' rinumerata come "Figura II.110/a" ed e'
-
-aggiunta di seguito la seguente nuova "Figura II.110/b":
+"TABELLA. II.14/b
 
 Parte di provvedimento in formato grafico
 
-XVII) La "Figura II.140" e' rinumerata come "Figura II.140/a" ed
+IV) Alla "Tabella II.15", nella didascalia, dopo le parole: "tratto di strada" sono aggiunte le seguenti: "o le iscrizioni lunghe o bilingue";
 
-e' aggiunta di seguito la seguente nuova "Figura II.140/b":
+V) Nel "Modello II.1", nel "Modello II.2", nella "Figura II.97/b" e nella "Figura II.405", la parola "Km" e' sostituita dalla seguente: "km";
+
+VI) Nel "Modello II.4", in didascalia, la parola "ECCETTO" e' sostituita dalla seguente: "eccetto";
+
+VII) Nelle figure del "Modello II.6/q2" e "Modello II.8/a" l'iscrizione "Lun-Ven" e' sostituita dalla seguente: "lun-ven";
+
+VIII) Nella "Figura II.21" il titolo della didascalia: "BANCHINA CEDEVOLE" e' sostituito dal seguente: "BANCHINA PERICOLOSA";
+
+IX) Nella "Figura II.55", in didascalia, le parole "alle biciclette" sono sostituite dalle seguenti: "ai velocipedi";
+
+X) Nella "Figura II.70", in didascalia, e' aggiunto il seguente periodo: "(Il filo nero interno alla cornice serve solo per costruzione)";
+
+XI) Nella "Figura II.74", in didascalia, le parole "8.00 alle 22.00" sono sostituite dalle seguenti: "8.00 alle 20.00" e dopo le parole: "con cifre" sono aggiunte le seguenti: ", simboli";
+
+XII) Nella "Figura II.75", in didascalia, sono aggiunti in fine i seguenti periodi: "In assenza di iscrizioni integrative il divieto e' permanente. E' sempre disposta la rimozione coatta del veicolo.";
+
+XIII) Nella "Figura II.88" e nella "Figura II.89", in didascalia, la parola "urbana" e' soppressa;
+
+XIV) Nella "Figura II.90" e nella "Figura II.91", in didascalia, le parole: "alle sole biciclette" sono sostituite dalle seguenti: "ai soli velocipedi";
+
+XV) Nella "Figura II.92/a", nella "Figura II.92/b", e nella "Figura II.93/b", in didascalia, le parole: "alle biciclette" sono sostituite dalle seguenti: "ai velocipedi";
+
+XVI) La "Figura II.110" e' rinumerata come "Figura II.110/a" ed e' aggiunta di seguito la seguente nuova "Figura II.110/b":
 
 Parte di provvedimento in formato grafico
 
-XVIII) Nella "Figura II.247, in didascalia, e' aggiunto in fine il
+XVII) La "Figura II.140" e' rinumerata come "Figura II.140/a" ed e' aggiunta di seguito la seguente nuova "Figura II.140/b":
 
-seguente periodo: "(Da impiegare in caso di intersezioni ravvicinate);
+Parte di provvedimento in formato grafico
+
+XVIII) Nella "Figura II.247, in didascalia, e' aggiunto in fine il seguente periodo: "(Da impiegare in caso di intersezioni ravvicinate);
 
 XIX) La "Figura II.294" e' sostituita dalla seguente:
 
 Parte di provvedimento in formato grafico
 
-XX) Nella "Figura II.295", sotto il titolo, e' aggiunto il
-
-seguente periodo: "(Le dimensioni dei pannelli sono quelle dei formati piccolo, normale e grande della tabella II.9)";
+XX) Nella "Figura II.295", sotto il titolo, e' aggiunto il seguente periodo: "(Le dimensioni dei pannelli sono quelle dei formati piccolo, normale e grande della tabella II.9)";
 
 XXI) La "Figura II.320" e' sostituita dalla seguente:
 
@@ -764,9 +418,7 @@ XXIV) La "Figura II.323" e' sostituita dalla seguente:
 
 Parte di provvedimento in formato grafico
 
-XXV) Dopo la "Figura II.322/b" sono inserite le seguenti nuove
-
-figure:
+XXV) Dopo la "Figura II.322/b" sono inserite le seguenti nuove figure:
 
 "Figura II.323/a
 
@@ -776,61 +428,33 @@ Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
-XXVI) Il testo del preambolo di "SEGNALI USO CORSIE" e' sostituito
-
-dal seguente: "Questo gruppo di segnali indica alcuni esempi circa le modalita' per l'utilizzo delle singole corsie costituenti la carreggiata.".
+XXVI) Il testo del preambolo di "SEGNALI USO CORSIE" e' sostituito dal seguente: "Questo gruppo di segnali indica alcuni esempi circa le modalita' per l'utilizzo delle singole corsie costituenti la carreggiata.".
 
 XXVII) La "Figura II.347" e' sostituita dalla seguente:
 
 Parte di provvedimento in formato grafico
 
-XXVIII) Nella "Figura II.365", nel titolo della didascalia, dopo
+XXVIII) Nella "Figura II.365", nel titolo della didascalia, dopo la parola "MOTEL" e' aggiunta la seguente: "/ALBERGO" e nel testo, dopo la parola "motel" sono inserite le seguenti: "o un albergo";
 
-la parola "MOTEL" e' aggiunta la seguente: "/ALBERGO" e nel testo, dopo la parola "motel" sono inserite le seguenti: "o un albergo";
+XXIX) Nella "Figura II.383", "Figura II.384", "Figura II.385", "Figura II.386", "Figura II.387", "Figura II.388", "Figura II.389", "Figura II.390", "Figura II.391", "Figura II.399/a", "Figura II.399/b", "Figura II.400", "Figura II.404", la cornice esterna dei triangoli e' di colore giallo;
 
-XXIX) Nella "Figura II.383", "Figura II.384", "Figura II.385",
+XXX) Nella "Figura II.398", nel riferimento delle dimensioni del quadrato, e' inserita anche la dimensione "70" e nel riferimento delle dimensioni del disco e' inserita anche la dimensioni "40";
 
-"Figura II.386", "Figura II.387", "Figura II.388", "Figura II.389", "Figura II.390", "Figura II.391", "Figura II.399/a", "Figura II.399/b", "Figura II.400", "Figura II.404", la cornice esterna dei triangoli e' di colore giallo;
+XXXI) Nella "Figura II.427/b" i simboli dei velocipedi sono di colore bianco e in didascalia la parola: "giallo" e' sostituita dalla seguente: "bianco";
 
-XXX) Nella "Figura II.398", nel riferimento delle dimensioni del
+XXXII) Nella "Figura II.441/c" e nella "Figura II.441/d", le parole "BUS" sono di colore giallo;
 
-quadrato, e' inserita anche la dimensione "70" e nel riferimento delle dimensioni del disco e' inserita anche la dimensioni "40";
+XXXIII) Nella "Figura II.442/b il simbolo del velocipede e' di colore bianco e in, figura, nel riferimento alle dimensioni, sono aggiunte le seguenti misure per il formato ridotto: "80" sul lato orizzontale e " 105" sul lato verticale;
 
-XXXI) Nella "Figura II.427/b" i simboli dei velocipedi sono di
+XXXIV) Nella "Figura II.445/a le misure dello stallo di sosta: "170" e "300" sono sostituite rispettivamente dalle seguenti: "190" e "320";
 
-colore bianco e in didascalia la parola: "giallo" e' sostituita dalla seguente: "bianco";
+XXXV) Nella "Figura II.448" e' aggiunta la dimensione dello spessore della striscia: "max 30 cm" e in didascalia, dopo la parola: "marciapiedi" sono aggiunte le seguenti: "o della parete che delimita la strada";
 
-XXXII) Nella "Figura II.441/c" e nella "Figura II.441/d", le
+XXXVI) Nella "Figura II.460", in didascalia, la parola "ciclisti" e' sostituita dalla seguente: "di velocipedi";
 
-parole "BUS" sono di colore giallo;
+XXXVII) Nella "Figura II.461", in didascalia, dopo le parole: "delle luci rosse lampeggianti" sono inserite le seguenti: "o fisse";
 
-XXXIII) Nella "Figura II.442/b il simbolo del velocipede e' di
-
-colore bianco e in, figura, nel riferimento alle dimensioni, sono aggiunte le seguenti misure per il formato ridotto: "80" sul lato orizzontale e " 105" sul lato verticale;
-
-XXXIV) Nella "Figura II.445/a le misure dello stallo di sosta:
-
-" 170" e " 300" sono sostituite rispettivamente dalle seguenti: " 190"
-
-e 320";
-
-XXXV) Nella "Figura II.448" e' aggiunta la dimensione dello
-
-spessore della striscia: "max 30 cm" e in didascalia, dopo la parola:
-
-"marciapiedi" sono aggiunte le seguenti: "o della parete che delimita la strada";
-
-XXXVI) Nella "Figura II.460", in didascalia, la parola "ciclisti"
-
-e' sostituita dalla seguente: "di velocipedi";
-
-XXXVII) Nella "Figura II.461", in didascalia, dopo le parole:
-
-"delle luci rosse lampeggianti" sono inserite le seguenti: "o fisse";
-
-XXXVIII) Nella "Figura II.462", la tabella delle dimensioni e'
-
-sostituita dalla seguente:
+XXXVIII) Nella "Figura II.462", la tabella delle dimensioni e' sostituita dalla seguente:
 
 "Dimensioni in mm
 
@@ -854,15 +478,11 @@ e diametro 200 le altre 700 1000 12 6 45
 
 --------------------------------------------------------------------"
 
-XXXIX) Nella "Figura II.477", il testo della didascalia e'
-
-sostituito dal seguente:
+XXXIX) Nella "Figura II.477", il testo della didascalia e' sostituito dal seguente:
 
 "Dispositivo di segnalazione luminosa per passaggi ferroviari a livello con barriere, costituito da una luce rossa fissa";
 
-XL) Nella "Figura II.478", in didascalia, dopo le parole: "a
-
-livello" sono inserite le seguenti: "senza barriere o"".
+XL) Nella "Figura II.478", in didascalia, dopo le parole: "a livello" sono inserite le seguenti: "senza barriere o"".
 
 - (con l'art. 235, comma 1) che:
 
@@ -870,43 +490,29 @@ III) La "Figura III.4/1" e' sostituita dalla seguente:
 
 Parte di provvedimento in formato grafico
 
-IV) Dopo la "Figura III.4/1" e' inserita la seguente "Figura
-
-III.4/m:
+IV) Dopo la "Figura III.4/1" e' inserita la seguente "Figura III.4/m:
 
 Parte di provvedimento in formato grafico
 
-V) La "Figura III.4/m" e' rinumerata come: "Figura III.4/n" ed e'
-
-sostituita dalla seguente:
+V) La "Figura III.4/m" e' rinumerata come: "Figura III.4/n" ed e' sostituita dalla seguente:
 
 Parte di provvedimento in formato grafico
 
 VI) La "Figura III.4/n" e' rinumerata come: "Figura III.4/o"
 
-VII) La "Figura III.4/o" e' rinumerata come: "Figura III.4/p" e
-
-nella rubrica dopo la parola "PER" sono inserite le seguenti: "CICLOMOTORI E";
+VII) La "Figura III.4/o" e' rinumerata come: "Figura III.4/p" e nella rubrica dopo la parola "PER" sono inserite le seguenti: "CICLOMOTORI E";
 
 VIII) La "Figura III.4/p" e' rinumerata come: "Figura III.4/q"
 
 IX) La "Figura III.4/q" e' rinumerata come: "Figura III.4/r"
 
-X) La "Figura III.4/r" e' rinumerata come: "Figura III.4/s" e, in
+X) La "Figura III.4/r" e' rinumerata come: "Figura III.4/s" e, in figura, le lettere "EE" sono di colore azzurro;
 
-figura, le lettere "EE" sono di colore azzurro;
+XI) La "Figura III.4/s" e' rinumerata come: "Figura III.4/t" e, in figura, le lettere "EE" sono di colore azzurro;
 
-XI) La "Figura III.4/s" e' rinumerata come: "Figura III.4/t" e, in
+XII) La "Figura III.4/t" e' rinumerata come: "Figura III.4/u" e, in figura, le lettere "EE" sono di colore azzurro;
 
-figura, le lettere "EE" sono di colore azzurro;
-
-XII) La "Figura III.4/t" e' rinumerata come: "Figura III.4/u" e,
-
-in figura, le lettere "EE" sono di colore azzurro;
-
-XIII) La "Figura III.4/u" e' rinumerata come: "Figura III.4/v" e,
-
-in figura, le lettere "EE" sono di colore azzurro;
+XIII) La "Figura III.4/u" e' rinumerata come: "Figura III.4/v" e, in figura, le lettere "EE" sono di colore azzurro;
 
 - (con l'art. 237, comma 1) che:
 
@@ -914,13 +520,13 @@ Al Titolo V la "Figura V.1" e' sostituita dalla seguente:
 
 Parte di provvedimento in formato grafico
 
---------------
+-------------
 
 AGGIORNAMENTO (7)
 
 Il Decreto 27 dicembre 1996 (in G.U. 10/02/1997, n. 33) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 1997".
 
----------------
+-------------
 
 AGGIORNAMENTO (13)
 
@@ -928,37 +534,37 @@ Il D.P.R. 4 settembre 1998, n. 355 ha disposto (con l'art. 8, comma 1, lettera e
 
 Parte di provvedimento in formato grafico
 
----------------
+-------------
 
 AGGIORNAMENTO (16)
 
 Il Decreto 23 dicembre 1998, ha disposro (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnicoamministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 1999".
 
----------------
+-------------
 
 AGGIORNAMENTO (22)
 
 Il Decreto 5 gennaio 2001, (in G.U. 1/2/2001, n. 26) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1, si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 2001".
 
----------------
+-------------
 
 AGGIORNAMENTO (24)
 
 Il D.P.R. 24 novembre 2001, n. 474 ha disposto (con l'art. 4, comma 1, lettera b)) che dalla data di entrata in vigore del medesimo D.P.R., sono abrogate le figure III 4/o, III 4/p, III 4/q e III 4/r degli allegati relativi al titolo III.
 
----------------
+-------------
 
 AGGIORNAMENTO (25)
 
 Il Decreto 7 gennaio 2003 (in G.U. 24/03/2003, n. 69), ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata a decorrere dal 1 gennaio 2003".
 
----------------
+-------------
 
 AGGIORNAMENTO (30)
 
 Il Decreto 29 dicembre 2004 (in G.U. 3/3/2005, n. 51) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata a decorrere dal 1° gennaio 2005".
 
----------------
+-------------
 
 AGGIORNAMENTO (33)
 
@@ -972,19 +578,19 @@ Parte di provvedimento in formato grafico
 
 Parte di provvedimento in formato grafico
 
----------------
+-------------
 
 AGGIORNAMENTO (35)
 
 Il Decreto 15 gennaio 2007 (in G.U. 19/03/2007, n. 65) ha dispostp (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei trasporti per le quali la domanda sia presentata successivamente alla pubblicazione del presente decreto nella Gazzetta Ufficiale della Repubblica italiana".
 
----------------
+-------------
 
 AGGIORNAMENTO (39)
 
 Il Decreto 23 aprile 2009 (in G.U. 22/09/2009, n. 220) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle Infrastrutture e dei Trasporti per le quali la domanda sia presentata successivamente al 31 dicembre 2009".
 
----------------
+-------------
 
 AGGIORNAMENTO (40)
 
@@ -1036,7 +642,7 @@ m) alla figura III 4/u Art. 258, nella didascalia, la parola: «VEICOLI» e' sos
 
 Ha inoltre disposto (con l'art. 8, comma 1) che "Le disposizioni di cui agli articoli da 2 a 7 entrano in vigore a decorrere dal novantesimo giorno successivo alla data di pubblicazione del presente decreto e, per effetto dell'articolo 11, comma 8, della legge 29 luglio 2010, n. 120, si applicano ai soli rimorchi immatricolati successivamente alla predetta data di entrata in vigore, fatta salva la facolta' di immatricolare nuovamente quelli gia' immessi in circolazione".
 
----------------
+-------------
 
 AGGIORNAMENTO (46)
 
@@ -1046,9 +652,9 @@ a) nella Tabella I.3, nella parte relativa agli assi tandem e quadrupli, tutte l
 
 Ha inoltre disposto (con l'art. 16, comma 1, lettera a)) che "All'allegato al Titolo II del decreto del Presidente della Repubblica 16 dicembre 1992, n. 495, sono apportate le seguenti modificazioni:
 
-a) nella didascalia delle figure II 87, II 181, II 330, II 332, II 333, II 335 e II 336 le parole: "pneumatici da neve" sono sostituite dalle seguenti: "pneumatici invernali"."
+a) nella didascalia delle figure II 87, II 181, II 330, II 332, II 333, II 335 e II 336 le parole: "pneumatici da neve" sono sostituite dalle seguenti: "pneumatici invernali"".
 
----------------
+-------------
 
 AGGIORNAMENTO (50)
 
