@@ -172,71 +172,1365 @@ A.2.5. Definizioni del potenziale ecologico massimo, buono e sufficiente dei cor
 
 Parte di provvedimento in formato grafico
 
-A.2.6 STATO CHIMICO
+((A.2.6 Stato chimico.
 
-Al fine di raggiungere o mantenere il buono stato chimico, le Regioni applicano per le sostanze dell'elenco di priorita', selezionate come indicato ai punti A.3.2.5 e A.3.3.4 gli standard di qualita' ambientali cosi' come riportati per le diverse matrici nelle tabelle 1A, 2A, 3A, del presente Allegato.
+Al fine di raggiungere o mantenere il buono stato chimico, le regioni e le province autonome applicano per le sostanze dell'elenco di priorita', selezionate come indicato ai paragrafi A.3.2.5 e A.3.3.4, gli standard di qualita' ambientali cosi' come riportati per le diverse matrici alle tabelle 1A e 2A del presente allegato.
 
 Le sostanze dell'elenco di priorita' sono: le sostanze prioritarie (P), le sostanze pericolose prioritarie (PP) e le rimanenti sostanze (E).
 
-Tali standard rappresentano, pertanto, le concentrazioni che identificano il buono stato chimico.
+Tali standard rappresentano le concentrazioni che identificano il buono stato chimico.
 
-Ai fini della classificazione delle acque superficiali il monitoraggio chimico viene eseguito nella matrice acquosa.
+Ai fini della classificazione delle acque superficiali il monitoraggio chimico viene eseguito nella colonna d'acqua e nel biota. A tal fine, entro il 22 marzo 2016, sulla base delle linee guida europee n. 25 - Chemical Monitoring of Sediment and Biota, n. 32 - Biota Monitoring e n. 33 - Analytical Methods for Biota Monitoring e' resa disponibile una linea guida italiana, predisposta dagli istituti scientifici nazionali di riferimento, con le informazioni pratiche, necessarie per l'utilizzo di taxa di biota alternativi ai fini della classificazione.
 
-Per le acque marino-costiere e di transizione, limitatamente alle sostanze di cui in tabella 2/A, la matrice su cui effettuare l'indagine e' individuata sulla base dei criteri riportati al successivo punto A.2.6.1.
+La linea guida riporta, inoltre, i riferimenti ai criteri fisico-chimici per valutare la concentrazione di piombo e nichel in base alla biodisponibilita' sito-specifica nelle acque interne.
 
-Analisi supplementari possono essere eseguite nel biota al fine di acquisire ulteriori elementi conoscitivi utili a determinare cause di degrado del corpo idrico e fenomeni di bioaccumulo. A tal proposito vengono definiti nella tabella 3/A standard di qualita' per mercurio, esaclorobenzene ed esaclorobutadiene.
+Le regioni e le province autonome possono utilizzare, limitatamente alle sostanze di cui alla tabella 2/A, la matrice sedimento al fine della classificazione dei corpi idrici marino-costieri e di transizione.
 
-Tab. 1/A Standard di qualita' nella colonna d'acqua per le sostanze dell'elenco di priorita'
+Tab. 1/A - Standard di qualita' ambientale nella colonna d'acqua e nel biota per le sostanze dell'elenco di priorita'.
 
-Parte di provvedimento in formato grafico
++====+==========+========+=======+======+======+======+======+=====+ |(1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | +====+==========+========+=======+======+======+======+======+=====+ | | | | | | | | | | | | | | | | | | |I- | | | | | | | | | |den- | | | | | | |SQA- | | |ti | | | | | | |CMA |SQA- | |fi- | | | | |SQA-MA |SQA-MA|(4) |CMA | |ca- | | | | |(2) |(2) |Acque |(4) | |zio- | | | | |Acque |Altre |su- |Altre | |ne- | | |Denomi- | |super- |acque |perfi-|acque | |so- | | |nazione | |ficiali|di |ciali |di |SQA |stan-| | |della so- |Numero |interne|super-|inter-|super-|Biota |za | | N. |stanza |CAS(1) |(3) |ficie |ne(3) |ficie |(12) |(15) |+----+----------+--------+-------+------+------+------+------+-----+
 
-A.2.6.1 Standard di qualita' dei sedimenti nei corpi idrici marino-costieri e di transizione
+| | |15972- | | | | | | |
 
-Entro 90 giorni dalla pubblicazione del presente decreto, le Regioni, che non abbiano gia' adempiuto nel corso del 2008 ad attuare programmi di monitoraggio conformemente alle disposizioni del presente Allegato e dell'Allegato 3 e loro modifiche ed integrazioni, provvedono in tal senso, garantendo in 2 mesi consecutivi 2 campionamenti nella colonna d'acqua ed uno nei sedimenti per le sostanze di cui alla tabella 2/A al fine di fornire elementi di supporto per la notifica alla Commissione europea, secondo la procedura prevista dalle norme comunitarie. In caso di non superamento per entrambe le matrici si prosegue, al fine della classificazione dello stato chimico limitatamente ai citati parametri, con un campionamento annuale sul sedimento.
+|(1) |Alacloro |60-8 |0,3 |0,3 |0,7 |0,7 | |P |
 
-Qualora gli esiti del monitoraggio evidenzino un superamento degli standard in una o piu' sostanze per entrambe le matrici o solo nei sedimenti, la Regione individua la matrice su cui effettuare la classificazione dello stato chimico, secondo le frequenze previste per le specifiche matrici.
++----+----------+--------+-------+------+------+------+------+-----+
 
-Nel caso in cui gli esiti del monitoraggio evidenzino un superamento per una o piu' sostanze solo per la colonna d'acqua, ai fini della classificazione, si effettua il monitoraggio nella colonna d'acqua, con cadenza mensile.
+|(2) |Antracene |120-12-7|0,1 |0,1 |0,1 |0,1 | |PP |
 
-Qualora il superamento avvenga nel sedimento e la classificazione sia eseguita sulla base dei dati di monitoraggio effettuato nella colonna d'acqua, le Regioni, ai fini del controllo delle alterazioni riscontrate, hanno comunque l'obbligo di effettuare un monitoraggio almeno annuale dei sedimenti che includa per almeno i primi 2 anni batterie di saggi biologici costituite da almeno tre specie-test, finalizzati ad evidenziare eventuali effetti ecotossicologici a breve e a lungo termine, nonche' ogni altra indagine ritenuta utile a valutare gli eventuali rischi per la salute umana associati al superamento riscontrato.
++----+----------+--------+-------+------+------+------+------+-----+
 
-Sulla base dei risultati di tale monitoraggio, le Regioni valutano la necessita' di continuare oltre i due anni le indagini integrative rispetto alle sole misure chimiche da condurre sul sedimento, l'opportunita' di riconsiderare la classificazione effettuata sulla base del monitoraggio nella colonna d'acqua e adottano le misure necessarie per la tutela del corpo idrico.
+| | |1912- | | | | | | |
 
-I saggi biologici sono eseguiti utilizzando protocolli metodologici normati o in corso di standardizzazione secondo le indicazioni UNI e con specie di organismi appartenenti ad almeno tre differenti livelli trofici (da scegliere tra decompositori/saprofiti, detritivori/filtratori, produttori primari, consumatori). I saggi di tossicita' possono essere applicati a diverse matrici naturali, secondo la seguente priorita': sedimento tal quale, acqua interstiziale, elutriato.
+|(3) |Atrazina |24-9 |0,6 |0,6 |2,0 |2,0 | |P |
 
-Nel caso di saggi di tossicita' acuta o a breve termine il campione viene considerato privo di tossicita' quando gli effetti di tutti i test sono come da Colonna A della Tabella 2.4 del "Manuale per la movimentazione dei sedimenti marini" ICRAM-APAT 2007, ovvero EC20 <=
++----+----------+--------+-------+------+------+------+------+-----+
 
-90%, oppure effetto massimo <= 15%, anche se statisticamente
+|(4) |Benzene |71-43-2 |10 |8 |50 |50 | |P |
 
-significativo.
++----+----------+--------+-------+------+------+------+------+-----+
 
-Nel caso di saggi di tossicita' cronica o a lungo termine il campione viene considerato privo di tossicita' quando gli effetti di tutti i test sono come da Colonna B della Tabella 2.4 del "Manuale per la movimentazione dei sedimenti marini" ICRAM-APAT 2007, ovvero EC20 <
+| |Difenil- | | | | | | | |
 
-90% e EC50 > 100%, oppure 15% < effetto massimo <= 30%, anche se
+| |eteri | | | | | | | |
 
-statisticamente significativo.
+| |bromu- |32534- | | | | | | |
 
-In alternativa e' possibile fare riferimento a criteri di ponderazione integrata in accordo con le indicazioni UNI.
+|(5) |rati (5) |81-9 | | |0,14 |0,014 |0,0085|PP |
 
-Nel caso in cui non siano note le cause del superamento e/o l'estensione dell'area interessata, la Regione e' tenuta ad effettuare un monitoraggio di indagine.
++----+----------+--------+-------+------+------+------+------+-----+
 
-I risultati del monitoraggio effettuato, compreso quello d'indagine e le misure di tutela adottate, sono riportate nei Piani di tutela e nei Piani di gestione.
+| | | |≤ 0,08 | |≤ 0,45|≤ 0,45| | |
 
-Parte di provvedimento in formato grafico
+| | | |(clas- | |(clas-|(clas-| | |
+
+| | | |se 1) | |se 1) |se 1) | | |
+
+| | | |0,08 | |0,45 |0,45 | | |
+
+| | | |(clas- | |(clas-|(clas-| | |
+
+| |Cadmio e | |se 2) | |se 2) |se 2) | | |
+
+| |composti | |0,09 | |0,6 |0,6 | | |
+
+| |(in fun- | |(clas- | |(clas-|(clas-| | |
+
+| |zione | |se 3) | |se 3) |se 3) | | |
+
+| |delle | |0,15 | |0,9 |0,9 | | |
+
+| |classi | |(clas- | |(clas-|(clas-| | |
+
+| |di du- | |se 4) | |se 4) |se 4) | | |
+
+| |rezza | |0,25 | |1,5 |1,5 | | |
+
+| |dell'a- |7440- |(clas- | |(clas-|(clas-| | |
+
+|(6) |cqua)(6) |43-9 |se 5) |0,2 |se 5) |se 5) | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| |Tetra- | | | |ap- |ap- | | |
+
+| |cloruro | | | |pli- |pli- | | |
+
+| (6 |di car- | | | |ca- |ca- | | |
+
+|bis)|bonio (7) |56-23-5 |12 |12 |bile |bile | |E |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Cloro- | | | | | | | |
+
+| |alcani |85535- | | | | | | |
+
+|(7) |C10-13 (8)|84-8 |0,4 |0,4 |1,4 |1,4 | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Clorfen- | | | | | | | |
+
+|(8) |vinfos |470-90-6|0,1 |0,1 |0,3 |0,3 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Clor- | | | | | | | |
+
+| |pirifos | | | | | | | |
+
+| |(Clor- | | | | | | | |
+
+| |pirifos |2921- | | | | | | |
+
+|(9) |etile) |88-2 |0,03 |0,03 |0,1 |0,1 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Anti- | | | | | | | |
+
+| |paras- | | | | | | | |
+
+| |sitari del| | | | | | | |
+
+| |ciclo- | | | | | | | |
+
+| |diene: | | | | | | | |
+
+| |Aldrin(7) | | | |non |non | | |
+
+| |Dieldrin |309-00-2| | |ap- |ap- | | |
+
+| |(7) |60-57-1 | | |pli- |pli- | | |
+
+| (9 |Endrin(7) |72-20-8 |Σ = |Σ = |ca- |ca- | | |
+
+|bis)|Isodrin(7)|465-73-6|0,01 |0,005 |bile |bile | |E |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | | | |50 | |
+
+| | | | | | | |μg/kg | |
+
+| | | | | | | |(pe- | |
+
+| | | | | | | |sci | |
+
+| | | | | | | |con | |
+
+| | | | | | | |meno | |
+
+| | | | | | | |5% | |
+
+| | | | | | | |gras- | |
+
+| | | | | | | |si) | |
+
+| | | | | | | |100 | |
+
+| | | | | | | |μg/kg | |
+
+| | | | | | | |p.f. | |
+
+| | | | | | | |(per i| |
+
+| | | | | | | |pe- | |
+
+| | | | | | | |sci | |
+
+| | | | | |non |non |con | |
+
+| | | | | |ap- |ap- |piu' | |
+
+| | |non ap- | | |pli- |pli- |del 5%| |
+
+| (9 |DDT totale|plica- | | |ca- |ca- |gras- | |
+
+|ter)|(7,9) |bile |0,025 |0,025 |bile |bile |si) |E |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| | | | | |pli- |pli- | | |
+
+| |para-para-| | | |ca- |ca- | | |
+
+| |DDT(7) |50-29-3 |0,01 |0,01 |bile |bile (| |E |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| |1,2-Di- | | | |pli- |pli- | | |
+
+| |cloro- | | | |ca- |ca- | | |
+
+|(10)|etano |107-06-2|10 |10 |bile |bile | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| | | | | |pli- |pli- | | |
+
+| |Dicloro- | | | |ca- |ca- | | |
+
+|(11)|metano |75-09-2 |20 |20 |bile |bile | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| |Di(2- | | | |ap- |ap- | | |
+
+| |etilesil) | | | |pli- |pli- | | |
+
+| |ftalato | | | |ca- |ca- | | |
+
+|(12)|(DEHP) |117-81-7|1,3 |1,3 |bile |bile | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+|(13)|Diuron |330-54-1|0,2 |0,2 |1,8 |1,8 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+|(14)|Endosulfan|115-29-7|0,005 |0,0005|0,01 |0,004 | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Fluoran- | | | | | | | |
+
+|(15)|tene |206-44-0|0,0063 |0,0063|0,12 |0,12 |30 |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Esacloro- | | | | | | | |
+
+|(16)|benzene |118-74-1|0,005 |0,002 |0,05 |0,05 |10 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Esacloro- | | | | | | | |
+
+|(17)|butadiene |87-68-3 |0,05 |0,02 |0,6 |0,6 |55 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Esacloro- | | | | | | | |
+
+|(18)|cicloesano|608-73-1|0,02 |0,002 |0,04 |0,02 | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Isopro- |34123- | | | | | | |
+
+|(19)|turon |59-6 |0,3 |0,3 |1,0 |1,0 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Piombo e |7439- | | | | | | |
+
+|(20)|composti |92-1 |1,2(13)|1,3 |14 |14 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Mercurio |7439- | | | | | | |
+
+|(21)|e composti|97-6 | | |0,07 |0,07 |20 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+|(22)|Naftalene |91-20-3 |2 |2 |130 |130 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Nichel e |7440- | | | | | | |
+
+|(23)|composti |02-0 |4(13) |8,6 |34 |34 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Nonil- | | | | | | | |
+
+| |fenoli | | | | | | | |
+
+| |(4-nonil- |84852- | | | | | | |
+
+|(24)|fenolo) |15-3 |0,3 |0,3 |2,0 |2,0 | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Ottil- | | | | | | | |
+
+| |fenoli ( | | | | | | | |
+
+| |(4-(1,1', | | | |non |non | | |
+
+| |3,3'- | | | |ap- |ap- | | |
+
+| |tetrame- | | | |pli- |pli- | | |
+
+| |tilbutil)-| | | |ca- |ca- | | |
+
+|(25)|fenolo) ) |140-66-9|0,1 |0,01 |bile |bile | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| |Penta- | | | |pli- |pli- | | |
+
+| |cloro- | | | |ca- |ca- | | |
+
+|(26)|benzene |608-93-5|0,007 |0,0007|bile |bile | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Penta- | | | | | | | |
+
+| |cloro- | | | | | | | |
+
+|(27)|fenolo |87-86-5 |0,4 |0,4 |1 |1 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Idrocar- | | | | | | | |
+
+| |buri poli-| | |non |non |non | | |
+
+| |ciclici | |non ap-|ap- |ap- |ap- | | |
+
+| |aroma- |non ap- |pli- |pli- |pli- |pli- | | |
+
+| |tici (IPA)|plica- |ca- |ca- |ca- |ca- | | |
+
+|(28)|(11) |bile |bile |bile |bile |bile | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Benzo(a)- | |1,7 |1,7 | | | | |
+
+| |pirene |50-32-8 |10(-4) |10(-4)|0,27 |0,027 |5 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Benzo(b)- | | |Cfr. | | |Cfr. | |
+
+| |fluoran- | |Cfr. |nota | | |nota | |
+
+| |tene |205-99-2|nota 11|11 |0,017 |0,017 |11 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Benzo(k)- | | |Cfr. | | |Cfr. | |
+
+| |fluoran- | |Cfr. |nota | | |nota | |
+
+| |tene |207-08-9|nota 11|11 |0,017 |0,017 |11 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Benzo | | |Cfr. | | |Cfr. | |
+
+| |(g,h,i)- | |Cfr. |nota |8,2 |8,2 |nota | |
+
+| |perilene |191-24-2|nota 11|11 |10(-3)|10(-4)|11 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| |Indeno | | |Cfr. |pli- |pli- |Cfr. | |
+
+| |(1,2,3-cd)| |Cfr. |nota |ca- |ca- |nota | |
+
+| |pirene |193-39-5|nota 11|11 |bile |bile |11 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+|(29)|Simazina |122-34-9|1 |1 |4 |4 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| |Tetra- | | | |pli- |pli- | | |
+
+|(29 |cloro- | | | |ca- |ca- | | |
+
+|bis)|etilene(7)|127-18-4|10 |10 |bile |bile | |E |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| | | | | |pli- |pli- | | |
+
+|(29 |Tricloro- | | | |ca- |ca- | | |
+
+|ter)|etilene(7)|79-01-6 |10 |10 |bile |bile | |E |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Tributil- | | | | | | | |
+
+| |stagno | | | | | | | |
+
+| |(composti)| | | | | | | |
+
+| |(tributil-| | | | | | | |
+
+| |stagno- |36643- | | | | | | |
+
+|(30)|catione) |28-4 |0,0002 |0,0002|0,0015|0,0015| |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| | | | | |pli- |pli- | | |
+
+| |Tricloro- |12002- | | |ca- |ca- | | |
+
+|(31)|benzeni |48-1 |0,4 |0,4 |bile |bile | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| | | | | |pli- |pli- | | |
+
+| |Tricloro- | | | |ca- |ca- | | |
+
+|(32)|metano |67-66-3 |2,5 |2,5 |bile |bile | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| | | | | |pli- |pli- | | |
+
+| |Tri- |1582- | | |ca- |ca- | | |
+
+|(33)|fluralin |09-8 |0,03 |0,03 |bile |bile | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | | | |non |non | | |
+
+| | | | | |ap- |ap- | | |
+
+| | | | | |pli- |pli- | | |
+
+| | | | | |ca- |ca- | | |
+
+| | | |1,3 |3,2 |bile |bile | | |
+
+|(34)|Dicofol |115-32-2|10(-3) |10(-5)|(10) |(10) |33 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Acido | | | | | | | |
+
+| |perfluo- | | | | | | | |
+
+| |rottan- | | | | | | | |
+
+| |solfo- | | | | | | | |
+
+| |nico e | | | | | | | |
+
+| |suoi sali |1763- |6,5 |1,3 | | | | |
+
+|(35)|(PFOS) |23-1 |10(-4) |10(-4)|36 |7,2 |9,1 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Chinos- |124495- | | | | | | |
+
+|(36)|sifen |18-7 |0,15 |0,015 |2,7 |0,54 | |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | |Cfr. la | | | | | | |
+
+| | |nota | | | | | | |
+
+| | |10 a | | | | | | |
+
+| | |pie' di | | | | | | |
+
+| | |pagina | | | | |Somma | |
+
+| | |del- | | | | |di | |
+
+| | |l'al- | | | | |PCDD+ | |
+
+| | |legato | | | | |PCDF+P| |
+
+| | |X del- | | | | |CB-DL | |
+
+| | |la di- | | |non |non |0,0065| |
+
+| |Diossine |ret- | | |ap- |ap- |μg.kg | |
+
+| |e composti|tiva | | |pli- |pli- |(-1) | |
+
+| |diossina- |2000/ | | |ca- |ca- |TEQ | |
+
+|(37)|simili |60/CE | | |bile |bile |(14) |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | |74070- | | | | | | |
+
+|(38)|Aclonifen |46-5 |0,12 |0,012 |0,12 |0,012 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | |42576- | | | | | | |
+
+|(39)|Bifenox |02-3 |0,012 |0,0012|0,04 |0,004 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | |28159- | | | | | | |
+
+|(40)|Cibutrina |98-0 |0,0025 |0,0025|0,016 |0,016 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Ciper- |52315- |8 |8 |6 |6 | | |
+
+|(41)|metrina |07-8 |10(-5) |10(-6)|10(-4)|10(-5)| |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | | |6 |6 |7 |7 | | |
+
+|(42)|Diclorvos |62-73-7 |10(-4) |10(-5)|10(-4)|10(-5)| |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| | |Cfr. la | | | | | | |
+
+| | |nota | | | | | | |
+
+| | |12 a | | | | | | |
+
+| | |pie' di | | | | | | |
+
+| | |pagina | | | | | | |
+
+| | |del- | | | | | | |
+
+| | |l'al- | | | | | | |
+
+| | |legato | | | | | | |
+
+| | |X della | | | | | | |
+
+| |Esabromo- |diret- | | | | | | |
+
+| |ciclo- |tiva | | | | | | |
+
+| |dodecano |2000/ | | | | | | |
+
+|(43)|(HBCDD) |60/CE |0,0016 |0,0008|0,5 |0,05 |167 |PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+| |Eptacloro | | | | | | | |
+
+| |ed |76-44-8/| | | | | | |
+
+| |eptacloro |1024- |2 |1 |3 |3 |6,7 | |
+
+|(44)|epossido |57-3 |10(-7) |10(-8)|10(-4)|10(-5)|10(-3)|PP |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+|(45)|Terbutrina|886-50-0|0,065 |0,0065|0,34 |0,034 | |P |
+
++----+----------+--------+-------+------+------+------+------+-----+
+
+Unita' di misura: [μg/l] per le colonne da (4) a (7); [μg/kg di peso umido] per la colonna (8).
+
+Note alla tabella 1/A:
+
+1 - CAS: Chemical Abstracts Service.
+
+2 - Questo parametro rappresenta lo SQA espresso come valore medio annuo (SQA-MA). Se non altrimenti specificato, si applica alla concentrazione totale di tutti gli isomeri.
+
+3 - Per acque superficiali interne si intendono i fiumi, i laghi e i corpi idrici artificiali o fortemente modificati.
+
+4 - Questo parametro rappresenta lo standard di qualita' ambientale espresso come concentrazione massima ammissibile (SQA-CMA). Quando compare la dicitura "non applicabile" riferita agli SQA-CMA, si ritiene che i valori SQA-MA tutelino dai picchi di inquinamento di breve termine, in scarichi continui, perche' sono sensibilmente inferiori ai valori derivati in base alla tossicita' acuta.
+
+5 - Per il gruppo di sostanze prioritarie "difenileteri bromurati" (voce n. 5), lo SQA ambientale si riferisce alla somma delle concentrazioni dei congeneri numeri 28, 47, 99, 100, 153 e 154.
+
+6 - Per il cadmio e composti (voce n. 6) i valori degli SQA variano in funzione della durezza dell'acqua classificata secondo le seguenti cinque categorie: classe 1: < 40 mg CaCO³/l, classe 2: da 40 a < 50
+
+mg CaCO³/l, classe 3: da 50 a < 100 mg CaCO³/l, classe 4: da 100 <
+
+200 mg CaCO³/l e classe 5: ≥ 200 mg CaCO³/l.
+
+7 - Questa sostanza non e' prioritaria, ma e' uno degli altri inquinanti in cui gli SQA sono identici a quelli fissati dalla normativa applicata prima del 13 gennaio 2009.
+
+8 - Per questo gruppo di sostanze non e' fornito alcun parametro indicativo. Il parametro o i parametri indicativi devono essere definiti con il metodo analitico.
+
+9 - Il DDT totale comprende la somma degli isomeri 1,1,1-tricloro 2,2 bis (p-clorofenil)etano (numero CAS 50-29-3; numero UE 200-024-3), 1,1,1-tricloro-2 (o-clorofenil)-2-(p-clorofenil)etano (numero CAS 789-02-6; numero UE 212-332-5), 1,1-dicloro-2,2 bis (p-clorofenil)etilene (numero CAS 72-55-9; numero UE 200-784-6) e 1,1-dicloro-2,2 bis (p-clorofenil)etano (numero CAS 72-54-8; numero UE 200-783-0).
+
+10 - Per queste sostanze non sono disponibili informazioni sufficienti per fissare un SQA-CMA.
+
+11 - Per il gruppo di sostanze prioritarie "idrocarburi policiclici aromatici" (IPA) (voce n. 28), lo SQA per il biota e il corrispondente SQA-AA in acqua si riferiscono alla concentrazione di benzo(a)pirene sulla cui tossicita' sono basati. Il benzo(a)pirene puo' essere considerato marcatore degli altri IPA, di conseguenza solo il benzo(a)pirene deve essere monitorato per raffronto con lo SQA per il biota o il corrispondente SQA-AA in acqua.
+
+12 - Se non altrimenti indicato, lo SQA per il biota e' riferito ai pesci. Si puo' monitorare un taxon del biota alternativo o un'altra matrice purche' lo SQA applicato garantisca un livello equivalente di protezione. Per le sostanze numeri 15 (Fluorantene) e 28 (IPA), lo SQA per il biota si riferisce ai crostacei ed ai molluschi. Ai fini della valutazione dello stato chimico, il monitoraggio di Fluorantene e di IPA nel pesce non e' opportuno. Per la sostanza numero 37 (Diossine e composti diossina-simili), lo SQA per il biota si riferisce al pesce, ai crostacei ed ai molluschi. Fare riferimento al punto 5.3 dell'allegato al regolamento (UE) n. 1259/2011 della Commissione del 2 dicembre 2011, che modifica il regolamento (CE) n. 1881/2006 per quanto riguarda i tenori massimi per le diossine, i PCB diossina-simili e per i PCB non diossina-simili nei prodotti alimentari (Gazzetta Ufficiale n. L 320 del 3 dicembre 2011).
+
+13 - Questi SQA si riferiscono alle concentrazioni biodisponibili delle sostanze.
+
+14 - PCDD: dibenzo-p-diossine policlorurate; PCDF: dibenzofurani policlorurati; PCB-DL: bifenili policlorurati diossina-simili; TEQ: equivalenti di tossicita' conformemente ai fattori di tossicita' equivalente del 2005 dell'Organizzazione mondiale della sanita'.
+
+15 - Le sostanze contraddistinte dalla lettera P e PP sono, rispettivamente, le sostanze prioritarie e quelle pericolose prioritarie individuate ai sensi della direttiva 2008/105/CE del Parlamento europeo e del Consiglio del 16 dicembre 2008, modificata dalla direttiva 2013/39/UE del Parlamento europeo e del Consiglio del 12 agosto 2013. Le sostanze contraddistinte dalla lettera E sono le sostanze incluse nell'elenco di priorita' individuate dalle "direttive figlie" della direttiva 76/464/CE.
+
+Tab. 2/A - Standard di qualita' ambientale nei sedimenti nei corpi idrici marino-costieri e di transizione.
+
++===================+===============================+===============+
+
+| NUMERO CAS | PARAMETRI | SQA-MA(1)(2) |
+
++===================+===============================+===============+
+
+| |Metalli |mg/kg s.s |
+
++-------------------+-------------------------------+---------------+
+
+|7440-43-9 |Cadmio |0,3 |
+
++-------------------+-------------------------------+---------------+
+
+|7439-97-6 |Mercurio |0,3 |
+
++-------------------+-------------------------------+---------------+
+
+|7439-92-1 |Piombo |30 |
+
++-------------------+-------------------------------+---------------+
+
+| |Organo metalli |μg/kg |
+
++-------------------+-------------------------------+---------------+
+
+| |Tributilstagno |5 |
+
++-------------------+-------------------------------+---------------+
+
+|Policiclici |Aromatici |μg/kg |
+
++-------------------+-------------------------------+---------------+
+
+|120-12-7 |Antracene |24 |
+
++-------------------+-------------------------------+---------------+
+
+|91-20-3 |Naftalene |35 |
+
++-------------------+-------------------------------+---------------+
+
+| | Pesticidi | |
+
++-------------------+-------------------------------+---------------+
+
+|309-00-2 |Aldrin |0,2 |
+
++-------------------+-------------------------------+---------------+
+
+|319-84-6 |Alfa esaclorocicloesano |0,2 |
+
++-------------------+-------------------------------+---------------+
+
+|319-85-7 |Beta esaclorocicloesano |0,2 |
+
++-------------------+-------------------------------+---------------+
+
+| |Gamma esaclorocicloesano | |
+
+|58-89-9 |lindano |0,2 |
+
++-------------------+-------------------------------+---------------+
+
+| |DDT(3) |1 |
+
++-------------------+-------------------------------+---------------+
+
+| |DDD(3) |0,8 |
+
++-------------------+-------------------------------+---------------+
+
+| |DDE(3) |1,8 |
+
++-------------------+-------------------------------+---------------+
+
+|60-57-1 |Dieldrin |0,2 |
+
++-------------------+-------------------------------+---------------+
+
+Note alla tabella 2/A:
+
+(1) Standard di qualita' ambientale espresso come valore medio annuo (SQA-MA). Se non altrimenti specificato, lo standard di qualita' ambientale si applica alla concentrazione totale di tutti gli isomeri.
+
+(2) In considerazione della complessita' della matrice sedimento e' ammesso, ai fini della classificazione del buono stato chimico, uno scostamento pari al 20% del valore riportato in tabella.
+
+(3) DDE, DDD, DDT: lo standard e' riferito alla somma degli isomeri 2,4 e 4,4 di ciascuna sostanza.
+
+Tab. 3/A - Standard di qualita' ambientale nei sedimenti nei corpi idrici marino-costieri e di transizione ai fini della selezione dei siti per l'analisi della tendenza.
+
++================+=======================================+==========+
+
+| NUMERO CAS | PARAMETRI | SQA-MA |
+
++================+=======================================+==========+
+
+| |Metalli |mg/kg s.s |
+
++----------------+---------------------------------------+----------+
+
+|7440-43-9 |Cadmio | 0,3 |
+
++----------------+---------------------------------------+----------+
+
+|7439-97-6 |Mercurio (1) | 0,3 |
+
++----------------+---------------------------------------+----------+
+
+|7439-92-1 |Piombo | 30 |
+
++----------------+---------------------------------------+----------+
+
+| |Organo metalli | µg/kg |
+
++----------------+---------------------------------------+----------+
+
+| |Tributilstagno | 5 |
+
++----------------+---------------------------------------+----------+
+
+| |Policiclici Aromatici (1) | µg/kg |
+
++----------------+---------------------------------------+----------+
+
+|50-32-8 |Benzo(a)pirene(1) | 30 |
+
++----------------+---------------------------------------+----------+
+
+|205-99-2 |Benzo(b)fluorantene(1) | 40 |
+
++----------------+---------------------------------------+----------+
+
+|207-08-9 |Benzo(k)fluorantene(1) | 20 |
+
++----------------+---------------------------------------+----------+
+
+|191-24-2 |Benzo(g,h,i) perilene(1) | 55 |
+
++----------------+---------------------------------------+----------+
+
+|193-39-5 |Indenopirene(1) | 70 |
+
++----------------+---------------------------------------+----------+
+
+|120-12-7 |Antracene | 24 |
+
++----------------+---------------------------------------+----------+
+
+|206-44-0 |Fluorantene (1) | 110 |
+
++----------------+---------------------------------------+----------+
+
+|91-20-3 |Naftalene | 35 |
+
++----------------+---------------------------------------+----------+
+
+| |Pesticidi | |
+
++----------------+---------------------------------------+----------+
+
+|309-00-2 |Aldrin | 0,2 |
+
++----------------+---------------------------------------+----------+
+
+|319-84-6 |Alfa esaclorocicloesano | 0,2 |
+
++----------------+---------------------------------------+----------+
+
+|319-85-7 |Beta esaclorocicloesano | 0,2 |
+
++----------------+---------------------------------------+----------+
+
+|58-89-9 |Gamma esaclorocicloesano lindano | 0,2 |
+
++----------------+---------------------------------------+----------+
+
+| |DDT(2) | 1 |
+
++----------------+---------------------------------------+----------+
+
+| |DDD(2) | 0,8 |
+
++----------------+---------------------------------------+----------+
+
+| |DDE(2) | 1,8 |
+
++----------------+---------------------------------------+----------+
+
+|60-57-1 |Dieldrin | 0,2 |
+
++----------------+---------------------------------------+----------+
+
+|118-74-1 |Esaclorobenzene(1) | 0,4 |
+
++----------------+---------------------------------------+----------+
+
+| |PCB e Diossine(1) | |
+
++----------------+---------------------------------------+----------+
+
+| |Sommat. T.E. PCDD,PCDF (3) (Diossine e | |
+
+| |Furani) e PCB diossina simili | 2 X 10-3 |
+
++----------------+---------------------------------------+----------+
+
+Note alla tabella 3/A:
+
+(1) Sostanze per cui e' definito uno SQA per il biota in tab. 1/A. (2) DDE, DDD, DDT: lo standard e' riferito alla somma degli isomeri 2,4 e 4,4 di ciascuna sostanza.
+
+(3) Elenco congeneri e relativi Fattori di tossicita' equivalenti (EPA, 1989) e elenco congeneri PCB diossina simili (WHO, 2005):
+
++=============================================+===========+
+
+| Congenere Policlorodibenzofurani | I-TEF |
+
++=============================================+===========+
+
+| 2,3,7,8 T4CDD | 1 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,7,8 P5CDD | 0,5 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,4,7,8 H6CDD | 0,1 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,6,7,8 H6CDD | 0,1 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,7,8,9 H6CDD | 0,1 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,4,6,7,8 H7CDD | 0,01 |
+
++---------------------------------------------+-----------+
+
+| OCDD | 0,001 |
+
++---------------------------------------------+-----------+
+
+| Policlorodibenzofurani | |
+
++---------------------------------------------+-----------+
+
+| 2,3,7,8 T4CDF | 0,1 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,7,8 P5CDF | 0,05 |
+
++---------------------------------------------+-----------+
+
+| 2,3,4,7,8 P5CDF | 0,5 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,4,7,8 H6CDF | 0,1 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,6,7,8 H6CDF | 0,1 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,7,8,9 H6CDF | 0,1 |
+
++---------------------------------------------+-----------+
+
+| 2,3,4,6,7,8 H6CDF | 0,1 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,4,6,7,8 H7CDF | 0,01 |
+
++---------------------------------------------+-----------+
+
+| 1,2,3,4,7,8,9 H7CDF | 0,01 |
+
++---------------------------------------------+-----------+
+
+| OCDF | 0,001 |
+
++---------------------------------------------+-----------+
+
++===================+===============+
+
+| Congenere PCB | |
+
+| Diossina simili | WHO TEF |
+
++===================+===============+
+
+| PCB 77 | 0,0001 |
+
++-------------------+---------------+
+
+| PCB 81 | 0,0003 |
+
++-------------------+---------------+
+
+| PCB 126 | 0,1 |
+
++-------------------+---------------+
+
+| PCB 169 | 0,03 |
+
++-------------------+---------------+
+
+| PCB 105 | 0,00003 |
+
++-------------------+---------------+
+
+| PCB 114 | 0,00003 |
+
++-------------------+---------------+
+
+| PCB 118 | 0,00003 |
+
++-------------------+---------------+
+
+| PCB 123 | 0,00003 |
+
++-------------------+---------------+
+
+| PCB 156 | 0,00003 |
+
++-------------------+---------------+
+
+| PCB 157 | 0,00003 |
+
++-------------------+---------------+
+
+| PCB 167 | 0,00003 |
+
++-------------------+---------------+
+
+| PCB 170 | 0,00003 |
+
++-------------------+---------------+
+
+| PCB 189 | 0,00003 |
+
++-------------------+---------------+
+
+))
+
+A.2.6.1 ((PARAGRAFO SOPPRESSO DAL D.LGS. 13 OTTOBRE 2015, N. 172))
 
 A.2.7. Standard di qualita' ambientale nella colonna d'acqua per alcune delle sostanze non appartenenti all'elenco di priorita'
 
 Nella tabella 1/B sono definiti standard di qualita' ambientale per alcune delle sostanze appartenenti alle famiglie di cui all'Allegato 8 del presente decreto legislativo. La selezione delle sostanze da monitorare e' riportata ai punti A.3.2.5 e A.3.3.4 del presente Allegato.
 
-Parte di provvedimento in formato grafico
+((Tab. 1/B.
 
-A.2.7.1 Standard di qualita' ambientale per altre sostanze, non appartenenti all'elenco di priorita', nei sedimenti per i corpi idrici marino-costieri e di transizione
++===+============+===========================+==========================
 
-Nella tabella 3/B sono riportati standard di qualita' ambientale per la matrice sedimenti per alcune delle sostanze diverse da quelle dell'elenco di priorita', appartenenti alle famiglie di cui all'Allegato 8 del presente decreto legislativo. In quest'ultimo caso il monitoraggio e' effettuato almeno 1 volta nell'arco di un anno. Se sono effettuati ulteriori campionamenti nel corso dell'anno la conformita' viene valutata sulla media dei campionamenti effettuati.
+| | CAS | Sostanza | SQA-MA(1) (μg/l) |
 
-Per le sostanze PCB, Diossine, Ipa Totali e cromo esavalente resta comunque l'obbligo del controllo nei sedimenti in considerazione del fatto che per dette sostanze non e' stato individuato lo standard nella colonna d'acqua.
++===+============+===========================+============+=========+
 
-Parte di provvedimento in formato grafico
+| | | | | Altre |
+
+| | | |Acque super-|acque di |
+
+| | | | ficiali | super- |
+
+| | | | interne(2) |ficie(3) |
+
++---+------------+---------------------------+------------+---------+
+
+|1 |7440-38-2 |Arsenico | 10 | 5 |
+
++---+------------+---------------------------+------------+---------+
+
+|2 |2642-71-9 |Azinfos etile | 0,01 | 0,01 |
+
++---+------------+---------------------------+------------+---------+
+
+|3 |86-50-0 |Azinfos metile | 0,01 | 0,01 |
+
++---+------------+---------------------------+------------+---------+
+
+|4 |25057-89-0 |Bentazone | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|5 |95-51-2 |2-Cloroanilina | 1 | 0,3 |
+
++---+------------+---------------------------+------------+---------+
+
+|6 |108-42-9 |3-Cloroanilina | 2 | 0,6 |
+
++---+------------+---------------------------+------------+---------+
+
+|7 |106-47-8 |4-Cloroanilina | 1 | 0,3 |
+
++---+------------+---------------------------+------------+---------+
+
+|8 |108-90-7 |Clorobenzene | 3 | 0,3 |
+
++---+------------+---------------------------+------------+---------+
+
+|9 |95-57-8 |2-Clorofenolo | 4 | 1 |
+
++---+------------+---------------------------+------------+---------+
+
+|10 |108-43-0 |3-Clorofenolo | 2 | 0,5 |
+
++---+------------+---------------------------+------------+---------+
+
+|11 |106-48-9 |4-Clorofenolo | 2 | 0,5 |
+
++---+------------+---------------------------+------------+---------+
+
+|12 |88-73-3 |1-Cloro-2-nitrobenzene | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|13 |121-73-3 |1-Cloro-3-nitrobenzene | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|14 |100-00-5 |1-Cloro-4-nitrobenzene | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|15 |- |Cloronitrotolueni(4) | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|16 |95-49-8 |2-Clorotoluene | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|17 |108-41-8 |3-Clorotoluene | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|18 |106-43-4 |4-Clorotoluene | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|19 |74440-47-3 |Cromo totale | 7 | 4 |
+
++---+------------+---------------------------+------------+---------+
+
+|20 |94-75-7 |2,4 D | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|21 |298-03-3 |Demeton | 0,1 | 0,1 |
+
++---+------------+---------------------------+------------+---------+
+
+|22 |95-76-1 |3,4-Dicloroanilina | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|23 |95-50-1 |1,2 Diclorobenzene | 2 | 0,5 |
+
++---+------------+---------------------------+------------+---------+
+
+|24 |541-73-1 |1,3 Diclorobenzene | 2 | 0,5 |
+
++---+------------+---------------------------+------------+---------+
+
+|25 |106-46-7 |1,4 Diclorobenzene | 2 | 0,5 |
+
++---+------------+---------------------------+------------+---------+
+
+|26 |120-83-2 |2,4-Diclorofenolo | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|27 |60-51-5 |Dimetoato | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|28 |122-14-5 |Fenitrotion | 0,01 | 0,01 |
+
++---+------------+---------------------------+------------+---------+
+
+|29 |55-38-9 |Fention | 0,01 | 0,01 |
+
++---+------------+---------------------------+------------+---------+
+
+|30 |330-55-2 |Linuron | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|31 |121-75-5 |Malation | 0,01 | 0,01 |
+
++---+------------+---------------------------+------------+---------+
+
+|32 |94-74-6 |MCPA | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|33 |93-65-2 |Mecoprop | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|34 |10265-92-6 |Metamidofos | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|35 |7786-34-7 |Mevinfos | 0,01 | 0,01 |
+
++---+------------+---------------------------+------------+---------+
+
+|36 |1113-02-6 |Ometoato | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|37 |301-12-2 |Ossidemeton-metile | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|38 |56-38-2 |Paration etile | 0,01 | 0,01 |
+
++---+------------+---------------------------+------------+---------+
+
+|39 |298-00-0 |Paration metile | 0,01 | 0,01 |
+
++---+------------+---------------------------+------------+---------+
+
+|40 |93-76-5 |2,4,5 T | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|41 |108-88-3 |Toluene | 5 | 1 |
+
++---+------------+---------------------------+------------+---------+
+
+|42 |71-55-6 |1,1,1 Tricloroetano | 10 | 2 |
+
++---+------------+---------------------------+------------+---------+
+
+|43 |95-95-4 |2,4,5-Triclorofenolo | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|44 |88-06-2 |2,4,6-Triclorofenolo | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+| | |Terbutilazina (incluso | | |
+
+|45 |5915-41-3 |metabolita) | 0,5 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+|46 |- |Composti del Trifenilstagno| 0,0002 | 0,0002 |
+
++---+------------+---------------------------+------------+---------+
+
+|47 |1330-20-7 |Xileni(5) | 5 | 1 |
+
++---+------------+---------------------------+------------+---------+
+
+|48 | |Pesticidi singoli(6) | 0,1 | 0,1 |
+
++---+------------+---------------------------+------------+---------+
+
+|49 | |Pesticidi totali(7) | 1 | 1 |
+
++---+------------+---------------------------+------------+---------+
+
+| | |Acido perfluorobutanoico | | |
+
+|50 |375-22-4 |(PFBA) (8) | 7 | 1,4 |
+
++---+------------+---------------------------+------------+---------+
+
+| | |Acido perfluoropentanoico | | |
+
+|51 |2706-90-3 |(PFPeA) (8) | 3 | 0,6 |
+
++---+------------+---------------------------+------------+---------+
+
+| | |Acido perfluoroesanoico | | |
+
+|52 |307-24-4 |(PFHxA) (8) | 1 | 0,2 |
+
++---+------------+---------------------------+------------+---------+
+
+| | |Acido | | |
+
+| | |perfluorobutansolfonico | | |
+
+|53 |375-73-5 |(PFBS) (8) | 3 | 0,6 |
+
++---+------------+---------------------------+------------+---------+
+
+| | |Acido perfluoroottanoico | | |
+
+|54 |335-67-1 |(PFOA) (8) | 0,1 | 0,02 |
+
++---+------------+---------------------------+------------+---------+
+
+Note alla tabella 1/B:
+
+(1) Standard di qualita' ambientale espresso come valore medio annuo (SQA-MA).
+
+(2) Per acque superficiali interne si intendono i fiumi, i laghi e i corpi idrici artificiali o fortemente modificati.
+
+(3) Per altre acque di superficie si intendono le acque marino-costiere e le acque di transizione.
+
+(4) Cloronitrotolueni: lo standard e' riferito al singolo isomero. (5) Xileni: lo standard di qualita' si riferisce ad ogni singolo isomero (orto-, meta- e para-xilene).
+
+(6) Per tutti i singoli pesticidi (inclusi i metaboliti) non presenti in questa tabella si applica il valore cautelativo di 0,1 µg/l. Tale valore, per le singole sostanze, potra' essere modificato sulla base di studi di letteratura scientifica nazionale e internazionale che ne giustifichino una variazione.
+
+(7) Per i pesticidi totali (la somma di tutti i singoli pesticidi individuati e quantificati nella procedura di monitoraggio compresi i metaboliti ed i prodotti di degradazione) si applica il valore di 1 μg/l, fatta eccezione per le risorse idriche destinate ad uso potabile, per le quali si applica il valore di 0,5 μg/l.
+
+(8) Per le sostanze perfluorurate 50, 51, 52, 53, 54 sono applicati i relativi SQA con effetto dal 22 dicembre 2018, al fine di concorrere al conseguimento di un buono stato ecologico entro il 22 dicembre 2027 ed impedire il deterioramento dello stato ecologico relativamente a tali sostanze. Le Autorita' di bacino, le regioni e le province autonome elaborano, a tal fine, entro il 22 dicembre 2018, un programma di monitoraggio supplementare e un programma preliminare di misure relative a tali sostanze e li trasmettono al Ministero dell'ambiente e della tutela del territorio e del mare ed al SINTAI per il successivo inoltro alla Commissione europea. Le Autorita' di bacino, le regioni e le province autonome elaborano, entro il 22 dicembre 2021, un programma di misure definitivo, ai sensi dell'articolo 116, che e' attuato e reso operativo entro e non oltre il 22 dicembre 2024. Qualora, invece, gli esiti di monitoraggi pregressi, anche condotti a scopo di studio, abbiano gia' evidenziato la presenza di tali sostanze in concentrazioni superiori agli SQA di cui alla tabella 1/B, le Autorita' di bacino, le regioni e le province autonome elaborano e riportano nei piani di gestione, entro il 22 dicembre 2015, i programmi di monitoraggio ed un programma preliminare di misure relative a tali sostanze, immediatamente operativi.))
+
+Per le risorse idriche destinate ad uso potabile sono anche controllate le sostanze di seguito riportate con i relativi standard di qualita' ambientale riportati in tab. 2/B. Per tali risorse idriche, inoltre, si applicano gli standard di qualita' fissati dal decreto legislativo 2 febbraio 2008, 31 nei casi in cui essi risultino piu' restrittivi dei valori individuati nelle tabelle 1/A e 1/B.
+
+Tab. 2/B
+
+Sostanza
+
+SQA-MA (μg/l)
+
+Antimonio
+
+5
+
+Boro
+
+1 (mg/l)
+
+Cianuro
+
+50
+
+Fluoruri
+
+1,5 (mg/l)
+
+Nitrato (NO₃)(1)
+
+50 (mg/l)
+
+Nitrito (NO₂)
+
+0,5 (mg/l)
+
+Selenio
+
+10
+
+Cloruro di vinile
+
+0,5
+
+Vanadio
+
+50
+
+(1) E' da soddisfare la condizione: (nitrato)/50+(nitrito)/0,5(0.1) <_1 ove le parentesi esprimono la concentrazione in mg/l per il
+
+nitrato e il nitrito e il valore di 0,1 mg/l per i nitriti sia rispettato nelle acque provenienti da impianti di trattamento.
+
+((A.2.7.1 - Standard di qualita' ambientale per altre sostanze, non appartenenti all'elenco di priorita', nei sedimenti per i corpi idrici marino-costieri e di transizione.
+
+Nella tabella 3/B sono riportati standard di qualita' ambientale per la matrice sedimenti per alcune sostanze diverse da quelle dell'elenco di priorita', appartenenti alle famiglie di cui all'allegato 8. Tali standard di qualita' ambientale possono essere utilizzati al fine di acquisire ulteriori elementi conoscitivi utili per il monitoraggio di indagine.
+
+Tabella 3/B:
+
++=====================+=======+==================+==================+
+
+| NUMERO CAS | | PARAMETRI | SQA-MA(1) |
+
++=====================+=======+==================+==================+
+
+| | |Metalli | mg/kg s.s |
+
++---------------------+-------+------------------+------------------+
+
+|7440-38-2 | |Arsenico | 12 |
+
++---------------------+-------+------------------+------------------+
+
+|7440-47-3 | |Cromo totale | 50 |
+
++---------------------+-------+------------------+------------------+
+
+| | |Cromo VI | 2 |
+
++---------------------+-------+------------------+------------------+
+
+| | |PCB | µg/kg s.s. |
+
++---------------------+-------+------------------+------------------+
+
+| | |PCB totali (2) | 8 |
+
++---------------------+-------+------------------+------------------+
+
+Note alla tabella 3/B:
+
+(1) Standard di qualita' ambientale espresso come valore medio annuo (SQA-MA).
+
+(2) PCB totali, lo standard e' riferito alla sommatoria dei seguenti cogeneri: PCB 28, PCB 52, PCB 77, PCB 81, PCB 101, PCB 118, PCB 126, PCB 128, PCB 138, PCB 153, PCB 156, PCB 169, PCB 180.))
 
 A.2.8. Applicazione degli standard di qualita' ambientale per la valutazione dello stato chimico ed ecologico
 
@@ -273,6 +1567,8 @@ Tali metodi sono tratti da raccolte di metodi standardizzati pubblicati a livell
 17 Per le sostanze inquinanti per cui allo stato attuale non esistono metodiche analitiche standardizzate a livello nazionale e internazionale, si applicano le migliori tecniche disponibili a costi sostenibili I metodi utilizzati, basati su queste tecniche, presentano prestazioni minime pari a quelle elencate nel punto 12 validati in accordo con la norma UNI/ ISO/EN 17025.
 
 18 I risultati delle attivita' di monitoraggio pregresse, per le sostanze inquinanti di cui al punto 17, sono utilizzati a titolo conoscitivo in attesa della definizione di protocolli analitici, che saranno resi disponibili da CNR-IRSA, ISPRA e ISS. Fino all'adeguamento di tali metodi, lo standard si identifica con il limite di quantificazione dei metodi utilizzati che rispondono ai riportati al punto 17.
+
+((85))
 
 A.3. Monitoraggio dello stato ecologico e chimico delle acque superficiali
 
@@ -526,7 +1822,7 @@ A.3.5 Frequenze
 
 Il monitoraggio di sorveglianza e' effettuato, per almeno 1 anno ogni sei anni (periodo di validita' di un piano di gestione del bacino idrografico), salvo l'eccezione della rete nucleo che e' controllata ogni tre anni. Il ciclo del monitoraggio operativo varia invece in funzione degli elementi di qualita' presi in considerazione cosi' come indicato nelle note delle seguenti tabelle 3.6 e 3.7.
 
-Nelle suddette tabelle sono riportate le frequenze di campionamento nell'anno di monitoraggio di sorveglianza e operativo, per fiumi e laghi e per acque di transizione e marino-costiere. Nell'ambito del monitoraggio operativo e' possibile ridurre le frequenze di campionamento solo se giustificabili sulla base di conoscenze tecniche e indagini di esperti. Queste ultime, riportate in apposite relazioni tecniche, sono inserite nel piano di gestione e nel piano di tutela delle acque.
+Nelle suddette tabelle sono riportate le frequenze di campionamento nell'anno di monitoraggio di sorveglianza e operativo, per fiumi e laghi e per acque di transizione e marino-costiere. Nell'ambito del monitoraggio operativo e' possibile ridurre le frequenze di campionamento solo se giustificabili sulla base di conoscenze tecniche e indagini di esperti. Queste ultime, riportate in apposite relazioni tecniche, sono inserite nel piano di gestione e nel piano di tutela delle acque ((La frequenza del monitoraggio delle sostanze PBT ubiquitarie di cui alla tabella 1/A, paragrafo A.2.6 dell'allegato 1 alla parte terza, recanti il numero 5, 21, 28, 30, 35, 37, 43 e 44, puo' essere ridotta, purche' tale monitoraggio sia rappresentativo e sia disponibile un riferimento statisticamente valido per la presenza di tali sostanze nel corpo idrico. Nei piani di gestione vengono inserite le informazioni sulla riduzione delle frequenze del monitoraggio.)).
 
 Nella progettazione dei programmi di monitoraggio si tiene conto della variabilita' temporale e spaziale degli elementi di qualita' biologici e dei relativi parametri indicativi. Quelli molto variabili possono richiedere una frequenza di campionamento maggiore rispetto a quella riportata nelle tabelle 3.6 e 3.7. Puo' essere inoltre previsto anche un programma di campionamento mirato per raccogliere dati in un limitato ma ben definito periodo durante il quale si ha una maggiore variabilita'.
 
@@ -542,6 +1838,8 @@ Tab. 3.7. Monitoraggio di sorveglianza e operativo. Frequenze di campionamento n
 
 Parte di provvedimento in formato grafico
 
+((85))
+
 A.3.6. Monitoraggio d'indagine
 
 Il monitoraggio d'indagine e' richiesto in casi specifici e piu' precisamente:
@@ -556,13 +1854,13 @@ I risultati del monitoraggio costituiscono la base per l'elaborazione di un prog
 
 Tale tipo di monitoraggio puo' essere piu' intensivo sia in termini di frequenze di campionamento che di numero di corpi idrici o parti di essi.
 
-Rientrano nei monitoraggi di indagine gli eventuali controlli investigativi per situazioni di allarme o a scopo preventivo per la valutazione del rischio sanitario e l'informazione al pubblico oppure i monitoraggi di indagine per la redazione di autorizzazioni preventive (es. prelievi di acqua o scarichi). Questo tipo di monitoraggio puo' essere considerato come parte dei programmi di misure richiesti dall'art. 116 del presente decreto legislativo e puo' includere misurazioni in continuo di alcuni prodotti chimici e/o l'utilizzo di determinandi biologici anche se non previsti dal regolamento per quella categoria di corpo idrico. L'Autorita' competente al monitoraggio definisce gli elementi (es. ulteriori indagini su sedimenti e biota, raccolta ed elaborazione di dati sul regime di flusso, morfologia ed uso del suolo, selezione di sostanze inquinanti non rilevate precedentemente ecc.) e i metodi (ad es. misure ecotossicologiche, biomarker, tecniche di remote sensing) piu' appropriati per lo studio da realizzare sulla base delle caratteristiche e problematiche dell'area interessata.
+Rientrano nei monitoraggi di indagine gli eventuali controlli investigativi per situazioni di allarme o a scopo preventivo per la valutazione del rischio sanitario e l'informazione al pubblico oppure i monitoraggi di indagine per la redazione di autorizzazioni preventive (es. prelievi di acqua o scarichi). Questo tipo di monitoraggio puo' essere considerato come parte dei programmi di misure richiesti dall'art. 116 del presente decreto legislativo e puo' includere misurazioni in continuo di alcuni prodotti chimici e/o l'utilizzo di determinandi biologici anche se non previsti dal regolamento per quella categoria di corpo idrico. L'Autorita' competente al monitoraggio definisce gli elementi (es. ulteriori indagini su sedimenti e biota, raccolta ed elaborazione di dati sul regime di flusso, morfologia ed uso del suolo, selezione di sostanze inquinanti non rilevate precedentemente ecc.) e i metodi (ad es. misure ecotossicologiche, biomarker, tecniche di remote sensing) piu' appropriati per lo studio da realizzare sulla base delle caratteristiche e problematiche dell'area interessata. ((Eventuali saggi biologici sono eseguiti utilizzando protocolli metodologici normati o in corso di standardizzazione secondo le indicazioni UNI.))
 
 Il monitoraggio d'indagine non e' usato per classificare direttamente, ma contribuisce a determinare la rete operativa di monitoraggio. Pur tuttavia i dati che derivano da tale tipo di monitoraggio possono essere utilizzati per la classificazione qualora forniscano informazioni integrative necessarie a un quadro conoscitivo piu' di dettaglio.
 
 A.3.7. Aree protette
 
-Per le aree protette, i programmi di monitoraggio tengono conto di quanto gia' riportato al punto A.3.1.1 del presente Allegato. I programmi di monitoraggio esistenti ai fini del controllo delle acque per la vita dei pesci e dei molluschi di cui all'articolo 79 del presente decreto legislativo costituiscono ((...)) parte integrante del monitoraggio di cui dal presente Allegato.
+Per le aree protette, i programmi di monitoraggio tengono conto di quanto gia' riportato al punto A.3.1.1 del presente Allegato. I programmi di monitoraggio esistenti ai fini del controllo delle acque per la vita dei pesci e dei molluschi di cui all'articolo 79 del presente decreto legislativo costituiscono parte integrante del monitoraggio di cui dal presente Allegato.
 
 A.3.8. Acque utilizzate per l'estrazione di acqua potabile
 
@@ -946,7 +2244,7 @@ Si sottolinea che, in considerazione della diversa sensibilita' degli EQB ai var
 
 ISPRA predispone un manuale per la raccolta dei metodi di classificazione gia' elaborati, ciascuno per la propria competenza, dall'Istituto Superiore per la Protezione e la Ricerca Ambientale (ISPRA), dall'Istituto di Ricerca sulle Acque del Consiglio Nazionale delle Ricerche (CNR-IRSA), dall'Istituto per lo Studio degli Ecosistemi del Consiglio Nazionale delle Ricerche (CNR-ISE), dall'Istituto Superiore di Sanita', dall'Agenzia nazionale per le Nuove tecnologie, l'Energia e lo Sviluppo economico sostenibile (ENEA), dall'ARPA Lombardia e dall'Ispettorato Generale del Corpo Forestale dello Stato (CFS). Il Ministero dell'ambiente e della tutela del territorio e del mare, avvalendosi degli Istituti e delle altre Amministrazioni su riportati, avvia un'attivita' di coordinamento con le Regioni, le Province autonome di Trento e Bolzano, le ARPA e le APPA al fine della validazione dei metodi di classificazione indicati alla presente lettera A4 e per l'integrazione dei metodi non ancora definiti.
 
-A. 4.1 Corsi d'acqua
+A.4.1 Corsi d'acqua
 
 Fermo restando le disposizioni di cui alla lettera A.1 del punto 2 del presente allegato, sono riportati, ai fini della classificazione dello stato ecologico dei corpi idrici fluviali, le metriche e/o gli indici da utilizzare per i seguenti elementi di qualita' biologica:
 
@@ -2048,9 +3346,9 @@ Si ammette un utilizzo antropico incidente per un 5% in piu' rispetto alle condi
 
 Buono
 
-Si ammette un utilizzo per un 10% in piu' rispetto alle condizioni di riferimento
+Si ammette un utilizzo antropico incidente per un 10% in piu' rispetto alle condizioni di riferimento
 
-10% < Δ H ≤ 15%/giorno su 15-20 gg consecutivi, precedenti l'abbassamento) 25 ≤ ΔH < 30 cm/giorno (abbassamento sotto il livello medio pluriennale)
+10% < Δ H ≤ 15%/giorno profondita' media (calcolata su 15-20 gg consecutivi, precedenti l'abbassamento) 25 ≤ ΔH < 30 cm/giorno (abbassamento sotto il livello medio pluriennale)
 
 (*)ΔH <= 5%/giorno profondita' media (calcolata su 15-20 gg
 
