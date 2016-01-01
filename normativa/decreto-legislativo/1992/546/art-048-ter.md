@@ -1,0 +1,23 @@
+Art. 48-ter.
+
+(( (Definizione e pagamento delle somme dovute).))
+
+((
+
+1.
+
+Le sanzioni amministrative si applicano nella misura del quaranta per cento del minimo previsto dalla legge, in caso di perfezionamento della conciliazione nel corso del primo grado di giudizio e nella misura del cinquanta per cento del minimo previsto dalla legge, in caso di perfezionamento nel corso del secondo grado di giudizio.
+
+2.
+
+Il versamento delle somme dovute ovvero, in caso di rateizzazione, della prima rata deve essere effettuato entro venti giorni dalla data di sottoscrizione dell'accordo conciliativo di cui all'articolo 48 o di redazione del processo verbale di cui all'articolo 48-bis.
+
+3.
+
+In caso di mancato pagamento delle somme dovute o di una delle rate, compresa la prima, entro il termine di pagamento della rata successiva, il competente ufficio provvede all'iscrizione a ruolo delle residue somme dovute a titolo di imposta, interessi e sanzioni, nonche' della sanzione di cui all'articolo 13 del decreto legislativo 18 dicembre 1997, n. 471, aumentata della meta' e applicata sul residuo importo dovuto a titolo di imposta.
+
+4.
+
+Per il versamento rateale delle somme dovute si applicano, in quanto compatibili, le disposizioni previste per l'accertamento con adesione dall'articolo 8 del decreto legislativo 19 giugno 1997, n. 218.
+
+))

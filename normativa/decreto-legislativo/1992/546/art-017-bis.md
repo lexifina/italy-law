@@ -1,52 +1,48 @@
 Art. 17-bis.
 
-(Il reclamo e la mediazione)
+(( (Il reclamo e la mediazione).))
+
+((
 
 1.
 
-Per le controversie di valore non superiore a ventimila euro, relative ad atti emessi dall'Agenzia delle entrate, chi intende proporre ricorso e' tenuto preliminarmente a presentare reclamo secondo le disposizioni seguenti ed e' esclusa la conciliazione giudiziale di cui all'articolo 48.
+Per le controversie di valore non superiore a ventimila euro, il ricorso produce anche gli effetti di un reclamo e puo' contenere una proposta di mediazione con rideterminazione dell'ammontare della pretesa. Il valore di cui al periodo precedente e' determinato secondo le disposizioni di cui all'articolo 12, comma 2. Le controversie di valore indeterminabile non sono reclamabili, ad eccezione di quelle di cui all'articolo 2, comma 2, primo periodo.
 
 2.
 
-La presentazione del reclamo e' condizione di procedibilita' del ricorso. In caso di deposito del ricorso prima del decorso del termine di novanta giorni di cui al comma 9, l'Agenzia delle entrate, in sede di rituale costituzione in giudizio, puo' eccepire l'improcedibilita' del ricorso e il presidente, se rileva l'improcedibilita', rinvia la trattazione per consentire la mediazione. (41) ((42))
+Il ricorso non e' procedibile fino alla scadenza del termine di novanta giorni dalla data di notifica, entro il quale deve essere conclusa la procedura di cui al presente articolo. Si applica la sospensione dei termini processuali nel periodo feriale.
 
 3.
 
-Il valore di cui al comma 1 e' determinato secondo le disposizioni di cui al comma 5 dell'articolo 12.
+Il termine per la costituzione in giudizio del ricorrente decorre dalla scadenza del termine di cui al comma 2. Se la Commissione rileva che la costituzione e' avvenuta in data anteriore rinvia la trattazione della causa per consentire l'esame del reclamo.
 
 4.
 
-Il presente articolo non si applica alle controversie di cui all'articolo 47-bis.
+Le Agenzie delle entrate, delle dogane e dei monopoli di cui al decreto legislativo 30 luglio 1999, n. 300, provvedono all'esame del reclamo e della proposta di mediazione mediante apposite strutture diverse ed autonome da quelle che curano l'istruttoria degli atti reclamabili. Per gli altri enti impositori la disposizione di cui al periodo precedente si applica compatibilmente con la propria struttura organizzativa.
 
 5.
 
-Il reclamo va presentato alla Direzione provinciale o alla Direzione regionale che ha emanato l'atto, le quali provvedono attraverso apposite strutture diverse ed autonome da quelle che curano l'istruttoria degli atti reclamabili.
+L'organo destinatario, se non intende accogliere il reclamo o l'eventuale proposta di mediazione, formula d'ufficio una propria proposta avuto riguardo all'eventuale incertezza delle questioni controverse, al grado di sostenibilita' della pretesa e al principio di economicita' dell'azione amministrativa. L'esito del procedimento rileva anche per i contributi previdenziali e assistenziali la cui base imponibile e' riconducibile a quella delle imposte sui redditi.
 
 6.
 
-Per il procedimento si applicano le disposizioni di cui agli articoli 12,18, 19, 20, 21 e al comma 4 dell'articolo 22, in quanto compatibili.
+Nelle controversie aventi ad oggetto un atto impositivo o di riscossione, la mediazione si perfeziona con il versamento, entro il termine di venti giorni dalla data di sottoscrizione dell'accordo tra le parti, delle somme dovute ovvero della prima rata. Per il versamento delle somme dovute si applicano le disposizioni, anche sanzionatorie, previste per l'accertamento con adesione dall'articolo 8 del decreto legislativo 19 giugno 1997, n. 218. Nelle controversie aventi per oggetto la restituzione di somme la mediazione si perfeziona con la sottoscrizione di un accordo nel quale sono indicate le somme dovute con i termini e le modalita' di pagamento.
+
+L'accordo costituisce titolo per il pagamento delle somme dovute al contribuente.
 
 7.
 
-Il reclamo puo' contenere una motivata proposta di mediazione, completa della rideterminazione dell'ammontare della pretesa.
+Le sanzioni amministrative si applicano nella misura del trentacinque per cento del minimo previsto dalla legge. Sulle somme dovute a titolo di contributi previdenziali e assistenziali non si applicano sanzioni e interessi.
 
 8.
 
-L'organo destinatario, se non intende accogliere il reclamo volto all'annullamento totale o parziale dell'atto, ne' l'eventuale proposta di mediazione, formula d'ufficio una proposta di mediazione avuto riguardo all'eventuale incertezza delle questioni controverse, al grado di sostenibilita' della pretesa e al principio di economicita' dell'azione amministrativa. L'esito del procedimento rileva anche per i contributi previdenziali e assistenziali la cui base imponibile e' riconducibile a quella delle imposte sui redditi.
-
-Sulle somme dovute a titolo di contributi previdenziali e assistenziali non si applicano sanzioni e interessi. Si applicano le disposizioni dell'articolo 48, in quanto compatibili. (41)
+La riscossione e il pagamento delle somme dovute in base all'atto oggetto di reclamo sono sospesi fino alla scadenza del termine di cui al comma 2, fermo restando che in caso di mancato perfezionamento della mediazione sono dovuti gli interessi previsti dalle singole leggi d'imposta.
 
 9.
 
-Decorsi novanta giorni senza che sia stato notificato l'accoglimento del reclamo o senza che sia stata conclusa la mediazione, il reclamo produce gli effetti del ricorso. I termini di cui agli articoli 22 e 23 decorrono dalla predetta data. Ai fini del computo del termine di novanta giorni, si applicano le disposizioni sui termini processuali. (41)
+Le disposizioni di cui al presente articolo si applicano, in quanto compatibili, anche agli agenti della riscossione ed ai soggetti iscritti nell'albo di cui all'articolo 53 del decreto legislativo 15 dicembre 1997, n. 446.
 
-9-bis.
-
-La riscossione e il pagamento delle somme dovute in base all'atto oggetto di reclamo sono sospesi fino alla data dalla quale decorre il termine di cui all'articolo 22, fermo restando che in assenza di mediazione sono dovuti gli interessi previsti dalle singole leggi d'imposta. La sospensione non si applica nel caso di improcedibilita' di cui al comma 2. (41)
-
-10.
-
-Nelle controversie di cui al comma 1 la parte soccombente e' condannata a rimborsare, in aggiunta alle spese di giudizio, una somma pari al 50 per cento delle spese di giudizio a titolo di rimborso delle spese del procedimento disciplinato dal presente articolo. Nelle medesime controversie, fuori dei casi di soccombenza reciproca, la commissione tributaria, puo' compensare parzialmente o per intero le spese tra le parti solo se ricorrono giusti motivi, esplicitamente indicati nella motivazione, che hanno indotto la parte soccombente a disattendere la proposta di mediazione. (31)
+10. Il presente articolo non si applica alle controversie di cui all'articolo 47-bis.))
 
 -------------
 
