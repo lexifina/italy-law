@@ -1,8 +1,8 @@
 Allegato A
 
-((Integrativo della disciplina di cui agli)) artt. 63, comma 1;
+Integrativo della disciplina di cui agli artt. 63, comma 1;
 
-74, commi 1 e 3; 75, comma 3, lettera a)
+74, commi 1 e 3; ((...))
 
 A. Categorie di beni:
 
@@ -38,13 +38,13 @@ c) collezioni archeologiche.
 
 13. a) Collezioni ed esemplari provenienti da collezioni di zoologia, botanica, mineralogia, anatomia.
 
-((b) Collezioni aventi interesse storico, paleontologico, etnografico o numismatico.))
+b) Collezioni aventi interesse storico, paleontologico, etnografico o numismatico.
 
 14. Mezzi di trasporto aventi piu' di settantacinque anni.
 
 15. Altri oggetti di antiquariato non contemplati dalle categorie da 1 a 14, aventi piu' di cinquanta anni.
 
-((PERIODO SOPPRESSO DALLA D.LGS. 24 MARZO 2006, N. 156)).
+PERIODO SOPPRESSO DALLA D.LGS. 24 MARZO 2006, N. 156.
 
 B. Valori applicabili alle categorie indicate nella lettera A (in euro):
 
