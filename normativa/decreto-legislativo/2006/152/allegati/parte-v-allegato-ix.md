@@ -62,11 +62,9 @@ r) viscosita': la proprieta' dei fluidi di opporsi al moto relativo delle loro p
 
 Camino e collettore dovranno essere dimensionati secondo la regola dell'arte.
 
-2.7. Oli impianti installati o che hanno subito una modifica relativa ai camini successivamente all'entrata in vigore della parte quinta del presente decreto devono essere dotati di camini realizzati con prodotti ((idonei all'uso in conformita' ai seguenti requisiti: .
+2.7. Oli impianti installati o che hanno subito una modifica relativa ai camini successivamente all'entrata in vigore della parte quinta del presente decreto devono essere dotati di camini realizzati con prodotti idonei all'uso in conformita' ai seguenti requisiti:
 
-. .))
-
-- ((essere realizzati con materiali aventi caratteristiche di incombustibilita', in conformita' alle disposizioni nazionali di recepimento del sistema di classificazione europea di reazione al fuoco dei prodotti da costruzione));
+- essere realizzati con materiali aventi caratteristiche di incombustibilita', in conformita' alle disposizioni nazionali di recepimento del sistema di classificazione europea di reazione al fuoco dei prodotti da costruzione;
 
 - avere andamento verticale e il piu' breve e diretto possibile tra l'apparecchio e la quota di sbocco;
 
@@ -142,6 +140,8 @@ E' ammesso che il rivestimento coibente venga omesso in corrispondenza dei giunt
 
 5.3. Tutti gli apparecchi indicatori, ripetitori e registratori delle misure devono essere installati in maniera stabile e devono essere tarati.
 
+((88))
+
 Parte III
 
 Valori di emissione
@@ -209,3 +209,9 @@ Metodi di campionamento, analisi e valutazione delle emissioni
 3. Per la determinazione delle concentrazioni di ossidi di azoto, monossido di carbonio, ossidi di zolfo e carbonio organico totale, e' consentito anche l'utilizzo di strumenti di misura di tipo elettrochimico.
 
 4. Per gli impianti di cui alla sezione II o alla sezione III, in esercizio alla data di entrata in vigore del presente decreto, possono essere utilizzati i metodi in uso ai sensi della normativa previgente.
+
+--------------
+
+AGGIORNAMENTO (88)
+
+La L. 28 dicembre 2015, n. 221 ha disposto (con l'art. 73, comma 1) che "Le disposizioni in materia di requisiti tecnici e costruttivi degli impianti termici civili, di cui alla parte II dell'allegato IX alla parte quinta del decreto legislativo 3 aprile 2006, n. 152, e successive modificazioni, non si applicano agli impianti alimentati da gas combustibili rientranti nel campo di applicazione della norma UNI 11528, fatta eccezione per quelle di cui al numero 5, «Apparecchi indicatori»".

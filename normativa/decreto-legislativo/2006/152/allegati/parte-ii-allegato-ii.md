@@ -32,7 +32,7 @@ Progetti di competenza statale
 
 4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri".
 
-4-bis) Elettrodotti aerei per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri, facenti parte della rete elettrica di trasmissione nazionale;
+4-bis) Elettrodotti aerei per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km ((...)); ((88))
 
 4-ter) Elettrodotti aerei esterni per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 Km, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20.
 
@@ -106,7 +106,7 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 - per la fabbricazione di fertilizzanti a base di fosforo, azoto, potassio (fertilizzanti semplici o composti) con capacita' produttiva complessiva annua superiore a 300 milioni di chilogrammi (intesa come somma delle capacita' produttive relative ai singoli composti elencati nella presente classe di prodotto).
 
-7) Prospezione, ricerca e coltivazione di idrocarburi ((sulla terraferma e)) in mare.
+7) Prospezione, ricerca e coltivazione di idrocarburi sulla terraferma e in mare.
 
 7-bis) Impianti eolici per la produzione di energia elettrica ubicati in mare (28)
 
@@ -185,3 +185,9 @@ ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma 
 AGGIORNAMENTO (28)
 
 La L. 23 luglio 2009, n. 99, ha disposto (con l'art. 42, comma 3) che "In relazione ai progetti di cui al numero 7-bis) dell'allegato II alla parte seconda del decreto legislativo 3 aprile 2006, n. 152, introdotto dal comma 1 del presente articolo, le procedure di valutazione di impatto ambientale avviate prima della data di entrata in vigore della presente legge sono concluse ai sensi delle norme vigenti al momento del loro avvio. Per le medesime procedure avviate prima della data di entrata in vigore della presente legge e' fatta salva la facolta' dei proponenti di richiedere al Ministero dell'ambiente e della tutela del territorio e del mare, entro trenta giorni dalla data di entrata in vigore della presente legge, che la procedura di valutazione di impatto ambientale sia svolta in conformita' a quanto disposto dal comma 1".
+
+-------------
+
+AGGIORNAMENTO (88)
+
+La L. 28 dicembre 2015, n. 221 ha disposto (con l'art. 8, comma 2) che "La disciplina risultante dall'applicazione della disposizione di cui al presente comma si applica anche ai procedimenti in corso alla data di entrata in vigore della presente legge".

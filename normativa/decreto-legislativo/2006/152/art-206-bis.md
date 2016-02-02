@@ -1,12 +1,10 @@
 Art. 206-bis.
 
-((Osservatorio nazionale sui rifiuti))
-
-((
+((Vigilanza e controllo in materia di gestione dei rifiuti))
 
 1.
 
-Al fine di garantire l'attuazione delle norme di cui alla parte quarta del presente decreto con particolare riferimento alla prevenzione della produzione della quantita' e della pericolosita' dei rifiuti ed all'efficacia, all'efficienza ed all'economicita' della gestione dei rifiuti, degli imballaggi e dei rifiuti di imballaggio, nonche' alla tutela della salute pubblica e dell'ambiente, e' istituito, presso il Ministero dell'ambiente e della tutela del territorio e del mare, l'Osservatorio nazionale sui rifiuti, in appresso denominato Osservatorio. L'Osservatorio svolge, in particolare, le seguenti funzioni:
+Al fine di garantire l'attuazione delle norme di cui alla parte quarta del presente decreto con particolare riferimento alla prevenzione della produzione della quantita' e della pericolosita' dei rifiuti ed all'efficacia, all'efficienza ed all'economicita' della gestione dei rifiuti, degli imballaggi e dei rifiuti di imballaggio, nonche' alla tutela della salute pubblica e dell'ambiente, ((il Ministero dell'ambiente e della tutela del territorio e del mare)) svolge, in particolare, le seguenti funzioni:
 
 a)
 
@@ -34,50 +32,34 @@ verifica livelli di qualita' dei servizi erogati;
 
 g)
 
-predispone, un rapporto annuale sulla gestione dei rifiuti, degli imballaggi e dei rifiuti di imballaggio e ne cura la trasmissione al Ministro dell'ambiente e della tutela del territorio e del mare.
+predispone, un rapporto annuale sulla gestione dei rifiuti, degli imballaggi e dei rifiuti di imballaggio e ne cura la trasmissione al Ministro dell'ambiente e della tutela del territorio e del mare;
+
+g-bis)
+
+elabora i parametri per l'individuazione dei costi standard, comunque nel rispetto del procedimento di determinazione di cui all'articolo 5 del decreto legislativo 26 novembre 2010, n. 216, e la definizione di un sistema tariffario equo e trasparente basato sul principio dell'ordinamento dell'Unione europea "chi inquina paga" e sulla copertura integrale dei costi efficienti di esercizio e di investimento;
+
+g-ter)
+
+elabora uno o piu' schemi tipo di contratto di servizio di cui all'articolo 203;
+
+g-quater)
+
+verifica il rispetto dei termini di cui all'articolo 204, segnalando le inadempienze al Presidente del Consiglio dei ministri;
 
 2.
 
-L'Osservatorio nazionale sui rifiuti e' composto da nove membri, scelti tra persone, esperte in materia di rifiuti, di elevata qualificazione giuridico/amministrativa e tecnico/scientifica nel settore pubblico e privato, nominati, nel rispetto del principio dell'equilibrio di genere, con decreto del Ministro dell'ambiente e della tutela del territorio e del mare, di concerto con il Ministro dello sviluppo economico, di cui:
-
-a)
-
-tre designati dal Ministro dell'ambiente e della tutela del territorio e del mare, di cui uno con funzione di Presidente;
-
-b)
-
-due designati dal Ministro dello sviluppo economico, di cui uno con funzioni di vice-presidente;
-
-c)
-
-uno designato dal Ministro della salute;
-
-d)
-
-uno designato dal Ministro delle politiche agricole alimentari e forestali;
-
-e)
-
-uno designato dal Ministro dell'economia e delle finanze;
-
-f)
-
-uno designato dalla Conferenza Stato-regioni.
+((COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221)).
 
 3.
 
-La durata in carica dei componenti dell'Osservatorio e' disciplinata dal decreto del Presidente della Repubblica 14 maggio 2007, n. 90. Il trattamento economico dei componenti dell'Osservatorio e' determinato con decreto del Ministro dell'economia e delle finanze, di concerto con il Ministro dell'ambiente e della tutela del territorio e del mare.
+((COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221)).
 
-4.
-
-Per l'espletamento dei propri compiti e funzioni, l'Osservatorio si avvale di una segreteria tecnica, costituita con decreto del Ministero dell'ambiente e della tutela del territorio e del mare, utilizzando allo scopo le risorse umane strumentali e finanziarie disponibili a legislazione vigente.
+((4. Per l'espletamento delle funzioni di vigilanza e controllo in materia di rifiuti, il Ministero dell'ambiente e della tutela del territorio e del mare si avvale dell'ISPRA, a tal fine utilizzando le risorse di cui al comma 6))
 
 5.
 
-Con decreto del Ministro dell'ambiente e della tutela del territorio e del mare da emanarsi entro sei mesi dalla data di entrata in vigore del presente decreto, sono definite le modalita' organizzative e di funzionamento dell'Osservatorio, nonche' gli enti e le agenzie di cui esso puo' avvalersi.
+((COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221)).
 
 6.
 
-All'onere derivante dalla costituzione e dal funzionamento dell'Osservatorio nazionale sui rifiuti e della Segreteria tecnica, pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234, 235, 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228. Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti. Dette somme sono versate dal Consorzio Nazionale Imballaggi e dagli altri soggetti e Consorzi all'entrata del bilancio dello Stato per essere riassegnate, con decreto del Ministro dell'economia e della finanze, ad apposito capitolo dello stato di previsione del Ministero dell'ambiente e della tutela del territorio e del mare.
-
-))
+All'onere derivante ((dall'esercizio delle funzioni di vigilanza e controllo di cui al presente articolo)), pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234, 235, 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228. Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti. Dette somme sono versate dal Consorzio Nazionale Imballaggi e dagli altri soggetti e Consorzi all'entrata del bilancio dello Stato per essere riassegnate, con decreto del Ministro dell'economia e della finanze, ad apposito capitolo dello stato di previsione del Ministero dell'ambiente e della tutela del territorio e del mare.
