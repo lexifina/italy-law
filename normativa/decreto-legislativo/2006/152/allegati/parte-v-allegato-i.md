@@ -782,13 +782,19 @@ anidro, sono:
 
 Parte di provvedimento in formato grafico
 
+((95))
+
 b) nel caso si tratti di turbine a gas fisse i valori di emissione, riferiti a un tenore volumetrico di ossigeno pari al 15%, nell'effluente gassoso anidro, sono:
 
 Parte di provvedimento in formato grafico
 
+((95))
+
 c) per le altre tipologie di impianti di combustione i valori di emissione, riferiti a un tenore volumetrico di ossigeno pari al 3%, nell'effluente gassoso anidro, sono:
 
 Parte di provvedimento in formato grafico
+
+((95))
 
 1.4. Impianti multicombustibile
 
@@ -830,7 +836,7 @@ polveri
 
 ossidi di azoto
 
-((2000 mg/Nm(elevato)3)) per i motori ad accensione spontanea di potenza uguale o superiore a 3 MW 4000 mg/Nm(elevato)3 per i motori ad accensione spontanea di potenza inferiore a 3 MW 500 mg/Nm(elevato)3 per gli altri motori a quattro tempi 800 mg/Nm(elevato)3 per gli altri motori a due tempi.
+2000 mg/Nm(elevato)3 per i motori ad accensione spontanea di potenza uguale o superiore a 3 MW 4000 mg/Nm(elevato)3 per i motori ad accensione spontanea di potenza inferiore a 3 MW 500 mg/Nm(elevato)3 per gli altri motori a quattro tempi 800 mg/Nm(elevato)3 per gli altri motori a due tempi.
 
 monossido di carbonio
 
@@ -1326,7 +1332,7 @@ ossidi di zolfo (espressi come SO(base)2)
 
 ossidi di azoto (espressi come NO(base)2)
 
-((350 mg/N(elevato)3))
+350 mg/N(elevato)3
 
 monossido di carbonio (CO)
 
@@ -1371,3 +1377,39 @@ turbine a gas si applicano i pertinenti paragrafi della parte III.
 1. Gli effluenti gassosi negli impianti che utilizzano i fluidi geotermici di cui all'articolo 1 della legge 9 dicembre 1986, n. 896, devono essere dispersi mediante torri refrigeranti e camini di caratteristiche adatte. Per ciascuno dei due tipi di emissione i valori di emissione minimi e massimi, di seguito riportati, sono riferiti agli effluenti gassosi umidi ed intesi come media oraria su base mensile:
 
 Parte di provvedimento in formato grafico
+
+--------------
+
+AGGIORNAMENTO (95)
+
+Il Decreto 19 maggio 2016, n. 118, ha disposto:
+
+- (con l'art. 1, comma 1, lettera a)) che "Nell'allegato I, parte III, paragrafo 1, punto 1.3, alla parte quinta del decreto legislativo 3 aprile 2006, n. 152, la tabella della lettera a) e' modificata come segue:
+
+a) alla voce «carbonio organico totale (COT)» sono aggiunte le seguenti parole «escluso il metano, salvo il caso in cui i provvedimenti di cui all'articolo 271, comma 3 o le autorizzazioni di cui all'articolo 271, comma 5, ne prevedano l'inclusione»";
+
+- (con l'art.1 , comma 1, lettera b)) che "Nell'allegato I, parte III, paragrafo 1, punto 1.3, alla parte quinta del decreto legislativo 3 aprile 2006, n. 152, la tabella della lettera a) e' modificata come segue:
+
+[...]
+
+b) il valore «150 mg/Nm³» del primo rigo e' sostituito dal seguente «100 mg/Nm³»";
+
+- (con l'art. 1, comma 2, lettera a)) che "Nell'allegato I, parte III, paragrafo 1, punto 1.3, alla parte quinta del decreto legislativo n. 152 del 2006, la tabella della lettera b) e' modificata come segue:
+
+a) alla voce «carbonio organico totale (COT)» sono aggiunte le seguenti parole «escluso il metano, salvo il caso in cui i provvedimenti di cui all'articolo 271, comma 3 o le autorizzazioni di cui all'articolo 271, comma 5, ne prevedano l'inclusione»";
+
+- (con l'art. 1, comma 2, lettera b)) che "Nell'allegato I, parte III, paragrafo 1, punto 1.3, alla parte quinta del decreto legislativo n. 152 del 2006, la tabella della lettera b) e' modificata come segue:
+
+[...]
+
+b) nelle caselle del primo rigo contenenti il segno « - » e' inserito il valore «50»";
+
+- (con l'art. 1, comma 3, lettera a)) che "Nell'allegato I, parte III, paragrafo 1, punto 1.3, alla parte quinta del decreto legislativo n. 152 del 2006, la tabella della lettera c) e' modificata come segue:
+
+a) alla voce «carbonio organico totale (COT)» sono aggiunte le seguenti parole «escluso il metano, salvo il caso in cui i provvedimenti di cui all'articolo 271, comma 3 o le autorizzazioni di cui all'articolo 271, comma 5, ne prevedano l'inclusione»";
+
+- (con l'art. 1, comam 3, lettera b)) che " Nell'allegato I, parte III, paragrafo 1, punto 1.3, alla parte quinta del decreto legislativo n. 152 del 2006, la tabella della lettera c) e' modificata come segue:
+
+[...]
+
+b) il valore «30» del terzo rigo e' sostituito dal seguente «20 mg/Nm³»".
