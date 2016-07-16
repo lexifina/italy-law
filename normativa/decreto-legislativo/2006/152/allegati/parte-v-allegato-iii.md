@@ -28,13 +28,13 @@ h) vernice: un rivestimento trasparente.
 
 2. Emissioni di sostanze caratterizzate da particolari rischi per la salute e l'ambiente
 
-((2.1. Le sostanze e le miscele alle quali, a causa del loro tenore di COV classificati dal regolamento 1272/2008 come cancerogeni, mutageni o tossici per la riproduzione, sono state assegnate o sulle quali devono essere apposte le indicazioni di pericolo H340, H350, H350i, H360D o H360F sono sostituite quanto prima con sostanze e miscele meno nocive, tenendo conto delle linee guida della Commissione europea, ove emanate. ))
+2.1. Le sostanze e le miscele alle quali, a causa del loro tenore di COV classificati dal regolamento 1272/2008 come cancerogeni, mutageni o tossici per la riproduzione, sono state assegnate o sulle quali devono essere apposte le indicazioni di pericolo H340, H350, H350i, H360D o H360F sono sostituite quanto prima con sostanze e miscele meno nocive, tenendo conto delle linee guida della Commissione europea, ove emanate.
 
 2.2. Agli effluenti gassosi che emettono i COV di cui al punto 2.1 in una quantita' complessivamente uguale o superiore a 10 g/h, si applica un valore limite di 2 mg/Nm3 , riferito alla somma delle
 
 masse dei singoli COV.
 
-((2.3. Agli effluenti gassosi che emettono COV ai quali sono state assegnate o sui quali devono essere apposte le indicazioni di pericolo H341 o H351 in una quantita' complessivamente uguale o superiore a 100 g/h, si applica un valore limite di emissione di 20 mg/Nm³, riferito alla somma delle masse dei singoli COV.))
+2.3. Agli effluenti gassosi che emettono COV ai quali sono state assegnate o sui quali devono essere apposte le indicazioni di pericolo H341 o H351 in una quantita' complessivamente uguale o superiore a 100 g/h, si applica un valore limite di emissione di 20 mg/Nm³, riferito alla somma delle masse dei singoli COV.
 
 2.4. Al fine di tutelare la salute umana e l'ambiente, le emissioni dei COV di cui ai punti 2.1 e 2.3 devono essere sempre convogliate.
 
@@ -65,6 +65,36 @@ c) alle disposizioni di cui all'articolo 275, comma 12 e 13, ove applicabili.
 4.3. La conformita' delle emissioni ai valori limite del paragrafo 2 e' verificata sulla base della somma delle concentrazioni di massa dei singoli COV interessati. In tutti gli altri casi, la conformita' delle emissioni ai valori limite di cui all'articolo 275, comma 2, ove non altrimenti previsto nella parte III, e' verificata sulla base della massa totale di carbonio organico emesso.
 
 4.3-bis Nel determinare la concentrazione di massa dell'inquinante nell'effluente gassoso non sono presi in considerazione i volumi di gas che possono essere aggiunti, ove tecnicamente giustificato, per scopi di raffreddamento o di diluizione.
+
+((5. Comunicazioni alla Commissione europea.
+
+5.1 La comunicazione alla Commissione europea prevista dall'art. 29-terdecies, comma 1, e dai relativi decreti di attuazione prevede le seguenti informazioni inerenti agli stabilimenti disciplinati dall'art. 275:
+
+lista degli stabilimenti per i quali sono state applicate le prescrizioni alternative di cui all'allegato III, parte IV, alla parte quinta del decreto legislativo n. 152/2006 (emissioni totali equivalenti a quelle conseguibili applicando i valori limite di emissione convogliata e i valori limite di emissione diffusa, definite emissioni bersaglio), corredata delle seguenti informazioni:
+
+nome del gestore,
+
+indirizzo dello stabilimento,
+
+attivita' svolta (secondo l'allegato III, parte II, alla parte quinta del decreto legislativo n. 152/2006),
+
+autorizzazione che ha applicato l'emissione bersaglio e autorita' che ha rilasciato l'autorizzazione,
+
+descrizione del processo di conseguimento delle emissioni bersaglio che e' stato autorizzato e dei risultati ottenuti, negli anni di riferimento, in termini di ottenimento di una riduzione delle emissioni equivalente a quella conseguibile applicando i valori limite di emissione convogliata e i valori limite di emissione diffusa.
+
+lista degli stabilimenti per i quali sono state concesse le deroghe previste dall'art. 275, comma 12 e comma 13, corredata delle seguenti informazioni:
+
+nome del gestore,
+
+indirizzo dello stabilimento,
+
+attivita' svolta (secondo l'allegato III, parte II, alla parte quinta del decreto legislativo n. 152/2006),
+
+tipo di deroga concessa (comma 12 o comma 13),
+
+autorizzazione che ha concesso la deroga e autorita' che ha rilasciato l'autorizzazione,
+
+motivazioni della concessione della deroga.))
 
 Parte II
 
