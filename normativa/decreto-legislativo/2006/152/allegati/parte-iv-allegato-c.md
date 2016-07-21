@@ -30,15 +30,19 @@ R13 Messa in riserva di rifiuti per sottoporli a una delle operazioni indicate n
 
 -----
 
-((4 Gli impianti di incenerimento dei rifiuti solidi urbani sono
+(((4) Gli impianti di incenerimento dei rifiuti solidi urbani sono
 
 compresi solo se la loro efficienza energetica e' uguale o superiore a:
 
-- 0,60 per gli impianti funzionanti e autorizzati in conformita?? della normativa comunitaria applicabile anteriormente al 1'gennaio 2009,
+- 0,60 per gli impianti funzionanti e autorizzati in conformita' della normativa comunitaria applicabile anteriormente al 1° gennaio 2009,
 
-- 0,65 per gli impianti autorizzati dopo il 31 dicembre 2008, calcolata con la seguente formula:
+- 0,65 per gli impianti autorizzati dopo il 31 dicembre 2008,
 
-Efficienza energetica = [(Ep - (Ef + Ei) )/(0,97 × (Ew + Ef) )]* KC dove:
+calcolata con la seguente formula:
+
+Efficienza energetica = [(Ep - (Ef + Ei) )/(0,97 × (Ew + Ef) )]* CCF
+
+dove:
 
 Ep = energia annua prodotta sotto forma di energia termica o elettrica. E' calcolata moltiplicando l'energia sotto forma di elettricita' per 2,6 e l'energia termica prodotta per uso commerciale per 1,1 (GJ/anno)
 
@@ -50,40 +54,50 @@ Ei = energia annua importata, escluse Ew ed Ef (GJ/anno)
 
 0,97 = fattore corrispondente alle perdite di energia dovute alle ceneri pesanti (scorie) e alle radiazioni.
 
-KC e' il valore del fattore di correzione corrispondente all'area climatica nella quale insiste l'impianto di incenerimento:
+CCF = valore del fattore di correzione corrispondente all'area climatica nella quale insiste l'impianto di incenerimento (Climate Correction Factor).
 
-KC = 1 se HDDLLT > 3350
+1. Per gli impianti funzionanti e autorizzati in conformita' alla legislazione applicabile nell'Unione europea prima del 1 settembre 2015, CCF e' uguale a:
 
-KC = (-0,382/1200) HDDLLT + 2,0665 quando 2150 < HDDLLT < 3350
+CCF = 1 se HDDLLT >= 3350
 
-KC = 1,382 se HDDLLT < 2150
+CCF = 1,25 se HDDLLT <= 2150
+
+CCF = - (0,25/1200) × HDDLLT + 1,698 se 2150 < HDDLLT < 3350
+
+2. Per gli impianti autorizzati dopo il 31 agosto 2015 e per gli impianti di cui al punto 1 dopo il 31 dicembre 2029, CCF e' uguale a:
+
+CCF = 1 se HDDLLT >= 3350
+
+CCF = 1,12 se HDDLLT <= 2150
+
+CCF = - (0,12/1200) x HDDLLT + 1,335 se 2150 < HDDLLT < 3350 I valori di CCF sono approssimati alla terza cifra decimale.
 
 Dove:
 
-HDDLLT, ovvero HDD locale a lungo termine, e' uguale alla media trentennale dei valori di HDDanno calcolati nell'area di riferimento come segue:
+HDDLLT, ovvero HDD locale a lungo termine, e' uguale alla media ventennale dei valori di HDDanno calcolati nell'area di riferimento come segue:
 
 Parte di provvedimento in formato grafico
 
 HDDanno e' il grado di riscaldamento annuo calcolati nell'area di riferimento come segue:
 
-HDDanno = ∑HDDi
+HDDanno = ΣHDDi
 
-HDDi e' il grado di riscaldamento giornaliero dello i-esimo giorno
+HDDi e' il grado di riscaldamento giornaliero dello i-esimo giorno Pari a:
 
-Pari a:
-
-HDDi = (18 °C - Tm) se Tm ≤ 15°C
+HDDi = (18°C - Tm) se Tm ≤ 15°C
 
 HDDi = 0 se Tm > 15°C
 
-Essendo Tm la temperatura media giornaliera, calcolata come (Tmin + Tmax)/2 , del giorno "i" dell'anno di riferimento nell'area di riferimento.
+Essendo Tm la temperatura media giornaliera, calcolata come (Tmin + Tmax)/2, del giorno "i" dell'anno di riferimento nell'area di riferimento.
 
-I valori di temperatura sono quelli ufficiali dell'aeronautica militare della stazione meteorologica piu' prossima all'impianto di incenerimento.
+I valori di temperatura sono quelli ufficiali dell'aeronautica militare della stazione meteorologica piu' rappresentativa in termini di prossimita' e quota del sito dell'impianto di incenerimento. Se nessuna stazione dell'aeronautica militare e' rappresentativa del sito dell'impianto di incenerimento o non presenta una sufficiente disponibilita' di dati e' possibile fare riferimento a dati di temperatura acquisiti da altre istituzioni del territorio, quali ad esempio le ARPA regionali o altre reti locali.
 
 La formula si applica conformemente al documento di riferimento sulle migliori tecniche disponibili per l'incenerimento dei rifiuti.))
 
-5 Sono comprese la gassificazione e la pirolisi che utilizzano i componenti come sostanze chimiche.
+5 Sono comprese la gassificazione e la pirolisi che utilizzano i
+
+componenti come sostanze chimiche.
 
 6 E' compresa la pulizia risultante in un recupero del suolo e il riciclaggio dei materiali da costruzione inorganici.
 
-7 In mancanza di un altro codice R appropriato, puo' comprendere le operazioni preliminari precedenti al recupero, incluso il pretrattamento come, tra l'altro, la cernita, la frammentazione, la compattazione, la pellettizzazione, l'essiccazione, la triturazione, il condizionamento, il ricondizionamento, la separazione, il raggruppamento prima di una delle operazioni indicate da R 1 a R 11.
+6 E' compresa la pulizia risultante in un recupero del suolo e il riciclaggio dei materiali da costruzione inorganici.7 In mancanza di un altro codice R appropriato, puo' comprendere le operazioni preliminari precedenti al recupero, incluso il pretrattamento come, tra l'altro, la cernita, la frammentazione, la compattazione, la pellettizzazione, l'essiccazione, la triturazione, il condizionamento, il ricondizionamento, la separazione, il raggruppamento prima di una delle operazioni indicate da R 1 a R 11.
