@@ -4,15 +4,15 @@ Procedura per il rilascio dell'autorizzazione integrata ambientale
 
 1.
 
-((Per le installazioni)) di competenza statale la domanda e' presentata all'autorita' competente per mezzo di procedure telematiche, con il formato e le modalita' stabiliti con il decreto di cui all'articolo 29-duodecies, comma 2.
+Per le installazioni di competenza statale la domanda e' presentata all'autorita' competente per mezzo di procedure telematiche, con il formato e le modalita' stabiliti con il decreto di cui all'articolo 29-duodecies, comma 2.
 
 2.
 
-L'autorita' competente individua gli uffici presso i quali sono depositati i documenti e gli atti inerenti il procedimento, al fine della consultazione del pubblico. ((Tale consultazione e' garantita anche mediante pubblicazione sul sito internet dell'autorita' competente almeno per quanto riguarda il contenuto della decisione, compresa una copia dell'autorizzazione e degli eventuali successivi aggiornamenti, e gli elementi di cui alle lettere b), e), f) e g) del comma 13.))
+L'autorita' competente individua gli uffici presso i quali sono depositati i documenti e gli atti inerenti il procedimento, al fine della consultazione del pubblico. Tale consultazione e' garantita anche mediante pubblicazione sul sito internet dell'autorita' competente almeno per quanto riguarda il contenuto della decisione, compresa una copia dell'autorizzazione e degli eventuali successivi aggiornamenti, e gli elementi di cui alle lettere b), e), f) e g) del comma 13.
 
 3.
 
-L'autorita' competente, entro trenta giorni dal ricevimento della domanda ovvero, in caso di riesame ai sensi dell'articolo 29-octies, comma 4, contestualmente all'avvio del relativo procedimento, comunica al gestore la data di avvio del procedimento ai sensi dell'art. 7 della legge 7 agosto 1990, n. 241, e la sede degli uffici di cui al comma 2. ((Entro il termine di quindici giorni dalla data di avvio del procedimento, l'autorita' competente pubblica nel proprio sito web l'indicazione della localizzazione dell'installazione e il nominativo del gestore, nonche' gli uffici individuati ai sensi del comma 2 ove e' possibile prendere visione degli atti e trasmettere le osservazioni.)) Tali forme di pubblicita' tengono luogo delle comunicazioni di cui all'articolo 7 ed ai commi 3 e 4 dell'articolo 8 della legge 7 agosto 1990, n. 241. Le informazioni pubblicate dal gestore ai sensi del presente comma sono altresi' pubblicate dall'autorita' competente nel proprio sito web.
+L'autorita' competente, entro trenta giorni dal ricevimento della domanda ovvero, in caso di riesame ai sensi dell'articolo 29-octies, comma 4, contestualmente all'avvio del relativo procedimento, comunica al gestore la data di avvio del procedimento ai sensi dell'art. 7 della legge 7 agosto 1990, n. 241, e la sede degli uffici di cui al comma 2. Entro il termine di quindici giorni dalla data di avvio del procedimento, l'autorita' competente pubblica nel proprio sito web l'indicazione della localizzazione dell'installazione e il nominativo del gestore, nonche' gli uffici individuati ai sensi del comma 2 ove e' possibile prendere visione degli atti e trasmettere le osservazioni. Tali forme di pubblicita' tengono luogo delle comunicazioni di cui all'articolo 7 ed ai commi 3 e 4 dell'articolo 8 della legge 7 agosto 1990, n. 241. Le informazioni pubblicate dal gestore ai sensi del presente comma sono altresi' pubblicate dall'autorita' competente nel proprio sito web.
 
 E' in ogni caso garantita l'unicita' della pubblicazione per gli impianti di cui al titolo III della parte seconda del presente decreto.
 
@@ -20,15 +20,9 @@ E' in ogni caso garantita l'unicita' della pubblicazione per gli impianti di cui
 
 Entro trenta giorni dalla data di pubblicazione dell'annuncio di cui al comma 3, i soggetti interessati possono presentare in forma scritta, all'autorita' competente, osservazioni sulla domanda.
 
-((
-
 5.
 
-La convocazione da parte dell'autorita' competente, ai fini del rilascio dell'autorizzazione integrata ambientale, di apposita Conferenza di servizi, alla quale sono invitate le amministrazioni competenti in materia ambientale e comunque, nel caso di impianti di competenza statale, i Ministeri dell'interno, del lavoro e delle politiche sociali, della salute e dello sviluppo economico, oltre al soggetto richiedente l'autorizzazione, nonche', per le installazioni di competenza regionale, le altre amministrazioni competenti per il rilascio dei titoli abilitativi richiesti contestualmente al rilascio dell'AIA, ha luogo ai sensi degli articoli 14, 14-ter, commi da 1 a 3 e da 6 a 9, e 14-quater della legge 7 agosto 1990, n. 241, e successive modificazioni. Per le installazioni soggette alle disposizioni di cui al decreto legislativo 17 agosto 1999, n. 334, ferme restando le relative disposizioni, al fine di acquisire gli elementi di valutazione ai sensi dell'articolo 29-sexies, comma 8, e di concordare preliminarmente le condizioni di funzionamento dell'installazione, alla conferenza e' invitato un rappresentante della rispettiva autorita' competente.
-
-))
-
-((
+La convocazione da parte dell'autorita' competente, ai fini del rilascio dell'autorizzazione integrata ambientale, di apposita Conferenza di servizi, alla quale sono invitate le amministrazioni competenti in materia ambientale e comunque, nel caso di impianti di competenza statale, i Ministeri dell'interno, del lavoro e delle politiche sociali, della salute e dello sviluppo economico, oltre al soggetto richiedente l'autorizzazione, nonche', per le installazioni di competenza regionale, le altre amministrazioni competenti per il rilascio dei titoli abilitativi richiesti contestualmente al rilascio dell'AIA, ha luogo ai sensi degli articoli ((14 e 14-ter)) della legge 7 agosto 1990, n. 241, e successive modificazioni. Per le installazioni soggette alle disposizioni di cui al decreto legislativo 17 agosto 1999, n. 334, ferme restando le relative disposizioni, al fine di acquisire gli elementi di valutazione ai sensi dell'articolo 29-sexies, comma 8, e di concordare preliminarmente le condizioni di funzionamento dell'installazione, alla conferenza e' invitato un rappresentante della rispettiva autorita' competente.
 
 6.
 
@@ -38,25 +32,17 @@ Nell'ambito della Conferenza dei servizi di cui al comma 5, vengono acquisite le
 
 In presenza di circostanze intervenute successivamente al rilascio dell'autorizzazione di cui al presente titolo, il sindaco, qualora lo ritenga necessario nell'interesse della salute pubblica, puo', con proprio motivato provvedimento, corredato dalla relativa documentazione istruttoria e da puntuali proposte di modifica dell'autorizzazione, chiedere all'autorita' competente di riesaminare l'autorizzazione rilasciata ai sensi dell'articolo 29-octies.
 
-))
-
 8.
 
-Nell'ambito della Conferenza dei servizi, l'autorita' competente puo' richiedere integrazioni alla documentazione, anche al fine di valutare la applicabilita' di specifiche misure alternative o aggiuntive, indicando il termine massimo non superiore a novanta giorni per la presentazione della documentazione integrativa. In tal caso, ((il termine di cui al comma 10)) resta sospeso fino alla presentazione della documentazione integrativa.
+Nell'ambito della Conferenza dei servizi, l'autorita' competente puo' richiedere integrazioni alla documentazione, anche al fine di valutare la applicabilita' di specifiche misure alternative o aggiuntive, indicando il termine massimo non superiore a novanta giorni per la presentazione della documentazione integrativa. In tal caso, il termine di cui al comma 10 resta sospeso fino alla presentazione della documentazione integrativa.
 
 9.
 
-((COMMA SOPPRESSO DAL D.LGS. 4 MARZO 2014, N. 46)).
-
-((
+COMMA SOPPRESSO DAL D.LGS. 4 MARZO 2014, N. 46.
 
 10.
 
 L'autorita' competente esprime le proprie determinazioni sulla domanda di autorizzazione integrata ambientale entro centocinquanta giorni dalla presentazione della domanda.
-
-))
-
-((
 
 11.
 
@@ -101,8 +87,6 @@ le informazioni pertinenti sulle misure adottate dal gestore, in applicazione de
 h)
 
 i risultati del controllo delle emissioni, richiesti dalle condizioni di autorizzazione e in possesso dell'autorita' competente.
-
-))
 
 14.
 
