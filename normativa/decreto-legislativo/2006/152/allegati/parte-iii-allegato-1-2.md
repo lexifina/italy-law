@@ -794,7 +794,9 @@ rilevamento dei parametri chimici ai fini della classificazione del corpo idrico
 
 alle singole stazioni.
 
-((Tab. 4.5/a - Definizioni dello stato elevato, buono e sufficiente per gli elementi chimici a sostegno.
+Tab. 4.5/a - Definizioni dello stato elevato, buono e sufficiente per
+
+gli elementi chimici a sostegno.
 
 +-----------------------+-----------------------------------------+
 
@@ -843,8 +845,6 @@ A.2.7, del presente allegato e successive
 Stato Sufficiente modifiche e integrazioni.
 
 +-----------------------+-----------------------------------------+
-
-))
 
 Per la selezione delle sostanze chimiche, rimangono ferme le
 
@@ -962,21 +962,35 @@ Ecologico | Corpi idrici Corpi idrici
 
 | artificiali fortemente modificati
 
-Buono e oltre
+---------------------------------------------------------------------
 
-Rigatura uniforme rigatura uniforme verde e grigio chiaro verde e grigio scuro
+Buono e oltre |Rigatura uniforme rigatura uniforme
 
-Sufficiente
+|verde e grigio chiaro verde e grigio scuro
 
-Rigatura uniforme rigatura uniforme giallo e grigio giallo e grigio scuro chiaro
+---------------------------------------------------------------------
 
-Scarso
+Sufficiente |Rigatura uniforme rigatura uniforme
 
-Rigatura uniforme rigatura uniforme arancione e grigio arancione e grigio chiaro scuro
+|giallo e grigio giallo e grigio scuro
 
-Cattivo
+|chiaro
 
-Rigatura uniforme rigatura uniforme rosso e grigio chiaro rosso e grigio scuro
+---------------------------------------------------------------------
+
+Scarso |Rigatura uniforme rigatura uniforme
+
+|arancione e grigio arancione e grigio
+
+|chiaro scuro
+
+---------------------------------------------------------------------
+
+Cattivo |Rigatura uniforme rigatura uniforme
+
+|rosso e grigio chiaro rosso e grigio scuro
+
+---------------------------------------------------------------------
 
 A.4.6.3 Stato chimico
 
@@ -1016,387 +1030,85 @@ I dati di cui ai punti A.4.6.1, A.4.6.2 e A.4.6.3 sono parte integrante delle in
 
 nazionali in materia di acque".
 
-B. ACQUE SOTTERRANEE
+((B. ACQUE SOTTERRANEE
 
 Buono stato delle acque sotterranee
 
 Parte A - Buono stato chimico
 
-Nella Tabella 1 e' riportata la definizione di buono stato chimico
+Nella tabella 1 e' riportata la definizione di buono stato chimico
 
 delle acque sotterranee.
 
-Tabella 1- definizione del buono stato chimico
-
----------------------------------------------------------------------
-
-Elementi Stato Buono
-
----------------------------------------------------------------------
-
-Generali La composizione chimica del corpo idrico
-
-sotterraneo e' tale che le concentrazioni di
-
-inquinanti:
-
-* non presentano effetti di intrusione salina;
-
-* non superano gli standard di qualita'
-
-ambientale
-
-di cui alla tabella 2 e i valori soglia di cui alla tabella 3 in quanto applicabili;
-
-* non sono tali da impedire il conseguimento
-
-degli obiettivi ambientali di cui agli articoli
-
-76 e 77 del decreto n.152 del 2006 per le acque
-
-superficiali connesse ne' da comportare un
-
-deterioramento significativo della qualita'
-
-ecologica o chimico di tali corpi ne' da recare
-
-danni significativi agli ecosistemi terrestri direttamente dipendenti dal corpo idrico
-
-sotterraneo.
-
----------------------------------------------------------------------
-
-Conduttivita' Le variazioni della conduttivita' non indicano
-
-intrusioni saline o di altro tipo nel corpo idrico sotterraneo.
-
----------------------------------------------------------------------
+Parte di provvedimento in formato grafico
 
 A.1 - Standard di qualita'
 
-Nella Tabella 2 sono inclusi gli standard di qualita' individuati a livello comunitario.
+Nella tabella 2 sono inclusi gli standard di qualita' individuati a
 
-Tabella 2- Standard di qualita'
+livello comunitario.
 
-Inquinante
+Parte di provvedimento in formato grafico
 
-Standard di qualita'
+* Per pesticidi si intendono i prodotti fitosanitari e i biocidi, quali definiti all'art. 2, rispettivamente del decreto legislativo 17
 
-Nitrati
+marzo 1995, n. 194, e del decreto legislativo 25 febbraio 2000, n.
 
-50 mg/L
+174.
 
-Sostanze attive nei pesticidi, compresi i loro pertinenti metaboliti, prodotti di degradazione e di reazione *
-
-0,1µg/L 0,5µg/L (totale) **
-
-* Per pesticidi si intendono i prodotti fitosanitari e i biocidi,
-
-quali definiti all'articolo 2, rispettivamente del decreto
-
-legislativo 17 marzo 1995, n. 194, e del decreto legislativo 25
-
-febbraio 2000, n. 174.
-
-** "Totale" significa la somma di tutti i singoli pesticidi individuati e quantificati nella procedura di monitoraggio, compresi i corrispondenti metaboliti e i prodotti di degradazione e reazione.
+** «Totale» significa la somma di tutti i singoli pesticidi individuati e quantificati nella procedura di monitoraggio, compresi i corrispondenti metaboliti e i prodotti di degradazione e reazione.
 
 - I risultati dell'applicazione degli standard di qualita' per i pesticidi ai fini del presente decreto non pregiudicano i risultati delle procedure di valutazione di rischio prescritte dal decreto, n. 194 del 1995 dal decreto del Presidente della Repubblica 23 aprile
 
 2001, n. 290, e dal decreto n. 174 del 2000.
 
-- Quando per un determinato corpo idrico sotterraneo si considera che gli standard di qualita' in materia possono impedire il conseguimento degli obiettivi ambientali specificati agli articoli 76 e 77 del decreto n.152 del 2006 per i corpi idrici superficiali connessi o provocare un deterioramento significativo della qualita' ecologica o chimica di tali corpi o un danno significativo agli ecosistemi terrestri direttamente dipendenti dal corpo idrico sotterraneo sono stabiliti valori soglia piu' severi conformemente all'articolo 3 e all'Allegato 3. I programmi e le misure richiesti in relazione a tali
+- Quando per un determinato corpo idrico sotterraneo si considera che gli standard di qualita' in materia possono impedire il conseguimento degli obiettivi ambientali specificati agli articoli 76 e 77 del decreto n. 152 del 2006 per i corpi idrici superficiali connessi o provocare un deterioramento significativo della qualita' ecologica o chimica di tali corpi o un danno significativo agli ecosistemi terrestri direttamente dipendenti dal corpo idrico sotterraneo sono stabiliti valori soglia piu' severi conformemente all'art. 3 del decreto legislativo 16 marzo 2009, n. 30 e al presente
+
+allegato. I programmi e le misure richiesti in relazione a tali
 
 valori soglia si applicano anche alle attivita' che rientrano nel
 
-campo di applicazione dell'articolo 92 del decreto n.152 del 2006.
+campo di applicazione dell'art. 92 del decreto n. 152 del 2006.
 
 A.2 - Valori soglia ai fini del buono stato chimico
 
-Il superamento dei valori soglia di cui alla tabella 3, in qualsiasi punto di monitoraggio e' indicativo del rischio che non siano soddisfatte una o piu' condizioni concernenti il buono stato chimico delle acque sotterranee di cui all'articolo 4, comma 2, lettera c,
+1. Il superamento dei valori soglia di cui alla tabella 3, in
 
-punti 1, 2 e 3.
+qualsiasi punto di monitoraggio e' indicativo del rischio che non
 
-I valori soglia di cui alla tabella 3 si basano sui seguenti elementi:l'entita' delle interazioni tra acque sotterranee ed ecosistemi acquatici associati ed ecosistemi terrestri che dipendono da essi; l'interferenza con legittimi usi delle acque sotterranee, presenti o futuri; la tossicita' umana, l'ecotossicita', la tendenza alla dispersione, la persistenza e il loro potenziale di bioaccumulo.
+siano soddisfatte una o piu' condizioni concernenti il buono stato
 
-Tabella 3- Valori soglia da considerare ai sensi dell'articolo 3,
+chimico delle acque sotterranee di cui all'art. 4, comma 2, lettera c, punti 1, 2 e 3 del decreto legislativo 16 marzo 2009, n. 30.
 
-comma 2, del presente decreto
+I valori soglia di cui alla tabella 3 si basano sui seguenti elementi: l'entita' delle interazioni tra acque sotterranee ed ecosistemi acquatici associati ed ecosistemi terrestri che dipendono da essi; l'interferenza con legittimi usi delle acque sotterranee, presenti o futuri; la tossicita' umana, l'ecotossicita', la tendenza alla dispersione, la persistenza e il loro potenziale di bioaccumulo.
 
-INQUINANTI
+Parte di provvedimento in formato grafico
 
-VALORI SOGLIA (µg/L)
+Note alla tabella 3:
 
-VALORI SOGLIA (µg/L) * (interazione acque superficiali)
+* Tali valori sono cautelativi anche per gli ecosistemi acquatici e si applicano ai corpi idrici sotterranei che alimentano i corpi idrici superficiali e gli ecosistemi terrestri dipendenti. Le regioni, sulla base di una conoscenza approfondita del sistema idrologico superficiale e sotterraneo, possono applicare ai valori di cui alla colonna (*) fattori di attenuazione o diluizione. In assenza
 
-METALLI
+di tale conoscenza, si applicano i valori di cui alla medesima
 
-Antimonio
+colonna.
 
-5
+** Per il cadmio e composti i valori dei valori soglia variano in funzione della durezza dell'acqua classificata secondo le seguenti quattro categorie: Classe 1: <50 mg L-1 CaCO3 , Classe 2: da 50 a
 
-Arsenico
+<100 mg L-1 CaCO3 , Classe 3: da 100 a <200 mg L-1 CaCO3 e Classe 4:
 
-10
+≥200 mg L-1 CaCO3 .
 
-Cadmio**
+*** Tali valori sono espressi come SQA CMA (massime concentrazioni ammissibili) di cui al decreto legislativo n. 172/2015.
 
-5
+**** Il DDT totale comprende la somma degli isomeri p,p'-DDT (1,1,1-tricloro-2,2 bis(p-clorofenil)etano; CAS 50-29-3), o,p'-DDT (1,1,1-tricloro-2(o-clorofenil)-2-(p-clorofenil)etano; CAS 789-02-6),
 
-0,08 (Classe 1)
+p,p'-DDE (1,1-dicloro-2,2 bis(p-clorofenil)etilene; CAS 72-55-9) e
 
-0,09 (Classe 2)
+p,p'-DDD (1,1-dicloro-2,2 bis(p-clorofenil)etano; CAS 72-54-8).
 
-0,15 (Classe 3)
+***** Il valore della sommatoria deve far riferimento ai seguenti congeneri: 28, 52, 77, 81, 95, 99, 101, 105, 110, 114, 118, 123, 126, 128, 138, 146, 149, 151, 153, 156, 157, 167, 169, 170, 177, 180, 183,
 
-0,25 (Classe 4)
-
-Cromo Totale
-
-50
-
-Cromo VI
-
-5
-
-Mercurio
-
-1
-
-0,03
-
-Nichel
-
-20
-
-Piombo
-
-10
-
-7,2
-
-Selenio
-
-10
-
-Vanadio
-
-50
-
-INQUINANTI INORGANICI
-
-Boro
-
-1000
-
-Cianuri liberi
-
-50
-
-Fluoruri
-
-1500
-
-Nitriti
-
-500
-
-Solfati
-
-250 (mg/L)
-
-Cloruri
-
-250 (mg/L)
-
-Ammoniaca (ione ammonio)
-
-500
-
-COMPOSTI ORGANICI AROMATICI
-
-Benzene
-
-1
-
-Etilbenzene
-
-50
-
-Toluene
-
-15
-
-Para-xilene
-
-10
-
-POLICLICI AROMATICI
-
-Benzo (a) pirene
-
-0,01
-
-Benzo (b) fluorantene
-
-0,1
-
-(0,03 sommatoria di benzo(b) e benzo (k) fluorantene)
-
-Benzo (k) fluorantene
-
-0,05
-
-Benzo (g,h,i,) perilene
-
-0,01
-
-(0,002 sommatoria di benzo g,h,i perilene + indeno (1,2,3-cd) pirene)
-
-Dibenzo (a,h) antracene
-
-0,01
-
-Indeno (1,2,3-c,d) pirene
-
-0,1
-
-ALIFATICI CLORURATI CANCEROGENI
-
-Triclorometano
-
-0,15
-
-Cloruro di Vinile
-
-0,5
-
-1,2 Dicloroetano
-
-3
-
-Tricloroetilene
-
-1,5
-
-Tetracloroetilene
-
-1,1
-
-Esaclorobutadiene
-
-0,15
-
-0,05
-
-Sommatoria Organoalogenati
-
-10
-
-ALIFATICI CLORURATI NON CANCEROGENI
-
-1,2 Dicloroetilene
-
-60
-
-ALIFATICI ALOGENATI CANCEROGENI
-
-Dibromoclorometano
-
-0,13
-
-Bromodiclorometano
-
-0,17
-
-NITROBENZENI
-
-Nitrobenzene
-
-3,5
-
-CLOROBENZENI
-
-Monoclorobenzene
-
-40
-
-1,4 Diclorobenzene
-
-0,5
-
-1,2,4 Triclorobenzene
-
-190
-
-Triclorobenzeni (12002-48-1)
-
-0,4
-
-Pentaclorobenzene
-
-5
-
-0,007
-
-Esaclorobenzene
-
-0,01
-
-0,005
-
-PESTICIDI
-
-Aldrin
-
-0,03
-
-Beta-esaclorocicloesano
-
-0,1
-
-0,02 Somma degli esaclorocicloesani
-
-DDT, DDD, DDE
-
-0,1
-
-***DDT totale: 0,025 p,p DDT: 0,01
-
-Dieldrin
-
-0,03
-
-Sommatoria (aldrin, dieldrin, endrin, isodrin)
-
-0,01
-
-DIOSSINE E FURANI
-
-Sommatoria PCDD, PCDF
-
-4x10(elevato a-6)
-
-ALTRE SOSTANZE
-
-PCB
-
-0,01****
-
-Idrocarburi totali (espressi come n-esano)
-
-350
-
-Conduttivita' (µScm(elevato a-1) a 20°C) -acqua non aggressiva.
-
-2500
-
-Nei corpi idrici sotterranei in cui e' dimostrata scientificamente la
-
-presenza di metalli e altri parametri di origine naturale in
-
-concentrazioni di fondo naturale superiori ai limiti fissati in
-
-tabella, tali livelli di fondo costituiscono i valori soglia per la definizione del buono stato chimico.
+187, 189.
 
 - Per i pesticidi per cui sono stati definiti i valori soglia si
 
@@ -1410,31 +1122,49 @@ individuato alla tabella 2.
 
 concentrazione totale nell'intero campione di acqua
 
-* Tali valori sono cautelativi anche per gli ecosistemi acquatici e si applicano ai corpi idrici sotterranei che alimentano i corpi idrici superficiali e gli ecosistemi terrestri dipendenti. Le Regioni, sulla base di una conoscenza approfondita del sistema idrologico superficiale e sotterraneo, possono applicare ai valori di cui alla colonna (*) fattori di attenuazione o diluizione. In assenza
+2. Laddove elevati livelli di fondo di sostanze o ioni, o loro indicatori, siano presenti per motivi idrogeologici naturali, tali
 
-di tale conoscenza, si applicano i valori di cui alla medesima
+livelli di fondo nel pertinente corpo idrico sono presi in
 
-colonna.
+considerazione nella determinazione dei valori soglia. Nel
 
-** Per il cadmio e composti i valori dei valori soglia variano in
+determinare i livelli di fondo, e' opportuno tenere presente i
 
-funzione della durezza dell'acqua classificata secondo le seguenti
+seguenti principi:
 
-quattro categorie: Classe 1: <50 mg CaCO3/l, Classe 2: da 50 a <100
+a) la determinazione dei livelli di fondo dovrebbe essere basata sulla caratterizzazione di corpi idrici sotterranei in conformita' dell'allegato 1 del decreto legislativo 16 marzo 2009, n. 30, e sui risultati del monitoraggio delle acque sotterranee, conformemente al presente allegato. La strategia di monitoraggio e l'interpretazione dei dati dovrebbero tenere conto del fatto che condizioni di flusso e
 
-mg CaCO3/l, Classe 3: da 100 a <200 mg CaCO3/l e Classe 4: ≥200 mg
+la chimica delle acque sotterranee presentano variazioni a livello
 
-CaCO3/l.
+laterale e verticale;
 
-*** Il DDT totale comprende la somma degli isomeri 1,1,1-tricloro-2,2 bis(p-clorofenil)etano (numero CAS 50-29-3; numero UE 200-024-3), 1,1,1-tricloro-2(o-clorofenil)-2-(p-clorofenil)etano (numero CAS 789-02-6; numero UE 212-332-5), 1,1-dicloro-2,2 bis(p-clorofenil)etilene (numero CAS 72-55-9; numero UE 200-784-6) e 1,1-dicloro-2,2 bis(p-clorofenil)etano (numero CAS 72-54-8; numero UE
+b) in caso di dati di monitoraggio limitati, dovrebbero essere raccolti ulteriori dati. Nel contempo si dovrebbe procedere a una determinazione dei livelli di fondo basandosi su tali dati di monitoraggio limitati, se del caso mediante un approccio semplificato che prevede l'uso di un sottoinsieme di campioni per i quali gli
 
-200-783-0).
+indicatori non evidenziano nessuna influenza risultante
 
-**** Il valore della sommatoria deve far riferimento ai seguenti congeneri: 28,52, 77, 81, 95, 99, 101, 105, 110, 114, 118, 123, 126, 128, 138, 146, 149, 151, 153, 156, 157, 167, 169,170, 177, 180, 183, 187, 189.
+dall'attivita' umana. Se disponibili, dovrebbero essere tenute in
 
-A.2.1 Applicazione degli standard di qualita' ambientale e dei valori soglia
+considerazione anche le informazioni sui trasferimenti e i processi geochimici;
 
-1 La conformita' del valore soglia e dello standard di qualita'
+c) in caso di dati di monitoraggio delle acque sotterranee insufficienti e di scarse informazioni in materia di trasferimenti e processi geochimici, dovrebbero essere raccolti ulteriori dati e informazioni. Nel contempo si dovrebbe procedere a una stima dei livelli di fondo, se del caso basandosi su risultati statistici di riferimento per il medesimo tipo di falda acquifera in altri settori per cui sussistono dati di monitoraggio sufficienti.»;
+
+Al fine di fornire gli elementi utili alla valutazione dello stato chimico dei corpi idrici sotterranei, sono rese disponibili le seguenti linee guida nazionali predisposte dagli istituti scientifici
+
+nazionali di riferimento:
+
+- una linea guida recante la procedura da seguire per il calcolo dei valori di fondo entro il 31 dicembre 2016.
+
+- una linea guida sulla metodologia per la valutazione delle
+
+tendenze ascendenti e d'inversione degli inquinanti nelle acque
+
+sotterranee entro il 30 giugno 2017.
+
+A.2.1 Applicazione degli standard di qualita' ambientale e dei
+
+valori soglia
+
+1. La conformita' del valore soglia e dello standard di qualita'
 
 ambientale deve essere calcolata attraverso la media dei risultati
 
@@ -1442,57 +1172,109 @@ del monitoraggio, riferita al ciclo specifico di monitoraggio,
 
 ottenuti in ciascun punto del corpo idrico o gruppo di corpi idrici sotterranei.
 
-2 Il limite di rivelabilita' e' definito come la piu' bassa concentrazione di un analita nel campione di prova che puo' essere
-
-distinta in modo statisticamente significativo dallo zero o dal
-
-bianco. Il limite di rivelabilita' e' calcolato come la somma di 3
-
-volte lo scarto tipo del segnale ottenuto dal bianco e della
-
-concentrazione media del bianco.
-
-3 Il limite di quantificazione e' definito come la piu' bassa concentrazione di un analita che puo' essere determinato in modo quantitativo con una determinata incertezza. Il limite di quantificazione e' definito come 3 volte il limite di rivelabilita'. 4 Incertezza di misura: e' il parametro associato al risultato di una misura che caratterizza la dispersione dei valori che possono essere attribuiti al parametro.
-
-5 Il risultato e' sempre espresso indicando lo stesso numero di
+2. Il risultato e' sempre espresso indicando lo stesso numero di
 
 decimali usato nella formulazione dello standard.
 
-6 I criteri minimi di prestazione per tutti i metodi di analisi applicati sono basati su un'incertezza di misura del 50% o inferiore (k=2) stimata ad un livello pari al valore degli standard di qualita' ambientali e su di un limite di quantificazione uguale o inferiore al
-
-30% dello standard di qualita' ambientale.
-
-7 Ai fini dell'elaborazione della media, nell'eventualita' che un risultato analitico sia inferiore al limite di quantificazione della metodica analitica utilizzata viene utilizzato il 50% del valore del limite di quantificazione .
-
-8 Il paragrafo 7 non si applica alle sommatorie di sostanze, inclusi i loro metaboliti e prodotti di reazione o degradazione. In questi casi i risultati inferiori al limite di quantificazione delle singole
-
-sostanze sono considerati zero.
-
-9 Nel caso in cui il 90% dei risultati analitici siano sotto il
-
-limite di quantificazione non e' effettuata la media dei valori; il risultato e' riportato come "minore del limite di quantificazione". 10 I metodi analitici da utilizzare per la determinazione dei vari analiti previsti nelle tabelle del presente Allegato fanno riferimento alle piu' avanzate tecniche di impiego generale. Tali metodi sono tratti da raccolte di metodi standardizzati pubblicati a livello nazionale o a livello internazionale e validati in accordo
+3. I metodi analitici da utilizzare per la determinazione dei vari analiti previsti nelle tabelle del presente Allegato fanno riferimento alle piu' avanzate tecniche di impiego generale. Tali metodi sono tratti da raccolte di metodi standardizzati pubblicati a livello nazionale o a livello internazionale e validati in accordo
 
 con la norma UNI/ ISO/ EN 17025.
 
-11 Per le sostanze inquinanti per cui allo stato attuale non esistono metodiche analitiche standardizzate a livello nazionale e internazionale si applicano le migliori tecniche disponibili a costi sostenibili riconosciute come appropriate dalla comunita' analitica internazionale. I metodi utilizzati, basati su queste tecniche,
+4. Per le sostanze inquinanti per cui allo stato attuale non esistono metodiche analitiche standardizzate a livello nazionale e internazionale si applicano le migliori tecniche disponibili a costi sostenibili riconosciute come appropriate dalla comunita' analitica internazionale. I metodi utilizzati, basati su queste tecniche,
 
 presentano prestazioni minime pari a quelle elencate nel punto 6 e
 
 sono validati in accordo con la norma UNI/ ISO/EN 17025.
 
-12 a) per le sostanze per cui non sono presenti metodi analitici normalizzati, in attesa che metodi analitici validati ai sensi della ISO 17025 siano resi disponibili da ISPRA, in collaborazione con
+5. a) per le sostanze per cui non sono presenti metodi analitici normalizzati, in attesa che metodi analitici validati ai sensi della ISO 17025 siano resi disponibili da ISPRA, in collaborazione con
 
 IRSA-CNR ed ISS, il monitoraggio sara' effettuato utilizzando le
 
-migliori tecniche, sia da un punto di vista scientifico che
-
-economico, disponibili.
+migliori tecniche disponibili, sia da un punto di vista scientifico che economico.
 
 b) I risultati delle attivita' di monitoraggio pregresse, per le
 
-sostanze inquinanti di cui al punto 11, sono utilizzati a titolo
+sostanze inquinanti di cui al punto 4, sono utilizzati a titolo
 
 conoscitivo.
+
+A.2.2 Aggiornamento piani di gestione
+
+Nei piani di gestione dei bacini idrografici, riesaminati e riaggiornati in conformita' all'art. 117 del decreto n. 152/06, sono inserite le seguenti informazioni sulle modalita' di applicazione
+
+della procedura illustrata nella parte A del presente allegato:
+
+a) informazioni su ciascuno dei corpi idrici o gruppi di corpi
+
+idrici sotterranei caratterizzati come a rischio:
+
+- le dimensioni dei corpi idrici;
+
+- ciascun inquinante o indicatore di inquinamento in base a cui
+
+i corpi idrici sotterranei sono caratterizzati come a rischio;
+
+- gli obiettivi di qualita' ambientale a cui il rischio e'
+
+connesso, tra cui gli usi legittimi, reali o potenziali, del corpo
+
+idrico e il rapporto tra i corpi idrici sotterranei e le acque
+
+superficiali connesse e agli ecosistemi terrestri che ne dipendono
+
+direttamente;
+
+- nel caso di sostanze presenti naturalmente, i livelli di
+
+fondo naturali nei corpi idrici sotterranei;
+
+- informazioni sui superamenti se i valori soglia sono
+
+oltrepassati;
+
+b) i valori soglia, applicabili a livello nazionale, di distretto idrografico o della parte di distretto idrografico internazionale che rientra nel territorio nazionale, oppure a livello di corpo idrico o gruppo di corpi idrici sotterranei;
+
+c) il rapporto tra i valori soglia e ciascuno dei seguenti
+
+elementi:
+
+- nel caso di sostanze presenti naturalmente, i livelli di
+
+fondo;
+
+- le acque superficiali connesse e gli ecosistemi terrestri che
+
+ne dipendono direttamente;
+
+- gli obiettivi di qualita' ambientale e altre norme per la
+
+protezione dell'acqua esistenti a livello nazionale, unionale o
+
+internazionale;
+
+- qualsiasi informazione pertinente in materia di tossicologia,
+
+ecotossicologia, persistenza e potenziale di bioaccumulo nonche'
+
+tendenza alla dispersione degli inquinanti;
+
+d) la metodologia per determinare i livelli di fondo sulla base dei principi di cui alla parte A, punto 3;
+
+e) le ragioni per cui non sono stati stabiliti valori soglia per gli inquinanti e gli indicatori identificati nella tabella 3 del
+
+presente allegato.
+
+f) elementi chiave della valutazione dello stato chimico delle acque sotterranee, compresi il livello, il metodo e il periodo di aggregazione dei risultati di monitoraggio, la definizione
+
+dell'entita' del superamento considerata accettabile e il relativo
+
+metodo di calcolo, conformemente all'art. 4,comma 2, lettera c),
+
+punto 1), e al punto 3 dell'allegato 5 del decreto legislativo 16
+
+marzo 2009, n. 30.
+
+Qualora uno dei dati di cui alle lettere da a) a f), non sia incluso nei piani di gestione dei bacini idrografici, le motivazioni dell'esclusione sono inserite nei suddetti piani.))
 
 Parte B - Stato quantitativo
 
