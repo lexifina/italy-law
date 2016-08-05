@@ -2324,11 +2324,15 @@ Per quanto riguarda i metodi sia di natura chimica che biologica, l'affidabilita
 
 - procedure per la predisposizione dei rapporti di prova, gestione delle informazioni.
 
-Per i metodi per il campionamento degli elementi di qualita' biologica si fa riferimento al manuale APAT 46/2007, quaderni e notiziari CNR-IRSA per le acque dolci e manuali ISPRA ed ICRAM per le acque marino-costiere e di transizione.
+((Per i metodi per il campionamento degli elementi di qualita' biologica si fa riferimento ai pertinenti manuali ISPRA, quaderni e notiziari CNR-IRSA per le acque dolci e manuali ISPRA ed ICRAM per le acque marino-costiere e di transizione)).
 
 I metodi per i parametri chimici sono riportati nei Manuali e Linee Guida APAT/ CNR-IRSA n. 29/2003 e successivi aggiornamenti e in "Metodologie Analitiche di Riferimento. Programma di Monitoraggio per il controllo dell'Ambiente marino costiero (Triennio 2001-2003)" Ministero dell'Ambiente e della Tutela del Territorio, ICRAM, Roma 2001 e successivi aggiornamenti.
 
 Per le sostanze dell'elenco di priorita' per le acque superficiali interne, nelle more della pubblicazione dell'aggiornamento dei quaderni APAT/CNR-IRSA si fa riferimento per i metodi analitici alle metodiche di cui alla seguente tabella 3.9.
+
+((Per la misura delle caratteristiche morfologiche dei corsi d'acqua, si fa riferimento ai pertinenti manuali ISPRA.
+
+Per la misura delle caratteristiche morfologiche dei laghi, si fa riferimento ai Report CNR-ISE.))
 
 Per la misura della portata (solida e liquida) per le acque superficiali interne, nelle more della pubblicazione dei metodi ISPRA/CNR, si fa riferimento a quelli indicati nell'elenco di seguito riportato.
 
