@@ -1,8 +1,6 @@
 Art. 38-bis.
 
-(( (Esecuzione dei rimborsi). ))
-
-((
+(Esecuzione dei rimborsi).
 
 1.
 
@@ -14,7 +12,7 @@ Il contribuente puo' ottenere il rimborso in relazione a periodi inferiori all'a
 
 3.
 
-Fatto salvo quanto previsto dal comma 4, i rimborsi di ammontare superiore a 15.000 euro sono eseguiti previa presentazione della relativa dichiarazione o istanza da cui emerge il credito richiesto a rimborso recante il visto di conformita' o la sottoscrizione alternativa di cui all'articolo 10, comma 7, primo e secondo periodo, del decreto-legge 1° luglio 2009, n. 78, convertito, con modificazioni, dalla legge 3 agosto 2009, n. 102. Alla dichiarazione o istanza e' allegata una dichiarazione sostitutiva di atto di notorieta', a norma dell'articolo 47 del decreto del Presidente della Repubblica 28 dicembre 2000, n. 445, che attesti la sussistenza delle seguenti condizioni in relazione alle caratteristiche soggettive del contribuente:
+Fatto salvo quanto previsto dal comma 4, i rimborsi di ammontare superiore a ((30.000 euro)) sono eseguiti previa presentazione della relativa dichiarazione o istanza da cui emerge il credito richiesto a rimborso recante il visto di conformita' o la sottoscrizione alternativa di cui all'articolo 10, comma 7, primo e secondo periodo, del decreto-legge 1° luglio 2009, n. 78, convertito, con modificazioni, dalla legge 3 agosto 2009, n. 102. Alla dichiarazione o istanza e' allegata una dichiarazione sostitutiva di atto di notorieta', a norma dell'articolo 47 del decreto del Presidente della Repubblica 28 dicembre 2000, n. 445, che attesti la sussistenza delle seguenti condizioni in relazione alle caratteristiche soggettive del contribuente:
 
 a)
 
@@ -30,7 +28,7 @@ sono stati eseguiti i versamenti dei contributi previdenziali e assicurativi.
 
 4.
 
-Sono eseguiti previa prestazione della garanzia di cui al comma 5 i rimborsi di ammontare superiore a 15.000 euro quando richiesti:
+Sono eseguiti previa prestazione della garanzia di cui al comma 5 i rimborsi di ammontare superiore a ((30.000 euro)) quando richiesti:
 
 a)
 
@@ -80,7 +78,9 @@ Se successivamente al rimborso o alla compensazione viene notificato avviso di r
 
 Con decreti del Ministro dell'economia e delle finanze sono individuate, anche progressivamente, in relazione all'attivita' esercitata ed alle tipologie di operazioni effettuate, le categorie di contribuenti per i quali i rimborsi di cui al presente articolo sono eseguiti in via prioritaria.
 
-11. Con provvedimento del Direttore dell'Agenzia delle entrate sono definite le ulteriori modalita' e termini per l'esecuzione dei rimborsi di cui al presente articolo, inclusi quelli per la richiesta dei rimborsi relativi a periodi inferiori all'anno e per la loro esecuzione.))
+11.
+
+Con provvedimento del Direttore dell'Agenzia delle entrate sono definite le ulteriori modalita' e termini per l'esecuzione dei rimborsi di cui al presente articolo, inclusi quelli per la richiesta dei rimborsi relativi a periodi inferiori all'anno e per la loro esecuzione.
 
 ---------------
 
