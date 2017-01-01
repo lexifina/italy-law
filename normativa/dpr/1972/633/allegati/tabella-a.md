@@ -144,7 +144,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 8) frutta commestibili, fresche o secche o temporaneamente conservate; frutta, anche cotte, congelate o surgelate senza aggiunta di zuccheri (v.d. da 08.01 a 08.03 - ex 08.04 - da 08.05 a 08.12);
 
-9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07 ((...) ));(77)
+9) frumento, compreso quello segalato, segala; granturco; riso; risone; orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad uso zootecnico (v.d. 10.01 - 10.02 - ex 10.03 - ex 10.04 10.05 - ex 10.06 - ex 10.07;(77)
 
 10) farine e semole di frumento, granturco e segala; farine di orzo; farine di avena, farine di riso e di altri cereali minori destinate ad uso zootecnico (v.d. ex 11.01 - ex 11.02);
 
@@ -152,7 +152,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 12) semi e frutti oleosi destinati alla disoleazione, esclusi quelli di lino e di ricino e quelli frantumati (v.d. ex 12.01);
 
-12-bis) ((NUMERO ABROGATO DALLA L. 7 LUGLIO 2016, N. 122));
+12-bis) NUMERO ABROGATO DALLA L. 7 LUGLIO 2016, N. 122;
 
 13) olio d'oliva; oli vegetali destinati all'alimentazione umana od animale, compresi quelli greggi destinati direttamente alla raffinazione per uso alimentare (v.d. ex 15.07);
 
@@ -178,7 +178,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 23) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984;(69)
+24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984; (69)
 
 25) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -236,9 +236,11 @@ Parte II-bis
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
-1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi.(177)
+1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi;(177)
 
-(( 1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07) ))
+1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07);
+
+((1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare)). ((182))
 
 PARTE III
 
@@ -286,9 +288,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 20) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti, altre piante e radici vive, comprese le talee e le marze, fiori e boccioli di fiori recisi, per mazzi o per ornamenti, freschi, fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v.d. ex 06.01 - 06.02. ex 06.03 - 06.04);
 
-((20-bis) tartufi freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato));((180))
+20-bis) tartufi freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato;(180)
 
-21) ortaggi e piante mangerecce ((...)) disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);((180))
+21) ortaggi e piante mangerecce disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);(180)
 
 22) uva da vino (v.d. ex 08.04);
 
@@ -324,7 +326,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 38) coni di luppolo (v.d. ex 12.06);
 
-38-bis) ((NUMERO ABROGATO DALLA L. 7 LUGLIO 2016, N. 122));
+38-bis) NUMERO ABROGATO DALLA L. 7 LUGLIO 2016, N. 122;
 
 39) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
@@ -388,7 +390,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 69) ortaggi, piante mangerecce e frutta, preparati o conservati nell'aceto o nell'acido acetico, con o senza sale, spezie, mostarda o zuccheri (v.d. 20.01);
 
-70) ortaggi e piante mangerecce ((...)) preparati o conservati senza aceto o acido acetico (v.d. ex 20.02);((180))
+70) ortaggi e piante mangerecce preparati o conservati senza aceto o acido acetico (v.d. ex 20.02);(180)
 
 71) frutta congelate, con aggiunta di zuccheri (v.d. 20.03);
 
@@ -514,7 +516,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
-127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni;(69)
+127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni;(89)
 
 127-sexies) beni, escluse materie prime e semilavorate, forniti per la costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);
 
@@ -522,7 +524,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-octies) NUMERO ABROGATO DALLA L. 15 DICEMBRE 2011, N. 217;
 
-127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90)
+127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse ((quelle di cui alla tabella A, parte II-bis, numero 1-ter), e)) quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90)((182))
 
 127-decies) francobolli da collezione e collezioni di francobolli;
 
@@ -771,3 +773,9 @@ La L. 23 dicembre 2014, n. 190, come modificata dalla L. 28 dicembre 2015, n. 20
 AGGIORNAMENTO (180)
 
 La L. 7 luglio 2016, n. 122 ha disposto (con l'art. 29, comma 4) che le presenti modifiche si applicano alle operazioni effettuate a decorrere dal 1° gennaio 2017.
+
+---------------
+
+AGGIORNAMENTO (182)
+
+La L. 11 dicembre 2016, n. 232 ha disposto (con l'art. 1, comma 35) che le presenti modifiche si applicano alle operazioni effettuate a decorrere dal 1º gennaio 2017.

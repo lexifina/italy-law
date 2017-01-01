@@ -8,7 +8,7 @@ Il consumatore dispone di un termine di quattordici giorni per recedere dal cont
 
 2.
 
-Il predetto termine e' esteso a trenta giorni per i contratti a distanza aventi per oggetto le assicurazioni sulla vita di cui al decreto legislativo 7 settembre 2005, n. 209, recante Codice delle assicurazioni private, e le operazioni aventi ad oggetto gli schemi pensionistici individuali.
+Il predetto termine e' esteso a trenta giorni per i contratti a distanza aventi per oggetto le assicurazioni sulla vita di cui al decreto legislativo 7 settembre 2005, n. 209, recante Codice delle assicurazioni private, e le operazioni aventi ad oggetto gli schemi pensionistici individuali.((27))
 
 3.
 
@@ -56,7 +56,7 @@ alle polizze di assicurazione viaggio e bagagli o alle analoghe polizze assicura
 
 c)
 
-ai contratti interamente eseguiti da entrambe le parti su esplicita richiesta scritta del consumatore prima che quest'ultimo eserciti il suo diritto di recesso ((...));
+ai contratti interamente eseguiti da entrambe le parti su esplicita richiesta scritta del consumatore prima che quest'ultimo eserciti il suo diritto di recesso;
 
 d)
 
@@ -73,3 +73,9 @@ Il presente articolo non si applica alla risoluzione dei contratti di credito di
 8.
 
 Se ad un contratto a distanza relativo ad un determinato servizio finanziario e' aggiunto un altro contratto a distanza riguardante servizi finanziari prestati da un fornitore o da un terzo sulla base di un accordo tra il terzo e il fornitore, questo contratto aggiuntivo e' risolto, senza alcuna penale, qualora il consumatore eserciti il suo diritto di recesso secondo le modalita' fissate dal presente articolo.
+
+-------------
+
+AGGIORNAMENTO (27)
+
+La L. 11 dicembre 2016, n. 232 ha disposto (con l'art. 1, comma 169) che "In deroga all'articolo 67-duodecies, comma 2, del codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, il termine per recedere dal contratto di assicurazione di cui ai commi da 166 a 186 del presente articolo e' di quattordici giorni".
