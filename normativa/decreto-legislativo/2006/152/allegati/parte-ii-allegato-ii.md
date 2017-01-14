@@ -32,7 +32,7 @@ Progetti di competenza statale
 
 4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri".
 
-4-bis) Elettrodotti aerei per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km ((...)); ((88))
+4-bis) Elettrodotti aerei per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km; (88)
 
 4-ter) Elettrodotti aerei esterni per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 Km, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20.
 
@@ -120,7 +120,7 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 - superficiale di gas naturali con una capacita' complessiva superiore a 80.000 m3 ;
 
-- di prodotti di gas di petrolio liquefatto con capacita' complessiva superiore a 40.000 m3 ;
+- di prodotti di gas di petrolio liquefatto ((e di gas naturale liquefatto)) con capacita' complessiva superiore a 40.000 m3 ;
 
 - di prodotti petroliferi liquidi di capacita' complessiva superiore a 80.000 m3 ;
 
@@ -154,11 +154,7 @@ stoccaggio geologico, comprese le relative stazioni di spinta intermedie.
 
 - sfruttamento minerario piattaforma continentale.
 
-13) impianti destinati a trattenere, regolare o accumulare le acque in modo durevole, di altezza superiore a 15 m o che determinano un volume d'invaso superiore ad 1.000.000 m3 , nonche' impianti
-
-destinati a trattenere, regolare o accumulare le acque a fini energetici in modo durevole, di altezza superiore a 10 m o che determinano un volume d'invaso superiore a 100.000 m3 , con
-
-esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati.
+13) impianti destinati a trattenere, regolare o accumulare le acque in modo durevole, di altezza superiore a 15 m o che determinano un volume d'invaso superiore ad 1.000.000 m3 , nonche' impianti destinati a trattenere, regolare o accumulare le acque a fini energetici in modo durevole, di altezza superiore a 10 m o che determinano un volume d'invaso superiore a 100.000 m3 , con esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati.
 
 14) Trivellazioni in profondita' per lo stoccaggio dei residui nucleari.
 
@@ -168,9 +164,7 @@ esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezz
 
 17) Stoccaggio di gas combustibile in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi, nonche' siti per lo stoccaggio geologico del biossido di carbonio di cui all'articolo 3, comma 1, lettera c), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio.
 
-17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari
-
-ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
+17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 
