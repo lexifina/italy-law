@@ -8,7 +8,7 @@ La carta di circolazione di cui all'articolo 93, il certificato di proprieta' di
 
 2.
 
-Salvo che il fatto costituisca reato, chiunque richieda o abbia ottenuto il rilascio dei documenti di cui al comma 1 in violazione di quanto disposto dal medesimo comma 1 e' punito con la sanzione amministrativa del pagamento di una somma ((da € 531 a € 2.125)). La sanzione di cui al periodo precedente si applica anche a chi abbia la materiale disponibilita' del veicolo al quale si riferisce l'operazione, nonche' al soggetto proprietario dissimulato. (114) ((124))
+Salvo che il fatto costituisca reato, chiunque richieda o abbia ottenuto il rilascio dei documenti di cui al comma 1 in violazione di quanto disposto dal medesimo comma 1 e' punito con la sanzione amministrativa del pagamento di una somma ((da € 532 a € 2.127)). La sanzione di cui al periodo precedente si applica anche a chi abbia la materiale disponibilita' del veicolo al quale si riferisce l'operazione, nonche' al soggetto proprietario dissimulato. (114) (124) ((133))
 
 3.
 
@@ -29,3 +29,9 @@ Il Decreto 19 dicembre 2012 (in G.U. 31/12/2012, n. 303) ha disposto (con l'art.
 AGGIORNAMENTO (124)
 
 Il Decreto 19 dicembre 2012 (in G.U. 31/12/2012, n. 303) ha disposto (con l'art. 1, comma 2) che la presente modifica avra' effetto a decorrere dal 1 gennaio 2013.
+
+------------
+
+AGGIORNAMENTO (133)
+
+Il Decreto 20 dicembre 2016 (in G.U. 30/12/2016, n. 304) ha disposto (con l'art. 1, comma 1) che la presente modifica avra' effetto a decorrere dal 1 gennaio 2017.
