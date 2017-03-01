@@ -24,7 +24,7 @@ In caso di trasporto non autorizzato di rifiuti pericolosi, e' sempre disposta l
 
 Il fermo di cui al comma 1 e la confisca di cui al comma 4 conseguono obbligatoriamente anche all'accertamento delle violazioni di cui al comma 1 dell'articolo 256.
 
-(68a)(72)((82))
+(68a)(72) (82) ((104))
 
 ---------------
 
@@ -43,3 +43,9 @@ Il D.L. 31 agosto 2013, n. 101, convertito con modificazioni dalla L. 30 ottobre
 AGGIORNAMENTO (82)
 
 Il D.L. 31 agosto 2013, n. 101, convertito con modificazioni dalla L. 30 ottobre 2013, n. 125, come modificato dal D.L. 31 dicembre 2014, n. 192, convertito con modificazioni dalla L. 27 febbraio 2015, n. 11, ha disposto (con l'art. 11, comma 3-bis) che "Fino al 31 dicembre 2015 al fine di consentire la tenuta in modalita' elettronica dei registri di carico e scarico e dei formulari di accompagnamento dei rifiuti trasportati nonche' l'applicazione delle altre semplificazioni e le opportune modifiche normative continuano ad applicarsi gli adempimenti e gli obblighi di cui agli articoli 188, 189, 190 e 193 del decreto legislativo 3 aprile 2006, n. 152, nel testo previgente alle modifiche apportate dal decreto legislativo 3 dicembre 2010, n. 205, nonche' le relative sanzioni. Durante detto periodo, le sanzioni relative al SISTRI di cui agli articoli 260-bis, commi da 3 a 9, e 260-ter del decreto legislativo 3 aprile 2006, n. 152, e successive modificazioni, non si applicano".
+
+---------------
+
+AGGIORNAMENTO (104)
+
+Il D.L. 31 agosto 2013, n. 101, convertito con modificazioni dalla L. 30 ottobre 2013, n. 125, come modificato dal D.L. 30 dicembre 2016, n. 244, convertito con modificazioni dalla L. 27 febbraio 2017, n. 19, ha disposto (con l'art. 11, comma 3-bis) che "Fino alla data del subentro nella gestione del servizio da parte del concessionario individuato con le procedure di cui al comma 9-bis, e comunque non oltre il 31 dicembre 2017 [...] le sanzioni relative al SISTRI di cui agli articoli 260-bis, commi da 3 a 9, e 260-ter del decreto legislativo 3 aprile 2006, n. 152, e successive modificazioni, non si applicano".
