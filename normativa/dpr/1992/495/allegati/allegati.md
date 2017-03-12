@@ -50,17 +50,245 @@ PROFILO PROFESSIONALE
 
 Segue
 
-TIPO DI DI ACCERTAMENTO
+------------------------------------------------------------------|
 
-REQUISITI CULTURALI E PROFESSIONALI
+| TIPO DI | REQUISITI |ACCERTAMENTI|
 
-ACCERTAMENTI CONSENTITI
+| DI | CULTURALI E |CONSENTITI| |
 
-a) 1) Visite e prove: 1.1) di omologazione o di approvazione di veicoli, di componenti ed entita' tecniche degli stessi, di contenitori e casse mobili; 1.2) di omologazione, di approvazione in unico esemplare o per serie, nonche' accertamenti singoli, periodici e straordinari di imballaggi, grandi imballaggi per il trasporto alla rinfusa (GIR), recipienti, cisterne contenitori e casse mobili comunque destinati al trasporto di merci pericolose; 1.3) per variazione delle merci pericolose ammesse al trasporto con imballaggi, grandi imballaggi, recipienti, cisterne, contenitori e casse mobili. 2) Visite e prove di revisione dei veicoli a motore e loro rimorchi. b) Controlli di conformita' al tipo omologato o approvato per serie c) Controlli sulle officine delle imprese e dei consorzi concessionari di revisioni. d) 1) Visite e prove, qualora non richiedenti il possesso di cognizioni tecnico professionali proprie dei vari profili professionali di ingegnere: 1.1) di omologazione o di approvazione di veicoli, con esclusione degli autobus di massa superiore a 3,5 t e degli autosnodati, di componenti ed entita' tecniche degli stessi, di contenitori e casse mobili; 1.2) di omologazione, di approvazione in unico esemplare o per serie, nonche' accertamenti singoli, periodici e straordinari di imballaggi, grandi imballaggi per il trasporto alla rinfusa (GIR), recipienti, cisterne contenitori e casse mobili comunque destinati al trasporto di merci pericolose; 1.3) per variazione delle merci pericolose ammesse al trasporto con imballaggi, grandi imballaggi, recipienti, cisterne, contenitori e casse mobili. 2) Visite e prove di revisione di veicoli a motore e di rimorchi, con esclusione degli autobus di massa complessiva superiore a 3,5 t e degli autosnodati. e) Controlli di conformita' al tipo omologato o approvato per serie, qualora non necessiti il possesso di cognizioni tecnico professionali proprie dei vari profili professionali di ingegnere.
+| ACCERTAMENTO | PROFESSIONALI | |
 
-Diploma di laurea in Ingegneria ed abilitazione all'esercizio della professione Diploma di laurea in Architettura ed abilitazione all'esercizio della professione Diploma di laurea in Ingegneria ed abilitazione all'esercizio della professione Diploma di laurea in Architettura ed abilitazione all'esercizio della professione Diploma di laurea in Ingegneria ed abilitazione all'esercizio della professione Diploma di laurea in Architettura ed abilitazione all'esercizio della professione Diploma di laurea in Ingegneria ed abilitazione all'esercizio della professione Diploma di laurea in Architettura ed abilitazione all'esercizio della professione Diploma di Perito Industriale o di Perito Nautico o di Geometra o di Maturita' Scientifica; Abilitazione agli accertamenti tecnici rilasciata dalla D.G. - M.C.T.C. Diploma di Perito Industriale o di Perito Nautico o di Geometra o di Maturita' Scientifica; Abilitazione agli accertamenti tecnici rilasciata dalla D.G. - M.C.T.C. Diploma di Perito Industriale o di Perito Nautico o di Geometra o di Maturita' Scientifica; Abilitazione agli accertamenti tecnici rilasciata dalla D.G. - M.C.T.C.
+| | | |
 
-Tutti Lettere c), d), e) Tutti Lettere c), d), e) Tutti Lettere c), d), e) Tutti Lettere c), d), e) Lettere d), e) Lettere d), e) Lettere d), e)
+|-----------------------------------------------------------------|
+
+| | | |
+
+| a) |Diploma di | Tutti |
+
+| 1) Visite e prove: |laurea in | |
+
+| |Ingegneria ed | |
+
+| 1.1) di omologazione o di |abilitazione | |
+
+| approvazione di veicoli, di |all'esercizio | |
+
+| componenti ed entita' tecniche |della | |
+
+| degli stessi, di contenitori e |professione | |
+
+| casse mobili; | | |
+
+| 1.2) di omologazione, di |Diploma di | Lettere |
+
+| approvazione in unico |laurea in | c), d), |
+
+| esemplare o per serie, nonche' |Architettura ed| e) |
+
+| accertamenti singoli, periodici e |abilitazione | |
+
+| straordinari di imballaggi, grandi |all'esercizio | |
+
+| imballaggi per il trasporto alla |della | |
+
+| rinfusa (GIR), recipienti, cisterne|professione | |
+
+| contenitori e casse mobili comunque| | |
+
+| destinati al trasporto di merci |Diploma di | Tutti |
+
+| pericolose; |laurea in | |
+
+| 1.3) per variazione delle merci |Ingegneria ed | |
+
+| pericolose ammesse al trasporto con|abilitazione | |
+
+| imballaggi, grandi imballaggi, |all'esercizio | |
+
+| recipienti, cisterne, contenitori |della | |
+
+| e casse mobili. |professione | |
+
+| | | |
+
+| |Diploma di | Lettere |
+
+| |laurea in | c), d), |
+
+| |Architettura ed| e) |
+
+| |abilitazione | |
+
+| |all'esercizio | |
+
+| |della | |
+
+| |professione | |
+
+| 2) Visite e prove di revisione | | |
+
+| dei veicoli a motore e loro |Diploma di | Tutti |
+
+| rimorchi. |laurea in | |
+
+| |Ingegneria ed | |
+
+| b) |abilitazione | |
+
+| |all'esercizio | |
+
+| Controlli di conformita' al |della | |
+
+| tipo omologato o approvato per |professione | |
+
+| serie | | |
+
+| |Diploma di | Lettere |
+
+| c) |laurea in | c), d), |
+
+| |Architettura ed| e) |
+
+| Controlli sulle officine delle |abilitazione | |
+
+| imprese e dei consorzi |all'esercizio | |
+
+| concessionari di revisioni. |della | |
+
+| |professione | |
+
+| | | |
+
+| d) |Diploma di | Tutti |
+
+| 1) Visite e prove, qualora non |laurea in | |
+
+| richiedenti il possesso di |Ingegneria ed | |
+
+| cognizioni tecnico professionali |abilitazione | |
+
+| proprie dei vari profili |all'esercizio | |
+
+| professionali di ingegnere: |della | |
+
+| |professione | |
+
+| | | |
+
+| 1.1) di omologazione o di |Diploma di | Lettere |
+
+| approvazione di veicoli, con |laurea in | c), d), |
+
+| esclusione degli autobus di massa |Architettura ed| e) |
+
+| superiore a 3,5 t e degli |abilitazione | |
+
+| autosnodati, di componenti ed |all'esercizio | |
+
+| entita' tecniche degli stessi, di |della | |
+
+| contenitori e casse mobili; |professione | |
+
+| 1.2) di omologazione, di | | |
+
+| approvazione in unico |Diploma di | Lettere |
+
+| esemplare o per serie, nonche' |Perito | d), e) |
+
+| accertamenti singoli, periodici e |Industriale o | |
+
+| straordinari di imballaggi, grandi |di Perito | |
+
+| imballaggi per il trasporto alla |Nautico o di | |
+
+| rinfusa (GIR), recipienti, cisterne|Geometra o di | |
+
+| contenitori e casse mobili comunque|Maturita' | |
+
+| destinati al trasporto di merci |Scientifica; | |
+
+| pericolose; |Abilitazione | |
+
+| |agli | |
+
+| |accertamenti | |
+
+| |tecnici | |
+
+| |rilasciata | |
+
+| |dalla D.G. - | |
+
+| |M.C.T.C. | |
+
+| | | |
+
+| 1.3) per variazione delle merci |Diploma di | Lettere |
+
+| pericolose ammesse al trasporto con|Perito | d), e) |
+
+| imballaggi, grandi imballaggi, |Industriale o | |
+
+| recipienti, cisterne, contenitori |di Perito | |
+
+| e casse mobili. |Nautico o di | |
+
+| |Geometra o di | |
+
+| 2) Visite e prove di revisione |Maturita' | |
+
+| di veicoli a motore e di rimorchi, |Scientifica; | |
+
+| con esclusione degli autobus di |Abilitazione | |
+
+| massa complessiva superiore a |agli | |
+
+| 3,5 t e degli autosnodati. |accertamenti | |
+
+| |tecnici | |
+
+| |rilasciata | |
+
+| |dalla D.G. - | |
+
+| |M.C.T.C. | |
+
+| | | |
+
+| e) |Diploma di | Lettere |
+
+| Controlli di conformita' al tipo |Perito | d), e) |
+
+| omologato o approvato per serie, |Industriale o | |
+
+| qualora non necessiti il possesso |di Perito | |
+
+| di cognizioni tecnico professionali|Nautico o di | |
+
+| proprie dei vari profili |Geometra o di | |
+
+| professionali di ingegnere. |Maturita' | |
+
+| |Scientifica; | |
+
+| |Abilitazione | |
+
+| |agli | |
+
+| |accertamenti | |
+
+| |tecnici | |
+
+| |rilasciata | |
+
+| |dalla D.G. - | |
+
+| |M.C.T.C. | |
+
+| | | |
+
+------------------------------------------------------------------
 
 TABELLA III 2 ART. 250 - CARATTERI PER LE TARGHE DEI CICLOMOTORI
 
@@ -114,7 +342,7 @@ ___________________________________________________________________ |ESAMI DI ID
 
 | DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita' | | |della professione |
 
-|o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida | | | |
+|o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida| | | |
 
 |di filoveicoli (Art.| |Architetto |Diploma di Laurea | |118 CdS, Comma 1), | |Direttore |in Architettura | |per il rilascio del | | |ed abilitazione | |certificato di | | |all'esercizio | |abilitazione al cari| | |della professione | |co ed allo scarico |_________|_________________|__________________| |delle merci pericolo| | | | |se (Art. 168 CdS, | | | | |Comma 2). | |Ingegnere |Diploma di Laurea | | | | |in Ingegneria ed | | | | |abilitazione | | | | |all'esercizio | | | | |della professione | | | VII |_________________|__________________| | | | | | | | |Architetto |Diploma di Laurea | | | | |in Architettura | | | | |ed abilitazione | | | | |all'esercizio | | | | |della professione | |____________________|_________|_________________|__________________| | | | |Diploma di Laurea | |Esami per la patente|DIRIGENTI| |o di istruzione | |di guida delle |AMM.VI | |Secondaria di | |categorie A e B | | |secondo grado. | |(Art. 116 CdS, Comma| | |Abilitazione agli | |3) e relativi esami | | |esami di idoneita' |
 
@@ -188,87 +416,87 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€85,06
+€((85,16))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€170,12
+€((170,33))
 
 C
 
 Come al punto A per gare fuori programma
 
-€170,12
+€((170,33))
 
 D
 
 Come al punto B per gare fuori programma
 
-€ ((340,24))
+€((340,65))
 
 E
 
 Approvazione dispositivi segnaletici
 
-€425,30
+€((425,82))
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€212,65
+€((212,91))
 
 G
 
 Omologazione dispositivi segnaletici
 
-€850,60
+€((851,64))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€425,30
+€((425,82))
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€850,60
+€((1277,46))
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€850,60
+€((1277,46))
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€850,60
+€((851,64))
 
 N
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto L
 
-L. 587.000
+€((425,82))
 
 O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€425,30
+€((1277,46))
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€1275,91
+€((425,82))
 
-(3)(7)(16)(22)(25)(30)(35)(39)(40)(45)((50))
+(3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) ((53))
 
 --------------
 
@@ -444,9 +672,9 @@ XXXI) Nella "Figura II.427/b" i simboli dei velocipedi sono di colore bianco e i
 
 XXXII) Nella "Figura II.441/c" e nella "Figura II.441/d", le parole "BUS" sono di colore giallo;
 
-XXXIII) Nella "Figura II.442/b il simbolo del velocipede e' di colore bianco e in, figura, nel riferimento alle dimensioni, sono aggiunte le seguenti misure per il formato ridotto: "80" sul lato orizzontale e " 105" sul lato verticale;
+XXXIII) Nella "Figura II.442/b il simbolo del velocipede e' di colore bianco e in, figura, nel riferimento alle dimensioni, sono aggiunte le seguenti misure per il formato ridotto: "80" sul lato orizzontale e " 105 " sul lato verticale;
 
-XXXIV) Nella "Figura II.445/a le misure dello stallo di sosta: "170" e "300" sono sostituite rispettivamente dalle seguenti: "190" e "320";
+XXXIV) Nella "Figura II.445/a" le misure dello stallo di sosta: " 170" e " 300" sono sostituite rispettivamente dalle seguenti: " 190" e " 320";
 
 XXXV) Nella "Figura II.448" e' aggiunta la dimensione dello spessore della striscia: "max 30 cm" e in didascalia, dopo la parola: "marciapiedi" sono aggiunte le seguenti: "o della parete che delimita la strada";
 
@@ -659,3 +887,9 @@ a) nella didascalia delle figure II 87, II 181, II 330, II 332, II 333, II 335 e
 AGGIORNAMENTO (50)
 
 Il Decreto 23 dicembre 2014 (in G.U. 31/1/2015, n. 25) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata successivamente al 31 dicembre 2014".
+
+-------------
+
+AGGIORNAMENTO (53)
+
+Il Decreto 29 dicembre 2016 (in G.U. 25/2/2017, n. 47) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata successivamente al 31 dicembre 2016".
