@@ -172,9 +172,41 @@ c) impianti di combustione non compresi alle precedenti lettere a) e b), a condi
 
 2.1. Fatti salvi i casi in cui si applica il decreto legislativo 21 marzo 2005, n. 66, i metodi di riferimento per la determinazione del tenore di zolfo nei combustibili per uso marittimo di cui all'articolo 292, comma 2, lettera d), sono quelli definiti, per tale caratteristica, nella parte II, sezione 1, paragrafo 1. Per la trattazione dei risultati delle misure e l'arbitrato si applica quanto previsto alla parte II, sezione 1, paragrafo 4.
 
+((2-bis. Modalita' di raccolta dei dati e delle informazioni sui combustibili per uso marittimo.
+
+2-bis.1. E' assicurato un numero di accertamenti sul tenore di zolfo dei combustibili marittimi svolto mediante controllo dei documenti di bordo e dei bollettini di consegna del combustibile almeno pari al10% del numero delle navi facenti annualmente scalo presso il territorio italiano. Tale numero corrisponde alla media annuale delle navi facenti scalo sul territorio italiano calcolata sulla base dei dati registrati nei tre anni civili precedenti attraverso il sistema SafeSeaNet (sistema di gestione delle informazioni istituito dalla direttiva 2002/59/CE per registrare e scambiare informazioni sui risultati dei controlli ai sensi della direttiva 1999/32/CE). A tal fine, una nave e' conteggiata una sola volta per ciascun anno in cui ha effettuato uno o piu' scali sul territorio italiano.
+
+2-bis.2. E' assicurato un numero di accertamenti sul tenore di zolfo dei combustibili marittimi svolto anche mediante campionamento e analisi almeno pari al 20% degli accertamenti di cui al punto 2-bis.1. Dal 1° gennaio 2020 tale percentuale e' elevata al 30%.
+
+2-bis.3. E' assicurato l'accertamento, mediante campionamento e analisi, sul tenore di zolfo dei combustibili marittimi al momento della consegna alle navi, per i fornitori di tali combustibili che, nel corso di un anno civile, secondo quanto risulta dai dati del sistema di informazione dell'Unione (sistema che utilizza i dati sullo scalo delle singole navi nell'ambito del sistema SafeSeaNet) o dalla relazione di cui all'art. 298, comma 2-bis, hanno consegnato almeno tre volte combustibili non conforme a quanto indicato nel bollettino di consegna. Tale accertamento deve essere svolto entro la fine dell'anno successivo a quello in cui e' stata riscontrata la consegna di combustibile non conforme.
+
+2-bis.4. In caso di accertamento mediante controllo sui campioni sigillati che sono presenti a bordo e accompagnano il bollettino di consegna del combustibile il prelievo e' effettuato conformemente alla regola 18, punti 8.1 e 8.2, dell'allegato VI della Convenzione MARPOL.
+
+2-bis.5. In caso di accertamento mediante controllo sui combustibili presenti nei serbatoi della nave, si devono effettuare uno o piu' prelievi istantanei nel punto dell'impianto servizio combustibile in cui e' installata un'apposita valvola, secondo quanto e' indicato nel sistema di tubature del combustibile della nave o quanto e' previsto dal piano generale delle sistemazioni, sempre che tale sistema o tale piano siano stati approvati dall'autorita' competente dello Stato di bandiera della nave o da un organismo riconosciuto che agisce per conto dell'autorita' stessa. Per impianto servizio combustibile si intende il sistema a sostegno di distribuzione, filtraggio, purificazione e fornitura di combustibile dalle casse di servizio agli apparati motori ad olio combustibile. Se il punto di prelievo non e' reperibile con le modalita' di cui sopra, il prelievo istantaneo deve essere effettuato in un punto, proposto dal rappresentante della nave (il comandante o l'ufficiale responsabile per i combustibili marittimi e per la relativa documentazione) ed accettato dall'autorita' competente per il controllo, in cui sia installata una valvola per il prelievo dei campioni che soddisfi tutte le seguenti condizioni:
+
+a) e' accessibile in modo facile e sicuro;
+
+b) permette di tenere conto delle differenti qualita' di combustibile utilizzato in relazione a ciascun apparato motore ad olio combustibile;
+
+c) e' situato a valle della cassa di servizio da cui proviene il combustibile utilizzato; per cassa di servizio si intende il serbatoio da cui proviene il combustibile per alimentare gli apparati motori ad olio combustibile che sono situati a valle;
+
+d) e' quanto piu' vicino possibile, in condizioni di sicurezza, all'ingresso dell'apparato motore ad olio combustibile, considerando il tipo di combustibile, la portata, la temperatura e la pressione a valle del punto di campionamento stesso.
+
+In tutti i casi e' possibile effettuare un prelievo istantaneo presso diversi punti dell'impianto servizio combustibile per determinare se vi sia una eventuale contaminazione incrociata di combustibile in assenza di impianti servizio completamente separati o in caso di configurazioni multiple delle casse di servizio.
+
+2-bis.6. I campioni di combustibile prelevati dai serbatoi della nave devono essere raccolti in un contenitore che permetta di riempire almeno tre fiale per campioni rappresentative del combustibile utilizzato. Le fiale per campioni devono essere sigillate dall'autorita' competente per il controllo con un mezzo di identificazione, affisso in presenza del rappresentante della nave (il comandante o l'ufficiale responsabile per i combustibili marittimi e per la relativa documentazione). Il mezzo di identificazione deve essere uguale per tutte le tre fiale in tutti i controlli. Due fiale devono essere avviate alle analisi. Una fiala deve essere consegnata al rappresentante della nave con l'indicazione di conservarla, per un periodo non inferiore a 12 mesi dalla data del prelievo, in modo idoneo nel rispetto delle procedure tecniche attinenti alle modalita' di conservazione di tale tipologia di campioni.
+
+2-bis.7. Con apposita ordinanza l'autorita' marittima e, ove istituita, l'autorita' portuale, prescrive nell'ambito territoriale di competenza:
+
+l'obbligo, per i fornitori di combustibili per uso marittimo, di comunicare a tale autorita', entro il mese di febbraio di ciascun anno, le notifiche e le lettere di protesta ricevute nell'anno precedente riguardo al tenore di zolfo dei combustibili consegnati; l'obbligo, per il comandante o l'armatore delle navi battenti bandiera italiana che utilizzano metodi alternativi di riduzione delle emissioni e che effettuano il primo scalo in territorio italiano durante l'anno civile, di trasmettere a tale autorita', entro le 24 ore successive all'accosto ed in ogni caso prima della partenza, qualora la sosta sia di durata inferiore, una descrizione del metodo utilizzato; in caso di utilizzo di metodi di riduzione delle emissioni di cui all'art. 295, comma 20, deve essere inclusa la descrizione del rispetto dei requisiti di cui alle lettere a) e b) di tale comma.))
+
 3. Trasmissione di dati.
 
-3.1. Al fine di consentire l'elaborazione della relazione di cui all'articolo 298, comma 3, i soggetti competenti l'accertamento delle infrazioni ai sensi dell'articolo 296, comma 2 e comma 9, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 marzo di ogni anno, utilizzando il formato indicato nella tabella I, i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d). Entro la stessa data i laboratori chimici delle dogane o, ove istituiti, gli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente, ai sensi della vigente normativa, sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d), prodotti o importati e destinati alla commercializzazione sul mercato nazionale. Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenza adeguata e secondo modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato e, nel caso di combustibili per uso marittimo, la rappresentativita' dei campioni stessi rispetto al complesso dei combustibili utilizzati nelle zone di mare e nei porti in cui si applica il limite. (79)
+3.1. Al fine di consentire l'elaborazione della relazione di cui all'articolo 298, comma 3, i soggetti competenti l'accertamento delle infrazioni ai sensi dell'articolo 296, comma 2 e comma 9, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 marzo di ogni anno, utilizzando il formato indicato nella tabella I, i dati inerenti ai rilevamenti di tenore di zolfo ((effettuati nel corso degli accertamenti dell'anno civile precedente sui combustibili di cui all'art. 292, comma 2, lettere a) e b). Per i combustibili per uso marittimo devono essere trasmessi i dati e le informazioni indicati nell'elenco previsto dal punto 3.6.
+
+In occasione di ciascun controllo, devono essere registrati gli elementi necessari a fornire i dati e le informazioni previsti)).
+
+Entro la stessa data i laboratori chimici delle dogane o, ove istituiti, gli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente, ai sensi della vigente normativa, sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d), prodotti o importati e destinati alla commercializzazione sul mercato nazionale. Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenza adeguata e secondo modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato e, nel caso di combustibili per uso marittimo, la rappresentativita' dei campioni stessi rispetto al complesso dei combustibili utilizzati nelle zone di mare e nei porti in cui si applica il limite. (79)
 
 3.2. Entro il 31 marzo di ogni anno, i gestori dei depositi fiscali che importano i combustibili di cui al punto 3.1 da Paesi terzi o che li ricevono da Paesi membri dell'Unione europea e i gestori degli impianti di produzione dei medesimi combustibili inviano all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nelle tabelle II e III, i dati concernenti i quantitativi di tali combustibili prodotti o importati nel corso dell'anno precedente, con esclusione di quelli destinati all'esportazione. Entro il 31 marzo di ogni anno, i gestori dei grandi impianti di combustione che importano olio combustibile pesante da Paesi terzi o che lo ricevono da Paesi membri dell'Unione europea inviano all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nella tabella IV, i dati concernenti i quantitativi di olio combustibile pesante importati nell'anno precedente. (79)
 
@@ -182,7 +214,13 @@ c) impianti di combustione non compresi alle precedenti lettere a) e b), a condi
 
 3.4. I dati previsti ai punti 3.1 e 3.2 sono trasmessi all'ISPRA su supporto digitale, unitamente alla lettera di accompagnamento e, per posta elettronica all'indirizzo dati.combustibili@isprambiente.it e al Ministero dell'ambiente e della tutela del territorio e del mare, per posta elettronica all'indirizzo dati.combustibili@minambiente.it (79)
 
-3.5. La relazione elaborata dall'ISPRA sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato. (79)
+3.5. La relazione elaborata dall'ISPRA sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato. ((Per i combustibili per uso marittimo la relazione deve riportare tutti i dati e le informazioni indicati nell'elenco previsto al punto 3.6.)) (79)
+
+((3.6. Per la trasmissione dei dati previsti al punto 3.1, in relazione ai combustibili per uso marittimo, e' utilizzato il seguente elenco:))
+
+((Elenco per la trasmissione dei dati relativi ai combustibili marittimi))
+
+((Parte di provvedimento in formato grafico))
 
 Tabella I*
 
@@ -202,7 +240,7 @@ Tabella I*
 
 | |accertato|del tenore di | (1) (% |accertamento|
 
-| Combustibile | (%m/m) | zolfo | m/m) | (2) |
+| Combustibile | (%m/m) | zolfo | m/m) | ((...)) |
 
 +====================+=========+==============+========+============+
 
@@ -216,53 +254,51 @@ Tabella I*
 
 +--------------------+---------+--------------+--------+------------+
 
-| |Gasolio marino| | | | |
+| | |
 
-| |qualita' | | | | |
+| | ((RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017)) |
 
-|Com- |DMA(3) | | | | |
+|Com- | |
 
 |bu- |--------------+---------+--------------+--------+------------|
 
-|sti- |Gasolio marino| | | | |
+|sti- | |
 
-|bili |qualita' | | | | |
+|bili | ((RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017)) |
 
-| |DMX(3) | | | | |
+| | |
 
 |per |--------------+---------+--------------+--------+------------|
 
-| |Olio diesel | | | | |
+| | |
 
-|uso |marino | | | | |
+|uso | |
 
-| |qualita' | | | | |
+| | ((RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017)) |
 
-|ma- |DMB(3) | | | | |
+|ma- |
 
 |rit- |--------------+---------+--------------+--------+------------|
 
-|timo |Olio diesel | | | | |
+|timo | |
 
-| |marino | | | | |
+| | ((RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017)) |
 
-| |qualita' | | | | |
-
-| |DMC(3) | | | | |
+| | |
 
 | |--------------+---------+--------------+--------+------------|
 
-| |Altro(4) | | | | |
+| | ((RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017)) |
 
 +--------------------+---------+--------------+--------+------------+
 
 (1) L'indicazione del tenore massimo deve essere accompagnata da quella della disposizione che lo prevede.
 
-(2) Deve essere indicato con la lettera A l'accertantento effettuato mediante campionamento ed analisi e con la lettera D l'accertamento effettuato mediante controlli sui documenti.
+(2) ((NOTA SOPPRESSA DAL DECRETO 22 MARZO 2017)).
 
-(3) La distinzione del dato in funzione di ciascuna qualita' di combustibile e' richiesta ove tale informazione sia disponibile.
+(3) ((NOTA SOPPRESSA DAL DECRETO 22 MARZO 2017)).
 
-(4) Combustibili per uso marittimo diversi da gasolio marino e olio diesel marino.
+(4) ((NOTA SOPPRESSA DAL DECRETO 22 MARZO 2017)).
 
 * Ciascuna riga si riferisce ad un singolo accertamento
 
@@ -404,7 +440,9 @@ Tenore di zolfo del combustibile Rapporto emissione per uso marittimo SO2 (ppm)/
 
 2. Il rapporto di equivalenza di cui al punto 1 si applica solo se si utilizzano un distillato a base di petrolio o oli combustibili residui. Se si utilizza un altro tipo di combustibile, l'operatore deve individuare un'altra idonea modalita' ai fini prevista all'articolo 295, comma 20, lettera a).
 
-3. In casi in cui la concentrazione di CO2 e' ridotta da un sistema di depurazione dei gas di scarico, la concentrazione di CO2 , puo'
+3. In casi in cui la concentrazione di CO2 e' ridotta da un sistema
+
+di depurazione dei gas di scarico, la concentrazione di CO2 , puo'
 
 essere misurata nel punto di ingresso di tale sistema, purche' l'operatore fornisca una adeguata giustificazione e dimostri che la metodologia e' idonea ai fini della misura.
 
@@ -412,7 +450,7 @@ Sezione 5
 
 Criteri per l'utilizzo dei metodi di riduzione delle emissioni
 
-1. I metodi di riduzione delle emissioni previsti all'articolo 295, commi 19 e 20, devono rispettare, ai fini dell'utilizzo, almeno i seguenti criteri individuati in funzione dello specifico tipo di metodo:
+1. I metodi di riduzione delle emissioni previsti all'articolo 295, commi 19 e 20, devono rispettare, ai fini dell'utilizzo, ((nelle acque territoriali, nelle zone economiche esclusive e nelle zone di protezione ecologica, appartenenti all'Italia, ivi inclusi i porti,)) almeno i seguenti criteri individuati in funzione dello specifico tipo di metodo:
 
 Metodo di riduzione Criteri per l'utilizzo
 
@@ -726,9 +764,7 @@ sezione 1, paragrafo 2 fino all'adeguamento.
 
 3 ) Il metodo UNI E 09.10.024.0 e' utilizzato, in via transitoria, fino alla pubblicazione del metodo 13131.
 
-4 ) Il metodo DIN 51527 e' utilizzato, in via transitoria, fino alla
-
-pubblicazione del metodo EN 12766.
+4 ) Il metodo DIN 51527 e' utilizzato, in via transitoria, fino alla pubblicazione del metodo EN 12766.
 
 5 ) Tale specifica e' riferita solo al gasolio e si applica a
 
@@ -738,7 +774,9 @@ partire dal 1 gennaio 2008.
 
 successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di acqua pari al 15% V/V
 
-7 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di ceneri pari all'1,5% m/m
+7 ) Fino al 31 dicembre 2006, per le miscele con acqua da avviare a
+
+successivo trattamento di centrifugazione, filtrazione e miscelazione con idrocarburi e' consentito un contenuto massimo di ceneri pari all'1,5% m/m
 
 2. Emulsioni acqua - bitumi [parte I, sezione 1, paragrafo 3, lettera a)]
 
@@ -1106,97 +1144,135 @@ f) Sansa di oliva disolcata avente le caratteristiche riportate nella tabella se
 
 g) Liquor nero ottenuto nelle cartiere dalle operazioni di lisciviazione del legno e sottoposto ad evaporazione al fine di incrementarne il residuo solido, purche' la produzione, il trattamento e la successiva combustione siano effettuate nella medesima cartiera e purche' l'utilizzo di tale prodotto costituisca una misura per la riduzione delle emissioni e per il risparmio energetico individuata nell'autorizzazione integrata ambientale;
 
-((h) prodotti greggi o raffinati costituiti prevalentemente da gliceridi di origine animale qualificati dal regolamento (CE) n. 1069/2009 del 21 ottobre 2009, dal regolamento (UE) n. 142/2011 del 25 febbraio 2011, modificato dal regolamento (UE) n. 592/2014 del 3 giugno 2014, e da successivi regolamenti attuativi come sottoprodotti di origine animale o prodotti derivati che e' possibile utilizzare nei processi di combustione, purche':
+h) prodotti greggi o raffinati costituiti prevalentemente da gliceridi di origine animale qualificati dal regolamento (CE) n. 1069/2009 del 21 ottobre 2009, dal regolamento (UE) n. 142/2011 del 25 febbraio 2011, modificato dal regolamento (UE) n. 592/2014 del 3 giugno 2014, e da successivi regolamenti attuativi come sottoprodotti di origine animale o prodotti derivati che e' possibile utilizzare nei processi di combustione, purche':
 
 siano applicati i metodi di trasformazione, le condizioni di combustione e le altre condizioni prescritti per l'uso di tali materiali come combustibili dal regolamento (UE) n. 142/2011 del 25 febbraio 2011, modificato dal regolamento (UE) n. 592/2014 del 3 giugno 2014, e da successivi regolamenti attuativi del regolamento (CE) n. 1069/2009 del 21 ottobre 2009;
 
 i materiali rispettino i valori limite previsti dalla seguente tabella:
 
-=====================================================================
+Proprieta'
 
-| | Unita' di | Valori | Metodo di |
+Unita' di misura
 
-| Proprieta' | misura | limite | prova |
+Valori limite
 
-+==========================+================+===========+===========+
+Metodo di prova
 
-|Densita' a 15 °C | (kg/m³) | 850-970 | ISO 6883 |
+Densita' a 15 °C
 
-+--------------------------+----------------+-----------+-----------+
+(kg/m³)
 
-| | | |UNI EN ISO |
+850-970
 
-|Densita' a 60 °C | (kg/m³) | 820-940 | 3675 |
+ISO 6883
 
-+--------------------------+----------------+-----------+-----------+
+Densita' a 60 °C
 
-| | | |UNI EN ISO |
+(kg/m³)
 
-|Viscosita' a 50 °C | (cST) | Max. 100 | 3104 |
+820-940
 
-+--------------------------+----------------+-----------+-----------+
+UNI EN ISO 3675
 
-| | | |UNI EN ISO |
+Viscosita' a 50 °C
 
-|Contenuto di acqua | (%m/m) | Max. 1 | 12937 |
+(cST)
 
-+--------------------------+----------------+-----------+-----------+
+Max. 100
 
-|Ceneri | (%m/m) | Max. 0.05 | ISO 6884 |
+UNI EN ISO 3104
 
-+--------------------------+----------------+-----------+-----------+
+Contenuto di acqua
 
-|Sedimenti totali | (mg/kg) |Max. 1.500 |ISO 10307-1|
+(%m/m)
 
-+--------------------------+----------------+-----------+-----------+
+Max. 1
 
-|Potere Calorifico | | | |
+UNI EN ISO 12937
 
-|Inferiore | (MJ/kg) | Min. 33 |ASTM-D 240 |
+Ceneri
 
-+--------------------------+----------------+-----------+-----------+
+(%m/m)
 
-|Punto di infiammabilita' | °C | Min. 120 | ISO 15267 |
+Max. 0.05
 
-+--------------------------+----------------+-----------+-----------+
+ISO 6884
 
-|Stabilita' all'ossidazione| | | |
+Sedimenti totali
 
-|110°C | (h) | Min. 4 | ISO 6886 |
+(mg/kg)
 
-+--------------------------+----------------+-----------+-----------+
+Max. 1.500
 
-| | | |UNI EN ISO |
+ISO 10307-1
 
-|Residuo carbonioso | (%m/m) | Max. 1,5 | 10370 |
+Potere Calorifico Inferiore
 
-+--------------------------+----------------+-----------+-----------+
+(MJ/kg)
 
-|Acidita' forte (SAN) | (mgKOH/g) | LR |ASTM-D 664 |
+Min. 33
 
-+--------------------------+----------------+-----------+-----------+
+ASTM-D 240
 
-| | | |UNI EN ISO |
+Punto di infiammabilita'
 
-|Zolfo | mg/kg | Max. 200 | 20884 |
+°C
 
-+--------------------------+----------------+-----------+-----------+
+Min. 120
 
-|Solventi organici | | | EN ISO |
+ISO 15267
 
-|clorurati | mg/kg | LR | 16035 |
+Stabilita' all'ossidazione 110°C
 
-+--------------------------+----------------+-----------+-----------+
+(h)
 
-|Solventi idrocarburici | | |UNI EN ISO |
+Min. 4
 
-|(Esano) | mg/kg | Max. 300 | 9832 |
+ISO 6886
 
-+--------------------------+----------------+-----------+-----------+
+Residuo carbonioso
+
+(%m/m)
+
+Max. 1,5
+
+UNI EN ISO 10370
+
+Acidita' forte (SAN)
+
+(mgKOH/g)
+
+LR
+
+ASTM-D 664
+
+Zolfo
+
+mg/kg
+
+Max. 200
+
+UNI EN ISO 20884
+
+Solventi organici clorurati
+
+mg/kg
+
+LR
+
+EN ISO 16035
+
+Solventi idrocarburici (Esano)
+
+mg/kg
+
+Max. 300
+
+UNI EN ISO 9832
 
 LR: il valore rilevato deve essere inferiore al limite di rilevabilita' specifico per il metodo di analisi indicato
 
-L'utilizzo di tali materiali come combustibili e' in tutti i casi escluso negli impianti termici civili di cui alla parte quinta, titolo II, del presente decreto.))
+L'utilizzo di tali materiali come combustibili e' in tutti i casi escluso negli impianti termici civili di cui alla parte quinta, titolo II, del presente decreto.
 
 1-bis. Salvo il caso in cui i materiali elencati nel paragrafo 1 derivino da processi direttamente destinati alla loro produzione o ricadano nelle esclusioni dal campo di applicazione della parte quarta del presente decreto, la possibilita' di utilizzare tali biomasse secondo le disposizioni della presente parte quinta e' subordinata alla sussistenza dei requisiti previsti per i sottoprodotti dalla precedente parte quarta.
 
@@ -1244,23 +1320,33 @@ Gli idrocarburi pesanti devono derivare dai processi di lavorazione del greggio 
 
 Gli idrocarburi pesanti devono avere le seguenti caratteristiche, da misurare con i pertinenti metodi:
 
-Metodi di misura
++---------------------+-------------+-------------+
 
-Potere calorifico inferiore sul tal quale
+| | | Metodi di |
 
-min. 35.000 kJ/kg
+| | | misura |
 
-Contenuto di ceneri sul tal quale
++---------------------+-------------+-------------+
 
-in massa max 1%
+|Potere calorifico | | |
 
-UNI EN ISO 6245
+|inferiore sul tal | min. 35.000 | |
 
-Contenuto di zolfo sul tal quale
+|quale | kJ/kg | |
 
-in massa max 10%
++---------------------+-------------+-------------+
 
-UNI EN ISO 8754
+|Contenuto di ceneri |in massa max | UNI EN ISO |
+
+|sul tal quale | 1% | 6245 |
+
++---------------------+-------------+-------------+
+
+|Contenuto di zolfo |in massa max | UNI EN ISO |
+
+|sul tal quale | 10% | 8754 |
+
++---------------------+-------------+-------------+
 
 3. Condizioni di impiego:
 
@@ -1272,41 +1358,57 @@ Gli idrocarburi pesanti possono essere impiegati solo previa gassificazione per 
 
 3.3 I valori limite di emissione nell'effluente gassoso derivante dalla combustione del gas di sintesi in ciclo combinato per la produzione di energia elettrica, riferiti ad un tenore volumetrico di ossigeno nell'effluente gassoso anidro del 15%, sono i seguenti:
 
-a) Polveri totali
++-------------------+-------------------------+
 
-10 mg/Nm3 (1)
+|a) Polveri totali |10 mg/Nm3 (1) |
 
-b) Ossidi di azoto (espressi come NO2)
++-------------------+-------------------------+
 
-70 mg/Nm3 (1)
+|b) Ossidi di azoto | |
 
-c) Ossidi di zolfo (espressi come SO2)
+|(espressi come NO2)|70 mg/Nm3 (1) |
 
-60 mg/Nm3 (1)
++-------------------+-------------------------+
 
-d) Monossido di carbonio
+|c) Ossidi di zolfo | |
 
-50 mg/ Nm3 (1) (come valore medio giornaliero)
+|(espressi come SO2)|60 mg/Nm3 (1) |
+
++-------------------+-------------------------+
+
+|d) Monossido di |50 mg/ Nm3 (1) (come |
+
+|carbonio |valore medio giornaliero)|
+
++-------------------+-------------------------+
 
 (1) I valori limite sono riferiti al volume di effluente gassoso secco rapportato alle condizioni normali: 0° Centigradi e 0.1013 MPa
 
 3.4 i valori limite di emissione nell'effluente gassoso derivante dalla combustione del gas di sintesi in forni e caldaie, non facenti parte dei cicli combinati, riferiti ad un tenore volumetrico di ossigeno nell'effluente gassoso anidro del 3%, sono i seguenti:
 
-a) Polveri totali
++-------------------+-------------------------+
 
-30 mg/Nm3 (1)
+|a) Polveri totali |30 mg/Nm3 (1) |
 
-b) Ossidi di azoto (espressi come NO2)
++-------------------+-------------------------+
 
-200 mg/Nm3 (1)
+|b) Ossidi di azoto | |
 
-c) Ossidi di zolfo (espressi come SO2)
+|(espressi come NO2)|200 mg/Nm3 (1) |
 
-180 mg/Nm3 (1)
++-------------------+-------------------------+
 
-d) Monossido di carbonio
+|c) Ossidi di zolfo | |
 
-150 mg/ Nm3 (1) (come valore medio giornaliero)
+|(espressi come SO2)|180 mg/Nm3 (1) |
+
++-------------------+-------------------------+
+
+|d) Monossido di |150 mg/ Nm3 (1) (come |
+
+|carbonio |valore medio giornaliero)|
+
++-------------------+-------------------------+
 
 (1) I valori limite sono riferiti al volume di effluente gassoso secco rapportato alle condizioni normali: 0° Centigradi e 0.1013 MPa.
 
