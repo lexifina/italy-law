@@ -1,8 +1,6 @@
 Art. 55-bis.
 
-(( (Imposta sul reddito d'impresa). ))
-
-((
+(Imposta sul reddito d'impresa)
 
 1.
 
@@ -24,4 +22,14 @@ Gli imprenditori e le societa' in nome collettivo e in accomandita semplice in r
 
 L'applicazione del presente articolo esclude quella dell'articolo 5 limitatamente all'imputazione e alla tassazione del reddito indipendentemente dalla sua percezione.
 
-6. Le disposizioni del presente articolo non si applicano alle somme prelevate a carico delle riserve formate con utili dei periodi d'imposta precedenti a quello dal quale ha effetto tale articolo; le riserve da cui sono prelevate le somme si considerano formate prioritariamente con utili di tali periodi d'imposta))
+6.
+
+Le disposizioni del presente articolo non si applicano alle somme prelevate a carico delle riserve formate con utili dei periodi d'imposta precedenti a quello dal quale ha effetto tale articolo; le riserve da cui sono prelevate le somme si considerano formate prioritariamente con utili di tali periodi d'imposta.
+
+((
+
+6-bis
+
+In caso di fuoriuscita dal regime di cui al presente articolo anche a seguito di cessazione dell'attivita', le somme prelevate a carico delle riserve di utili formate nei periodi d'imposta di applicazione delle disposizioni del presente articolo, nei limiti in cui le stesse sono state assoggettate a tassazione separata, concorrono a formare il reddito complessivo dell'imprenditore, dei collaboratori o dei soci; ai medesimi soggetti e' riconosciuto un credito d'imposta in misura pari all'imposta di cui al comma 1, primo periodo.
+
+))
