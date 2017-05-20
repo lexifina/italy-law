@@ -12,7 +12,7 @@ VISTA la direttiva 2014/25/UE del Parlamento europeo e del Consiglio, del 26 feb
 
 VISTA la legge 24 dicembre 2012, n. 234, recante norme generali sulla partecipazione dell'Italia alla formazione e all'attuazione della normativa e delle politiche dell'Unione europea;
 
-VISTA la legge 28 gennaio 2016, n. 11, recante: "Deleghe al Governo ((per l'attuazione delle direttive)) 2014/23/UE, 2014/24/UE e 2014/25/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, sull'aggiudicazione dei contratti di concessione, sugli appalti pubblici e sulle procedure d'appalto degli enti erogatori nei settori dell'acqua, dell'energia, dei trasporti e dei servizi postali, nonche' per il riordino della disciplina vigente in materia di contratti pubblici relativi a lavori, servizi e forniture";
+VISTA la legge 28 gennaio 2016, n. 11, recante: "Deleghe al Governo per l'attuazione delle direttive 2014/23/UE, 2014/24/UE e 2014/25/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, sull'aggiudicazione dei contratti di concessione, sugli appalti pubblici e sulle procedure d'appalto degli enti erogatori nei settori dell'acqua, dell'energia, dei trasporti e dei servizi postali, nonche' per il riordino della disciplina vigente in materia di contratti pubblici relativi a lavori, servizi e forniture";
 
 VISTO il decreto legislativo 12 aprile 2006, n. 163, recante: "Codice dei contratti pubblici relativi a lavori, servizi e forniture in attuazione delle direttive 2004/17/CE e 2004/18/CE";
 
