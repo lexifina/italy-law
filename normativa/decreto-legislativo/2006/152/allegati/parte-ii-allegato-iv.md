@@ -12,41 +12,39 @@ c) impianti per l'allevamento intensivo di animali il cui numero complessivo di 
 
 d) progetti di gestione delle risorse idriche per l'agricoltura, compresi i progetti di irrigazione e di drenaggio delle terre, per una superficie superiore ai 300 ettari;
 
-e) piscicoltura per superficie complessiva oltre i 5 ettari;
+((e) impianti di piscicoltura intensiva per superficie complessiva oltre i 5 ettari;))
+
+((112))
 
 f) progetti di ricomposizione fondiaria che interessano una superficie superiore a 200 ettari.
 
-2. Industria energetica ed estrattiva
+((2. Industria energetica ed estrattiva:
 
-a) impianti termici per la produzione di energia elettrica, vapore e acqua calda con potenza termica complessiva superiore a 50 MW;
+a) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'articolo 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni, incluse le relative attivita' minerarie;
 
-b) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni, incluse le relative attivita' minerarie;
+b) impianti industriali non termici per la produzione di energia, vapore ed acqua calda con potenza complessiva superiore a 1 MW;
 
-c) impianti industriali non termici per la produzione di energia, vapore ed acqua calda con potenza complessiva superiore a 1 MW;
+c) impianti industriali per il trasporto del vapore e dell'acqua calda, che alimentano condotte con una lunghezza complessiva superiore ai 20 km;
 
-d) impianti industriali per il trasporto del gas, vapore e dell'acqua calda, che alimentano condotte con una lunghezza complessiva superiore ai 20 km;
+d) impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 1 MW;
 
-e) impianti industriali per la produzione di energia mediante lo sfruttamento del vento con potenza complessiva superiore a 1 MW;
+e) estrazione di sostanze minerali di miniera di cui all'articolo 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, mediante dragaggio marino e fluviale;
 
-f) installazioni di oleodotti e gasdotti e condutture per il trasporto di flussi di CO2 ai fini dello stoccaggio geologico superiori a 20 km;
+f) agglomerazione industriale di carbon fossile e lignite;
 
-g) ((LETTERA ABROGATA DAL D.L. 12 SETTEMBRE 2014, N. 133, CONVERTITO CON MODIFICAZIONI DALLA L. 11 NOVEMBRE 2014, N. 164));
+g) impianti di superficie dell'industria di estrazione di carbon fossile e di minerali metallici nonche' di scisti bituminose;
 
-h) estrazione di sostanze minerali di miniera di cui all'art. 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, mediante dragaggio marino e fluviale;
+h) impianti per la produzione di energia idroelettrica con potenza nominale di concessione superiore a 100 kW e, per i soli impianti idroelettrici che rientrano nella casistica di cui all'articolo 166 del presente decreto ed all'articolo 4, punto 3.b, lettera i), del decreto del Ministro dello sviluppo economico del 6 luglio 2012, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale n. 159 del 10 luglio 2012, con potenza nominale di concessione superiore a 250 kW;
 
-i) agglomerazione industriale di carbon fossile e lignite;
+i) impianti di gassificazione e liquefazione del carbone;))
 
-l) impianti di superficie dell'industria di estrazione di carbon fossile ((...)) e di minerali metallici nonche' di scisti bituminose;
-
-m) impianti per la produzione di energia idroelettrica con potenza nominale di concessione superiore a 100 kW e, per i soli impianti idroelettrici che rientrano nella casistica di cui all'articolo 166 del presente decreto ed all'articolo 4, punto 3.b, lettera i), del decreto del Ministro dello sviluppo economico in data 6 luglio 2012, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale n. 159 del 2012, con potenza nominale di concessione superiore a 250 kW;
-
-n) impianti di gassificazione e liquefazione del carbone;
-
-n-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che non rientrano negli allegati II e III al presente decreto ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio.
+((112))
 
 3. Lavorazione dei metalli e dei prodotti minerali
 
-a) impianti di arrostimento o sinterizzazione di minerali metalliferi che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
+a) impianti di arrostimento o sinterizzazione di minerali metalliferi che superino 5.000 m2 di superficie impegnata o 50.000 m3
+
+di volume;
 
 b) impianti di produzione di ghisa o acciaio (fusione primaria o secondaria) compresa la relativa colata continua di capacita' superiore a 2,5 tonnellate all'ora;
 
@@ -96,7 +94,9 @@ f) macelli aventi una capacita' di produzione di carcasse superiori a 50 tonnell
 
 g) impianti per la produzione di farina di pesce o di olio di pesce con capacita' di lavorazione superiore a 50.000 q/anno di prodotto lavorato;
 
-h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
+h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2
+
+di superficie impegnata o 50.000 m3 di volume;
 
 i) zuccherifici, impianti per la produzione di lieviti con capacita' di produzione o raffinazione superiore a 10.000 t/giorno di barbabietole.
 
@@ -124,39 +124,43 @@ c) piste da sci di lunghezza superiore a 1,5 km o che impegnano una superficie s
 
 d) derivazione di acque superficiali ed opere connesse che prevedano derivazioni superiori a 200 litri al secondo o di acque sotterranee che prevedano derivazioni superiori a 50 litri al secondo, nonche' le trivellazioni finalizzate alla ricerca per derivazioni di acque sotterranee superiori a 50 litri al secondo;
 
-e) interporti, piattaforme intermodali e terminali intermodali;
+e) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104));
 
-f) porti e impianti portuali marittimi, fluviali e lacuali, compresi i porti di pesca, vie navigabili;
+f) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104));
 
-g) strade extraurbane secondarie;
+g) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104));
 
-h) costruzione di strade urbane di scorrimento o di quartiere ovvero potenziamento di strade esistenti a quattro o piu' corsie con lunghezza, in area urbana o extraurbana, superiore a 1500 metri;
+((h) strade extraurbane secondarie non comprese nell'allegato II-bis e strade urbane con lunghezza superiore a 1.500 metri non comprese nell'allegato III;))
+
+((112))
 
 i) linee ferroviarie a carattere regionale o locale;
 
 l) sistemi di trasporto a guida vincolata (tramvie e metropolitane), funicolari o linee simili di tipo particolare, esclusivamente o principalmente adibite al trasporto di passeggeri;
 
-m) acquedotti con una lunghezza superiore ai 20 km;
+m) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104));
 
 n) opere costiere destinate a combattere l'erosione e lavori marittimi volti a modificare la costa, mediante la costruzione di dighe, moli ed altri lavori di difesa del mare;
 
 o) opere di canalizzazione e di regolazione dei corsi d'acqua;
 
-p) aeroporti;
+p) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104));
 
-q) porti turistici e da diporto, quando lo specchio d'acqua e' inferiore o uguale a 10 ettari, le aree esterne interessate non superano i 5 ettari e i moli sono di lunghezza inferiore o uguale a 500 metri, nonche' progetti di intervento su porti gia' esistenti;
+q) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104));
 
 r) impianti di smaltimento di rifiuti urbani non pericolosi, mediante operazioni di incenerimento o di trattamento, con capacita' complessiva superiore a 10 t/giorno (operazioni di cui all'allegato B, lettere D2 e da D8 a D11, della parte quarta del decreto legislativo 3 aprile 2006, n. 152); impianti di smaltimento di rifiuti non pericolosi, mediante operazioni di raggruppamento o di ricondizionamento preliminari, con capacita' massima complessiva superiore a 20 t/giorno (operazioni di cui all'allegato B, lettere D13 e D14 del decreto legislativo 152/2006);
 
 s) impianti di smaltimento di rifiuti speciali non pericolosi, con capacita' complessiva superiore a 10 t/giorno, mediante operazioni di incenerimento o di trattamento (operazioni di cui all'allegato B, lettere D2 e da D8 a D11, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
-t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno (operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
+t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno
+
+(operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
 u) discariche di rifiuti urbani non pericolosi con capacita' complessiva inferiore ai 100.000 m3 (operazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
 v) impianti di depurazione delle acque con potenzialita' superiore a 10.000 abitanti equivalenti;
 
-z) elettrodotti aerei esterni per il trasporto di energia elettrica, non facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 km.
+z) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
 
 z.a) Impianti di smaltimento e recupero di rifiuti pericolosi, mediante operazioni di cui all'allegato B, lettere D2, D8 e da D13 a D15, ed all'allegato C, lettere da R2 a R9, della parte quarta del decreto legislativo 3 aprile 2006, n. 152.
 
@@ -198,4 +202,12 @@ r) parchi tematici di superficie superiore a 5 ettari;
 
 s) progetti di cui all'allegato III, che servono esclusivamente o essenzialmente per lo sviluppo ed il collaudo di nuovi metodi o prodotti e che non sono utilizzati per piu' di due anni.
 
-t) modifiche o estensioni di progetti di cui all'allegato III o all'allegato IV gia' autorizzati, realizzati o in fase di realizzazione, che possono avere notevoli ripercussioni negative sull'ambiente (modifica o estensione non inclusa nell'allegato III).
+t) modifiche o estensioni di progetti di cui all'allegato III o all'allegato IV gia' autorizzati, realizzati o in fase di realizzazione, che possono avere notevoli ripercussioni negative sull'ambiente (modifica o estensione non inclusa nell'allegato III). ((112))
+
+--------------
+
+AGGIORNAMENTO (112)
+
+Il D.Lgs. 16 giugno 2017, n. 104 ha disposto (con l'art. 23, comma 1) che "Le disposizioni del presente decreto si applicano ai procedimenti di verifica di assoggettabilita' a VIA e ai procedimenti di VIA avviati dal 16 maggio 2017".
+
+Ha inoltre disposto (con l'art. 23, comma 2) che "I procedimenti di verifica di assoggettabilita' a VIA pendenti alla data del 16 maggio 2017, nonche' i procedimenti di VIA per i progetti per i quali alla medesima data risulti avviata la fase di consultazione di cui all'articolo 21 del decreto legislativo 3 aprile 2006, n. 152, ovvero sia stata presentata l'istanza di cui all'articolo 23 del medesimo decreto legislativo, restano disciplinati dalla normativa previgente".

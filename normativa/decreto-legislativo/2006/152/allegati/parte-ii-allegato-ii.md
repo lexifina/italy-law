@@ -14,6 +14,14 @@ Progetti di competenza statale
 
 - centrali nucleari e altri reattori nucleari, compreso lo smantellamento e lo smontaggio di tali centrali e reattori (esclusi gli impianti di ricerca per la produzione e la lavorazione delle materie fissili e fertili, la cui potenza massima non supera 1 kW di durata permanente termica).
 
+- ((impianti termici per la produzione di energia elettrica, vapore e acqua calda con potenza termica complessiva superiore a 150 MW;))
+
+((112))
+
+- ((impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 30 MW.))
+
+((112))
+
 3) Impianti destinati:
 
 - al ritrattamento di combustibili nucleari irradiati;
@@ -32,9 +40,9 @@ Progetti di competenza statale
 
 4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri".
 
-4-bis) Elettrodotti aerei per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km; (88)
+4-bis) Elettrodotti aerei per il trasporto di energia elettrica, ((...)), con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km; (88) ((112))
 
-4-ter) Elettrodotti aerei esterni per il trasporto di energia elettrica, facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 Km, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20.
+4-ter) ((PUNTO ABROGATO DAL D.LGS. 16 GIUGNO 2017, N. 104)).
 
 5) Acciaierie integrate di prima fusione della ghisa e dell'acciaio.
 
@@ -106,43 +114,65 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 - per la fabbricazione di fertilizzanti a base di fosforo, azoto, potassio (fertilizzanti semplici o composti) con capacita' produttiva complessiva annua superiore a 300 milioni di chilogrammi (intesa come somma delle capacita' produttive relative ai singoli composti elencati nella presente classe di prodotto).
 
-7) Prospezione, ricerca e coltivazione di idrocarburi sulla terraferma e in mare.
+((7) perforazione di pozzi finalizzati alla ricerca e coltivazione di idrocarburi liquidi e gassosi sulla terraferma e in mare;))
+
+((112))
+
+((7.1) coltivazione di idrocarburi liquidi e gassosi, sulla terraferma e in mare, per un quantitativo estratto superiore a 500 tonnellate al giorno per il petrolio e a 500.000 m³ al giorno per il gas naturale;))
+
+((112))
+
+((7.2) rilievi geofisici attraverso l'uso della tecnica airgun o esplosivo.))
+
+((112))
 
 7-bis) Impianti eolici per la produzione di energia elettrica ubicati in mare (28)
 
 7-ter) Attivita' di esplorazione in mare e sulla terraferma per lo stoccaggio geologico di biossido di carbonio di cui all'articolo 3, comma 1, lettera h), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio.
 
-7-quater) Impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni.
+((7-quater) impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni, nonche' attivita' di ricerca e coltivazione di risorse geotermiche in mare.))
 
-8) Stoccaggio:
+((112))
 
-- di prodotti chimici, petrolchimici con capacita' complessiva superiore a 80.000 m3 ;
+((7-quinquies) attivita' di ricerca e coltivazione delle seguenti sostanze minerali:
 
-- superficiale di gas naturali con una capacita' complessiva superiore a 80.000 m3 ;
+minerali utilizzabili per l'estrazione di metalli, metalloidi e loro composti;
 
-- di prodotti di gas di petrolio liquefatto ((e di gas naturale liquefatto)) con capacita' complessiva superiore a 40.000 m3 ;
+grafite, combustibili solidi, rocce asfaltiche e bituminose;
 
-- di prodotti petroliferi liquidi di capacita' complessiva superiore a 80.000 m3 ;
+sostanze radioattive.))
 
-- di prodotti combustibili solidi con capacita' complessiva superiore a 150.000 t.
+((112))
 
-9) Condutture di diametro superiore a 800 mm e di lunghezza superiore a 40 km;
+((8) Stoccaggio:
 
-per il trasporto di gas, petrolio e prodotti chimici, e; per il trasporto dei flussi di biossido di carbonio (CO2 ) ai fini dello
+di petrolio, prodotti chimici, prodotti petroliferi e prodotti petrolchimici con capacita' complessiva superiore a 40.000 m3 ;
 
-stoccaggio geologico, comprese le relative stazioni di spinta intermedie.
+superficiale di gas naturali con una capacita' complessiva superiore a 40.000 m3 ;
+
+sotterraneo artificiale di gas combustibili in serbatoi con una capacita' complessiva superiore a 80.000 m3 ;
+
+di prodotti di gas di petrolio liquefatto e di gas naturale liquefatto con capacita' complessiva superiore a 20.000 m3 ;
+
+di prodotti combustibili solidi con capacita' complessiva superiore a 150.000 tonnellate.))
+
+((112))
+
+((9) Condutture di diametro superiore a 800 mm e di lunghezza superiore a 40 km per il trasporto di gas, petrolio e prodotti chimici e per il trasporto dei flussi di biossido di carbonio (CO2 ) ai fini dello stoccaggio geologico, comprese le relative stazioni di spinta)). ((112))
 
 10) Opere relative a
 
 - tronchi ferroviari per il traffico a grande distanza nonche' aeroporti con piste di atterraggio superiori a 1.500 metri di lunghezza;
 
-- autostrade e strade riservate alla circolazione automobilistica o tratti di esse, accessibili solo attraverso svincoli o intersezioni controllate e sulle quali sono vietati tra l'altro l'arresto e la sosta di autoveicoli;
+-((autostrade e strade extraurbane principali;))((112))
 
-- strade a quattro o piu' corsie o raddrizzamento e/o allargamento di strade esistenti a due corsie al massimo per renderle a quattro o piu' corsie, sempre che la nuova strada o il tratto di strada raddrizzato e/o allargato abbia una lunghezza ininterrotta di almeno 10 km;
+-((strade extraurbane a quattro o piu' corsie o adeguamento di strade extraurbane esistenti a due corsie per renderle a quattro o piu' corsie, con una lunghezza ininterrotta di almeno 10 km;))
+
+((112))
 
 - parcheggi interrati che interessano superfici superiori ai 5ha, localizzati nei centri storici o in aree soggette a vincoli paesaggistici decretati con atti ministeriali o facenti parte dei siti UNESCO.
 
-11) Porti marittimi commerciali, nonche' vie navigabili e porti per la navigazione interna accessibili a navi di stazza superiore a 1350 tonnellate. Terminali marittimi, da intendersi quali moli, pontili, boe galleggianti, isole a mare per il carico e lo scarico dei prodotti, collegati con la terraferma e l'esterno dei porti (esclusi gli attracchi per navi traghetto), che possono accogliere navi di stazza superiore a 1350 tonnellate, comprese le attrezzature e le opere funzionalmente connesse.
+11) Porti marittimi commerciali, nonche' vie navigabili e porti per la navigazione interna accessibili a navi di stazza superiore a 1350 tonnellate ((, nonche' porti con funzione turistica e da diporto quando lo specchio d'acqua e' superiore a 10 ettari o le aree esterne interessate superano i 5 ettari oppure i moli sono di lunghezza superiore ai 500 metri)). Terminali marittimi, da intendersi quali moli, pontili, boe galleggianti, isole a mare per il carico e lo scarico dei prodotti, collegati con la terraferma e l'esterno dei porti (esclusi gli attracchi per navi traghetto), che possono accogliere navi di stazza superiore a 1350 tonnellate, comprese le attrezzature e le opere funzionalmente connesse. ((112))
 
 12) Interventi per la difesa del mare:
 
@@ -164,7 +194,7 @@ stoccaggio geologico, comprese le relative stazioni di spinta intermedie.
 
 17) Stoccaggio di gas combustibile in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi, nonche' siti per lo stoccaggio geologico del biossido di carbonio di cui all'articolo 3, comma 1, lettera c), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio.
 
-17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio;
+17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato ((e nell'allegato III al presente decreto)) o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio; ((112))
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 
@@ -185,3 +215,11 @@ La L. 23 luglio 2009, n. 99, ha disposto (con l'art. 42, comma 3) che "In relazi
 AGGIORNAMENTO (88)
 
 La L. 28 dicembre 2015, n. 221 ha disposto (con l'art. 8, comma 2) che "La disciplina risultante dall'applicazione della disposizione di cui al presente comma si applica anche ai procedimenti in corso alla data di entrata in vigore della presente legge".
+
+--------------
+
+AGGIORNAMENTO (112)
+
+Il D.Lgs. 16 giugno 2017, n. 104 ha disposto (con l'art. 23, comma 1) che "Le disposizioni del presente decreto si applicano ai procedimenti di verifica di assoggettabilita' a VIA e ai procedimenti di VIA avviati dal 16 maggio 2017".
+
+Ha inoltre disposto (con l'art. 23, comma 2) che "I procedimenti di verifica di assoggettabilita' a VIA pendenti alla data del 16 maggio 2017, nonche' i procedimenti di VIA per i progetti per i quali alla medesima data risulti avviata la fase di consultazione di cui all'articolo 21 del decreto legislativo 3 aprile 2006, n. 152, ovvero sia stata presentata l'istanza di cui all'articolo 23 del medesimo decreto legislativo, restano disciplinati dalla normativa previgente".

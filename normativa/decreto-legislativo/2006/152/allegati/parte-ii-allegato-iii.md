@@ -6,9 +6,9 @@ a) Recupero di suoli dal mare per una superficie che superi i 200 ettari.
 
 b) Utilizzo non energetico di acque superficiali nei casi in cui la derivazione superi i 1.000 litri al secondo e di acque sotterranee ivi comprese acque minerali e termali, nei casi in cui la derivazione superi i 100 litri al secondo.
 
-c) Impianti termici per la produzione di energia elettrica, vapore e acqua calda con potenza termica complessiva superiore a 150 MW;
+c) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104));
 
-c bis) Impianti eolici per la produzione di energia elettrica sulla terraferma, con procedimento nel quale e' prevista la partecipazione obbligatoria del rappresentante del Ministero per i beni e le attivita' culturali;
+((c-bis) Impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 1 MW, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 19)); ((112))
 
 d) Impianti industriali destinati:
 
@@ -34,13 +34,13 @@ f) Trattamento di prodotti intermedi e fabbricazione di prodotti chimici per una
 
 g) Produzione di pesticidi, prodotti farmaceutici, pitture e vernici, elastomeri e perossidi, per insediamenti produttivi di capacita' superiore alle 35.000 t/anno di materie prime lavorate.
 
-h) Stoccaggio di petrolio, prodotti petroliferi, petrolchimici e chimici pericolosi, a sensi della legge 29 maggio 1974, n. 256, e successive modificazioni, con capacita' complessiva superiore a 40.000 m3 .
+h) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
 
-((h-bis) Stoccaggio di gas naturale liquefatto, con capacita' complessiva superiore a 20000 metri cubi)).
+h-bis) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
 
 i) Impianti per la concia del cuoio e del pellame qualora la capacita' superi le 12 tonnellate di prodotto finito al giorno.
 
-l) Porti turistici e da diporto quando lo specchio d'acqua e' superiore a 10 ettari o le aree esterne interessate superano i 5 ettari oppure i moli sono di lunghezza superiore ai 500 metri.
+l) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
 
 m) Impianti di smaltimento e recupero di rifiuti pericolosi, mediante operazioni di cui all'allegato B, lettere D1, D5, D9, D10 e D11, ed all'allegato C, lettera R1, della parte quarta del decreto legislativo 3 aprile 2006, n. 152.
 
@@ -48,7 +48,9 @@ n) Impianti di smaltimento e recupero di rifiuti non pericolosi, con capacita' s
 
 o) Impianti di smaltimento dei rifiuti non pericolosi mediante operazioni di raggruppamento o ricondizionamento preliminari e deposito preliminare, con capacita' superiore a 200 t/giorno (operazioni di cui all'allegato B, lettere D13 e D14, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 
-p) Discariche di rifiuti urbani non pericolosi con capacita' complessiva superiore a 100.000 m3 (0perazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 3 aprile 2006, n. 152); discariche di rifiuti speciali non pericolosi (operazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 152/2006), ad esclusione delle discariche per inerti con capacita' complessiva sino a 100.000 m3 .
+p) Discariche di rifiuti urbani non pericolosi con capacita' complessiva superiore a 100.000 m3 (0perazioni di cui all'allegato B,
+
+lettere D1 e D5, della parte quarta del decreto legislativo 3 aprile 2006, n. 152); discariche di rifiuti speciali non pericolosi (operazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 152/2006), ad esclusione delle discariche per inerti con capacita' complessiva sino a 100.000 m3 .
 
 q) Impianti di smaltimento di rifiuti non pericolosi mediante operazioni di deposito preliminare, con capacita' superiore a 150.000 m3 oppure con capacita' superiore a 200 t/giorno (operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 
@@ -56,17 +58,19 @@ r) Impianti di depurazione delle acque con potenzialita' superiore a 100.000 abi
 
 s) Cave e torbiere con piu' di 500.000 m3 /a di materiale estratto o di un'area interessata superiore a 20 ettari.
 
-t) Dighe ed altri impianti destinati a trattenere, regolare o accumulare le acque in modo durevole, ai fini non energetici, di altezza superiore a 10 m e/o di capacita' superiore a 100.000 m3 , con esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati.
+t) Dighe ed altri impianti destinati a trattenere, regolare o accumulare le acque in modo durevole, ai fini non energetici, di altezza superiore a 10 m e/o di capacita' superiore a 100.000 m3 ,
+
+con esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati.
 
 u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2 del R.D. 29 luglio 1927, n. 1443.
 
 v) Attivita' di coltivazione sulla terraferma delle risorse geotermiche, con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni.
 
-z) Elettrodotti aerei per il trasporto di energia elettrica, non facenti parte della rete elettrica di trasmissione nazionale, con tensione nominale superiore 100 kV con tracciato di lunghezza superiore a 10 km.
+z) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
 
 aa) Impianti di smaltimento di rifiuti mediante operazioni di iniezione in profondita', lagunaggio, scarico di rifiuti solidi nell'ambiente idrico, compreso il seppellimento nel sottosuolo marino, deposito permanente (operazioni di cui all'allegato B, lettere D3, D4, D6, D7 e Dl2, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 
-ab) Stoccaggio di gas combustibili in serbatoi sotterranei artificiali con una capacita' complessiva superiore a 80.000 m3 .
+ab) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
 
 ac) Impianti per l'allevamento intensivo di pollame o di suini con piu' di:
 
@@ -82,6 +86,14 @@ ae) Sistemi di ricarica artificiale delle acque freatiche in cui il volume annua
 
 af) Opere per il trasferimento di risorse idriche tra bacini imbriferi inteso a prevenire un'eventuale penuria di acqua, per un volume di acque trasferite superiore a 100 milioni di metri cubi all'anno. In tutti gli altri casi, opere per il trasferimento di risorse idriche tra bacini imbriferi con un'erogazione media pluriennale del bacino in questione superiore a 2000 milioni di metri cubi all'anno e per un volume di acque trasferite superiore al 5% di detta erogazione. In entrambi i casi sono esclusi i trasferimenti di acqua potabile convogliata in tubazioni.
 
-af-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato.
+((af-bis) strade urbane di scorrimento)). ((112))
 
 ag) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
+
+---------------
+
+AGGIORNAMENTO (112)
+
+Il D.Lgs. 16 giugno 2017, n. 104 ha disposto (con l'art. 23, comma 1) che "Le disposizioni del presente decreto si applicano ai procedimenti di verifica di assoggettabilita' a VIA e ai procedimenti di VIA avviati dal 16 maggio 2017".
+
+Ha inoltre disposto (con l'art. 23, comma 2) che "I procedimenti di verifica di assoggettabilita' a VIA pendenti alla data del 16 maggio 2017, nonche' i procedimenti di VIA per i progetti per i quali alla medesima data risulti avviata la fase di consultazione di cui all'articolo 21 del decreto legislativo 3 aprile 2006, n. 152, ovvero sia stata presentata l'istanza di cui all'articolo 23 del medesimo decreto legislativo, restano disciplinati dalla normativa previgente".
