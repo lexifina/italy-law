@@ -2,7 +2,7 @@ Allegato A
 
 Integrativo della disciplina di cui agli artt. 63, comma 1;
 
-74, commi 1 e 3; ((...))
+74, commi 1 e 3;
 
 A. Categorie di beni:
 
@@ -42,7 +42,7 @@ b) Collezioni aventi interesse storico, paleontologico, etnografico o numismatic
 
 14. Mezzi di trasporto aventi piu' di settantacinque anni.
 
-15. Altri oggetti di antiquariato non contemplati dalle categorie da 1 a 14, aventi piu' di cinquanta anni.
+15. Altri oggetti di antiquariato non contemplati dalle categorie da 1 a 14, aventi piu' di ((settanta)) anni.
 
 PERIODO SOPPRESSO DALLA D.LGS. 24 MARZO 2006, N. 156.
 
@@ -90,7 +90,7 @@ B. Valori applicabili alle categorie indicate nella lettera A (in euro):
 
 Il rispetto delle condizioni relative ai valori deve essere accertato al momento della presentazione della domanda di restituzione.
 
-(1) Aventi piu' di cinquanta anni e non appartenenti all'autore.
+(1) Aventi piu' di ((settanta)) anni e non appartenenti all'autore.
 
 Visto, il Ministro per i beni e le attivita' culturali
 
