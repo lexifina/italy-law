@@ -92,9 +92,9 @@ APPENDICE II - Art. 320
 
 1. Le malattie ed affezioni che escludono la possibilita' di rilascio del certificato di idoneita' alla guida sono quelle sottoindicate:
 
-A. ((VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9)).
+A. VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9.
 
-B. ((VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9)).
+B. VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9.
 
 C. Malattie endocrine.
 
@@ -114,15 +114,13 @@ A giudizio della commissione medica locale e con sua espressa certificazione, ne
 
 d) epilessia.
 
-La concessione di patente delle sole categorie A e B agli epilettici e' consentita a soggetti che non presentino crisi comiziali da almeno due anni, indipendentemente dall'effettuazione di terapie antiepilettiche di mantenimento e controllo. Tale condizione dovra' essere verificata dalla commissione medica locale sulla base di certificazione, di data non anteriore a trenta giorni, redatta dal medico di fiducia o da uno specialista appartenente alle strutture pubbliche. La validita' della patente non puo' essere superiore a due anni. Per la conferma e la revisione valgono le stesse modalita'. La patente di guida delle categorie C, D, E non deve essere rilasciata ne' confermata ai candidati o conducenti in atto affetti o che abbiano sofferto in passato di epilessia. ((54))
+La concessione di patente delle sole categorie A e B agli epilettici e' consentita a soggetti che non presentino crisi comiziali da almeno due anni, indipendentemente dall'effettuazione di terapie antiepilettiche di mantenimento e controllo. Tale condizione dovra' essere verificata dalla commissione medica locale sulla base di certificazione, di data non anteriore a trenta giorni, redatta dal medico di fiducia o da uno specialista appartenente alle strutture pubbliche. La validita' della patente non puo' essere superiore a due anni. Per la conferma e la revisione valgono le stesse modalita'. La patente di guida delle categorie C, D, E non deve essere rilasciata ne' confermata ai candidati o conducenti in atto affetti o che abbiano sofferto in passato di epilessia. (54)
 
-E. ((VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9)).
+E. VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9.
 
-F. ((VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9)).
+F. VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9.
 
-G. Malattie del sangue.
-
-La patente di guida non deve essere rilasciata ne' confermata ai candidati o conducenti colpiti da gravi malattie del sangue, salvo il caso in cui la possibilita' di rilascio o di conferma sia espressamente certificata da parte della commissione medica locale, la quale potra' avvalersi del parere di medici specialisti appartenenti a strutture pubbliche.
+G. ((LETTERA SOPPRESSA DAL D.P.R. 10 LUGLIO 2017, N. 139)).
 
 H. Malattie dell'apparato urogenitale.
 
