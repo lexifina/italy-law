@@ -334,23 +334,335 @@ TITOLO IV
 
 TABELLA IV 1 ART. 332
 
-DIPENDENTI DELLA DIREZIONE GENERALE M.C.T.C.
+((DIPENDENTI DEL DIPARTIMENTO PER I TRASPORTI, LA NAVIGAZIONE, GLI AFFARI
 
-ABILITATI AD EFFETTUARE ESAMI DI IDONEITA'
+GENERALI ED IL PERSONALE ABILITATI AD EFFETTUARE GLI ESAMI DI IDONEITA' ))
 
-___________________________________________________________________ |ESAMI DI IDONEITA' RUOLO PROFILO REQUISITI |
+((
 
-| DIRIGENZIALE PROFESSIONALE CULTURALI | | O QUALIFICA E | | FUNZIONALE PROFESSIONALI| |___________________________________________________________________| | | | | | |Esami per insegnanti|DIRIGENTI| |Diploma di Laurea | |e istruttori di |TECNICI | |in Ingegneria ed | |scuola guida (Art. | | |abilitazione | |123 Cds. Comma 7), | | |all'esercizio | |esami per la patente| | |della professione | |di guida dei veicoli| | |__________________| |a motore delle | | | | |categorie A, B, C, | | |Diploma di Laurea | |D, E, (Art. 116 CdS,| | |in Architettura | |comma 3) e per le | | |ed abilitazione | |patenti speciali | | |all'esercizio | |delle categorie A, | | |della professione | |B, C, D, (Art. 116 | | | | |CdS, Comma 5); esami| | | | |di revisione della | | | | |patente di guida |_________|_________________|__________________| |(Art. 128 CdS). | | | | |Esami per il | |Ingegnere |Diploma di Laurea | |rilascio del | |Direttore |in Ingegneria ed | |certificato di | |Coordinatore |abilitazione | |abilitazione, | | |all'esercizio | |idoneita', capacita' | | |della professione |
+---------------------------------------------------------------------
 
-|o formazione | IX |_________________|__________________| |professionale per la| | | | |guida dei veicoli | |Architetto |Diploma di Laurea | |adibiti a | |Direttore |in Architettura | |determinati | |Coordinatore |ed abilitazione | |trasporti | | |all'esercizio | |professionali (Art. | | |della professione | |116 CdS, Comma 9), |_________|_________________|__________________| |per il rilascio del | | | | |certificato di | |Ingegnere |Diploma di Laurea | |abilitazione | |Direttore |in Ingegneria ed | |professionale (Art. | | |abilitazione | |116 CdS, Comma 8), | | |all'esercizio | |per il rilascio del | | |della professione | |certificato di | VIII |_________________|__________________| |idoneita' alla guida| | | |
+PROVE | RUOLO | PROFILO | REQUISITI
 
-|di filoveicoli (Art.| |Architetto |Diploma di Laurea | |118 CdS, Comma 1), | |Direttore |in Architettura | |per il rilascio del | | |ed abilitazione | |certificato di | | |all'esercizio | |abilitazione al cari| | |della professione | |co ed allo scarico |_________|_________________|__________________| |delle merci pericolo| | | | |se (Art. 168 CdS, | | | | |Comma 2). | |Ingegnere |Diploma di Laurea | | | | |in Ingegneria ed | | | | |abilitazione | | | | |all'esercizio | | | | |della professione | | | VII |_________________|__________________| | | | | | | | |Architetto |Diploma di Laurea | | | | |in Architettura | | | | |ed abilitazione | | | | |all'esercizio | | | | |della professione | |____________________|_________|_________________|__________________| | | | |Diploma di Laurea | |Esami per la patente|DIRIGENTI| |o di istruzione | |di guida delle |AMM.VI | |Secondaria di | |categorie A e B | | |secondo grado. | |(Art. 116 CdS, Comma| | |Abilitazione agli | |3) e relativi esami | | |esami di idoneita' |
+D'ESAME |DIRIGENZIALE| PROFESSIONALE | CULTURALI E
 
-|di revisione (Art. | | |rilasciata dalla | |128 CdS). | | |Direzione Generale| | |_________|_________________|della M.C.T.C. | | | |Direttore Amm.vo | | | | |Direttore Amm.vo | | | | |Cont. | | | | |Direttore | | | | |Statistico | | | | IX | | | | |_________|_________________| | | | |Funzionario | | | | |Amm.vo | | | | |Funzionario | | | | |Amm.vo Cont. | | | | |Funzionario | | | | VIII |Statistico | | | |_________|_________________| | | | |Collaboratore | | | | |Amm.vo | | | | |Coll. Amm.vo Cont| | | | |Collaboratore | | | | |Statistico | | | | VII |Capo Tecnico | | | | |Traduttore | | | | |Interprete | | |____________________|_________|_________________|__________________| | | |Assistente |Diploma di | |Esami per la patente| |Tecnico |istruzione | |di guida delle | |Assistente Amm.vo|Secondaria di | |categorie A e B | |Ragioniere |secondo grado. | |(Art. 116 CdS, Comma| |Assistente |Abilitazione agli | |3). | |Statistico |esami di idoneita' |
+|O QUALIFICA | | PROFESSIONALI
 
-| | VI |Assistente |rilasciata dalla | | | |Linguistico |Direzione Generale| | | |Programmatore |della M.C.T.C. | | | |Procedurista di | | | | |Organ. | | | | |Programmatore di | | | | |Gest. operativa | | | | |Capo Unita' | |
+| FUNZIONALE | |
 
-| | |Operativa | | | | |consollista | | |____________________|_________|_________________|__________________|
+---------------------------------------------------------------------
+
+Prove di | Dirigenti | |Diploma di laurea o
+
+controllo |-----------------------------|diploma di istruzione
+
+delle cogni- | Area III |Funzionario |secondaria di secondo
+
+zioni per il | |amministrativo |grado
+
+conseguimento | |contabile |Abilitazione agli esami
+
+delle patenti | |Funzionario |di idoneita' rilasciata
+
+di guida delle| | statistico |dal Dipartimento per i
+
+categorie AM, | |Funzionario |trasporti, la
+
+A1, A2, A, B1,| |informatico |navigazione gli affari
+
+B, BE (arti- | |Funzionario |generali ed il
+
+colo 116, | |tecnico |personale
+
+comma 3, del |-----------------------------|
+
+codice della | Area II |Assistente |
+
+strada) e | |amministrativo |
+
+delle patenti | |Assistente |
+
+speciali per | |tecnico |
+
+le categorie | |Assistente |
+
+AM, A1, A2, A,| |geometra |
+
+B1, B, BE | |Assistente |
+
+(articolo 116,| |informatico |
+
+comma 4, del | | |
+
+codice della | | |
+
+strada) | | |
+
+---------------------------------------------------------------------
+
+Prove di veri-| Dirigenti | |Diploma di laurea o
+
+fica delle ca-|-----------------------------|diploma di istruzione
+
+pacita' e dei | Area III |Funzionario |secondaria di secondo
+
+comportamenti | |amministrativo |grado
+
+per il conse- | |contabile |Abilitazione agli esami
+
+guimento delle| |Funzionario |di idoneita' rilasciata
+
+patenti di | | statistico |dal Dipartimento per i
+
+guida delle | |Funzionario |trasporti, la
+
+categorie AM, | |informatico |navigazione gli affari
+
+A1, A2, A, B1,| |Funzionario |generali ed il
+
+B, BE (arti- | |tecnico |personale
+
+colo 116, |-----------------------------|
+
+comma 3, del | Area II |Assistente |
+
+codice della | |amministrativo |
+
+strada) | |Assistente |
+
+| |tecnico |
+
+| |Assistente |
+
+| |geometra |
+
+| |Assistente |
+
+| |informatico |
+
+---------------------------------------------------------------------
+
+Prove di veri-| Dirigenti | |Diploma di laurea in
+
+fica delle ca-| tecnici | |ingegneria o
+
+pacita' e dei |-----------------------------|equiparate
+
+comportamenti | Area III |Funzionario |Abilitazione agli esami
+
+per il | |tecnico |di idoneita' rilasciata
+
+conseguimento | | |dal Dipartimento per i
+
+delle patenti | | |trasporti, la
+
+di guida | | |navigazione gli affari
+
+speciali delle| | |generali ed il
+
+categorie | | |personale
+
+AM, A1, A2, A,| | |
+
+B1, B, BE | | |
+
+(articolo 116,| | |
+
+comma 4, del | | |
+
+codice della | | |
+
+strada) | | |
+
+---------------------------------------------------------------------
+
+Prove di | Dirigenti | |Diploma di laurea o
+
+controllo |-----------------------------|diploma di istruzione
+
+delle cogni- | Area III |Funzionario |secondaria di secondo
+
+zioni per il | |amministrativo |grado
+
+conseguimento | |contabile |Abilitazione agli esami
+
+delle patenti | |Funzionario |di idoneita' rilasciata
+
+di guida delle| | statistico |dal Dipartimento per i
+
+categorie C1, | |Funzionario |trasporti, la
+
+C1E,C, CE, D1,| |informatico |navigazione gli affari
+
+D1E, D, DE | |Funzionario |generali ed il
+
+(articolo 116,| |tecnico |personale
+
+comma 3, del |-----------------------------|
+
+codice della | Area II |Assistente |
+
+strada) e | |amministrativo |
+
+delle patenti | |Assistente |
+
+speciali per | |tecnico |
+
+le categorie | |Assistente |
+
+C1, C1E, C, CE| |geometra |
+
+D1, D1E, D, DE| |Assistente |
+
+(articolo 116,| |informatico |
+
+comma 4, del | | |
+
+codice della | | |
+
+strada) | | |
+
+---------------------------------------------------------------------
+
+Esami per il | Dirigenti | |Diploma di laurea in
+
+rilascio del | tecnici | |ingegneria o
+
+certificato di|-----------------------------|equiparate
+
+abilitazione | Area III |Funzionario |Abilitazione agli esami
+
+professionale | |tecnico |di idoneita' rilasciata
+
+di tipo KA o | | |dal Dipartimento per i
+
+KB (articolo | | |trasporti, la
+
+116, comma 8, | | |navigazione gli affari
+
+del codice | | |generali ed il
+
+della strada),| | |personale
+
+del certifi- | | |
+
+cato di ido- | | |
+
+neita' alla | | |
+
+guida di | | |
+
+filoveicoli | | |
+
+(articolo | | |
+
+118 del codice| | |
+
+della strada) | | |
+
+e del certi- | | |
+
+ficato di | | |
+
+abilitazione, | | |
+
+idoneita', | | |
+
+capacita' o | | |
+
+formazione | | |
+
+professionale | | |
+
+per | | |
+
+l'effettua- | | |
+
+zione di | | |
+
+determinati | | |
+
+trasporti | | |
+
+professionali | | |
+
+(articolo 116,| | |
+
+comma 12, del | | |
+
+codice della | | |
+
+strada) | | |
+
+---------------------------------------------------------------------
+
+Prove di veri-| Dirigenti | |Diploma di laurea in
+
+fica delle ca-| tecnici | |ingegneria o
+
+pacita' e dei |-----------------------------|equiparata
+
+comportamenti | Area III |Funzionario |Diploma di laurea o
+
+per il | |tecnico |diploma di istruzione
+
+conseguimento | | |secondaria di secondo
+
+delle | | |grado
+
+patenti di | | |Abilitazione agli esami
+
+guida delle | | |di idoneita' rilasciata
+
+categorie C1, | | |dal Dipartimento per i
+
+C1E, C, CE, | | |trasporti, la
+
+D1, D1E, D, | | |navigazione gli affari
+
+DE (articolo | | |generali ed il
+
+116, comma 3, | | |personale
+
+del codice | | |
+
+della strada) | | |
+
+---------------------------------------------------------------------
+
+Prove di veri-| Dirigenti | |Diploma di laurea in
+
+fica delle ca-| tecnici | |ingegneria o
+
+pacita' e dei |-----------------------------|equiparata
+
+comportamenti | Area III |Funzionario |Abilitazione agli esami
+
+per il | |tecnico |di idoneita' rilasciata
+
+conseguimento | | |dal Dipartimento per i
+
+delle | | |trasporti, la
+
+patenti di | | |navigazione gli affari
+
+guida delle | | |generali ed il
+
+categorie C1, | | |personale
+
+C1E, C, CE, | | |
+
+D1, D1E, D, | | |
+
+DE (articolo | | |
+
+116, comma 4, | | |
+
+del codice | | |
+
+della strada) | | |
+
+---------------------------------------------------------------------))
 
 Modello IV 1 Art. 307
 
@@ -416,87 +728,87 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€((85,16))
+€85,16
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€((170,33))
+€ 170,33
 
 C
 
 Come al punto A per gare fuori programma
 
-€((170,33))
+€ 170,33
 
 D
 
 Come al punto B per gare fuori programma
 
-€((340,65))
+€ 340,65
 
 E
 
 Approvazione dispositivi segnaletici
 
-€((425,82))
+€ 425,82
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€((212,91))
+€ 212,91
 
 G
 
 Omologazione dispositivi segnaletici
 
-€((851,64))
+€ 851,64
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€((425,82))
+€ 425,82
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((1277,46))
+€ 1277,46
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((1277,46))
+€ 1277,46
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€((851,64))
+€ 851,64
 
 N
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto L
 
-€((425,82))
+€ 425,82
 
 O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€((1277,46))
+€ 1277,46
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€((425,82))
+€ 425,82
 
-(3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) ((53))
+(3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) (53)
 
 --------------
 
@@ -672,9 +984,9 @@ XXXI) Nella "Figura II.427/b" i simboli dei velocipedi sono di colore bianco e i
 
 XXXII) Nella "Figura II.441/c" e nella "Figura II.441/d", le parole "BUS" sono di colore giallo;
 
-XXXIII) Nella "Figura II.442/b il simbolo del velocipede e' di colore bianco e in, figura, nel riferimento alle dimensioni, sono aggiunte le seguenti misure per il formato ridotto: "80" sul lato orizzontale e " 105 " sul lato verticale;
+XXXIII) Nella "Figura II.442/b il simbolo del velocipede e' di colore bianco e in, figura, nel riferimento alle dimensioni, sono aggiunte le seguenti misure per il formato ridotto: "80" sul lato orizzontale e " 105" sul lato verticale;
 
-XXXIV) Nella "Figura II.445/a" le misure dello stallo di sosta: " 170" e " 300" sono sostituite rispettivamente dalle seguenti: " 190" e " 320";
+XXXIV) Nella "Figura II.445/a le misure dello stallo di sosta: " 170" e " 300" sono sostituite rispettivamente dalle seguenti: " 190" e " 320";
 
 XXXV) Nella "Figura II.448" e' aggiunta la dimensione dello spessore della striscia: "max 30 cm" e in didascalia, dopo la parola: "marciapiedi" sono aggiunte le seguenti: "o della parete che delimita la strada";
 
