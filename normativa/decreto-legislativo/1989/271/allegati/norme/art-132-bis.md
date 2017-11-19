@@ -18,6 +18,14 @@ e) ai processi nei quali e' contestata la recidiva, ai sensi dell'articolo 99, q
 
 f) ai processi da celebrare con giudizio direttissimo e con giudizio immediato;
 
-((f-bis) ai processi relativi ai delitti di cui agli articoli 317, 319, 319-ter, 319-quater, 320, 321 e 322-bis del codice penale)).
+f-bis) ai processi relativi ai delitti di cui agli articoli 317, 319, 319-ter, 319-quater, 320, 321 e 322-bis del codice penale. ((77))
 
 2. I dirigenti degli uffici giudicanti adottano i provvedimenti organizzativi necessari per assicurare la rapida definizione dei processi per i quali e' prevista la trattazione prioritaria.
+
+---------------
+
+AGGIORNAMENTO (77)
+
+La L. 17 ottobre 2017, n. 161 ha disposto (con l'art. 30, comma 3) che "All'articolo 132-bis, comma 1, delle norme di attuazione, di coordinamento e transitorie del codice di procedura penale, dopo la lettera f) e' aggiunta la seguente:
+
+«f-bis) ai processi nei quali vi sono beni sequestrati in funzione della confisca di cui all'articolo 12-sexies del decreto-legge 8 giugno 1992, n. 306, convertito, con modificazioni, dalla legge 7 agosto 1992, n. 356, e successive modificazioni»".
