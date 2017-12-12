@@ -1,8 +1,6 @@
 Art. 237-terdecies.
 
-(( (Scarico di acque reflue).))
-
-((
+(Scarico di acque reflue)
 
 1.
 
@@ -66,7 +64,7 @@ dopo il trattamento, al punto di scarico finale delle acque reflue.
 
 8.
 
-Al fine di verificare l'osservanza dei valori limite di emissione stabiliti all'Allegato I, paragrafo D, per il flusso di acque reflue provenienti dal processo di depurazione degli effluenti gassosi, sono effettuati gli opportuni calcoli di bilancio di massa per stabilire i livelli di emissione che, nello scarico finale delle acque reflue, possono essere attribuiti alla depurazione degli effluenti gassosi dell'impianto di coincenerimento.
+Al fine di verificare l'osservanza dei valori limite di emissione stabiliti all'Allegato I, paragrafo D, per il flusso di acque reflue provenienti dal processo di depurazione degli effluenti gassosi, sono effettuati gli opportuni calcoli di bilancio di massa per stabilire i livelli di emissione che, nello scarico finale delle acque reflue, possono essere attribuiti alla depurazione degli effluenti gassosi dell'impianto di ((incenerimento o)) coincenerimento.
 
 9.
 
@@ -95,5 +93,3 @@ Il sito dell'impianto di incenerimento dei rifiuti e il sito dell'impianto di co
 15.
 
 E' prevista una capacita' di stoccaggio per le acque piovane contaminate che defluiscano dal sito dell'impianto di incenerimento dei rifiuti o dal sito dell'impianto di coincenerimento o per l'acqua contaminata derivante da spandimenti o da operazioni di estinzione di incendi. La capacita' di stoccaggio deve essere sufficiente per garantire che tali acque possano, se necessario, essere analizzate e, se necessario, trattate prima dello scarico.
-
-))

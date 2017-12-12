@@ -1,8 +1,8 @@
-((Allegato 2 al Titolo III-bis alla Parte Quarta del decreto legislativo 3 aprile 2006, n. 152
+Allegato 2 al Titolo III-bis alla Parte Quarta del decreto legislativo 3 aprile 2006, n. 152
 
-Norme tecniche e valori limite di emissione per gli impianti di coincenerimento))
+Norme tecniche e valori limite di emissione per gli impianti di coincenerimento
 
-((A. VALORI LIMITE DI EMISSIONE IN ATMOSFERA
+A. VALORI LIMITE DI EMISSIONE IN ATMOSFERA
 
 1.Formula di miscelazione
 
@@ -42,69 +42,65 @@ I valori medi su 30 minuti sono necessari solo ai fini del calcolo dei valori me
 
 2.2. C - Valori limite totali di emissione (espressi in mg/Nm3 tranne che per diossine e furani, IPA e PCB-Dl) per le seguenti sostanze inquinanti
 
-+-------------------------------------------+---------+
+Sostanza inquinante
 
-|Sostanza inquinante | C |
+C
 
-+-------------------------------------------+---------+
+Polveri totali
 
-|Polveri totali | 30 |
+30
 
-+-------------------------------------------+---------+
+HCl
 
-|HCl | 10 |
+10
 
-+-------------------------------------------+---------+
+HF
 
-|HF | 1 |
+1
 
-+-------------------------------------------+---------+
+NOx
 
-|NOx | 500 (1) |
+500 (1)
 
-+-------------------------------------------+---------+
+Cd + Tl
 
-|Cd + Tl | 0,05 |
+0,05
 
-+-------------------------------------------+---------+
+Hg
 
-|Hg | 0,05 |
+0,05
 
-+-------------------------------------------+---------+
+Sb + As +Pb + Cr + Co + Cu + Mn + Ni + V
 
-|Sb + As +Pb + Cr + Co + Cu + Mn + Ni + V | 0,5 |
+0,5
 
-+-------------------------------------------+---------+
+Diosine e furani (ng/Nm³)
 
-|Diosine e furani (ng/Nm³) | C |
+C
 
-+-------------------------------------------+---------+
+IPA
 
-|IPA | C |
+C
 
-+-------------------------------------------+---------+
+PCB-Dl (ng/Nm³)
 
-|PCB-Dl (ng/Nm³) | C |
-
-+-------------------------------------------+---------+
+C
 
 (1) Fino al 1° gennaio 2016 l'autorita' competente puo' autorizzare dal valore limite per i NOx per i forni Lepol e per i forni rotativi lunghi purche' l'autorizzazione stabilisca un valore limite di emissione complessivo per i NOx inferiore o pari a 800 mg/Nm3 .
 
 2.3. C - Valori limite totali di emissione (espressi in mg/Nm3 ) per SO2 e TOC
 
-+----------+---+
+Inquinanti
 
-|Inquinanti| C |
+C
 
-+----------+---+
+SO2
 
-|SO2 |50 |
+50
 
-+----------+---+
+TOC
 
-|TOC |10 |
-
-+----------+---+
+10
 
 L'autorita' competente puo' concedere deroghe rispetto ai valori limite di emissione di cui al presente punto nei casi in cui il coincenerimento di rifiuti non dia luogo a TOC e SO2 .
 
@@ -130,75 +126,129 @@ Per determinare la potenza termica nominale totale degli impianti di combustione
 
 Cprocesso per combustibili solidi esclusa la biomassa (tenore di O2 6 %):
 
-+=====================+=========+=========+=========+=========+
+Sostanza inquinante
 
-| | | da 50 a |da 100 a | |
+50 MWth
 
-| Sostanza inquinante | 50 MWth |100 MWth |300 MWth |300 MWth |
+da 50 a 100 MWth
 
-+=====================+=========+=========+=========+=========+
+da 100 a 300 MWth
 
-|SO2 | - | 850 | 200 | 200 |
+300 MWth
 
-+---------------------+---------+---------+---------+---------+
+SO2
 
-|NOx | - | 400 | 200 | 200 |
+-
 
-+---------------------+---------+---------+---------+---------+
+850
 
-|Polvere | 50 | 50 | 30 | 30 |
+200
 
-+---------------------+---------+---------+---------+---------+
+200
+
+NOx
+
+-
+
+400
+
+200
+
+200
+
+Polvere
+
+50
+
+50
+
+30
+
+30
 
 Cprocesso per la biomassa (tenore di O2 6 %):
 
-+=====================+=========+=========+=========+=========+
+Sostanza inquinante
 
-| | | da 50 a |da 100 a | |
+50 MWth
 
-| Sostanza inquinante | 50 MWth |100 MWth |300 MWth |300 MWth |
+da 50 a 100 MWth
 
-+=====================+=========+=========+=========+=========+
+da 100 a 300 MWth
 
-|SO2 | - | 200 | 200 | 200 |
+300 MWth
 
-+---------------------+---------+---------+---------+---------+
+SO2
 
-|NOx | - | 350 | 300 | 200 |
+-
 
-+---------------------+---------+---------+---------+---------+
+200
 
-|Polvere | 50 | 50 | 30 | 30 |
+200
 
-+---------------------+---------+---------+---------+---------+
+200
+
+NOx
+
+-
+
+350
+
+300
+
+200
+
+Polvere
+
+50
+
+50
+
+30
+
+30
 
 Cprocesso per i combustibili liquidi (tenore di O2 3 %):
 
-+====================+========+=======+=====================+=======+
+Sostanza inquinante
 
-| | |da 50 a| | |
+50 MWth
 
-| | | 100 | | 300 |
+da 50 a 100 MWth
 
-|Sostanza inquinante |50 MWth | MWth | da 100 a 300 MWth | MWth |
+da 100 a 300 MWth
 
-+====================+========+=======+=====================+=======+
+300 MWth
 
-| | | | da 400 a 200 | |
+SO2
 
-| | | | (decremento lineare | |
+-
 
-|SO2 | - | 850 | da 100 a 300 MWth) | 200 |
+850
 
-+--------------------+--------+-------+---------------------+-------+
+da 400 a 200 (decremento lineare da 100 a 300 MWth)
 
-|NOx | - | 400 | 200 | 200 |
+200
 
-+--------------------+--------+-------+---------------------+-------+
+NOx
 
-|Polvere | 50 | 50 | 30 | 30 |
+-
 
-+--------------------+--------+-------+---------------------+-------+
+400
+
+200
+
+200
+
+Polvere
+
+50
+
+50
+
+30
+
+30
 
 3.2. Cprocesso espresso in valori medi giornalieri (in mg/Nm³) valido fino alle seguenti date:
 
@@ -214,213 +264,293 @@ eccezione delle turbine a gas e dei motori a gas
 
 Cprocesso per i combustibili solidi ad eccezione della biomassa (tenore di O2 6 %):
 
-+==================+=======+======================+==========+======+
+Sostanza inquinante
 
-| Sostanza | | | da 100 a | 300 |
+50 MWth
 
-| inquinante |50 MWth| da 50 a 100 MWth | 300 MWth | MWth |
+da 50 a 100 MWth
 
-+==================+=======+======================+==========+======+
+da 100 a 300 MWth
 
-|SO2 | - |400 | 200 | 200 |
+300 MWth
 
-| | |per la torba: 300 | | |
+SO2
 
-+------------------+-------+----------------------+----------+------+
+-
 
-| | | 300 | 200 | 200 |
+400 per la torba: 300
 
-| | | per la polverizzata: | | |
+200
 
-|NOx | - | 400 | | |
+200
 
-+------------------+-------+----------------------+----------+------+
+NOx
 
-| | | |25 per la | |
+-
 
-|Polvere | 50 | 30 |torba: 20 | 20 |
+300 per la polverizzata: 400
 
-+------------------+-------+----------------------+----------+------+
+200
+
+200
+
+Polvere
+
+50
+
+30
+
+25 per la torba: 20
+
+20
 
 Cprocesso per la biomassa (tenore di O2 6 %):
 
-+=====================+=========+=========+=========+=========+
+Sostanza inquinante
 
-| | | da 50 a |da 100 a | |
+50 MWth
 
-| Sostanza inquinante | 50 MWth |100 MWth |300 MWth |300 MWth |
+da 50 a 100 MWth
 
-+=====================+=========+=========+=========+=========+
+da 100 a 300 MWth
 
-|SO2 | - | 200 | 200 | 200 |
+300 MWth
 
-+---------------------+---------+---------+---------+---------+
+SO2
 
-|NOx | - | 300 | 250 | 200 |
+-
 
-+---------------------+---------+---------+---------+---------+
+200
 
-|Polvere | 50 | 30 | 20 | 20 |
+200
 
-+---------------------+---------+---------+---------+---------+
+200
+
+NOx
+
+-
+
+300
+
+250
+
+200
+
+Polvere
+
+50
+
+30
+
+20
+
+20
 
 Cprocesso per i combustibili liquidi (tenore di O2 3 %):
 
-+=====================+=========+=========+=========+=========+
+Sostanza inquinante
 
-| | | da 50 a |da 100 a | |
+50 MWth
 
-| Sostanza inquinante | 50 MWth |100 MWth |300 MWth |300 MWth |
+da 50 a 100 MWth
 
-+=====================+=========+=========+=========+=========+
+da 100 a 300 MWth
 
-|SO2 | - | 350 | 250 | 200 |
+300 MWth
 
-+---------------------+---------+---------+---------+---------+
+SO2
 
-|NOx | - | 400 | 200 | 150 |
+-
 
-+---------------------+---------+---------+---------+---------+
+350
 
-|Polvere | 50 | 30 | 25 | 20 |
+250
 
-+---------------------+---------+---------+---------+---------+
+200
+
+NOx
+
+-
+
+400
+
+200
+
+150
+
+Polvere
+
+50
+
+30
+
+25
+
+20
 
 3.2.2. Cprocesso per gli impianti di combustione diversi da quelli di cui al punto 3.2.1, ad eccezione delle turbine a gas e dei motori a gas
 
 Cprocesso per i combustibili solidi ad eccezione della biomassa (tenore di O2 6 %):
 
-+===============+======+=========+===============+==================+
+Sostanza inquinante
 
-| Sostanza | 50 | da 50 a | da 100 a 300 | |
+50 MWth
 
-| inquinante | MWth |100 MWth | MWth | 300 MWth |
+da 50 a 100 MWth
 
-+===============+======+=========+===============+==================+
+da 100 a 300 MWth
 
-| | | | | 150 per |
+300 MWth
 
-| | | | | combustione a |
+SO2
 
-| | | | | letto fluido |
+-
 
-| | | | | circolante o a |
+400 per la torba: 300
 
-| | | | | letto fluido |
+200 per la torba: 300, tranne nel caso di combustione a letto fluido: 250
 
-| | | | 200 per la | oppure, nel caso |
+150 per combustione a letto fluido circolante o a letto fluido oppure, nel caso di combustione di torba, per tutti i tipi di combustione a letto fluido: 200
 
-| | | | torba: 300, |di combustione di |
+NOx
 
-| | | |tranne nel caso|torba, per tutti i|
+-
 
-| | | 400 per |di combustione | tipi di |
+300 per la torba: 250
 
-| | |la torba:|a letto fluido:| combustione a |
+200
 
-|SO2 | - | 300 | 250 |letto fluido: 200 |
+150 per la combustione di lignite polverizzata: 200
 
-+---------------+------+---------+---------------+------------------+
+Polvere
 
-| | | | | 150 per la |
+50
 
-| | | 300 per | | combustione di |
+20
 
-| | |la torba:| | lignite |
+20
 
-|NOx | - | 250 | 200 |polverizzata: 200 |
-
-+---------------+------+---------+---------------+------------------+
-
-| | | | | 10 per la torba: |
-
-|Polvere | 50 | 20 | 20 | 20 |
-
-+---------------+------+---------+---------------+------------------+
+10 per la torba: 20
 
 Cprocesso per la biomassa (tenore di O2 6 %):
 
-+=====================+=========+=========+=========+=========+
+Sostanza inquinante
 
-| | | da 50 a |da 100 a | |
+50 MWth
 
-| Sostanza inquinante | 50 MWth |100 MWth |300 MWth |300 MWth |
+da 50 a 100 MWth
 
-+=====================+=========+=========+=========+=========+
+da 100 a 300 MWth
 
-|SO2 | - | 200 | 200 | 150 |
+300 MWth
 
-+---------------------+---------+---------+---------+---------+
+SO2
 
-|NOx | - | 250 | 200 | 150 |
+-
 
-+---------------------+---------+---------+---------+---------+
+200
 
-|Polvere | 50 | 20 | 20 | 20 |
+200
 
-+---------------------+---------+---------+---------+---------+
+150
+
+NOx
+
+-
+
+250
+
+200
+
+150
+
+Polvere
+
+50
+
+20
+
+20
+
+20
 
 Cprocesso per i combustibili liquidi (tenore di O2 3 %):
 
-+=====================+=========+=========+=========+=========+
+Sostanza inquinante
 
-| | | da 50 a |da 100 a | |
+50 MWth
 
-| Sostanza inquinante | 50 MWth |100 MWth |300 MWth |300 MWth |
+da 50 a 100 MWth
 
-+=====================+=========+=========+=========+=========+
+da 100 a 300 MWth
 
-|SO2 | - | 350 | 200 | 150 |
+300 MWth
 
-+---------------------+---------+---------+---------+---------+
+SO2
 
-|NOx | - | 300 | 150 | 100 |
+-
 
-+---------------------+---------+---------+---------+---------+
+350
 
-|Polvere | 50 | 20 | 20 | 10 |
+200
 
-+---------------------+---------+---------+---------+---------+
+150
+
+NOx
+
+-
+
+300
+
+150
+
+100
+
+Polvere
+
+50
+
+20
+
+20
+
+10
 
 3.3. C - Valori limite totali di emissione per metalli pesanti (in mg/Nm3 ) espresso come valori medi in un periodo di campionamento minimo di 30 minuti e massimo di 8 ore (tenore di O2 6 % per i combustibili solidi e 3 % per i combustibili liquidi).
 
-+-------------------------------------------+------+
+Sostanze inquinanti
 
-|Sostanze inquinanti | C |
+C
 
-+-------------------------------------------+------+
+Cd + Tl
 
-|Cd + Tl | 0,05|
+0,05
 
-+-------------------------------------------+------+
+Hg
 
-|Hg | 0,05|
+0,05
 
-+-------------------------------------------+------+
+Sb + As + Pb + Cr + Co + Cu + Mn + Ni + V
 
-|Sb + As + Pb + Cr + Co + Cu + Mn + Ni + V | 0,5 |
-
-+-------------------------------------------+------+
+0,5
 
 a. C - valori limite totali di emissione per diossine e furani, IPA e PCB-Dl espresso come valore medio misurato in un periodo di campionamento minimo di 6 ore e massimo di 8 ore (tenore di O2 6 % per i combustibili solidi e 3 % per i combustibili liquidi).
 
-+-----------------------------------+--------------+
+Sostanza inquinante
 
-|Sostanza inquinante | C |
+C
 
-+-----------------------------------+--------------+
+Diossine e furani (come Teq)
 
-|Diossine e furani (come Teq) | 0,1 ng/Nm³ |
+0,1 ng/Nm³
 
-+-----------------------------------+--------------+
+IPA
 
-|IPA | 0,01 mg/Nm³ |
+0,01 mg/Nm³
 
-+-----------------------------------+--------------+
+PCB-Dl (come Teq)
 
-|PCB-Dl (come Teq) | 0,1 ng/Nm³ |
-
-+-----------------------------------+--------------+
+0,1 ng/Nm³
 
 4. Disposizioni speciali per gli impianti di coincenerimento di rifiuti nei settori industriali non contemplati nei punti 2 e 3 della
 
@@ -428,39 +558,35 @@ presente parte
 
 4.1. C - valore limite totale di emissione per diossine e furani, IPA e PCB DL espresso come valore medio misurato in un periodo di campionamento minimo di 6 ore e massimo di 8 ore:
 
-+-----------------------------------+--------------+
+Sostanza inquinante
 
-|Sostanza inquinante | C |
+C
 
-+-----------------------------------+--------------+
+Diossine e furani (come Teq)
 
-|Diossine e furani (come Teq) | 0,1 ng/Nm³ |
+0,1 ng/Nm³
 
-+-----------------------------------+--------------+
+IPA
 
-|IPA | 0,01 mg/Nm³|
+0,01 mg/Nm³
 
-+-----------------------------------+--------------+
+PCB-Dl (come Teq)
 
-|PCB-Dl (come Teq) | 0,1 ng/Nm³ |
-
-+-----------------------------------+--------------+
+0,1 ng/Nm³
 
 4.2. C - valori limite totali di emissione (in mg/Nm3) per i metalli pesanti espresso come valori medi misurati in un periodo di campionamento minimo di 30 minuti e massimo di 8 ore:
 
-+------------------------+-----------+
+Sostanze inquinanti
 
-|Sostanze inquinanti | C |
+C
 
-+------------------------+-----------+
+Cd + Tl
 
-|Cd + Tl | 0,05 |
+0,05
 
-+------------------------+-----------+
+Hg
 
-|Hg | 0,05 |
-
-+------------------------+-----------+
+0,05
 
 B. NORMALIZZAZIONE
 
@@ -498,53 +624,49 @@ C. METODI DI CAMPIONAMENTO, ANALISI E VALUTAZIONE DELL'OSSERVANZA DEI VALORI LIM
 
 1. Valutazione dei risultati delle misurazioni
 
-Per le misurazioni in continuo i valori limite di emissione si intendono rispettati se:
+((Le misurazioni relative alla determinazione delle concentrazioni di inquinanti nell'atmosfera sono eseguite in modo rappresentativo.)) Per le misurazioni in continuo i valori limite di emissione si intendono rispettati se:
 
 a) nessuno dei valori medi giornalieri supera uno qualsiasi dei pertinenti valori limite di emissione stabiliti nel presente Allegato;
 
 b) nessuno dei valori medi rilevati per i metalli pesanti, per le diossine e i furani e per gli idrocarburi policiclici aromatici e PCB-DL supera i pertinenti valori limite di emissione stabiliti nel presente Allegato.
 
-I valori medi su 30 minuti sono determinati durante il periodo di effettivo funzionamento (esclusi i periodi di avvio e di arresto se non vengono inceneriti rifiuti) in base ai valori misurati, previa sottrazione del rispettivo valore dell'intervallo di confidenza al 95% riscontrato sperimentalmente.
+I valori medi su 30 minuti sono determinati durante il periodo di effettivo funzionamento (esclusi i periodi di avvio e di arresto se non vengono inceneriti rifiuti) in base ai valori misurati, previa sottrazione del rispettivo valore dell'intervallo di confidenza al 95% riscontrato sperimentalmente. ((Il campionamento e l'analisi di tutte le sostanze inquinanti, ivi compresi le diossine e i furani, sono effettuati conformemente alle norme CEN. Se non sono disponibili norme CEN, si applicano norme ISO, norme nazionali o altre norme internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.))
 
-L'assicurazione di qualita' dei sistemi automatici di misurazione e la loro taratura in base ai metodi di misurazione di riferimento
-
-devono essere eseguiti in conformita' alla norma UNI EN 14181
+L'assicurazione di qualita' dei sistemi automatici di misurazione e la loro taratura in base ai metodi di misurazione di riferimento devono essere eseguiti in conformita' alla norma UNI EN 14181 ((. I sistemi automatici sono sottoposti a controllo per mezzo di misurazioni parallele in base ai metodi di misurazione di riferimento almeno una volta all'anno.))
 
 I valori degli intervalli di confidenza di ciascun risultato delle misurazioni effettuate, non possono eccedere le seguenti percentuali dei valori limite di emissione riferiti alla media giornaliera:
 
-+----------------------------+-------+
+Polveri totali
 
-|Polveri totali | 30% |
+30%
 
-+----------------------------+-------+
+Carbonio organico totale
 
-|Carbonio organico totale | 30% |
+30%
 
-+----------------------------+-------+
+Acido cloridrico
 
-|Acido cloridrico | 40% |
+40%
 
-+----------------------------+-------+
+Acido fluoridrico
 
-|Acido fluoridrico | 40% |
+40%
 
-+----------------------------+-------+
+Biossido di zolfo
 
-|Biossido di zolfo | 20% |
+20%
 
-+----------------------------+-------+
+Biossido di azoto
 
-|Biossido di azoto | 20% |
+20%
 
-+----------------------------+-------+
+Monossido di carbonio
 
-|Monossido di carbonio | 10% |
+10%
 
-+----------------------------+-------+
+Ammoniaca
 
-|Ammoniaca | 30% |
-
-+----------------------------+-------+
+30%
 
 I valori medi giornalieri sono determinati in base ai valori medi convalidati.
 
@@ -552,94 +674,90 @@ Per ottenere un valore medio giornaliero valido non possono essere scartati piu'
 
 Per le misurazioni periodiche, la valutazione della rispondenza delle misurazioni ai valori limite di emissione si effettua secondo i seguenti metodi:
 
-+------------------------------------------+---------------------------+
+Parametro
 
-|Parametro | Metodo |
+Metodo
 
-+------------------------------------------+---------------------------+
+Temperatura
 
-|Temperatura | UNI EN ISO 16911:2013 |
+UNI EN ISO 16911:2013
 
-+------------------------------------------+---------------------------+
+Pressione
 
-|Pressione | UNI EN ISO 16911:2013 |
+UNI EN ISO 16911:2013
 
-+------------------------------------------+---------------------------+
+Velocita'
 
-|Velocita' | UNI EN ISO 16911:2013 |
+UNI EN ISO 16911:2013
 
-+------------------------------------------+---------------------------+
+Portata
 
-|Portata | UNI EN ISO 16911:2013 |
+UNI EN ISO 16911:2013
 
-+------------------------------------------+---------------------------+
+Umidita'
 
-|Umidita' | UNI EN 14790:2006 |
+UNI EN 14790:2006
 
-+------------------------------------------+---------------------------+
+Ossigeno (O2)
 
-|Ossigeno (O2) | UNI EN 14789:2006 |
+UNI EN 14789:2006
 
-+------------------------------------------+---------------------------+
+Acido Cloridrico (HCl)
 
-|Acido Cloridrico (HCl) | UNI EN 1911:2010 |
+UNI EN 1911:2010
 
-+------------------------------------------+---------------------------+
+Acido Fluoridrico (HF)
 
-|Acido Fluoridrico (HF) | ISO15713 :2006 |
+ISO15713 :2006
 
-+------------------------------------------+---------------------------+
+Ossidi Di Azoto (NOx) Espressi Come NO2
 
-|Ossidi Di Azoto (NOx) Espressi Come NO2 | UNI EN 14792 : 2006 |
+UNI EN 14792 : 2006
 
-+------------------------------------------+---------------------------+
+Ammoniaca (NH³)
 
-|Ammoniaca (NH³) | EPA CTM-027 :1997 |
+EPA CTM-027 :1997
 
-+------------------------------------------+---------------------------+
+Biossido Di Zolfo (SO2)
 
-|Biossido Di Zolfo (SO2) | UNI EN 14791:2006 |
+UNI EN 14791:2006
 
-+------------------------------------------+---------------------------+
+Monossido Di Carbonio (CO)
 
-|Monossido Di Carbonio (CO) | UNI EN 15058:2006 |
+UNI EN 15058:2006
 
-+------------------------------------------+---------------------------+
+TOC Espresso Come C
 
-|TOC Espresso Come C | UNI EN 12619 : 2013 |
+UNI EN 12619 : 2013
 
-+------------------------------------------+---------------------------+
+PCDD/PCDF Come (Teq)
 
-|PCDD/PCDF Come (Teq) | UNI EN 1948-1,2,3 : 2006 |
+UNI EN 1948-1,2,3 : 2006
 
-+------------------------------------------+---------------------------+
+PCB-Dl come (Teq)
 
-|PCB-Dl come (Teq) | UNI EN 1948-1,2,3,4 :2010|
+UNI EN 1948-1,2,3,4 :2010
 
-+------------------------------------------+---------------------------+
+IPA
 
-|IPA | ISO 11338 -1 e 2:2003 |
+ISO 11338 -1 e 2:2003
 
-+------------------------------------------+---------------------------+
+Polveri
 
-|Polveri | UNI EN 13284-1:2003 |
+UNI EN 13284-1:2003
 
-+------------------------------------------+---------------------------+
+Mercurio (Hg)
 
-|Mercurio (Hg) | UNI EN 13211:2003 |
+UNI EN 13211:2003
 
-+------------------------------------------+---------------------------+
+Metalli Pesanti (As,Cd, Cr, Co, Cu, Mn, Ni, Pb, Sb, Tl, V)
 
-|Metalli Pesanti (As,Cd, Cr, Co, Cu, Mn, | |
+UNI EN 14385:2004
 
-| Ni, Pb, Sb, Tl, V) | UNI EN 14385:2004 |
-
-+------------------------------------------+---------------------------+
-
-In caso di misure discontinue, al fine di valutare la conformita' delle emissioni convogliate ai valori limite di emissioni, la concentrazione e' calcolata preferibilmente come media di almeno tre campionamenti consecutivi e riferiti ciascuno ai periodi di campionamento indicati all'Allegato 1, lettera A nelle condizioni di esercizio piu' gravose dell'impianto.
+In caso di misure discontinue, al fine di valutare la conformita' delle emissioni convogliate ai valori limite di emissioni, la concentrazione e' calcolata preferibilmente come media di almeno tre campionamenti consecutivi e riferiti ciascuno ai periodi di campionamento indicati all'Allegato 1, lettera A nelle condizioni di esercizio piu' gravose dell'impianto. ((I valori medi durante il periodo di campionamento e i valori medi in caso di misurazioni periodiche di HF, HC1 e SO2 sono determinati in fase di autorizzazione dall'autorita' competente, insieme con la localizzazione dei punti di campionamento e misurazione da utilizzare per il controllo delle emissioni, secondo quanto previsto nel presente paragrafo C.))
 
 D. ACQUE DI SCARICO DALL'IMPIANTO DI COINCENERIMENTO E RELATIVE
 
 NORME SU CAMPIONAMENTO, ANALISI E VALUTAZIONE
 
-Per gli impianti di coincenerimento valgono le disposizioni dei paragrafi D ed E dell'Allegato 1, relative agli impianti di incenerimento.))
+Per gli impianti di coincenerimento valgono le disposizioni dei paragrafi D ed E dell'Allegato 1, relative agli impianti di incenerimento.

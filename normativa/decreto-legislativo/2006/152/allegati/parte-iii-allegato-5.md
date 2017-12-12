@@ -324,6 +324,8 @@ Tali trattamenti si prestano, per gli agglomerati di maggiori dimensioni con pop
 
 Fatto salvo quanto diversamente specificato nelle tabelle 1, 2, 3, 4 circa i metodi analitici di riferimento, rimangono valide le procedure di controllo, campionamento e misura definite dalle normative in essere prima dell'entrata in vigore del presente decreto. Le metodiche di campionamento ed analisi saranno aggiornate con apposito decreto ministeriale su proposta dell'APAT.
 
+((115))
+
 Tabella 3. Valori limiti di emissione in acque superficiali e in
 
 fognatura.
@@ -340,7 +342,7 @@ Deve inoltre essere assicurata la compatibilita' ambientale dello scarico con il
 
 (2) Per quanto riguarda gli scarichi di acque reflue urbane valgono i limiti indicati in tabella 1 e, per le zone sensibili anche quelli di tabella 2. Per quanto riguarda gli scarichi di acque reflue industriali recapitanti in zone sensibili la concentrazione di fosforo totale e di azoto totale deve essere rispettivamente di 1e 10 mg/L.
 
-(( (2-bis) Tali limiti non valgono per gli scarichi in mare delle installazioni di cui all'allegato VIII alla parte seconda, per i quali i rispettivi documenti di riferimento sulle migliori tecniche disponibili di cui all'articolo 5, lettera 1-ter.2), prevedano livelli di prestazione non compatibili con il medesimo valore limite. In tal caso, le Autorizzazioni Integrate Ambientali rilasciate per l'esercizio di dette installazioni possono prevedere valori limite di emissione anche piu' elevati e proporzionati ai livelli di produzione, fermo restando l'obbligo di rispettare le direttive e i regolamenti dell'Unione europea, nonche' i valori limite stabiliti dalle Best Available Technologies Conclusion e le prestazioni ambientali fissate dai documenti BREF dell'Unione europea per i singoli settori di attivita')). ((78))
+(2-bis) Tali limiti non valgono per gli scarichi in mare delle installazioni di cui all'allegato VIII alla parte seconda, per i quali i rispettivi documenti di riferimento sulle migliori tecniche disponibili di cui all'articolo 5, lettera 1-ter.2), prevedano livelli di prestazione non compatibili con il medesimo valore limite. In tal caso, le Autorizzazioni Integrate Ambientali rilasciate per l'esercizio di dette installazioni possono prevedere valori limite di emissione anche piu' elevati e proporzionati ai livelli di produzione, fermo restando l'obbligo di rispettare le direttive e i regolamenti dell'Unione europea, nonche' i valori limite stabiliti dalle Best Available Technologies Conclusion e le prestazioni ambientali fissate dai documenti BREF dell'Unione europea per i singoli settori di attivita'. (78)
 
 (3) Tali limiti non valgono per lo scarico in mare, in tal senso le zone di foce sono equiparate alle acque marine costiere, purche' almeno sulla meta' di una qualsiasi sezione a valle dello scarico non vengono disturbate le naturali variazioni della concentrazione di solfati o di cloruri.
 
@@ -523,3 +525,9 @@ Equini
 AGGIORNAMENTO (78)
 
 Il D.L. 24 giugno 2014, n. 91, convertito, con modificazioni dalla L. 11 agosto 2014, n. 116 ha disposto (con l'art. 13, comma 7) che la presente nota e' relativa al parametro n. 6 della Tabella 3 del presente allegato.
+
+------------
+
+AGGIORNAMENTO (115)
+
+La L. 20 novembre 2017, n. 167 ha disposto (con l'art. 17, comma 1) che "Nella tabella 2 dell'allegato 5 alla parte terza del decreto legislativo 3 aprile 2006, n. 152, recante «Limiti di emissione per gli impianti di acque reflue urbane recapitanti in aree sensibili», le parole: «Potenzialita' impianto in A.E.» sono sostituite dalle seguenti: «Carico generato dall'agglomerato in A.E.»".

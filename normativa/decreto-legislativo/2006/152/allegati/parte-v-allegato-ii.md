@@ -46,7 +46,7 @@ Tutti i predetti provvedimenti autorizzativi indicano le ore operative approvate
 
 3. Impianti multicombustibili
 
-3.1 Per gli impianti multicombustibili che comportano l'impiego simultaneo di due o piu' combustibili, l'autorita' competente, in sede di autorizzazione, stabilisce i valori limite di emissione per il biossido di zolfo, gli ossidi di azoto, le polveri e i metalli nei modi previsti dal punto 3.2 o applicando le deroghe previste ai punti 3.3 e 3.4.
+3.1 Per gli impianti multicombustibili che comportano l'impiego simultaneo di due o piu' combustibili, l'autorita' competente, in sede di autorizzazione, stabilisce i valori limite di emissione per il biossido di zolfo, gli ossidi di azoto, ((il monossido di carbonio,)) le polveri e i metalli nei modi previsti dal punto 3.2 o applicando le deroghe previste ai punti 3.3 e 3.4.
 
 3.2. L'autorita' competente applica la seguente procedura:
 
@@ -72,7 +72,7 @@ I valori medi da confrontare con tali valori limite sono calcolati ad una temper
 
 Tali valori limite medi sono rispettati se superiori alla media, calcolata su base mensile, delle emissioni di tutti i detti impianti, indipendentemente dalla miscela di combustibili usata, qualora cio' non determini un aumento delle emissioni rispetto a quelle previste dalle autorizzazioni in atto.
 
-3.5 Per gli impianti multicombustibili che comportano l'impiego alternativo di due o piu' combustibili, sono applicabili i valori limite di emissione di cui alla parte II, sezioni da 1 a 6, corrispondenti a ciascuno dei combustibili utilizzati.))
+3.5 Per gli impianti multicombustibili che comportano l'impiego alternativo di due o piu' combustibili, sono applicabili i valori limite di emissione di cui alla parte II, sezioni da 1 a 6, corrispondenti a ciascuno dei combustibili utilizzati.
 
 4. Monitoraggio e controllo delle emissioni
 
@@ -90,7 +90,7 @@ a) per gli impianti di combustione con un ciclo di vita inferiore a 10.000 ore d
 
 b) per il biossido di zolfo degli impianti di combustione alimentati con biomassa se il gestore puo' provare che le emissioni di biossido di zolfo non possono in nessun caso superare i valori limite di emissione previsti dal presente decreto.
 
-4.4. Nei casi previsti dai punti 4.2 e 4.3, l'autorita' competente stabilisce, in sede di autorizzazione, l'obbligo di effettuare misurazioni discontinue degli inquinanti per cui vi e' la deroga almeno ogni sei mesi ovvero, in alternativa, individua opportune procedure di determinazione per valutare le concentrazioni del biossido di zolfo e delle polveri nelle emissioni. Tali procedure devono essere conformi alle pertinenti norme CEN o, laddove queste non sono disponibili, alle pertinenti norme ISO, ovvero alle norme nazionali o internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.
+4.4. Nei casi previsti dai punti 4.2 e 4.3, l'autorita' competente stabilisce, in sede di autorizzazione, l'obbligo di effettuare misurazioni discontinue degli inquinanti per cui vi e' la deroga almeno ogni sei mesi ovvero, in alternativa, individua opportune procedure di determinazione per valutare le concentrazioni del biossido di zolfo e ((degli ossidi di azoto)) nelle emissioni. Tali procedure devono essere conformi alle pertinenti norme CEN o, laddove queste non sono disponibili, alle pertinenti norme ISO, ovvero alle norme nazionali o internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.
 
 4.5. Per gli impianti di combustione alimentati a carbone o lignite, le emissioni di mercurio totale devono essere misurate almeno una volta all'anno.
 
@@ -106,15 +106,19 @@ b) per il biossido di zolfo degli impianti di combustione alimentati con biomass
 
 5. Conformita' ai valori limite di emissione
 
-5.1. In caso di misurazioni continue, i valori limite di emissione indicati nella parte II, sezioni da 1 a 5, lettere A, si considerano rispettati se la valutazione dei risultati evidenzia che, nelle ore operative, durante un anno civile:
+((5.1. In caso di misurazioni continue, i valori limite di emissione indicati nella parte II, sezioni da 1 a 5, si considerano rispettati se la valutazione dei risultati evidenzia che, nelle ore operative, durante un anno civile:
 
-- nessun valore medio mensile supera i pertinenti valori limite di emissione, e
+nessun valore medio mensile convalidato supera i pertinenti valori limite, e
 
-- il 97% di tutte le medie di 48 ore non supera il 110% dei valori limite di emissione previsti per il biossido di zolfo e le polveri, ed il 95% di tutte le medie di 48 ore non supera il 110% dei valori limite di emissione previsti per gli ossidi di azoto.
+nessun valore medio giornaliero convalidato degli impianti nuovi supera i pertinenti valori limite,
+
+nessun valore medio giornaliero convalidato degli impianti anteriori al 2002 e anteriori al 2013 supera il 110 per cento dei pertinenti valori limite,
+
+il 95 per cento di tutti i valori medi orari convalidati nell'arco dell'anno non supera il 200 per cento dei pertinenti valori limite)).
 
 5.2. Nel caso in cui l'autorita' competente in sede di rilascio dell'autorizzazione, richieda soltanto misurazioni discontinue o altre opportune procedure di determinazione, i valori limite di emissione indicati nella parte II, sezioni da 1 a 6, si considerano rispettati se i risultati di ogni serie di misurazioni o delle altre procedure disciplinate nell'allegato VI non superano tali valori limite di emissione.
 
-5.3. I valori limite di emissione indicati nella parte II, sezioni da 1 a 5, lettere B, si considerano rispettati se la situazione dei risultati evidenzia che, nelle ore operative, durante un anno civile, nessun valore medio giornaliero valido supera i pertinenti valori limite di emissione ed il 95% di tutti i valori medi orari convalidati nell'arco dell'anno non supera il 200% dei pertinenti valori limite di emissione.
+5.3. ((PUNTO SOPPRESSO DALLA L. 20 NOVEMBRE 2017, N. 167)).
 
 5.4. I valori medi convalidati di cui al punto 5.3. sono determinati in conformita' alle prescrizioni contenute nella parte II, sezione 8, paragrafo 5.
 
@@ -510,7 +514,7 @@ Turbine a gas (comprese le CCGT)
 
 100
 
-((Turbine a gas per trasmissione meccanica (comprese le CCGT) ))
+Turbine a gas per trasmissione meccanica (comprese le CCGT)
 
 50 *
 

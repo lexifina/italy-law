@@ -1,8 +1,6 @@
 Art. 237-sexies.
 
-(( (Contenuto dell'autorizzazione).))
-
-((
+(Contenuto dell'autorizzazione)
 
 1.
 
@@ -58,10 +56,10 @@ Per quanto concerne il coincenerimento dei propri rifiuti nel luogo di produzion
 
 a)
 
-devono essere adottate tecniche tali da assicurare il rispetto dei valori limite di emissione fissati nell'Allegato 2, paragrafo A, per il carbonio organico totale;
+devono essere adottate tecniche tali da assicurare il rispetto dei valori limite di emissione fissati nell'((Allegato 1)), paragrafo A, per il carbonio organico totale;
 
 b)
 
 le condizioni d'esercizio autorizzate non devono dare luogo ad una maggior quantita' di residui o a residui con un piu' elevato tenore di inquinanti organici rispetto ai residui ottenibili applicando le prescrizioni di cui al presente articolo.
 
-))
+((3-bis. L'autorita' competente riesamina periodicamente e aggiorna, ove necessario, le condizioni di autorizzazione))

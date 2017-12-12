@@ -48,7 +48,7 @@ masse dei singoli COV.
 
 3.3. Per la verifica dei valori limite espressi come concentrazione sono utilizzati i metodi analitici indicati nella parte VI.
 
-3.4. In alternativa alle apparecchiature di cui al punto 3.2, l'autorita' competente puo' consentire l'installazione di strumenti per la misura e per la registrazione in continuo di parametri significativi ed indicativi del corretto stato di funzionamento dei dispositivi di abbattimento.
+3.4. ((In caso di emissioni che, a valle dei dispositivi di abbattimento, presentano un flusso di massa di COV, espressi come carbonio organico totale, non superiore a 10 kg/h,)) l'autorita' competente puo' consentire l'installazione di strumenti per la misura e per la registrazione in continuo di parametri significativi ed indicativi del corretto stato di funzionamento dei dispositivi di abbattimento.
 
 4. Conformita' ai valori limite di emissione
 
@@ -66,7 +66,7 @@ c) alle disposizioni di cui all'articolo 275, comma 12 e 13, ove applicabili.
 
 4.3-bis Nel determinare la concentrazione di massa dell'inquinante nell'effluente gassoso non sono presi in considerazione i volumi di gas che possono essere aggiunti, ove tecnicamente giustificato, per scopi di raffreddamento o di diluizione.
 
-((5. Comunicazioni alla Commissione europea.
+5. Comunicazioni alla Commissione europea.
 
 5.1 La comunicazione alla Commissione europea prevista dall'art. 29-terdecies, comma 1, e dai relativi decreti di attuazione prevede le seguenti informazioni inerenti agli stabilimenti disciplinati dall'art. 275:
 
@@ -94,7 +94,7 @@ tipo di deroga concessa (comma 12 o comma 13),
 
 autorizzazione che ha concesso la deroga e autorita' che ha rilasciato l'autorizzazione,
 
-motivazioni della concessione della deroga.))
+motivazioni della concessione della deroga.
 
 Parte II
 

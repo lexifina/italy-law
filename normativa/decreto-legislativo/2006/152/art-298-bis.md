@@ -2,8 +2,6 @@ Art. 298-bis.
 
 Disposizioni particolari per installazioni e stabilimenti che producono biossido di titanio
 
-((e solfati di calcio))
-
 1.
 
 Sono vietati, con riferimento alle sostanze relative ai processi di produzione di biossido di titanio, l'immersione, l'iniezione e lo scarico in qualsiasi corpo d'acqua e nel mare dei seguenti rifiuti:
@@ -24,13 +22,23 @@ d)
 
 i sali di filtrazione, i fanghi ed i rifiuti liquidi ottenuti dal trattamento (concentrazione o neutralizzazione) dei rifiuti di cui alle lettere b) e c) e contenenti vari metalli pesanti; sono esclusi i rifiuti neutralizzati e filtrati o decantati che contengono metalli pesanti solo in tracce e che, prima di qualsiasi diluizione, hanno un valore di pH superiore a 5,5.
 
+((
+
+1-bis.
+
+Il gestore delle installazioni e degli stabilimenti che producono biossido di titanio informa immediatamente l'autorita' competente in caso di violazione delle condizioni di autorizzazione, adottando nel contempo le misure necessarie a ripristinare la conformita' nel piu' breve tempo possibile.
+
+1-ter. In caso di violazione delle condizioni di autorizzazione, l'autorita' competente impone al gestore di adottare ogni misura complementare appropriata che ritiene necessaria per ripristinare la conformita', disponendo la sospensione dell'esercizio della parte interessata laddove la violazione determini un pericolo immediato per la salute umana o minacci di provocare ripercussioni serie e immediate sull'ambiente, finche' la conformita' non sia ripristinata con l'applicazione delle misure adottate ai sensi del presente comma e del comma 1-bis))
+
 2.
 
 Per le installazioni e gli stabilimenti che producono biossido di titanio, le emissioni nelle acque e nell'atmosfera devono rispettare i valori limite di emissione previsti all'Allegato I, parti 1 e 2, alla Parte Quinta-bis. Le autorizzazioni prevedono inoltre opportune misure per prevenire l'emissione di aerosol acidi dalle installazioni.
 
 3.
 
-Le autorita' competenti per il controllo possono effettuare ispezioni e prelievi di campioni 3.relativamente alla emissioni nelle acque, alle emissioni nell'atmosfera, agli stoccaggi ed alle lavorazioni presso le installazioni e gli stabilimenti che producono biossido di titanio. Tale controllo comprende almeno il controllo delle emissioni di cui all'Allegato I, Parte 3.3, alla Parte Quinta-bis. Il controllo e' effettuato conformemente alle norme CEN oppure, se non sono disponibili norme CEN, conformemente a norme ISO, nazionali o internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.
+Le autorita' competenti per il controllo ((effettuano)) ispezioni e prelievi di campioni 3.relativamente alla emissioni nelle acque, alle emissioni nell'atmosfera, agli stoccaggi ed alle lavorazioni presso le installazioni e gli stabilimenti che producono biossido di titanio. Tale controllo comprende almeno il controllo delle emissioni di cui all'Allegato I, Parte 3.3, alla Parte Quinta-bis. Il controllo e' effettuato conformemente alle norme CEN oppure, se non sono disponibili norme CEN, conformemente a norme ISO, nazionali o internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.
+
+((3-bis. Alle installazioni e agli stabilimenti che producono biossido di titanio si applicano le disposizioni dell'articolo 29-undecies))
 
 4.
 
@@ -60,13 +68,13 @@ le modifiche apportate alla frequenza di campionamento e di analisi ed al luogo 
 
 I gestori delle installazioni e degli stabilimenti che producono biossido di titanio trasmettono alle regioni e alla province autonome, entro il 31 marzo di ogni anno, una relazione contenente i dati necessari per il rapporto di cui al comma 5 con riferimento alle emissioni, agli stoccaggi e alle lavorazioni di cui al comma 3, indicando anche la tipologia e sui quantitativi di rifiuti prodotti e/o scaricati o stoccati nell'anno civile precedente. (76)
 
-((
-
 6-bis.
 
 Fatto salvo quanto disposto dal decreto del Ministro dell'ambiente 5 febbraio 1998, pubblicato nel supplemento ordinario n. 72 alla Gazzetta Ufficiale n. 88 del 16 aprile 1998, l'autorita' competente, in sede di valutazione di compatibilita' ambientale, puo' non applicare i valori di concentrazione soglia di contaminazione, indicati nella tabella 1 dell'allegato 5 al titolo V della parte quarta del presente decreto, agli analiti presenti nei solfati di calcio, ottenuti da neutralizzazione di correnti acide liquide o gassose generati da lavorazioni industriali, utilizzati nell'attivita' di recupero ambientale, qualora sia dimostrata, secondo le metodiche previste dal citato decreto ministeriale, l'assenza di cedibilita' dei suddetti analiti.
 
-6-ter. Fatto salvo l'obbligo di sottoporre i solfati di calcio destinati all'attivita' di recupero ambientale a test di cessione secondo le metodiche e i limiti di cui all'allegato 3 del decreto del Ministro dell'ambiente 5 febbraio 1998, pubblicato nel supplemento ordinario n. 72 alla Gazzetta Ufficiale n. 88 del 16 aprile 1998, l'autorita' competente, nell'autorizzare l'utilizzo dei solfati di calcio, ottenuti da neutralizzazione di correnti acide liquide o gassose generati da lavorazioni industriali, nell'attivita' di recupero ambientale, puo' derogare, sulla base delle caratteristiche del sito, alle concentrazioni limite di cloruri di cui al citato allegato 3, qualora tale deroga non costituisca un pericolo per la salute dell'uomo e non rechi pregiudizio all'ambiente))
+6-ter.
+
+Fatto salvo l'obbligo di sottoporre i solfati di calcio destinati all'attivita' di recupero ambientale a test di cessione secondo le metodiche e i limiti di cui all'allegato 3 del decreto del Ministro dell'ambiente 5 febbraio 1998, pubblicato nel supplemento ordinario n. 72 alla Gazzetta Ufficiale n. 88 del 16 aprile 1998, l'autorita' competente, nell'autorizzare l'utilizzo dei solfati di calcio, ottenuti da neutralizzazione di correnti acide liquide o gassose generati da lavorazioni industriali, nell'attivita' di recupero ambientale, puo' derogare, sulla base delle caratteristiche del sito, alle concentrazioni limite di cloruri di cui al citato allegato 3, qualora tale deroga non costituisca un pericolo per la salute dell'uomo e non rechi pregiudizio all'ambiente.
 
 ---------------
 

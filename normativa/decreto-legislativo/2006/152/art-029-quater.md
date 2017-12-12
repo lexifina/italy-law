@@ -8,7 +8,7 @@ Per le installazioni di competenza statale la domanda e' presentata all'autorita
 
 2.
 
-L'autorita' competente individua gli uffici presso i quali sono depositati i documenti e gli atti inerenti il procedimento, al fine della consultazione del pubblico. Tale consultazione e' garantita anche mediante pubblicazione sul sito internet dell'autorita' competente almeno per quanto riguarda il contenuto della decisione, compresa una copia dell'autorizzazione e degli eventuali successivi aggiornamenti, e gli elementi di cui alle lettere b), e), f) e g) del comma 13.
+L'autorita' competente individua gli uffici presso i quali sono depositati i documenti e gli atti inerenti il procedimento, al fine della consultazione del pubblico. Tale consultazione e' garantita anche mediante pubblicazione sul sito internet dell'autorita' competente ((, non appena sia ragionevolmente possibile, del progetto di decisione, compreso il verbale conclusivo della conferenza di servizi di cui al comma 5, del contenuto della decisione)), compresa una copia dell'autorizzazione e degli eventuali successivi aggiornamenti, e ((con particolare riferimento agli elementi)) di cui alle lettere b), e), f) e g) del comma 13 ((, nonche' delle proposte di riesame pervenute dalle autorita' competenti in materia ambientale ai sensi dell'articolo 29-octies, comma 4, ovvero dal sindaco ai sensi del comma 7, del presente articolo)).
 
 3.
 
@@ -22,7 +22,7 @@ Entro trenta giorni dalla data di pubblicazione dell'annuncio di cui al comma 3,
 
 5.
 
-La convocazione da parte dell'autorita' competente, ai fini del rilascio dell'autorizzazione integrata ambientale, di apposita Conferenza di servizi, alla quale sono invitate le amministrazioni competenti in materia ambientale e comunque, nel caso di impianti di competenza statale, i Ministeri dell'interno, del lavoro e delle politiche sociali, della salute e dello sviluppo economico, oltre al soggetto richiedente l'autorizzazione, nonche', per le installazioni di competenza regionale, le altre amministrazioni competenti per il rilascio dei titoli abilitativi richiesti contestualmente al rilascio dell'AIA, ha luogo ai sensi degli articoli ((14 e 14-ter)) della legge 7 agosto 1990, n. 241, e successive modificazioni. Per le installazioni soggette alle disposizioni di cui al decreto legislativo 17 agosto 1999, n. 334, ferme restando le relative disposizioni, al fine di acquisire gli elementi di valutazione ai sensi dell'articolo 29-sexies, comma 8, e di concordare preliminarmente le condizioni di funzionamento dell'installazione, alla conferenza e' invitato un rappresentante della rispettiva autorita' competente.
+La convocazione da parte dell'autorita' competente, ai fini del rilascio dell'autorizzazione integrata ambientale, di apposita Conferenza di servizi, alla quale sono invitate le amministrazioni competenti in materia ambientale e comunque, nel caso di impianti di competenza statale, i Ministeri dell'interno, del lavoro e delle politiche sociali, della salute e dello sviluppo economico, oltre al soggetto richiedente l'autorizzazione, nonche', per le installazioni di competenza regionale, le altre amministrazioni competenti per il rilascio dei titoli abilitativi richiesti contestualmente al rilascio dell'AIA, ha luogo ai sensi degli articoli 14 e 14-ter della legge 7 agosto 1990, n. 241, e successive modificazioni. Per le installazioni soggette alle disposizioni di cui al decreto legislativo 17 agosto 1999, n. 334, ferme restando le relative disposizioni, al fine di acquisire gli elementi di valutazione ai sensi dell'articolo 29-sexies, comma 8, e di concordare preliminarmente le condizioni di funzionamento dell'installazione, alla conferenza e' invitato un rappresentante della rispettiva autorita' competente.
 
 6.
 
@@ -66,7 +66,7 @@ i motivi su cui e' basata la decisione;
 
 c)
 
-i risultati delle consultazioni condotte prima dell'adozione della decisione e una spiegazione della modalita' con cui se ne e' tenuto conto nella decisione;
+i risultati delle consultazioni condotte ((, anche coinvolgendo altri Stati ai sensi dell'articolo 32-bis,)) prima dell'adozione della decisione e una spiegazione della modalita' con cui se ne e' tenuto conto nella decisione;
 
 d)
 

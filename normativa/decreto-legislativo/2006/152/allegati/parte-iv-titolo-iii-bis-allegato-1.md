@@ -1,106 +1,90 @@
-((Allegato 1 al Titolo III-bis alla Parte Quarta
+Allegato 1 al Titolo III-bis alla Parte Quarta
 
-Norme tecniche e valori limite di emissione per gli impianti di incenerimento di rifiuti))
+Norme tecniche e valori limite di emissione per gli impianti di incenerimento di rifiuti
 
-(( A. VALORI LIMITE DI EMISSIONE IN ATMOSFERA
+A. VALORI LIMITE DI EMISSIONE IN ATMOSFERA
 
 1. Valori limite di emissione medi giornalieri espressi in mg/Nm3
 
-+-----------------------------------------------------------+-----+
+Polvere totale
 
-|Polvere totale | 10 |
+10
 
-+-----------------------------------------------------------+-----+
+Sostanze organiche sotto forma di gas e vapori espresse come carbonio organico totale (TOC)
 
-|Sostanze organiche sotto forma di gas e vapori espresse | |
+10
 
-| come carbonio organico totale (TOC) | 10|
+Acido cloridrico (HCl)
 
-+-----------------------------------------------------------+-----+
+10
 
-|Acido cloridrico (HCl) | 10 |
+Acido fluoridrico (HF)
 
-+-----------------------------------------------------------+-----+
+1
 
-|Acido fluoridrico (HF) | 1 |
+Biossido di zolfo (SO2)
 
-+-----------------------------------------------------------+-----+
+50
 
-|Biossido di zolfo (SO2) | 50 |
+Monossido di azoto (NO) e biossido di azoto (NO2) espressi come NO2 per gli impianti di incenerimento dei rifiuti esistenti dotati di una capacita' nominale superiore a 6 t/ora e per i nuovi impianti di incenerimento dei rifiuti
 
-+-----------------------------------------------------------+-----+
+200
 
-|Monossido di azoto (NO) e biossido di azoto (NO2) espressi | |
+Monossido di azoto (NO) e biossido di azoto (NO2) espressi come NO2 per gli impianti di incenerimento dei rifiuti esistenti con una capacita' nominale pari o inferiore a 6 t/ora
 
-| come NO2 per gli impianti di incenerimento dei rifiuti | |
+400
 
-| esistenti dotati di una capacita' nominale superiore a 6 | |
+Ammoniaca (NH3)
 
-| t/ora e per i nuovi impianti di incenerimento dei rifiuti | 200 |
-
-+-----------------------------------------------------------+-----+
-
-|Monossido di azoto (NO) e biossido di azoto (NO2) espressi | |
-
-| come NO2 per gli impianti di incenerimento dei rifiuti | |
-
-| esistenti con una capacita' nominale pari o inferiore | |
-
-| a 6 t/ora | 400 |
-
-+-----------------------------------------------------------+-----+
-
-|Ammoniaca (NH3) | 30|
-
-+-----------------------------------------------------------+-----+
+30
 
 2. Valori limite di emissione medi su 30 minuti espressi in mg/Nm3
 
-+------------------------------------------------------+-------+--------+
+(100%) A
 
-| | (100%)| (97%)|
+(97%) B
 
-| | A | B |
+a) Polveri totali
 
-+------------------------------------------------------+-------+--------+
+30
 
-|a) Polveri totali | 30 | 10 |
+10
 
-+------------------------------------------------------+-------+--------+
+a) Sostanze organiche sotto forma di gas e vapori espresse come carbonio organico totale (TOC)
 
-|a) Sostanze organiche sotto forma di gas e vapori | | |
+20
 
-| espresse come carbonio organico totale (TOC) | 20 | 10 |
+10
 
-+------------------------------------------------------+-------+--------+
+a) Acido cloridrico (HCl)
 
-|a) Acido cloridrico (HCl) | 60 | 10 |
+60
 
-+------------------------------------------------------+-------+--------+
+10
 
-|a) Acido fluoridrico (HF) | 4 | 2 |
+a) Acido fluoridrico (HF)
 
-+------------------------------------------------------+-------+--------+
+4
 
-|a) Biossido di zolfo (SO2) | 200 | 50 |
+2
 
-+------------------------------------------------------+-------+--------+
+a) Biossido di zolfo (SO2)
 
-|a) Monossido di azoto (NO) e biossido di azoto (NO2) | | |
+200
 
-| espressi come NO2 per gli impianti di incenerimento| | |
+50
 
-| dei rifiuti esistenti dotati di una capacita' | | |
+a) Monossido di azoto (NO) e biossido di azoto (NO2) espressi come NO2 per gli impianti di incenerimento dei rifiuti esistenti dotati di una capacita' nominale superiore a 6 t/ora e per i nuovi impianti di incenerimento dei rifiuti
 
-| nominale superiore a 6 t/ora e per i nuovi impianti| | |
+400
 
-| di incenerimento dei rifiuti | 400 | 200 |
+200
 
-+------------------------------------------------------+-------+--------+
+a) Ammoniaca (NH³)
 
-|a) Ammoniaca (NH³) | 60 | 30 |
+60
 
-+------------------------------------------------------+-------+--------+
+30
 
 3. Valori limite di emissione medi ottenuti con periodo di campionamento minimo di 30 minuti e massimo di 8 ore espressi in
 
@@ -152,79 +136,75 @@ c) PCB-DL (3) 0,1 ng/Nm3
 
 (1) I valori limite di emissione si riferiscono alla concentrazione totale di diossine e furani, calcolata come concentrazione "tossica equivalente". Per la determinazione della concentrazione "tossica equivalente", le concentrazioni di massa delle seguenti policloro-dibenzo-p-diossine e policloro-dibenzofurani misurate nell'effluente gassoso devono essere moltiplicate per i fattori di equivalenza tossica (FTE) di seguito riportati, prima di eseguire la somma.
 
-+-------------------------------------------------------+--------------+
+FTE
 
-| | FTE |
+2, 3, 7, 8 Tetraclorodibenzodiossina (TCDD)
 
-+-------------------------------------------------------+--------------+
+1
 
-|2, 3, 7, 8 Tetraclorodibenzodiossina (TCDD) | 1 |
+1, 2, 3, 7, 8 - Pentaclorodibenzodiossina (PeCDD)
 
-+-------------------------------------------------------+--------------+
+0,5
 
-|1, 2, 3, 7, 8 - Pentaclorodibenzodiossina (PeCDD) | 0,5 |
+1, 2, 3, 4, 7, 8 - Esaclorodibenzodiossina (HxCDD)
 
-+-------------------------------------------------------+--------------+
+0,1
 
-|1, 2, 3, 4, 7, 8 - Esaclorodibenzodiossina (HxCDD) | 0,1 |
+1, 2, 3, 7, 8, 9 - Esaclorodibenzodiossina (HxCDD)
 
-+-------------------------------------------------------+--------------+
+0,1
 
-|1, 2, 3, 7, 8, 9 - Esaclorodibenzodiossina (HxCDD) | 0,1 |
+1, 2, 3, 6, 7, 8 - Esaclorodibenzodiossina (HxCDD)
 
-+-------------------------------------------------------+--------------+
+0,1
 
-|1, 2, 3, 6, 7, 8 - Esaclorodibenzodiossina (HxCDD) | 0,1 |
+1, 2, 3, 4, 6, 7, 8 Eptaclorodibenzodiossina (HpCDD)
 
-+-------------------------------------------------------+--------------+
+0,01
 
-|1, 2, 3, 4, 6, 7, 8 Eptaclorodibenzodiossina (HpCDD) | 0,01 |
+Octaclorodibenzodiossina (OCDD)
 
-+-------------------------------------------------------+--------------+
+0,001
 
-|Octaclorodibenzodiossina (OCDD) | 0,001|
+2, 3, 7, 8 - Tetraclorodibenzofurano (TCDF)
 
-+-------------------------------------------------------+--------------+
+0,1
 
-|2, 3, 7, 8 - Tetraclorodibenzofurano (TCDF) | 0,1 |
+2, 3, 4, 7, 8 - Pentaclorodibenzofurano (PeCDF)
 
-+-------------------------------------------------------+--------------+
+0,5
 
-|2, 3, 4, 7, 8 - Pentaclorodibenzofurano (PeCDF) | 0,5 |
+1, 2, 3, 7, 8 - Pentaclorodibenzofurano (PeCDF)
 
-+-------------------------------------------------------+--------------+
+0,05
 
-|1, 2, 3, 7, 8 - Pentaclorodibenzofurano (PeCDF) | 0,05 |
+1, 2, 3, 4, 7, 8 - Esaclorodibenzofurano (HxCDF)
 
-+-------------------------------------------------------+--------------|
+0,1
 
-|1, 2, 3, 4, 7, 8 - Esaclorodibenzofurano (HxCDF) | 0,1 |
+1, 2, 3, 7, 8, 9 - Esaclorodibenzofurano (HxCDF
 
-+-------------------------------------------------------+--------------+
+0,1
 
-|1, 2, 3, 7, 8, 9 - Esaclorodibenzofurano (HxCDF | 0,1 |
+1, 2, 3, 6, 7, 8 - Esaclorodibenzofurano (HxCDF)
 
-+-------------------------------------------------------+--------------+
+0,1
 
-|1, 2, 3, 6, 7, 8 - Esaclorodibenzofurano (HxCDF) | 0,1 |
+2, 3, 4, 6, 7, 8 - Esaclorodibenzofurano (HxCDF)
 
-+-------------------------------------------------------+--------------+
+0,1
 
-|2, 3, 4, 6, 7, 8 - Esaclorodibenzofurano (HxCDF) | 0,1 |
+1, 2, 3, 4, 6, 7, 8 - Eptaclorodibenzofurano (HpCDF)
 
-+-------------------------------------------------------+--------------+
+0,01
 
-|1, 2, 3, 4, 6, 7, 8 - Eptaclorodibenzofurano (HpCDF) | 0,01 |
+1, 2, 3, 4, 7, 8, 9 - Eptaclorodibenzofurano (HpCDF)
 
-+-------------------------------------------------------+--------------+
+0,01
 
-|1, 2, 3, 4, 7, 8, 9 - Eptaclorodibenzofurano (HpCDF) | 0,01 |
+Octaclorodibenzofurano (OCDF)
 
-+-------------------------------------------------------+--------------+
-
-|Octaclorodibenzofurano (OCDF) | 0,001|
-
-+-------------------------------------------------------+--------------
+0,001
 
 (2) Gli idrocarburi policiclici aromatici (IPA) sono determinati come somma di:
 
@@ -276,61 +256,83 @@ Indeno [1,2,3 - cd] pirene
 
 (3) I valori limite di emissione si riferiscono alla concentrazione totale di PCB-Dl, calcolata come concentrazione "tossica equivalente". Per la determinazione della concentrazione "tossica equivalente", le concentrazioni di massa dei seguenti PCB misurati nell'effluente gassoso devono essere moltiplicati per i fattori di equivalenza tossica (FTE) di seguito riportati, prima di eseguire la somma.
 
-+============================================+=========+============+
+Congenere
 
-| | Nome | |
+Nome IUPAC
 
-| Congenere | IUPAC | WHO-TEF |
+WHO-TEF
 
-+============================================+=========+============+
+3,3',4,4'-TetraCB
 
-|3,3',4,4'-TetraCB | PCB77 | 0,0001 |
+PCB77
 
-+--------------------------------------------+---------+------------+
+0,0001
 
-|3,4,4',5-TetraCB | PCB81 | 0,0003 |
+3,4,4',5-TetraCB
 
-+--------------------------------------------+---------+------------+
+PCB81
 
-|2,3,3'4,4'-PentaCB | PCB 105 | 0,00003 |
+0,0003
 
-+--------------------------------------------+---------+------------+
+2,3,3'4,4'-PentaCB
 
-|2,3,4,4',5-PentaCB | PCB 114 | 0,00003 |
+PCB 105
 
-+--------------------------------------------+---------+------------+
+0,00003
 
-|2,3',4,4',5-PentaCB | PCB 118 | 0,00003 |
+2,3,4,4',5-PentaCB
 
-+--------------------------------------------+---------+------------+
+PCB 114
 
-|2',3,4,4',5-PentaCB | PCB 123 | 0,00003 |
+0,00003
 
-+--------------------------------------------+---------+------------+
+2,3',4,4',5-PentaCB
 
-|3,3',4,4',5-PentaCB | PCB 126 | 0,1 |
+PCB 118
 
-+--------------------------------------------+---------+------------+
+0,00003
 
-|2,3,3',4,4',5-HexaCB | PCB 156 | 0,00003 |
+2',3,4,4',5-PentaCB
 
-+--------------------------------------------+---------+------------+
+PCB 123
 
-|2,3,3',4,4',5'-HexaCB | PCB 157 | 0,00003 |
+0,00003
 
-+--------------------------------------------+---------+------------+
+3,3',4,4',5-PentaCB
 
-|2,3',4,4',5,5'-HexaCB | PCB 167 | 0,00003 |
+PCB 126
 
-+--------------------------------------------+---------+------------+
+0,1
 
-|3,3',4,4',5,5'-HexaCB | PCB 169 | 0,03 |
+2,3,3',4,4',5-HexaCB
 
-+--------------------------------------------+---------+------------+
+PCB 156
 
-|2,3,3',4,4',5,5'-HeptaCB | PCB 189 | 0,00003 |
+0,00003
 
-+--------------------------------------------+---------+------------+
+2,3,3',4,4',5'-HexaCB
+
+PCB 157
+
+0,00003
+
+2,3',4,4',5,5'-HexaCB
+
+PCB 167
+
+0,00003
+
+3,3',4,4',5,5'-HexaCB
+
+PCB 169
+
+0,03
+
+2,3,3',4,4',5,5'-HeptaCB
+
+PCB 189
+
+0,00003
 
 5. Valori limite di emissione per il monossido di carbonio (CO)
 
@@ -384,7 +386,7 @@ ATMOSFERA
 
 1. Valutazione dei risultati delle misurazioni
 
-Per le misurazioni in continuo i valori limite di emissione si intendono rispettati se:
+((Le misurazioni relative alla determinazione delle concentrazioni di inquinanti nell'atmosfera sono eseguite in modo rappresentativo.)) Per le misurazioni in continuo i valori limite di emissione si intendono rispettati se:
 
 a) nessuno dei valori medi giornalieri supera uno qualsiasi dei valori limite di emissione stabiliti al paragrafo A, punto 1;
 
@@ -398,143 +400,129 @@ c) nessuno dei valori medi su 30 minuti supera uno qualsiasi dei valori limite d
 
 d) nessuno dei valori medi rilevati per i metalli pesanti, le diossine e i furani, gli idrocarburi policiclici aromatici, e i policlorobifenili (PCB-DL), durante il periodo di campionamento supera i pertinenti valori limite di emissione stabiliti al paragrafo A, punti 3 e 4;
 
-I valori medi su 30 minuti e i valori medi su 10 minuti sono determinati durante il periodo di effettivo funzionamento (esclusi i periodi di avvio e di arresto se non vengono inceneriti rifiuti) in base ai valori misurati, previa sottrazione del rispettivo valore dell'intervallo di confidenza al 95% riscontrato sperimentalmente.
+I valori medi su 30 minuti e i valori medi su 10 minuti sono determinati durante il periodo di effettivo funzionamento (esclusi i periodi di avvio e di arresto se non vengono inceneriti rifiuti) in base ai valori misurati, previa sottrazione del rispettivo valore dell'intervallo di confidenza al 95% riscontrato sperimentalmente.((Il campionamento e l'analisi di tutte le sostanze inquinanti, ivi compresi le diossine e i furani, sono effettuati conformemente alle norme CEN. Se non sono disponibili norme CEN, si applicano norme ISO, norme nazionali o altre norme internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.))
 
-L'assicurazione di qualita' dei sistemi automatici di misurazione e la loro taratura in base ai metodi di misurazione di riferimento
-
-devono essere eseguiti in conformita' alla norma UNI EN 14181
+L'assicurazione di qualita' dei sistemi automatici di misurazione e la loro taratura in base ai metodi di misurazione di riferimento devono essere eseguiti in conformita' alla norma UNI EN 14181 ((. I sistemi automatici sono sottoposti a controllo per mezzo di misurazioni parallele in base ai metodi di misurazione di riferimento almeno una volta all'anno.))
 
 I valori degli intervalli di confidenza di ciascun risultato delle misurazioni effettuate, non possono eccedere le seguenti percentuali dei valori limite di emissione riferiti alla media giornaliera:
 
-+-------------------------------+-----+
+Polveri totali
 
-|Polveri totali | 30% |
+30%
 
-+-------------------------------+-----+
+Carbonio organico totale
 
-|Carbonio organico totale | 30% |
+30%
 
-+-------------------------------+-----+
+Acido cloridrico
 
-|Acido cloridrico | 40% |
+40%
 
-+-------------------------------+-----+
+Acido fluoridrico
 
-|Acido fluoridrico | 40% |
+40%
 
-+-------------------------------+-----+
+Biossido di zolfo
 
-|Biossido di zolfo | 20% |
+20%
 
-+-------------------------------+-----+
+Biossido di azoto
 
-|Biossido di azoto | 20% |
+20%
 
-+-------------------------------+-----+
+Monossido di carbonio
 
-|Monossido di carbonio | 10% |
+10%
 
-+-------------------------------+-----+
+Ammoniaca
 
-|Ammoniaca | 30% |
-
-+-------------------------------+-----+
+30%
 
 I valori medi giornalieri sono determinati in base ai valori medi convalidati.
 
-Per ottenere un valore medio giornaliero valido non possono essere scartati, a causa di disfunzioni o per ragioni di manutenzione del sistema di misurazione in continuo, piu' di 5 valori medi su 30 minuti in un giorno qualsiasi. Non piu' di 10 valori medi giornalieri all'anno possono essere scartati a causa di disfunzioni o per ragioni di manutenzione del sistema di misurazione in continuo.
+Per ottenere un valore medio giornaliero valido non possono essere scartati, a causa di disfunzioni o per ragioni di manutenzione del sistema di misurazione in continuo, piu' di 5 valori medi su 30 minuti in un giorno qualsiasi. Non piu' di 10 valori medi giornalieri all'anno possono essere scartati a causa di disfunzioni o per ragioni di manutenzione del sistema di misurazione in continuo.((I valori medi durante il periodo di campionamento e i valori medi in caso di misurazioni periodiche di HF, HC1 e SO2 sono determinati in fase di autorizzazione dall'autorita' competente, insieme con la localizzazione dei punti di campionamento e misurazione da utilizzare per il controllo delle emissioni, secondo quanto previsto nel presente paragrafo C.))
 
 Per le misurazioni periodiche, la valutazione della rispondenza delle misurazioni ai valori limite di emissione si effettua sulla base di quanto previsto dalle norme tecniche di seguito riportate:
 
-+=======================+=========================+
+Parametro
 
-| Parametro | Metodo |
+Metodo
 
-+=======================+=========================+
+Temperatura
 
-|Temperatura |UNI EN ISO 16911:2013 |
+UNI EN ISO 16911:2013
 
-+-----------------------+-------------------------+
+Pressione
 
-|Pressione |UNI EN ISO 16911:2013 |
+UNI EN ISO 16911:2013
 
-+-----------------------+-------------------------+
+Velocita'
 
-|Velocita' |UNI EN ISO 16911:2013 |
+UNI EN ISO 16911:2013
 
-+-----------------------+-------------------------+
+Portata
 
-|Portata |UNI EN ISO 16911:2013 |
+UNI EN ISO 16911:2013
 
-+-----------------------+-------------------------+
+Umidita'
 
-|Umidita' |UNI EN 14790:2006 |
+UNI EN 14790:2006
 
-+-----------------------+-------------------------+
+Ossigeno (O2)
 
-|Ossigeno (O2) |UNI EN 14789:2006 |
+UNI EN 14789:2006
 
-+-----------------------+-------------------------+
+Acido Cloridrico (HCl)
 
-|Acido Cloridrico (HCl) |UNI EN 1911:2010 |
+UNI EN 1911:2010
 
-+-----------------------+-------------------------+
+Acido Fluoridrico (HF)
 
-|Acido Fluoridrico (HF) |ISO15713 :2006 |
+ISO15713 :2006
 
-+-----------------------+-------------------------+
+Ossidi Di Azoto (NOx) Espressi Come NO2
 
-|Ossidi Di Azoto (NOx) | |
+UNI EN 14792 : 2006
 
-|Espressi Come NO2 |UNI EN 14792 : 2006 |
+Ammoniaca (NH3)
 
-+-----------------------+-------------------------+
+EPA CTM-027 :1997
 
-|Ammoniaca (NH3) |EPA CTM-027 :1997 |
+Biossido Di Zolfo (SO2)
 
-+-----------------------+-------------------------+
+UNI EN 14791:2006
 
-|Biossido Di Zolfo (SO2)|UNI EN 14791:2006 |
+Monossido Di Carbonio (CO)
 
-+-----------------------+-------------------------+
+UNI EN 15058:2006
 
-|Monossido Di Carbonio | |
+TOC Espresso Come C
 
-|(CO) |UNI EN 15058:2006 |
+UNI EN 12619 : 2013
 
-+-----------------------+-------------------------+
+PCDD/PCDF Come (Teq)
 
-|TOC Espresso Come C |UNI EN 12619 : 2013 |
+UNI EN 1948-1,2,3 : 2006
 
-+-----------------------+-------------------------+
+PCB-Dl come (Teq)
 
-|PCDD/PCDF Come (Teq) |UNI EN 1948-1,2,3 : 2006 |
+UNI EN 1948-1,2,3,4 :2010
 
-+-----------------------+-------------------------+
+IPA
 
-|PCB-Dl come (Teq) |UNI EN 1948-1,2,3,4 :2010|
+ISO 11338 -1 e 2 : 2003
 
-+-----------------------+-------------------------+
+Polveri
 
-|IPA |ISO 11338 -1 e 2 : 2003 |
+UNI EN 13284-1: 2003
 
-+-----------------------+-------------------------+
+Mercurio (Hg)
 
-|Polveri |UNI EN 13284-1: 2003 |
+UNI EN 13211:2003
 
-+-----------------------+-------------------------+
+Metalli Pesanti (As,Cd, Cr, Co, Cu, Mn, Ni, Pb, Sb, Tl, V)
 
-|Mercurio (Hg) |UNI EN 13211:2003 |
-
-+-----------------------+-------------------------+
-
-|Metalli Pesanti (As,Cd,| |
-
-|Cr, Co, Cu, Mn, Ni, Pb,| |
-
-|Sb, Tl, V) |UNI EN 14385:2004 |
-
-+-----------------------+-------------------------+
+UNI EN 14385:2004
 
 In caso di misure discontinue, al fine di valutare la conformita' delle emissioni convogliate ai valori limite di emissioni, la concentrazione e' calcolata preferibilmente come media di almeno tre campionamenti consecutivi e riferiti ciascuno ai periodi di campionamento indicati all'Allegato 1, lettera A nelle condizioni di esercizio piu' gravose dell'impianto.
 
@@ -546,87 +534,63 @@ derivanti dalla depurazione degli effluenti gassosi
 
 Sono di seguito riportati i valori limite di emissione di inquinanti negli scarichi di acque reflue derivanti dalla depurazione degli effluenti gassosi, espressi in concentrazioni di massa per campioni non filtrati.
 
-+===================================+=========+=============+
+95%
 
-| | 95% | 100% |
+100%
 
-+===================================+=========+=============+
+a) Solidi sospesi totali
 
-|a) Solidi sospesi totali |30 mg/l |45 mg/l |
+30 mg/l
 
-+-----------------------------------+---------+-------------+
+45 mg/l
 
-|b) Mercurio e suoi composti, | | |
+b) Mercurio e suoi composti, espressi come mercurio (Hg)
 
-|espressi come mercurio (Hg) | |0,03 mg/l |
+0,03 mg/l
 
-+-----------------------------------+---------+-------------+
+c) Cadmio e suoi composti, espressi come cadmio (Cd)
 
-|c) Cadmio e suoi composti, espressi| | |
+0,05 mg/l
 
-|come cadmio (Cd) | |0,05 mg/l |
+d) Tallio e suoi composti, espressi come tallio (TI)
 
-+-----------------------------------+---------+-------------+
+0,05 mg/l
 
-|d) Tallio e suoi composti, espressi| | |
+e) Arsenico e suoi composti, espressi come arsenico As
 
-|come tallio (TI) | |0,05 mg/l |
+0,15 mg/l
 
-+-----------------------------------+---------+-------------+
+f) Piombo e suoi composti, espressi come piombo (Pb)
 
-|e) Arsenico e suoi composti, | | |
+0,2 mg/l
 
-|espressi come arsenico As | |0,15 mg/l |
+g) Cromo e suoi composti, espressi come cromo (Cr)
 
-+-----------------------------------+---------+-------------+
+0,5 mg/l
 
-|f) Piombo e suoi composti, espressi| | |
+h) Rame e suoi composti, espressi come rame (Cu)
 
-|come piombo (Pb) | |0,2 mg/l |
+0,5 mg/l
 
-+-----------------------------------+---------+-------------+
+i) Nichel e suoi composti, espressi come nichel (Ni)
 
-|g) Cromo e suoi composti, espressi | | |
+0,5 mg/l
 
-|come cromo (Cr) | |0,5 mg/l |
+l) Zinco e suoi composti, espressi come zinco (Zn)
 
-+-----------------------------------+---------+-------------+
+1,5 mg/l
 
-|h) Rame e suoi composti, espressi | | |
+m) Diossine e furani (PCDD + PCDF) come Teq
 
-|come rame (Cu) | |0,5 mg/l |
+0,3 ng/l
 
-+-----------------------------------+---------+-------------+
+n) Idrocarburi policiclici aromatici (IPA)
 
-|i) Nichel e suoi composti, espressi| | |
+0,0002 mg/l
 
-|come nichel (Ni) | |0,5 mg/l |
+o) Policlorobifenili (PCB-Dl) come Teq
 
-+-----------------------------------+---------+-------------+
-
-|l) Zinco e suoi composti, espressi | | |
-
-|come zinco (Zn) | |1,5 mg/l |
-
-+-----------------------------------+---------+-------------+
-
-|m) Diossine e furani (PCDD + PCDF) | | |
-
-|come Teq | |0,3 ng/l |
-
-+-----------------------------------+---------+-------------+
-
-|n) Idrocarburi policiclici | | |
-
-|aromatici (IPA) | |0,0002 mg/l |
-
-+-----------------------------------+---------+-------------+
-
-|o) Policlorobifenili (PCB-Dl) come | | |
-
-|Teq | |0,3 ng/l |
-
-+-----------------------------------+---------+-------------+
+0,3 ng/l
 
 E. CAMPIONAMENTO, ANALISI E VALUTAZIONE DELLE EMISSIONI NELLE ACQUE
 
@@ -642,6 +606,8 @@ c) misurazioni almeno mensili, su di un campione rappresentativo proporzionale a
 
 d) misurazioni almeno semestrali di diossine e furani e degli idrocarburi policiclici aromatici; per i primi dodici mesi di funzionamento dell'impianto, tali sostanze devono essere misurate almeno ogni tre mesi.
 
+((d-bis) le misurazioni relative alla determinazione delle concentrazioni di inquinanti nell'acqua sono eseguite in modo rappresentativo)).
+
 2. Valutazione dei risultati delle misurazioni
 
 I valori limite di emissione si intendono rispettati se:
@@ -650,4 +616,4 @@ a) il 95% e il 100% dei valori misurati per i solidi sospesi totali non superano
 
 b) non piu' di una misurazione all'anno per i metalli pesanti supera i valori limite di emissione stabiliti al paragrafo D, punto 1, lettere da b) a l);
 
-c) le misurazioni semestrali per le diossine e i furani e per gli idrocarburi policiclici aromatici non superano i valori limite di emissione stabiliti al paragrafo D, punto 1, lettere m) e n). ))
+c) le misurazioni semestrali per le diossine e i furani e per gli idrocarburi policiclici aromatici non superano i valori limite di emissione stabiliti al paragrafo D, punto 1, lettere m) e n).

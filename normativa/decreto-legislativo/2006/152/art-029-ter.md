@@ -2,8 +2,6 @@ Articolo 29-ter
 
 Domanda di autorizzazione integrata ambientale
 
-((
-
 1.
 
 Ai fini dell'esercizio delle nuove installazioni di nuovi impianti, della modifica sostanziale e dell'adeguamento del funzionamento degli impianti delle installazioni esistenti alle disposizioni del presente decreto, si provvede al rilascio dell'autorizzazione integrata ambientale di cui all'articolo 29-sexies. Fatto salvo quanto disposto al comma 4 e ferme restando le informazioni richieste dalla normativa concernente aria, acqua, suolo e rumore, la domanda deve contenere le seguenti informazioni:
@@ -52,15 +50,9 @@ m)
 
 se l'attivita' comporta l'utilizzo, la produzione o lo scarico di sostanze pericolose e, tenuto conto della possibilita' di contaminazione del suolo e delle acque sotterrane nel sito dell'installazione, una relazione di riferimento elaborata dal gestore prima della messa in esercizio dell'installazione o prima del primo aggiornamento dell'autorizzazione rilasciata, per la quale l'istanza costituisce richiesta di validazione. L'autorita' competente esamina la relazione disponendo nell'autorizzazione o nell'atto di aggiornamento, ove ritenuto necessario ai fini della sua validazione, ulteriori e specifici approfondimenti.
 
-))
-
 2.
 
-La domanda di autorizzazione integrata ambientale deve contenere anche una sintesi non tecnica dei dati di cui alle lettere da
-
-a)
-
-a l) del comma 1 e l'indicazione delle informazioni che ad avviso del gestore non devono essere diffuse per ragioni di riservatezza industriale, commerciale o personale, di tutela della proprieta' intellettuale e, tenendo conto delle indicazioni contenute nell'articolo 39 della legge 3 agosto 2007, n. 124, di pubblica sicurezza o di difesa nazionale. In tale caso il richiedente fornisce all'autorita' competente anche una versione della domanda priva delle informazioni riservate, ai fini dell'accessibilita' al pubblico.
+e l'indicazione delle informazioni che ad avviso del gestore non devono essere diffuse per ragioni di riservatezza industriale, commerciale o personale, di tutela della proprieta' intellettuale e, tenendo conto delle indicazioni contenute nell'articolo 39 della legge 3 agosto 2007, n. 124, di pubblica sicurezza o di difesa nazionale. In tale caso il richiedente fornisce all'autorita' competente anche una versione della domanda priva delle informazioni riservate, ai fini dell'accessibilita' al pubblico.
 
 3.
 
