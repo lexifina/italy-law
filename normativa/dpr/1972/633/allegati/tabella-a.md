@@ -178,7 +178,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 23) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984; (69)
+24) beni, escluse le materie prime e semilavorate, forniti per la costruzione, anche in economia, dei fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni, delle costruzioni rurali di cui al numero 21-bis) e, fino al 31 dicembre 1996, quelli forniti per la realizzazione degli interventi di recupero del patrimonio pubblico e privato danneggiato dai movimenti sismici del 29 aprile, del 7 e dell'11 maggio 1984;(69)
 
 25) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -240,7 +240,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07);
 
-((1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare)). ((182))
+1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare. (182)
 
 PARTE III
 
@@ -488,7 +488,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 118) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-119) contratti di scrittura connessi con gli spettacoli teatrali;(141)
+119) contratti di scrittura connessi con gli ((spettacoli di cui al numero 123), nonche' le relative prestazioni, rese da intermediari));(141)
 
 120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
@@ -501,6 +501,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 123-bis) NUMERO SOPPRESSO DAL D.L. 4 LUGLIO 2006, N. 223, CONVERTITO CON MODIFICAZIONI DALLA L. 4 AGOSTO 2006, N. 248;
 
 123-ter) NUMERO SOPPRESSO DAL D.L. 29 NOVEMBRE 2008, N. 185, CONVERTITO CON MODIFICAZIONI DALLA L. 28 GENNAIO 2009, N. 2;
+
+((123-quater) servizi di carattere sportivo resi dalle societa' sportive dilettantistiche lucrative riconosciute dal CONI nei confronti di chi pratica l'attivita' sportiva a titolo occasionale o continuativo in impianti gestiti da tali societa')).
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -516,7 +518,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-quater) prestazioni di allacciamento alle reti di teleriscaldamento realizzate in conformita' alla vigente normativa in materia di risparmio energetico;
 
-127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni;(89)
+127-quinquies) opere di urbanizzazione primaria e secondaria elencate nell'articolo 4 della legge 29 settembre 1964, n. 847, integrato dall'articolo 44 della legge 22 ottobre 1971, n. 865; linee di trasporto metropolitane tramviarie ed altre linee di trasporto ad impianto fisso; impianti di produzione e reti di distribuzione calore-energia e di energia elettrica da fonte solare-fotovoltaica ed eolica; impianti di depurazione destinati ad essere collegati a reti fognarie anche intercomunali e ai relativi collettori di adduzione; edifici di cui all'articolo 1 della legge 19 luglio 1961, n. 659, assimilati ai fabbricati di cui all'articolo 13 della legge 2 luglio 1949, n. 408, e successive modificazioni;(69)
 
 127-sexies) beni, escluse materie prime e semilavorate, forniti per la costruzione delle opere, degli impianti e degli edifici di cui al numero 127-quinquies);
 
@@ -524,7 +526,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-octies) NUMERO ABROGATO DALLA L. 15 DICEMBRE 2011, N. 217;
 
-127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse ((quelle di cui alla tabella A, parte II-bis, numero 1-ter), e)) quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90)((182))
+127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle di cui alla tabella A, parte II-bis, numero 1-ter), e quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90)(182)
 
 127-decies) francobolli da collezione e collezioni di francobolli;
 

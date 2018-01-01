@@ -1,12 +1,8 @@
 Art. 113-bis.
 
-(( (Termini per l'emissione dei certificati di pagamento relativi agli acconti).))
+(Termini per l'emissione dei certificati di pagamento relativi agli acconti)
 
-((
-
-1.
-
-Il termine per l'emissione dei certificati di pagamento relativi agli acconti del corrispettivo di appalto non puo' superare i quarantacinque giorni decorrenti dall'adozione di ogni stato di avanzamento dei lavori.
+((1. I certificati di pagamento relativi agli acconti del corrispettivo di appalto sono emessi nel termine di trenta giorni decorrenti dall'adozione di ogni stato di avanzamento dei lavori, salvo che sia diversamente ed espressamente concordato dalle parti e previsto nella documentazione di gara e purche' cio' non sia gravemente iniquo per il creditore))
 
 2.
 
@@ -17,5 +13,3 @@ Le penali dovute per il ritardato adempimento sono calcolate in misura giornalie
 3.
 
 All'esito positivo del collaudo o della verifica di conformita' il responsabile unico del procedimento rilascia il certificato di pagamento ai fini dell'emissione della fattura da parte dell'appaltatore. Il certificato di pagamento e' rilasciato nei termini di cui all'articolo 4, commi 2, 3, 4 e 5 del decreto legislativo 9 ottobre 2002, n. 231, e non costituisce presunzione di accettazione dell'opera, ai sensi dell'articolo 1666, secondo comma, del codice civile.
-
-))
