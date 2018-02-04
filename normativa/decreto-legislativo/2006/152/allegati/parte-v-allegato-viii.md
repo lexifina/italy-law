@@ -40,7 +40,7 @@ Il sistema di recupero deve prevedere il trasferimento dei vapori di benzina in 
 
 2-ter. Certificazione dell'efficienza dei sistemi di recupero dei vapori di fase II.
 
-L'efficienza dei sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione e' determinata in base a quanto disposto dalla norma EN 16321-1 ((...)).
+L'efficienza dei sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione e' determinata in base a quanto disposto dalla norma EN 16321-1.
 
 2-quater. Certificazione dell'efficienza dei sistemi di recupero dei vapori ammessi presso gli impianti di cui all'articolo 277, comma 6.
 
@@ -102,11 +102,11 @@ All'ingresso della linea di ritorno dei vapori di ogni serbatoio deve essere ino
 
 3.14. Tutti gli elementi metallici appartenenti alla linea di ritorno dei vapori devono essere adeguatamente protetti dalla corrosione.
 
-3.15. Gli impianti elettrici negli impianti di distribuzione di carburanti liquidi devono essere realizzati secondo quanto prescritto dalle norme vigenti in materia. Le tubazioni e tutti gli altri elementi appartenenti alla linea di erogazione del carburante e alla linea di ritorno dei vapori, se di tipo non metallico, devono essere corredati di certificazione prodotta dal costruttore che ne attesti l'antistaticita'. (41)
+3.15. Gli impianti elettrici negli impianti di distribuzione di carburanti liquidi devono essere realizzati secondo quanto prescritto dalle norme vigenti in materia. Le tubazioni e tutti gli altri elementi appartenenti alla linea di erogazione del carburante e alla linea di ritorno dei vapori, se di tipo non metallico, devono essere corredati di certificazione prodotta dal costruttore che ne attesti l'antistaticita'. (41)((118))
 
 4. Controlli periodici dei dispositivi di recupero dei vapori.
 
-4.1. I controlli circa il rispetto dei requisiti di efficienza previsti dai paragrafi 2 o 2-bis devono essere eseguiti con periodicita' almeno annuale dal gestore. I risultati devono essere riportati sul registro di impianto di cui al punto 5.4. Ai fini del controllo, in caso di sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione, si verifica che il rapporto V/L rispetti, in condizioni di simulazione di flusso di benzina, l'intervallo previsto dai paragrafi 2 e 2-bis. Si applica il metodo EN16321-2 ((...)).
+4.1. I controlli circa il rispetto dei requisiti di efficienza previsti dai paragrafi 2 o 2-bis devono essere eseguiti con periodicita' almeno annuale dal gestore. I risultati devono essere riportati sul registro di impianto di cui al punto 5.4. Ai fini del controllo, in caso di sistemi di recupero che prevedono il trasferimento dei vapori di benzina in un impianto di deposito presso l'impianto di distribuzione, si verifica che il rapporto V/L rispetti, in condizioni di simulazione di flusso di benzina, l'intervallo previsto dai paragrafi 2 e 2-bis. Si applica il metodo EN16321-2.
 
 4.2. Negli impianti di distribuzione di benzina deve essere installato un gruppo di controllo del funzionamento che segnali visivamente le anomalie del sistema di recupero dei vapori di benzina. In presenza di tali anomalie il gestore e' tenuto ad assumere gli opportuni provvedimenti. La presente disposizione non si applica in caso di installazione del sistema automatico previsto dal punto 4.3.
 
@@ -153,3 +153,9 @@ APPENDICE SOPPRESSA DAL D.LGS. 30 LUGLIO 2012, N. 125
 AGGIORNAMENTO (41)
 
 Il D.Lgs. 29 giugno 2010, n. 128 ha disposto (con l'art. 3, comma 33) che "Con decreto del Ministro dell'interno, di concerto con il Ministro dell'ambiente e della tutela del territorio e del mare ed il Ministro dello sviluppo economico, sono disciplinati in modo organico i requisiti costruttivi e di installazione degli impianti di distribuzione di benzina. A decorrere dalla data di entrata in vigore del predetto decreto e' soppresso il paragrafo 3 dell'allegato VIII alla parte quinta del decreto legislativo 3 aprile 2006, n. 152".
+
+-------------
+
+AGGIORNAMENTO (118)
+
+Il Decreto 27 dicembre 2017 (in G.U. 05/01/2018, n. 4) ha disposto (con l'art. 5, comma 2) che "Ai sensi dell'art. 14, comma 3, della legge 15 dicembre 2011, n. 217, a decorrere dalla data di entrata in vigore del presente decreto non si applica il punto 3 dell'allegato VIII alla parte V del decreto legislativo 3 aprile 2006, n. 152".
