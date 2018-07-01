@@ -4,6 +4,8 @@
 
 - ((Capo III Segreto d'ufficio e collaborazione con altre autorita' e altri soggetti)) (Art. 10.)
 
+- ((Capo IIIbis Sistemi interni di segnalazione delle violazioni e procedura di segnalazione)) (Art. 10-quater.)
+
 - Titolo II ACCESSO ALL'ATTIVITA' ASSICURATIVA Capo I Disposizioni generali (Art. 11.)
 
 - Capo II Imprese aventi sede legale nel territorio della Repubblica (Art. 13.)
@@ -76,11 +78,23 @@
 
 - Capo V ((Revisione legale dei conti)) (Art. 102.)
 
-- Titolo IX INTERMEDIARI DI ASSICURAZIONE E DI RIASSICURAZIONE Capo I Disposizioni generali (Art. 106.)
+- Titolo IX ((ATTIVITA' DI DISTRIBUZIONE ASSICURATIVA E RIASSICURATIVA)) Capo I Disposizioni generali (Art. 106.)
 
-- Capo II Accesso all'attivita' di intermediazione (Art. 108.)
+- Capo II ((Disposizioni generali in materia di distribuzione)) (Art. 108.)
+
+- ((Sezione I Intermediari con sede legale o residenza nel territorio della Repubblica)) (Art. 116.)
+
+- ((Sezione II Intermediari con residenza o sede legale in un altro Stato membro)) (Art. 116-quater.)
+
+- ((Sezione III Ripartizione di competenze: accordi tra Autorita' ai fini dell'esercizio della vigilanza)) (Art. 116-sexies.)
+
+- ((Sezione IV Violazioni in caso di esercizio dell'attivita' in regime di libera prestazione di servizi o di stabilimento)) (Art. 116-septies.)
 
 - Capo III Regole di comportamento (Art. 117.)
+
+- (( Capo IIIbis (Requisiti di Governo e controllo del prodotto applicabili ai distributori di prodotti assicurativi non realizzati in proprio) )) (Art. 121-bis.)
+
+- (( Capo IIIter (Requisiti supplementari per la distribuzione dei prodotti di investimento assicurativi) )) (Art. 121-quater.)
 
 - Titolo X ASSICURAZIONE OBBLIGATORIA PER I VEICOLI A MOTORE E I NATANTI Capo I Obbligo di assicurazione (Art. 122.)
 
@@ -114,13 +128,15 @@
 
 - Capo II Obblighi di informazione (Art. 185.)
 
+- ((Capo IIbis Controversie)) (Art. 187-ter.)
+
 - Titolo XIV VIGILANZA SULLE IMPRESE E SUGLI INTERMEDIARI Capo I Disposizioni generali (Art. 188.)
 
 - Capo II Vigilanza sulla gestione tecnica, finanziaria e patrimoniale delle imprese di assicurazione e di riassicurazione. (Art. 192.)
 
 - Capo III Vigilanza sulle operazioni straordinarie delle imprese di assicurazione e di riassicurazione (Art. 198.)
 
-- Capo IV ((Cooperazione con le autorita' di vigilanza degli altri Stati membri e comunicazioni alla Commissione europea e all'AEAP)) ((Sezione I Cooperazione con le autorita' di vigilanza degli altri Stati membri per la vigilanza sulle imprese di assicurazione o di riassicurazione)) (Art. 203.)
+- Capo IV Cooperazione con le autorita' di vigilanza degli altri Stati membri e comunicazioni alla Commissione europea e all'AEAP Sezione I ((Cooperazione con le autorita' di vigilanza degli altri Stati membri per la vigilanza sulle imprese di assicurazione e riassicurazione e sugli intermediari di assicurazione, anche a titolo accessorio, o di riassicurazione.)) (Art. 203.)
 
 - ((Sezione II Cooperazione per l'esercizio della vigilanza sul gruppo)) (Art. 206-bis.)
 
@@ -164,9 +180,9 @@
 
 - Capo V Sistema di indennizzo dei danni derivanti dall'esercizio dell'attivita' venatoria (Art. 302.)
 
-- Titolo XVIII SANZIONI E PROCEDIMENTI SANZIONATORI Capo I Abusivismo (Art. 305.)
+- Titolo XVIII SANZIONI E PROCEDIMENTI SANZIONATORI Capo I ((Abusivismo e impedimento all'esercizio delle funzioni di vigilanza)) (Art. 305.)
 
-- Capo II Imprese di assicurazione e di riassicurazione (Art. 309.)
+- Capo II ((Sanzioni amministrative pecuniarie ed altre misure per violazioni non riguardanti la distribuzione assicurativa)) (Art. 309.)
 
 - Capo III Assicurazione obbligatoria per i veicoli a motore e i natanti (Art. 313.)
 
@@ -174,11 +190,13 @@
 
 - Capo V Doveri nei confronti dell'autorita' di vigilanza (Art. 321.)
 
-- Capo VI Intermediari di assicurazione (Art. 324.)
+- Capo VI ((Sanzioni
+amministrative pecuniarie ed altre misure per violazioni riguardanti
+la distribuzione assicurativa)) (Art. 324.)
 
-- Capo VII Destinatari delle sanzioni amministrative pecuniarie e procedimento (Art. 325.)
+- Capo VII ((Disposizioni generali in materia di sanzioni amministrative)) (Art. 325.)
 
-- Capo VIII Destinatari delle sanzioni disciplinari e procedimento (Art. 329.)
+- Capo VIII ((Disposizioni in materia disciplinare per i periti assicurativi)) (Art. 329.)
 
 - Titolo XIX DISPOSIZIONI TRIBUTARIE TRANSITORIE E FINALI Capo I Disposizioni tributarie (Art. 332.)
 

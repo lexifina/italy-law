@@ -1,8 +1,6 @@
 Art. 141-octies.
 
-(( (Autorita' competenti e punto di contatto unico). ))
-
-((
+(Autorita' competenti e punto di contatto unico).
 
 1.
 
@@ -40,9 +38,11 @@ Ministero dello sviluppo economico, con riferimento alle negoziazioni paritetich
 
 Il Ministero dello sviluppo economico e' designato punto di contatto unico con la Commissione europea.
 
-3. Al fine di definire uniformita' di indirizzo nel compimento delle funzioni delle autorita' competenti di cui al comma 1 e' istituito presso il Ministero dello sviluppo economico un tavolo di coordinamento e di indirizzo. Lo stesso e' composto da un rappresentante per ciascuna autorita' competente. Al Ministero dello sviluppo economico e' attribuito il compito di convocazione e di raccordo. Al tavolo sono assegnati compiti di definizione degli indirizzi relativi all'attivita' di iscrizione e di vigilanza delle autorita' competenti, nonche' ai criteri generali di trasparenza e imparzialita', e alla misura dell'indennita' dovuta per il servizio prestato dagli organismi ADR. Ai componenti del predetto tavolo di coordinamento ed indirizzo non spetta alcun compenso, gettone di presenza o altro emolumento comunque denominato e a qualsiasi titolo dovuto.))
+3.
 
-((25))
+Al fine di definire uniformita' di indirizzo nel compimento delle funzioni delle autorita' competenti di cui al comma 1 e' istituito presso il Ministero dello sviluppo economico un tavolo di coordinamento e di indirizzo. Lo stesso e' composto da un rappresentante per ciascuna autorita' competente. Al Ministero dello sviluppo economico e' attribuito il compito di convocazione e di raccordo. Al tavolo sono assegnati compiti di definizione degli indirizzi relativi all'attivita' di iscrizione e di vigilanza delle autorita' competenti, nonche' ai criteri generali di trasparenza e imparzialita', e alla misura dell'indennita' dovuta per il servizio prestato dagli organismi ADR. Ai componenti del predetto tavolo di coordinamento ed indirizzo non spetta alcun compenso, gettone di presenza o altro emolumento comunque denominato e a qualsiasi titolo dovuto.
+
+(25)
 
 -------------
 
