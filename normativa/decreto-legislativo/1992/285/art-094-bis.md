@@ -4,11 +4,13 @@ Art. 94-bis.
 
 1.
 
-La carta di circolazione di cui all'articolo 93, il certificato di proprieta' di cui al medesimo articolo e il certificato di circolazione di cui all'articolo 97 non possono essere rilasciati qualora risultino situazioni di intestazione o cointestazione simulate o che eludano o pregiudichino l'accertamento del responsabile civile della circolazione di un veicolo.
+La carta di circolazione di cui all'articolo 93 ((...)) e il certificato di circolazione di cui all'articolo 97 non possono essere rilasciati qualora risultino situazioni di intestazione o cointestazione simulate o che eludano o pregiudichino l'accertamento del responsabile civile della circolazione di un veicolo. ((138a))
+
+((148))
 
 2.
 
-Salvo che il fatto costituisca reato, chiunque richieda o abbia ottenuto il rilascio dei documenti di cui al comma 1 in violazione di quanto disposto dal medesimo comma 1 e' punito con la sanzione amministrativa del pagamento di una somma ((da € 532 a € 2.127)). La sanzione di cui al periodo precedente si applica anche a chi abbia la materiale disponibilita' del veicolo al quale si riferisce l'operazione, nonche' al soggetto proprietario dissimulato. (114) (124) ((133))
+Salvo che il fatto costituisca reato, chiunque richieda o abbia ottenuto il rilascio dei documenti di cui al comma 1 in violazione di quanto disposto dal medesimo comma 1 e' punito con la sanzione amministrativa del pagamento di una somma da € 532 a € 2.127. La sanzione di cui al periodo precedente si applica anche a chi abbia la materiale disponibilita' del veicolo al quale si riferisce l'operazione, nonche' al soggetto proprietario dissimulato. (114) (124) (133)
 
 3.
 
@@ -35,3 +37,15 @@ Il Decreto 19 dicembre 2012 (in G.U. 31/12/2012, n. 303) ha disposto (con l'art.
 AGGIORNAMENTO (133)
 
 Il Decreto 20 dicembre 2016 (in G.U. 30/12/2016, n. 304) ha disposto (con l'art. 1, comma 1) che la presente modifica avra' effetto a decorrere dal 1 gennaio 2017.
+
+---------------
+
+AGGIORNAMENTO (138a)
+
+Il D.Lgs. 29 maggio 2017, n. 98, come modificato dalla L. 27 dicembre 2017, n. 205, ha disposto (con l'art. 7, comma 1) la proroga dell'entrata in vigore della modifica di cui al comma 1 del presente articolo dal 1° luglio 2018 al 1° gennaio 2019.
+
+---------------
+
+AGGIORNAMENTO (148)
+
+Il D.Lgs. 29 maggio 2017, n. 98, come modificato dalla L. 30 dicembre 2018, n. 145, ha disposto (con l'art. 7, comma 1) la proroga dell'entrata in vigore della modifica di cui al comma 1 del presente articolo dal 1° gennaio 2019 al 1° gennaio 2020.
