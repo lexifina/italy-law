@@ -300,7 +300,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 25) spezie (v.d. da 09.04 a 09.10); (90)
 
-26) orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad usi diversi da quello zootecnico (v.d. ex 10.03 - ex 10.04 - ex 10.07);
+26) orzo, avena, grano saraceno, miglio, scagliola, sorgo ed altri cereali minori destinati ad usi diversi da quello zootecnico (v.d. ex 10.03 - ex 10.04 - ex 10.07);(69)
 
 27) farine di avena e di altri cereali minori destinate ad usi diversi da quello zootecnico (v.d. ex 11.01);
 
@@ -488,7 +488,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 118) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-119) contratti di scrittura connessi con gli ((spettacoli di cui al numero 123), nonche' le relative prestazioni, rese da intermediari));(141)
+119) contratti di scrittura connessi con gli spettacoli di cui al numero 123), nonche' le relative prestazioni, rese da intermediari;(141)
 
 120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
 
@@ -502,7 +502,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 123-ter) NUMERO SOPPRESSO DAL D.L. 29 NOVEMBRE 2008, N. 185, CONVERTITO CON MODIFICAZIONI DALLA L. 28 GENNAIO 2009, N. 2;
 
-((123-quater) servizi di carattere sportivo resi dalle societa' sportive dilettantistiche lucrative riconosciute dal CONI nei confronti di chi pratica l'attivita' sportiva a titolo occasionale o continuativo in impianti gestiti da tali societa')).
+123-quater) ((NUMERO SOPPRESSO DAL D.L. 12 LUGLIO 2018, N. 87, CONVERTITO CON MODIFICAZIONI DALLA L. 9 AGOSTO 2018, N. 96));
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
