@@ -1,19 +1,25 @@
 Art. 89-bis
 
-(( (Archivio riservato delle intercettazioni).))
+(Archivio riservato delle intercettazioni).
 
-((1. Presso l'ufficio del pubblico ministero e' istituito l'archivio riservato previsto dall'articolo 269, comma 1, del codice, nel quale sono custoditi le annotazioni, i verbali, gli atti e le registrazioni delle intercettazioni a cui afferiscono.
+1. Presso l'ufficio del pubblico ministero e' istituito l'archivio riservato previsto dall'articolo 269, comma 1, del codice, nel quale sono custoditi le annotazioni, i verbali, gli atti e le registrazioni delle intercettazioni a cui afferiscono.
 
 2. L'archivio e' gestito, anche con modalita' informatiche, e tenuto sotto la direzione e la sorveglianza del procuratore della Repubblica, con modalita' tali da assicurare la segretezza della documentazione custodita. Il procuratore della Repubblica impartisce, con particolare riguardo alle modalita' di accesso, le prescrizioni necessarie a garantire la tutela del segreto su quanto ivi custodito.
 
 3. All'archivio possono accedere, secondo quanto stabilito dal codice, il giudice che procede e i suoi ausiliari, il pubblico ministero e i suoi ausiliari, ivi compresi gli ufficiali di polizia giudiziaria delegati all'ascolto, i difensori delle parti, assistiti, se necessario, da un interprete. Ogni accesso e' annotato in apposito registro, gestito con modalita' informatiche; in esso sono indicate data, ora iniziale e finale, e gli atti specificamente consultati.
 
-4. I difensori delle parti possono ascoltare le registrazioni con apparecchio a disposizione dell'archivio, ma non possono ottenere copia delle registrazioni e degli atti ivi custoditi.))
+4. I difensori delle parti possono ascoltare le registrazioni con apparecchio a disposizione dell'archivio, ma non possono ottenere copia delle registrazioni e degli atti ivi custoditi.
 
-((78))
+(78) ((83))
 
 -------------
 
 AGGIORNAMENTO (78)
 
 Il D.Lgs. 29 dicembre 2017, n. 216, ha disposto (con l'art. 9, comma 1) che "Le disposizioni di cui agli articoli 2, 3 4, 5 e 7 si applicano alle operazioni di intercettazione relative a provvedimenti autorizzativi emessi dopo il centottantesimo giorno successivo alla data di entrata in vigore del presente decreto".
+
+-------------
+
+AGGIORNAMENTO (83)
+
+Il D.Lgs. 29 dicembre 2017, n. 216, come modificato dal D.L. 25 luglio 2018, n. 91, convertito con modificazioni dalla L. 21 settembre 2018, n. 108, ha disposto (con l'art. 9, comma 1) che "Le disposizioni di cui agli articoli 2, 3 4, 5 e 7 si applicano alle operazioni di intercettazione relative a provvedimenti autorizzativi emessi dopo il 31 marzo 2019".
