@@ -1,8 +1,6 @@
 Art. 132-ter.
 
-(( (Sconti obbligatori). ))
-
-((
+(Sconti obbligatori)
 
 1.
 
@@ -66,8 +64,10 @@ L'IVASS verifica, inoltre, che lo sconto aggiuntivo di cui al comma 4 garantisca
 
 11.
 
-Il mancato rispetto da parte dell'impresa di assicurazione dei criteri e delle modalita' per la determinazione dello sconto di cui ai commi 2 e 4 e dell'obbligo di riduzione del premio nei casi previsti dalle disposizioni di cui ai commi 1 e 7 comporta l'applicazione alla medesima impresa, da parte dell'IVASS, di una sanzione amministrativa pecuniaria da euro 10.000 a euro 80.000 e la riduzione automatica del premio di assicurazione relativo al contratto in essere.
+((COMMA ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68)).
 
-12. Nei casi di cui al comma 1, lettere b) e c), i costi di installazione, disinstallazione, funzionamento, sostituzione e portabilita' sono a carico dell'impresa. La titolarita' delle dotazioni di cui alle citate lettere b) e c) spetta all'assicurato.
+12.
 
-La riduzione di premio praticata dall'impresa di assicurazione di cui al comma 1 si applica, altresi', in caso di contratto stipulato con un nuovo assicurato e in caso di scadenza di un contratto o di stipulazione di un nuovo contratto di assicurazione fra le stesse parti. Resta fermo l'obbligo di rispettare i parametri stabiliti dal contratto di assicurazione))
+Nei casi di cui al comma 1, lettere b) e c), i costi di installazione, disinstallazione, funzionamento, sostituzione e portabilita' sono a carico dell'impresa. La titolarita' delle dotazioni di cui alle citate lettere b) e c) spetta all'assicurato.
+
+La riduzione di premio praticata dall'impresa di assicurazione di cui al comma 1 si applica, altresi', in caso di contratto stipulato con un nuovo assicurato e in caso di scadenza di un contratto o di stipulazione di un nuovo contratto di assicurazione fra le stesse parti. Resta fermo l'obbligo di rispettare i parametri stabiliti dal contratto di assicurazione.

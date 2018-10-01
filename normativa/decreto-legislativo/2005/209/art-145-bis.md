@@ -1,8 +1,6 @@
 Art. 145-bis.
 
-(( (Valore probatorio delle cosiddette «scatole nere» e di altri dispositivi elettronici).))
-
-((
+(Valore probatorio delle cosiddette «scatole nere» e di altri dispositivi elettronici)
 
 1.
 
@@ -18,7 +16,7 @@ Le modalita' per assicurare l'interoperabilita' dei meccanismi elettronici nonch
 
 4.
 
-Il mancato adeguamento, da parte dell'impresa di assicurazione o del provider di telematica assicurativa, alle condizioni stabilite dal regolamento previsto dall'articolo 32, comma 1-bis, del decreto-legge 24 gennaio 2012, n. 1, convertito, con modificazioni, dalla legge 24 marzo 2012, n. 27, e successive modificazioni, comporta l'applicazione da parte dell'IVASS di una sanzione amministrativa pecuniaria di euro 3.000 per ogni giorno di ritardo.
+((COMMA ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68)).
 
 5.
 
@@ -26,4 +24,6 @@ I dati sono trattati dall'impresa di assicurazione nel rispetto delle disposizio
 
 L'impresa di assicurazione e' titolare del trattamento dei dati ai sensi dell'articolo 28 del citato codice di cui al decreto legislativo n. 196 del 2003. Salvo consenso espresso dell'assicurato in relazione alla disponibilita' di ulteriori servizi connessi con la mobilita' del veicolo, e' fatto divieto all'impresa di assicurazione, nonche' ai soggetti a essa collegati, di utilizzare i dispositivi di cui al presente articolo al fine di raccogliere dati ulteriori rispetto a quelli destinati alla finalita' di determinazione delle responsabilita' in occasione dei sinistri e ai fini tariffari, o di rilevare la posizione e le condizioni del veicolo in maniera continuativa o comunque sproporzionata rispetto alla medesima finalita'.
 
-6. E' fatto divieto all'assicurato di disinstallare, manomettere o comunque rendere non funzionante il dispositivo installato. In caso di violazione del divieto di cui al periodo precedente da parte dell'assicurato, la riduzione del premio di cui all'articolo 132-ter non e' applicata per la durata residua del contratto. L'assicurato che abbia goduto della riduzione di premio e' tenuto alla restituzione dell'importo corrispondente alla riduzione accordata, fatte salve le eventuali sanzioni penali))
+6.
+
+E' fatto divieto all'assicurato di disinstallare, manomettere o comunque rendere non funzionante il dispositivo installato. In caso di violazione del divieto di cui al periodo precedente da parte dell'assicurato, la riduzione del premio di cui all'articolo 132-ter non e' applicata per la durata residua del contratto. L'assicurato che abbia goduto della riduzione di premio e' tenuto alla restituzione dell'importo corrispondente alla riduzione accordata, fatte salve le eventuali sanzioni penali.

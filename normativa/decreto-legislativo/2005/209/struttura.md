@@ -184,9 +184,9 @@
 
 - Capo II ((Sanzioni amministrative pecuniarie ed altre misure per violazioni non riguardanti la distribuzione assicurativa)) (Art. 309.)
 
-- Capo III Assicurazione obbligatoria per i veicoli a motore e i natanti (Art. 313.)
+- Capo III Assicurazione obbligatoria per i veicoli a motore e i natanti ((CAPO ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68)) (Art. 313.)
 
-- Capo IV Trasparenza delle operazioni e protezione dell'assicurato (Art. 318.)
+- Capo IV Trasparenza delle operazioni e protezione dell'assicurato ((CAPO ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68)) (Art. 318.)
 
 - Capo V Doveri nei confronti dell'autorita' di vigilanza (Art. 321.)
 
