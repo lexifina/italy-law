@@ -1,8 +1,6 @@
 Art. 70-ter.
 
-(( (Vincolo finanziario, vincolo economico e vincolo organizzativo). ))
-
-((
+(Vincolo finanziario, vincolo economico e vincolo organizzativo)
 
 1.
 
@@ -15,6 +13,14 @@ tra detti soggetti esiste, direttamente o indirettamente, un rapporto di control
 b)
 
 detti soggetti sono controllati, direttamente o indirettamente, dal medesimo soggetto, purche' residente nel territorio dello Stato ovvero in uno Stato con il quale l'Italia ha stipulato un accordo che assicura un effettivo scambio di informazioni.
+
+((
+
+1-bis.
+
+Il vincolo finanziario si considera altresi' sussistente tra i soggetti passivi, stabiliti nel territorio dello Stato, partecipanti ad un Gruppo Bancario di cui all'articolo 37-bis del testo unico di cui al decreto legislativo 1° settembre 1993, n. 385.
+
+))
 
 2.
 
@@ -44,9 +50,11 @@ Salvo quanto disposto dal comma 5, se tra i soggetti passivi intercorre il vinco
 
 Per dimostrare l'insussistenza del vincolo economico o di quello organizzativo, e' presentata all'Agenzia delle entrate istanza di interpello ai sensi dell'articolo 11, comma 1, lettera b), della legge 27 luglio 2000, n. 212.
 
-6. Il vincolo economico si considera in ogni caso insussistente per i soggetti per i quali il vincolo finanziario di cui al comma 1 ricorre in dipendenza di partecipazioni acquisite nell'ambito degli interventi finalizzati al recupero di crediti o derivanti dalla conversione in azioni di nuova emissione dei crediti verso imprese in temporanea difficolta' finanziaria, di cui all'articolo 113, comma 1, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917. Per dimostrare la sussistenza del vincolo economico e' presentata all'Agenzia delle entrate istanza di interpello ai sensi dell'articolo 11, comma 1, lettera b), della citata legge n. 212 del 2000.))
+6.
 
-((179))
+Il vincolo economico si considera in ogni caso insussistente per i soggetti per i quali il vincolo finanziario di cui al comma 1 ricorre in dipendenza di partecipazioni acquisite nell'ambito degli interventi finalizzati al recupero di crediti o derivanti dalla conversione in azioni di nuova emissione dei crediti verso imprese in temporanea difficolta' finanziaria, di cui all'articolo 113, comma 1, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917. Per dimostrare la sussistenza del vincolo economico e' presentata all'Agenzia delle entrate istanza di interpello ai sensi dell'articolo 11, comma 1, lettera b), della citata legge n. 212 del 2000.
+
+(179)
 
 --------------
 
