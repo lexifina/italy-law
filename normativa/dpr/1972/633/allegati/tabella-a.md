@@ -36,6 +36,8 @@ d. ex 02.02 - ex 02.03 - ex 02.04 - ex 02.06);
 
 15) ortaggi e piante mangerecce, esclusi i tartufi, freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato (v.d. ex 07.01 - ex 07.03);
 
+((15-bis) tartufi, nei limiti delle quantita' standard di produzione determinate con decreto del Ministero delle politiche agricole alimentari, forestali e del turismo, emanato di concerto con il Ministero dell'economia e delle finanze)).
+
 16) legumi da granella, secchi, sgranati, anche decorticati o spezzati (v.d. 07.05);
 
 17) radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. 07.06);
@@ -242,7 +244,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare. (182)
 
-PARTE III
+((1-quater) tartufi freschi o refrigerati)).
+
+PARTE III ((194))
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
@@ -288,7 +292,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 20) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti, altre piante e radici vive, comprese le talee e le marze, fiori e boccioli di fiori recisi, per mazzi o per ornamenti, freschi, fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v.d. ex 06.01 - 06.02. ex 06.03 - 06.04);
 
-20-bis) tartufi freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato;(180)
+((20-bis) tartufi congelati, essiccati o preservati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurare temporaneamente la conservazione, ma non preparati per il consumo immediato));
 
 21) ortaggi e piante mangerecce disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);(180)
 
@@ -478,7 +482,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 113) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali;
 
-114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114)
+114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114) ((194))
 
 115) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -502,7 +506,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 123-ter) NUMERO SOPPRESSO DAL D.L. 29 NOVEMBRE 2008, N. 185, CONVERTITO CON MODIFICAZIONI DALLA L. 28 GENNAIO 2009, N. 2;
 
-123-quater) ((NUMERO SOPPRESSO DAL D.L. 12 LUGLIO 2018, N. 87, CONVERTITO CON MODIFICAZIONI DALLA L. 9 AGOSTO 2018, N. 96));
+123-quater) NUMERO SOPPRESSO DAL D.L. 12 LUGLIO 2018, N. 87, CONVERTITO CON MODIFICAZIONI DALLA L. 9 AGOSTO 2018, N. 96;
 
 124) NUMERO SOPPRESSO DAL D.L. 30 DICEMBRE 1993, N. 557, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 1994, N. 133;
 
@@ -781,3 +785,11 @@ La L. 7 luglio 2016, n. 122 ha disposto (con l'art. 29, comma 4) che le presenti
 AGGIORNAMENTO (182)
 
 La L. 11 dicembre 2016, n. 232 ha disposto (con l'art. 1, comma 35) che le presenti modifiche si applicano alle operazioni effettuate a decorrere dal 1º gennaio 2017.
+
+---------------
+
+AGGIORNAMENTO (194)
+
+La L. 30 dicembre 2018, n. 145 ha disposto (con l'art. 1, comma 2) che "L'aliquota ridotta dell'imposta sul valore aggiunto (IVA) di cui alla tabella A, parte III, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e' ridotta di 1,5 punti percentuali per l'anno 2019".
+
+Ha inoltre disposto (con l'art. 1, comma 3) che "Ai sensi dell'articolo 1, comma 2, della legge 27 luglio 2000, n. 212, devono intendersi compresi nel numero 114) della tabella A, parte III, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, recante l'elenco dei beni e dei servizi soggetti all'aliquota IVA del 10 per cento, anche i dispositivi medici a base di sostanze normalmente utilizzate per cure mediche, per la prevenzione delle malattie e per trattamenti medici e veterinari, classificabili nella voce 3004 della nomenclatura combinata di cui all'allegato 1 del regolamento di esecuzione (UE) 2017/1925 della Commissione del 12 ottobre 2017 che modifica l'allegato I del regolamento (CEE) n. 2658/87 del Consiglio relativo alla nomenclatura tariffaria e statistica ed alla tariffa doganale comune".
