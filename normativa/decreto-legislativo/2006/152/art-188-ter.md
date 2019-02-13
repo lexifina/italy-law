@@ -10,7 +10,7 @@ Sono tenuti ad aderire al sistema di controllo della tracciabilita' dei rifiuti 
 
 Possono aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-bis, comma 2, lettera a), su base volontaria i produttori, i gestori e gli intermediari e i commercianti dei rifiuti diversi da quelli di cui al comma 1.
 
-3.((Oltre a quanto previsto dal decreto del Ministro dell'ambiente e della tutela del territorio e del mare 24 aprile 2014, pubblicato nella Gazzetta Ufficiale n. 99 del 30 aprile 2014,)) con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, sentiti il Ministro dello sviluppo economico e il Ministro delle infrastrutture e dei trasporti, possono essere specificate le categorie di soggetti di cui al comma 1 e sono individuate, nell'ambito degli enti o imprese che effettuano il trattamento dei rifiuti, ulteriori categorie di soggetti a cui e' necessario estendere il sistema di tracciabilita' dei rifiuti di cui all'articolo 188-bis.
+3.Oltre a quanto previsto dal decreto del Ministro dell'ambiente e della tutela del territorio e del mare 24 aprile 2014, pubblicato nella Gazzetta Ufficiale n. 99 del 30 aprile 2014, con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, sentiti il Ministro dello sviluppo economico e il Ministro delle infrastrutture e dei trasporti, possono essere specificate le categorie di soggetti di cui al comma 1 e sono individuate, nell'ambito degli enti o imprese che effettuano il trattamento dei rifiuti, ulteriori categorie di soggetti a cui e' necessario estendere il sistema di tracciabilita' dei rifiuti di cui all'articolo 188-bis.
 
 4. Sono tenuti ad aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all´articolo 188-bis, comma 2, lett. a), i comuni e le imprese di trasporto dei rifiuti urbani del territorio della regione Campania. (68a)
 
@@ -26,7 +26,7 @@ Possono aderire al sistema di controllo della tracciabilita' dei rifiuti (SISTRI
 
 10. Nel caso di produzione accidentale di rifiuti pericolosi il produttore e' tenuto a procedere alla richiesta di adesione al SISTRI entro tre giorni lavorativi dall'accertamento della pericolosita' dei rifiuti.
 
-(41) (75)
+(41) (75) ((121))
 
 ---------------
 
@@ -45,3 +45,9 @@ Il D.L. 31 agosto 2013, n. 101, convertito con modificazioni dalla L. 30 ottobre
 AGGIORNAMENTO (75)
 
 Il D.Lgs. 14 marzo 2014, n. 49 ha disposto (con l'art. 19, comma 8) che "Il sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-ter del decreto legislativo 3 aprile 2006, n. 152, si applica alla gestione dei RAEE con specifico riferimento agli adempimenti di cui al comma 7, solo se previsto dalla normativa di settore, nei limiti e con le modalita' dalla stessa disciplinati".
+
+---------------
+
+AGGIORNAMENTO (121)
+
+Il D.L. 14 dicembre 2018, n. 135, convertito con modificazioni dalla L. 11 febbraio 2019, n. 12, ha disposto (con l'art. 6, comma 1) che "Dal 1° gennaio 2019 e' soppresso il sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 188-ter del decreto legislativo 3 aprile 2006, n. 152 e, conseguentemente, non sono dovuti i contributi di cui all'articolo 14-bis del decreto-legge 1° luglio 2009, n. 78, convertito, con modificazioni, dalla legge 3 agosto 2009, n. 102, e all'articolo 7 del decreto del Ministro dell'ambiente e della tutela del territorio e del mare 30 marzo 2016, n. 78".
