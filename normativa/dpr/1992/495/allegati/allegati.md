@@ -334,11 +334,9 @@ TITOLO IV
 
 TABELLA IV 1 ART. 332
 
-((DIPENDENTI DEL DIPARTIMENTO PER I TRASPORTI, LA NAVIGAZIONE, GLI AFFARI
+DIPENDENTI DEL DIPARTIMENTO PER I TRASPORTI, LA NAVIGAZIONE, GLI AFFARI
 
-GENERALI ED IL PERSONALE ABILITATI AD EFFETTUARE GLI ESAMI DI IDONEITA' ))
-
-((
+GENERALI ED IL PERSONALE ABILITATI AD EFFETTUARE GLI ESAMI DI IDONEITA'
 
 ---------------------------------------------------------------------
 
@@ -662,7 +660,7 @@ del codice | | |
 
 della strada) | | |
 
----------------------------------------------------------------------))
+---------------------------------------------------------------------
 
 Modello IV 1 Art. 307
 
@@ -728,87 +726,87 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€85,16
+€((87,03))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€ 170,33
+€((174,08))
 
 C
 
 Come al punto A per gare fuori programma
 
-€ 170,33
+€((174,08))
 
 D
 
 Come al punto B per gare fuori programma
 
-€ 340,65
+€((348,15))
 
 E
 
 Approvazione dispositivi segnaletici
 
-€ 425,82
+€((435,19))
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€ 212,91
+€((217,59))
 
 G
 
 Omologazione dispositivi segnaletici
 
-€ 851,64
+€((870,38))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€ 425,82
+€((435,19))
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€ 1277,46
+€((1.305,56))
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€ 1277,46
+€((1.305,56))
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€ 851,64
+€((870,38))
 
 N
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto L
 
-€ 425,82
+€((435,19))
 
 O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€ 1277,46
+€((1.305,56))
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€ 425,82
+€((435,19))
 
-(3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) (53)
+(3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) (53) ((58))
 
 --------------
 
@@ -1205,3 +1203,9 @@ Il Decreto 23 dicembre 2014 (in G.U. 31/1/2015, n. 25) ha disposto (con l'art. 1
 AGGIORNAMENTO (53)
 
 Il Decreto 29 dicembre 2016 (in G.U. 25/2/2017, n. 47) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero delle infrastrutture e dei trasporti per le quali la domanda sia presentata successivamente al 31 dicembre 2016".
+
+-------------
+
+AGGIORNAMENTO (58)
+
+Il Decreto 24 dicembre 2018 (in G.U. 08/02/2019, n. 33) ha disposto (con l'art. 2, comma 1) che "I nuovi importi aggiornati dal presente decreto hanno effetto a decorrere dal 1° gennaio 2019 e si applicano alle operazioni tecnico-amministrative per le quali la domanda sia presentata da parte degli interessati successivamente al 31 dicembre 2018".
