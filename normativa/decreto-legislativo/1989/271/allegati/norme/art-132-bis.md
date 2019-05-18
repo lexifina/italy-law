@@ -8,6 +8,8 @@ a) ai processi relativi ai delitti di cui all'articolo 407, comma 2, lettera a),
 
 a-bis) ai delitti previsti dagli articoli 572 e da 609-bis a 609-octies e 612-bis del codice penale;
 
+((a-ter) ai processi relativi ai delitti di cui agli articoli 589 e 590 del codice penale verificatisi in presenza delle circostanze di cui agli articoli 52, secondo, terzo e quarto comma, e 55, secondo comma, del codice penale));
+
 b) ai processi relativi ai delitti commessi in violazione delle norme relative alla prevenzione degli infortuni e all'igiene sul lavoro e delle norme in materia di circolazione stradale, ai delitti di cui al testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero, di cui al decreto legislativo 25 luglio 1998, n. 286, nonche' ai delitti puniti con la pena della reclusione non inferiore nel massimo a quattro anni;
 
 c) ai processi a carico di imputati detenuti, anche per reato diverso da quello per cui si procede;
@@ -18,9 +20,7 @@ e) ai processi nei quali e' contestata la recidiva, ai sensi dell'articolo 99, q
 
 f) ai processi da celebrare con giudizio direttissimo e con giudizio immediato;
 
-f-bis) ai processi relativi ai delitti di cui agli articoli 317, 319, 319-ter, 319-quater, 320, 321 e 322-bis del codice penale. ((77))
-
-2. I dirigenti degli uffici giudicanti adottano i provvedimenti organizzativi necessari per assicurare la rapida definizione dei processi per i quali e' prevista la trattazione prioritaria.
+f-bis) ai processi relativi ai delitti di cui agli articoli 317, 319, 319-ter, 319-quater, 320, 321 e 322-bis del codice penale. (77) 2. I dirigenti degli uffici giudicanti adottano i provvedimenti organizzativi necessari per assicurare la rapida definizione dei processi per i quali e' prevista la trattazione prioritaria.
 
 ---------------
 
