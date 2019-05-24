@@ -1,8 +1,6 @@
 Art. 21-bis.
 
-(( (Fattura semplificata). ))
-
-((
+(Fattura semplificata).
 
 1.
 
@@ -52,12 +50,20 @@ b)
 
 operazioni di cui all'articolo 21, comma 6-bis, lettera a).
 
-3. Con decreto di natura non regolamentare il Ministro dell'economia e delle finanze puo' innalzare fino a quattrocento euro il limite di cui al comma 1, ovvero consentire l'emissione di fatture semplificate anche senza limiti di importo per le operazioni effettuate nell'ambito di specifici settori di attivita' o da specifiche tipologie di soggetti per i quali le pratiche commerciali o amministrative ovvero le condizioni tecniche di emissione delle fatture rendono particolarmente difficoltoso il rispetto degli obblighi di cui agli articoli 13, comma 4, e 21, comma 2.))
+3.
 
-((144))
+Con decreto di natura non regolamentare il Ministro dell'economia e delle finanze puo' innalzare fino a quattrocento euro il limite di cui al comma 1, ovvero consentire l'emissione di fatture semplificate anche senza limiti di importo per le operazioni effettuate nell'ambito di specifici settori di attivita' o da specifiche tipologie di soggetti per i quali le pratiche commerciali o amministrative ovvero le condizioni tecniche di emissione delle fatture rendono particolarmente difficoltoso il rispetto degli obblighi di cui agli articoli 13, comma 4, e 21, comma 2.
+
+(144) ((196))
 
 ---------------
 
 AGGIORNAMENTO (144)
 
 La L. 24 dicembre 2012, n. 228 ha disposto (con l'art. 1, comma 335) che "Le disposizioni di cui ai commi da 325 a 334 del presente articolo si applicano alle operazioni effettuate a partire dal 1° gennaio 2013."
+
+---------------
+
+AGGIORNAMENTO (196)
+
+Il Decreto 10 maggio 2019 (in G.U. 24/05/2019, n. 120) ha disposto (con l'art. 1, comma 1) che "La fattura di ammontare complessivo non superiore a euro quattrocento puo' essere emessa in modalita' semplificata ai sensi dell'art. 21-bis del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633".
