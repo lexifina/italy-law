@@ -8,11 +8,11 @@ Il Ministero dello sviluppo economico, salve le disposizioni in materia bancaria
 
 a)
 
-((LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21)); ((24))
+LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21; (24)
 
 b)
 
-((LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21)); ((24))
+LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21; (24)
 
 c)
 
@@ -28,15 +28,15 @@ commercio elettronico, di cui alla parte III, titolo III, capo II;
 
 f)
 
-((LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21)); ((24))
+LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21; (24)
 
 g)
 
-((LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21)); ((24))
+LETTERA SOPPRESSA DAL D.LGS. 21 FEBBRAIO 2014, N. 21; (24)
 
 h)
 
-((contratti di multiproprieta', contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio, di cui alla parte III, titolo IV, capo I)). ((24))
+contratti di multiproprieta', contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio, di cui alla parte III, titolo IV, capo I. (24)
 
 2.
 
@@ -69,6 +69,14 @@ Ai sensi degli articoli 3, lettera c), e 4, del citato regolamento (CE) n. 2006/
 9.
 
 Il Ministero dello sviluppo economico designa l'ufficio unico di collegamento responsabile dell'applicazione del citato regolamento (CE) n. 2006/2004.
+
+((
+
+9-bis.
+
+L'Autorita' garante della concorrenza e del mercato e' designata quale organismo responsabile ai sensi dell'articolo 7, paragrafo 1, del regolamento (UE) 2018/302. In relazione al regolamento (UE) 2018/302, l'Autorita' garante della concorrenza e del mercato svolge le funzioni di autorita' competente ai sensi dell'articolo 3, lettera c), del regolamento (CE) n. 2006/2004 del Parlamento europeo e del Consiglio, del 27 ottobre 2004, sulla cooperazione tra le autorita' nazionali responsabili dell'esecuzione della normativa che tutela i consumatori. In materia di accertamento e sanzione delle violazioni del medesimo regolamento (UE) 2018/302, si applica l'articolo 27, commi da 2 a 15, del presente codice.
+
+9-ter. Il Centro nazionale della rete europea per i consumatori (ECC-NET) e' designato quale organismo competente a fornire assistenza ai consumatori in caso di controversia tra un consumatore e un professionista ai sensi dell'articolo 8 del regolamento (UE) 2018/302. Per le finalita' di cui al primo periodo si applica la procedura di cui all'articolo 30, comma 1-bis, del decreto legislativo 26 marzo 2010, n. 59))
 
 -------------
 
