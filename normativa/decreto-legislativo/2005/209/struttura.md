@@ -42,6 +42,8 @@
 
 - ((Capo IVter Informativa e processo di controllo prudenziale)) (Art. 47-quater.)
 
+- ((Capo IVquater Imprese di assicurazione che operano come investitori istituzionali)) (Art. 47-duodecies.)
+
 - Capo V Imprese aventi la sede legale in uno stato terzo (Art. 48.)
 
 - Titolo IV ((IMPRESE LOCALI E PARTICOLARI MUTUE ASSICURATRICI)) ((Capo I Disposizioni generali)) (Art. 51-bis.)
