@@ -682,17 +682,19 @@ Parte di provvedimento in formato grafico
 
 Modello IV 4 Art. 331
 
-COMUNICAZIONE
+((RELAZIONE MEDICA PER IL RILASCIO E LA CONFERMA DI VALIDITA' DELLA PATENTE DI GUIDA))
 
-Parte di provvedimento in formato grafico
+((Parte di provvedimento in formato grafico))
+
+((59))
 
 Modello IV 5 Art. 331
 
-((MODELLO ABROGATO DAL D.P.R. 28 MARZO 2019, N. 54))
+MODELLO ABROGATO DAL D.P.R. 28 MARZO 2019, N. 54
 
 Modello IV 6 Art. 331
 
-((MODELLO ABROGATO DAL D.P.R. 28 MARZO 2019, N. 54))
+MODELLO ABROGATO DAL D.P.R. 28 MARZO 2019, N. 54
 
 FIGURE
 
@@ -722,85 +724,85 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€ 87,03
+€87,03
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€ 174,08
+€174,08
 
 C
 
 Come al punto A per gare fuori programma
 
-€ 174,08
+€174,08
 
 D
 
 Come al punto B per gare fuori programma
 
-€ 348,15
+€348,15
 
 E
 
 Approvazione dispositivi segnaletici
 
-€ 435,19
+€435,19
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€ 217,59
+€217,59
 
 G
 
 Omologazione dispositivi segnaletici
 
-€ 870,38
+€870,38
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€ 435,19
+€435,19
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€ 1.305,56
+€1.305,56
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€ 1.305,56
+€1.305,56
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€ 870,38
+€870,38
 
 N
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto L
 
-€ 435,19
+€435,19
 
 O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€ 1.305,56
+€1.305,56
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€ 435,19
+€435,19
 
 (3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) (53) (58)
 
@@ -1205,3 +1207,9 @@ Il Decreto 29 dicembre 2016 (in G.U. 25/2/2017, n. 47) ha disposto (con l'art. 1
 AGGIORNAMENTO (58)
 
 Il Decreto 24 dicembre 2018 (in G.U. 08/02/2019, n. 33) ha disposto (con l'art. 2, comma 1) che "I nuovi importi aggiornati dal presente decreto hanno effetto a decorrere dal 1° gennaio 2019 e si applicano alle operazioni tecnico-amministrative per le quali la domanda sia presentata da parte degli interessati successivamente al 31 dicembre 2018".
+
+-------------
+
+AGGIORNAMENTO (59)
+
+Il D.P.R. 28 marzo 2019, n. 54 ha disposto (con l'art. 2, comma 3) che "Le disposizioni del presente regolamento si applicano dal 1° giugno 2019".
