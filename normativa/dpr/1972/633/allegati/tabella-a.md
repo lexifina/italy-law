@@ -36,7 +36,7 @@ d. ex 02.02 - ex 02.03 - ex 02.04 - ex 02.06);
 
 15) ortaggi e piante mangerecce, esclusi i tartufi, freschi, refrigerati o presentati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurarne temporaneamente la conservazione, ma non specialmente preparati per il consumo immediato (v.d. ex 07.01 - ex 07.03);
 
-((15-bis) tartufi, nei limiti delle quantita' standard di produzione determinate con decreto del Ministero delle politiche agricole alimentari, forestali e del turismo, emanato di concerto con il Ministero dell'economia e delle finanze)).
+15-bis) tartufi, nei limiti delle quantita' standard di produzione determinate con decreto del Ministero delle politiche agricole alimentari, forestali e del turismo, emanato di concerto con il Ministero dell'economia e delle finanze.
 
 16) legumi da granella, secchi, sgranati, anche decorticati o spezzati (v.d. 07.05);
 
@@ -194,7 +194,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 30) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti ed apparecchi per fratture (docce, stecche e simili); oggetti ed apparecchi di protesi dentaria, oculistica ed altre; apparecchi per facilitare l'audizione ai sordi ed altri apparecchi da tenere in mano, da portare sulla persona o da inserire nell'organismo, per compensare una deficienza o una infermita' (v.d. 90.19);
 
-31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie; motoveicoli di cui all'articolo 53, comma 1, lettere b), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, nonche' autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), dello stesso decreto, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, anche prodotti in serie, adattati per la locomozione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, con ridotte o impedite capacita' motorie permanenti, ceduti ai detti soggetti o ai familiari di cui essi sono fiscalmente a carico, nonche' le prestazioni rese dalle officine per adattare i veicoli, anche non nuovi di fabbrica, compresi i relativi accessori e strumenti necessari per l'adattamento, effettuate nei confronti dei soggetti medesimi; autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, di cilindrata fino a 2000 centimetri cubici se con motore a benzina, e a 2800 centimetri cubici se con motore diesel, ceduti a soggetti non vedenti e a soggetti sordomuti, ovvero ai familiari di cui essi sono fiscalmente a carico; (114)
+31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie; motoveicoli di cui all'articolo 53, comma 1, lettere b), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, nonche' autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), dello stesso decreto, ((di cilindrata fino a 2.000 centimetri cubici se con motore a benzina o ibrido, a 2.800 centimetri cubici se con motore diesel o ibrido, e di potenza non superiore a 150 kW se con motore elettrico)), anche prodotti in serie, adattati per la locomozione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, con ridotte o impedite capacita' motorie permanenti, ceduti ai detti soggetti o ai familiari di cui essi sono fiscalmente a carico, nonche' le prestazioni rese dalle officine per adattare i veicoli, anche non nuovi di fabbrica, compresi i relativi accessori e strumenti necessari per l'adattamento, effettuate nei confronti dei soggetti medesimi; autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, ((di cilindrata fino a 2.000 centimetri cubici se con motore a benzina o ibrido, a 2.800 centimetri cubici se con motore diesel o ibrido, e di potenza non superiore a 150 kW se con motore elettrico)), ceduti a soggetti non vedenti e a soggetti sordomuti, ovvero ai familiari di cui essi sono fiscalmente a carico; (114)
 
 32) gas per uso terapeutico; reni artificiali;
 
@@ -244,9 +244,11 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare. (182)
 
-((1-quater) tartufi freschi o refrigerati)).
+1-quater) tartufi freschi o refrigerati.
 
-PARTE III ((194))
+((1-quinquies) prodotti per la protezione dell'igiene femminile compostabili secondo la norma UNI EN 13432:2002 o lavabili; coppette mestruali)). ((199))
+
+PARTE III (194)
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
@@ -292,7 +294,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 20) bulbi, tuberi, radici tuberose, zampe e rizomi, allo stato di riposo vegetativo, in vegetazione o fioriti, altre piante e radici vive, comprese le talee e le marze, fiori e boccioli di fiori recisi, per mazzi o per ornamenti, freschi, fogliami, foglie, rami ed altre parti di piante, erbe, muschi e licheni, per mazzi o per ornamenti, freschi (v.d. ex 06.01 - 06.02. ex 06.03 - 06.04);
 
-((20-bis) tartufi congelati, essiccati o preservati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurare temporaneamente la conservazione, ma non preparati per il consumo immediato));
+20-bis) tartufi congelati, essiccati o preservati immersi in acqua salata, solforata o addizionata di altre sostanze atte ad assicurare temporaneamente la conservazione, ma non preparati per il consumo immediato;
 
 21) ortaggi e piante mangerecce disseccati, disidratati o evaporati macinati o polverizzati, ma non altrimenti preparati; radici di manioca, d'arrow-root e di salep, topinambur, patate dolci ed altre simili radici e tuberi ad alto tenore di amido o d'inulina, anche secchi o tagliati in pezzi; midollo della palma a sago (v.d. ex 07.04 - 07.06);(180)
 
@@ -482,7 +484,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 113) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali;
 
-114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114) ((194))
+114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114) (194)
 
 115) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -793,3 +795,9 @@ AGGIORNAMENTO (194)
 La L. 30 dicembre 2018, n. 145 ha disposto (con l'art. 1, comma 2) che "L'aliquota ridotta dell'imposta sul valore aggiunto (IVA) di cui alla tabella A, parte III, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e' ridotta di 1,5 punti percentuali per l'anno 2019".
 
 Ha inoltre disposto (con l'art. 1, comma 3) che "Ai sensi dell'articolo 1, comma 2, della legge 27 luglio 2000, n. 212, devono intendersi compresi nel numero 114) della tabella A, parte III, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, recante l'elenco dei beni e dei servizi soggetti all'aliquota IVA del 10 per cento, anche i dispositivi medici a base di sostanze normalmente utilizzate per cure mediche, per la prevenzione delle malattie e per trattamenti medici e veterinari, classificabili nella voce 3004 della nomenclatura combinata di cui all'allegato 1 del regolamento di esecuzione (UE) 2017/1925 della Commissione del 12 ottobre 2017 che modifica l'allegato I del regolamento (CEE) n. 2658/87 del Consiglio relativo alla nomenclatura tariffaria e statistica ed alla tariffa doganale comune".
+
+---------------
+
+AGGIORNAMENTO (199)
+
+Il D.L. 26 ottobre 2019, n. 124, convertito con modificazioni dalla L. 19 dicembre 2019, n. 157, ha disposto (con l'art. 32-ter, comma 2) che "La disposizione di cui al comma 1 si applica alle operazioni effettuate a decorrere dal 1° gennaio 2020".
