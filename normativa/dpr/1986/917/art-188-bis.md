@@ -1,8 +1,6 @@
 Art. 188-bis.
 
-(( (Campione d'Italia). ))
-
-((
+(Campione d'Italia)
 
 1.
 
@@ -10,7 +8,7 @@ Ai fini dell'imposta sul reddito delle persone fisiche, i redditi, diversi da qu
 
 2.
 
-I redditi d'impresa realizzati dalle imprese individuali, dalle societa' di persone e da societa' ed enti di cui all'articolo 73, comma 1, lettere a), b) e c), iscritti alla Camera di commercio, industria, artigianato e agricoltura di Como e aventi la sede sociale operativa, o un'unita' locale, nel Comune di Campione d'Italia, prodotti in franchi svizzeri nel Comune di Campione d'Italia, sono computati in euro sulla base del cambio di cui all'articolo 9, comma 2, ridotto forfetariamente del 30 per cento. Nel caso in cui l'attivita' sia svolta anche al di fuori del territorio del Comune di Campione d'Italia, ai fini della determinazione del reddito per cui e' possibile beneficiare delle agevolazioni di cui al primo periodo sussiste l'obbligo in capo all'impresa di tenere un'apposita contabilita' separata. Le spese e gli altri componenti negativi relativi a beni e servizi adibiti promiscuamente all'esercizio dell'attivita' svolta nel Comune di Campione d'Italia e al di fuori di esso concorrono alla formazione del reddito prodotto nel citato comune per la parte del loro importo che corrisponde al rapporto tra l'ammontare dei ricavi o compensi e altri proventi che concorrono a formare il reddito prodotto dall'impresa nel territorio del Comune di Campione d'Italia e l'ammontare complessivo dei ricavi o compensi e degli altri proventi.
+I redditi d'impresa realizzati dalle imprese individuali, dalle societa' di persone e da societa' ed enti di cui all'articolo 73, ((...)) iscritti alla Camera di commercio, industria, artigianato e agricoltura di Como e aventi la sede sociale operativa, o un'unita' locale, nel Comune di Campione d'Italia, prodotti in franchi svizzeri nel Comune di Campione d'Italia, sono computati in euro sulla base del cambio di cui all'articolo 9, comma 2, ridotto forfetariamente del 30 per cento. Nel caso in cui l'attivita' sia svolta anche al di fuori del territorio del Comune di Campione d'Italia, ai fini della determinazione del reddito per cui e' possibile beneficiare delle agevolazioni di cui al primo periodo sussiste l'obbligo in capo all'impresa di tenere un'apposita contabilita' separata. Le spese e gli altri componenti negativi relativi a beni e servizi adibiti promiscuamente all'esercizio dell'attivita' svolta nel Comune di Campione d'Italia e al di fuori di esso concorrono alla formazione del reddito prodotto nel citato comune per la parte del loro importo che corrisponde al rapporto tra l'ammontare dei ricavi o compensi e altri proventi che concorrono a formare il reddito prodotto dall'impresa nel territorio del Comune di Campione d'Italia e l'ammontare complessivo dei ricavi o compensi e degli altri proventi.
 
 3.
 
@@ -24,7 +22,9 @@ Ai fini del presente articolo si considerano iscritte nei registri anagrafici de
 
 Tutti i redditi prodotti in euro dai soggetti di cui al presente articolo concorrono a formare il reddito complessivo al netto di una riduzione pari alla percentuale di abbattimento calcolata per i redditi in franchi svizzeri, in base a quanto previsto ai commi 1 e 2, con un abbattimento minimo di euro 26.000. Ai fini della determinazione dei redditi d'impresa in euro prodotti nel Comune di Campione d'Italia si applicano le disposizioni di cui al comma 2, secondo e terzo periodo.
 
-6. Le agevolazioni di cui al presente articolo si applicano ai sensi e nei limiti del regolamento (UE) n. 1407/2013 della Commissione, del 18 dicembre 2013, relativo all'applicazione degli articoli 107 e 108 del Trattato sul funzionamento dell'Unione europea agli aiuti de minimis, e del regolamento (UE) n. 1408/2013 della Commissione, del 18 dicembre 2013, relativo all'applicazione degli articoli 107 e 108 del Trattato sul funzionamento dell'Unione europea agli aiuti 'de minimis' nel settore agricolo))
+6.
+
+Le agevolazioni di cui al presente articolo si applicano ai sensi e nei limiti del regolamento (UE) n. 1407/2013 della Commissione, del 18 dicembre 2013, relativo all'applicazione degli articoli 107 e 108 del Trattato sul funzionamento dell'Unione europea agli aiuti de minimis, ((del regolamento (UE) n. 1408/2013 della Commissione, del 18 dicembre 2013, relativo all'applicazione degli articoli 107 e 108 del Trattato sul funzionamento dell'Unione europea agli aiuti "de minimis" nel settore agricolo, e del regolamento (UE) n. 717/2014 della Commissione, del 27 giugno 2014, relativo all'applicazione degli articoli 107 e 108 del Trattato sul funzionamento dell'Unione europea agli aiuti "de minimis" nel settore della pesca e dell'acquacoltura)).
 
 ---------------
 

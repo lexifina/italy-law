@@ -194,7 +194,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 30) apparecchi di ortopedia (comprese le cinture medico-chirurgiche); oggetti ed apparecchi per fratture (docce, stecche e simili); oggetti ed apparecchi di protesi dentaria, oculistica ed altre; apparecchi per facilitare l'audizione ai sordi ed altri apparecchi da tenere in mano, da portare sulla persona o da inserire nell'organismo, per compensare una deficienza o una infermita' (v.d. 90.19);
 
-31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie; motoveicoli di cui all'articolo 53, comma 1, lettere b), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, nonche' autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), dello stesso decreto, ((di cilindrata fino a 2.000 centimetri cubici se con motore a benzina o ibrido, a 2.800 centimetri cubici se con motore diesel o ibrido, e di potenza non superiore a 150 kW se con motore elettrico)), anche prodotti in serie, adattati per la locomozione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, con ridotte o impedite capacita' motorie permanenti, ceduti ai detti soggetti o ai familiari di cui essi sono fiscalmente a carico, nonche' le prestazioni rese dalle officine per adattare i veicoli, anche non nuovi di fabbrica, compresi i relativi accessori e strumenti necessari per l'adattamento, effettuate nei confronti dei soggetti medesimi; autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, ((di cilindrata fino a 2.000 centimetri cubici se con motore a benzina o ibrido, a 2.800 centimetri cubici se con motore diesel o ibrido, e di potenza non superiore a 150 kW se con motore elettrico)), ceduti a soggetti non vedenti e a soggetti sordomuti, ovvero ai familiari di cui essi sono fiscalmente a carico; (114)
+31) poltrone e veicoli simili per invalidi anche con motore o altro meccanismo di propulsione (v.d. 87.11), intendendosi compresi i servoscala e altri mezzi simili atti al superamento di barriere architettoniche per soggetti con ridotte o impedite capacita' motorie; motoveicoli di cui all'articolo 53, comma 1, lettere b), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, nonche' autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), dello stesso decreto, di cilindrata fino a 2.000 centimetri cubici se con motore a benzina o ibrido, a 2.800 centimetri cubici se con motore diesel o ibrido, e di potenza non superiore a 150 kW se con motore elettrico, anche prodotti in serie, adattati per la locomozione dei soggetti di cui all'articolo 3 della legge 5 febbraio 1992, n. 104, con ridotte o impedite capacita' motorie permanenti, ceduti ai detti soggetti o ai familiari di cui essi sono fiscalmente a carico, nonche' le prestazioni rese dalle officine per adattare i veicoli, anche non nuovi di fabbrica, compresi i relativi accessori e strumenti necessari per l'adattamento, effettuate nei confronti dei soggetti medesimi; autoveicoli di cui all'articolo 54, comma 1, lettere a), c) ed f), del decreto legislativo 30 aprile 1992, n. 285, di cilindrata fino a 2.000 centimetri cubici se con motore a benzina o ibrido, a 2.800 centimetri cubici se con motore diesel o ibrido, e di potenza non superiore a 150 kW se con motore elettrico, ceduti a soggetti non vedenti e a soggetti sordomuti, ovvero ai familiari di cui essi sono fiscalmente a carico; (114)
 
 32) gas per uso terapeutico; reni artificiali;
 
@@ -246,7 +246,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-quater) tartufi freschi o refrigerati.
 
-((1-quinquies) prodotti per la protezione dell'igiene femminile compostabili secondo la norma UNI EN 13432:2002 o lavabili; coppette mestruali)). ((199))
+1-quinquies) prodotti per la protezione dell'igiene femminile compostabili secondo la norma UNI EN 13432:2002 o lavabili; coppette mestruali. (199)
 
 PARTE III (194)
 
@@ -550,7 +550,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-undevicies) le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi in esecuzione di contratti di appalto e di convenzioni in generale. (162)(166)
 
-(58)
+(58) ((201))
 
 Visto, il Ministro delle finanze
 
@@ -801,3 +801,9 @@ Ha inoltre disposto (con l'art. 1, comma 3) che "Ai sensi dell'articolo 1, comma
 AGGIORNAMENTO (199)
 
 Il D.L. 26 ottobre 2019, n. 124, convertito con modificazioni dalla L. 19 dicembre 2019, n. 157, ha disposto (con l'art. 32-ter, comma 2) che "La disposizione di cui al comma 1 si applica alle operazioni effettuate a decorrere dal 1° gennaio 2020".
+
+---------------
+
+AGGIORNAMENTO (201)
+
+La L. 30 dicembre 2018, n. 145, come modificata dalla L. 27 dicembre 2019, n. 160, ha disposto (con l'art. 1, comma 2) che "L'aliquota ridotta dell'imposta sul valore aggiunto (IVA) di cui alla tabella A, parte III, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e' ridotta di 1,5 punti percentuali per l'anno 2019, di 3 punti percentuali per l'anno 2020 e di 1 punto percentuale per l'anno 2021 e per ciascuno degli anni successivi. L'aliquota ordinaria dell'IVA e' ridotta di 2,2 punti percentuali per l'anno 2019 e di 2,9 punti percentuali per l'anno 2020 ed e' incrementata di 1,5 punti percentuali per l'anno 2022 e per ciascuno degli anni successivi".

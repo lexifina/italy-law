@@ -48,11 +48,11 @@ relativi all'adozione di misure antisismiche con particolare riguardo all'esecuz
 
 l)
 
-di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) (161) (169) (174) (181) (189) ((193))
+di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) (161) (169) (174) (181) (189) (193) ((200))
 
 2.
 
-Tra le spese sostenute di cui al comma 1 sono comprese quelle di progettazione e per prestazioni professionali connesse all'esecuzione delle opere edilizie e alla messa a norma degli edifici ai sensi della legislazione vigente in materia.
+Tra le spese sostenute di cui al comma 1 sono comprese quelle di progettazione e per prestazioni professionali connesse all'esecuzione delle opere edilizie e alla messa a norma degli edifici ai sensi della legislazione vigente in materia. (200)
 
 3.
 
@@ -185,3 +185,11 @@ AGGIORNAMENTO (193)
 Il D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90, come modificato dalla L. 30 dicembre 2018, n. 145, ha disposto (con l'art. 16, comma 1) che "Ferme restando le ulteriori disposizioni contenute nell'articolo 16-bis del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, per le spese documentate, relative agli interventi indicati nel comma 1 del citato articolo 16-bis, spetta una detrazione dall'imposta lorda fino ad un ammontare complessivo delle stesse non superiore a 96.000 euro per unita' immobiliare. La detrazione e' pari al 50 per cento per le spese sostenute dal 26 giugno 2012 al 31 dicembre 2019".
 
 Ha inoltre disposto (con l'art. 16, comma 2) che "Ai contribuenti che fruiscono della detrazione di cui al comma 1, limitatamente agli interventi di recupero del patrimonio edilizio iniziati a decorrere dal 1° gennaio 2018, e' altresi' riconosciuta una detrazione dall'imposta lorda, fino a concorrenza del suo ammontare, per le ulteriori spese documentate sostenute nell' anno 2019 per l'acquisto di mobili e di grandi elettrodomestici di classe non inferiore ad A+, nonche' A per i forni, per le apparecchiature per le quali sia prevista l'etichetta energetica, finalizzati all'arredo dell'immobile oggetto di ristrutturazione. La detrazione di cui al presente comma, da ripartire tra gli aventi diritto in dieci quote annuali di pari importo, spetta nella misura del 50 per cento delle spese sostenute ed e' calcolata su un ammontare complessivo non superiore a 10.000 euro, considerato, per gli interventi effettuati nell' anno 2018 ovvero per quelli iniziati nel medesimo anno e proseguiti nel 2019, al netto delle spese sostenute nell' anno 2018 per le quali si e' fruito della detrazione. Ai fini della fruizione della detrazione dall'imposta, le spese di cui al presente comma sono computate indipendentemente dall'importo delle spese sostenute per i lavori di ristrutturazione che fruiscono delle detrazioni di cui al comma 1".
+
+------------
+
+AGGIORNAMENTO (200)
+
+Il D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90, come modificato dalla L. 27 dicembre 2019, n. 160, ha disposto (con l'art. 16, comma 1) che "Ferme restando le ulteriori disposizioni contenute nell'articolo 16-bis del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, per le spese documentate, relative agli interventi indicati nel comma 1 del citato articolo 16-bis, spetta una detrazione dall'imposta lorda fino ad un ammontare complessivo delle stesse non superiore a 96.000 euro per unita' immobiliare. La detrazione e' pari al 50 per cento per le spese sostenute dal 26 giugno 2012 al 31 dicembre 2020".
+
+Ha inoltre disposto (con l'art. 16, comma 2) che "Ai contribuenti che fruiscono della detrazione di cui al comma 1, limitatamente agli interventi di recupero del patrimonio edilizio iniziati a decorrere dal 1° gennaio 2019, e' altresi' riconosciuta una detrazione dall'imposta lorda, fino a concorrenza del suo ammontare, per le ulteriori spese documentate sostenute nell' anno 2020 per l'acquisto di mobili e di grandi elettrodomestici di classe non inferiore ad A+, nonche' A per i forni, per le apparecchiature per le quali sia prevista l'etichetta energetica, finalizzati all'arredo dell'immobile oggetto di ristrutturazione. La detrazione di cui al presente comma, da ripartire tra gli aventi diritto in dieci quote annuali di pari importo, spetta nella misura del 50 per cento delle spese sostenute ed e' calcolata su un ammontare complessivo non superiore a 10.000 euro, considerato, per gli interventi effettuati nell' anno 2019 ovvero per quelli iniziati nel medesimo anno e proseguiti nel 2020, al netto delle spese sostenute nell' anno 2019 per le quali si e' fruito della detrazione. Ai fini della fruizione della detrazione dall'imposta, le spese di cui al presente comma sono computate indipendentemente dall'importo delle spese sostenute per i lavori di ristrutturazione che fruiscono delle detrazioni di cui al comma 1".

@@ -18,8 +18,6 @@ Resta fermo che in caso di declassificazione del sito da uso militare a destinaz
 
 Le concentrazioni soglia di contaminazione delle sostanze specifiche delle attivita' militari non incluse nella Tabella l dell'Allegato 5, alla Parte IV, Titolo V del presente decreto sono definite dall'Istituto Superiore di Sanita' sulla base delle informazioni tecniche fornite dal Ministero della difesa.
 
-((
-
 4-bis.
 
 Il comandante di ciascun poligono militare delle Forze armate adotta un piano di monitoraggio permanente sulle componenti di tutte le matrici ambientali in relazione alle attivita' svolte nel poligono, assumendo altresi' le iniziative necessarie per l'estensione del monitoraggio, a cura degli organi competenti, anche alle aree limitrofe al poligono. Relativamente ai poligoni temporanei o semi-permanenti il predetto piano e' limitato al periodo di utilizzo da parte delle Forze armate.
@@ -50,7 +48,9 @@ Con decreto del Ministro della difesa, di concerto con il Ministro dell'ambiente
 
 Ferme restando le competenze di cui all'articolo 9 del decreto del Ministro della difesa 22 ottobre 2009, pubblicato nella Gazzetta Ufficiale n. 87 del 15 aprile 2010, l'ISPRA provvede alle attivita' di vigilanza sul rispetto della normativa sui rifiuti avvalendosi delle ARPA, secondo le modalita' definite con decreto del Ministro della difesa, di concerto con il Ministro dell'ambiente e della tutela del territorio e del mare.
 
-4-novies. Con decreto del Ministro della difesa, di concerto con il Ministro dell'ambiente e della tutela del territorio e del mare, sono determinati annualmente gli oneri a carico del Ministero della difesa, relativi alle attivita' di cui all'articolo 184, comma 5-bis.3, e ai commi 4-bis e 4-octies del presente articolo))
+4-novies.
+
+((COMMA ABROGATO DALLA L. 27 DICEMBRE 2019, N. 160)).
 
 5.
 
