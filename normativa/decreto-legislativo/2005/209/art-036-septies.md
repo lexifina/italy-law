@@ -1,8 +1,6 @@
 Art. 36-septies.
 
-(( (Aggiustamento per la volatilita' della pertinente struttura per scadenza dei tassi di interesse privi di rischio) ))
-
-((
+(Aggiustamento per la volatilita' della pertinente struttura per scadenza dei tassi di interesse privi di rischio)
 
 1.
 
@@ -36,9 +34,13 @@ L'estrapolazione della pertinente struttura per scadenza dei tassi di interesse 
 
 Per ciascun paese interessato, l'aggiustamento per la volatilita' dei tassi di interesse privi di rischio di cui ai commi da 4 a 7, da applicare alla valuta del paese prima dell'applicazione del fattore del 65 per cento, e' aumentato della differenza tra lo spread nazionale (country spread) corretto per il rischio e il doppio dello spread valutario corretto per il rischio.
 
+((
+
 9.
 
-L'aumento di cui al comma 8 e' applicato quando la differenza descritta al medesimo comma sia positiva e lo spread nazionale corretto per il rischio superi i 100 punti base.
+A decorrere dall'esercizio 2019, fatte salve le disposizioni di cui all'articolo 36-octies, comma 1, l'aumento di cui al comma 8 e' applicato quando la differenza descritta al medesimo comma sia positiva e lo spread nazionale corretto per il rischio superi gli 85 punti base.
+
+))
 
 10.
 
@@ -55,5 +57,3 @@ L'impresa non applica l'aggiustamento per la volatilita' in relazione agli impeg
 13.
 
 In deroga all'articolo 45-ter, il requisito patrimoniale di solvibilita' non comprende il rischio di perdita di fondi propri di base derivante da modifiche dell'aggiustamento per la volatilita'.
-
-))

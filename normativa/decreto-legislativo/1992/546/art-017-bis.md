@@ -4,13 +4,15 @@ Art. 17-bis.
 
 1.
 
-Per le controversie di valore non superiore a ((cinquantamila euro)), il ricorso produce anche gli effetti di un reclamo e puo' contenere una proposta di mediazione con rideterminazione dell'ammontare della pretesa. Il valore di cui al periodo precedente e' determinato secondo le disposizioni di cui all'articolo 12, comma 2. Le controversie di valore indeterminabile non sono reclamabili, ad eccezione di quelle di cui all'articolo 2, comma 2, primo periodo. ((45))
+Per le controversie di valore non superiore a cinquantamila euro, il ricorso produce anche gli effetti di un reclamo e puo' contenere una proposta di mediazione con rideterminazione dell'ammontare della pretesa. Il valore di cui al periodo precedente e' determinato secondo le disposizioni di cui all'articolo 12, comma 2. Le controversie di valore indeterminabile non sono reclamabili, ad eccezione di quelle di cui all'articolo 2, comma 2, primo periodo. (45)
 
-((1-bis. Sono esclusi dalla mediazione i tributi costituenti risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione 2014/335/UE, Euratom del Consiglio, del 26 maggio 2014))
+1-bis.
+
+Sono esclusi dalla mediazione i tributi costituenti risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione 2014/335/UE, Euratom del Consiglio, del 26 maggio 2014.
 
 2.
 
-Il ricorso non e' procedibile fino alla scadenza del termine di novanta giorni dalla data di notifica, entro il quale deve essere conclusa la procedura di cui al presente articolo. Si applica la sospensione dei termini processuali nel periodo feriale.
+Il ricorso non e' procedibile fino alla scadenza del termine di novanta giorni dalla data di notifica, entro il quale deve essere conclusa la procedura di cui al presente articolo. Si applica la sospensione dei termini processuali nel periodo feriale. ((47))
 
 3.
 
@@ -69,3 +71,9 @@ La Corte Costituzionale, con sentenza 9 - 16 aprile 2014, n. 98 (in G.U. 1a s.s.
 AGGIORNAMENTO (45)
 
 Il D.L. 24 aprile 2017, n. 50, convertito con modificazioni dalla L. 21 giugno 2017, n. 96, ha disposto (con l'art. 10, comma 2) che la presente modifica si applica agli atti impugnabili notificati a decorrere dal 1° gennaio 2018.
+
+-------------
+
+AGGIORNAMENTO (47)
+
+Il D.L. 17 marzo 2020, n. 18, ha disposto (con l'art. 83, comma 2) che "Dal 9 marzo 2020 al 15 aprile 2020 [...] Si intendono altresi' sospesi, per la stessa durata indicata nel primo periodo, i termini per la notifica del ricorso in primo grado innanzi alle Commissioni tributarie e il termine di cui all'articolo 17-bis, comma 2 del decreto legislativo 31 dicembre 1992 n. 546".
