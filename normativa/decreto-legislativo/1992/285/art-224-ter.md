@@ -1,8 +1,6 @@
 Art. 224-ter.
 
-(( (Procedimento di applicazione delle sanzioni amministrative accessorie della confisca amministrativa e del fermo amministrativo in conseguenza di ipotesi di reato). ))
-
-((
+Procedimento di applicazione delle sanzioni amministrative accessorie della confisca amministrativa e del fermo amministrativo in conseguenza di ipotesi di reato).
 
 1.
 
@@ -26,6 +24,14 @@ Avverso il sequestro di cui al comma 1 e avverso il fermo amministrativo di cui 
 
 6.
 
-La declaratoria di estinzione del reato per morte dell'imputato importa l'estinzione della sanzione amministrativa accessoria. Nel caso di estinzione del reato per altra causa, il prefetto, ovvero, in caso di fermo, l'ufficio o il comando da cui dipende l'agente o l'organo accertatore della violazione, verifica la sussistenza o meno delle condizioni di legge per l'applicazione della sanzione amministrativa accessoria e procede ai sensi degli articoli 213 e 214, in quanto compatibili. L'estinzione della pena successiva alla sentenza irrevocabile di condanna non ha effetto sull'applicazione della sanzione amministrativa accessoria.
+La declaratoria di estinzione del reato per morte dell'imputato importa l'estinzione della sanzione amministrativa accessoria. Nel caso di estinzione del reato per altra causa, il prefetto, ovvero, in caso di fermo, l'ufficio o il comando da cui dipende l'agente o l'organo accertatore della violazione, verifica la sussistenza o meno delle condizioni di legge per l'applicazione della sanzione amministrativa accessoria e procede ai sensi degli articoli 213 e 214, in quanto compatibili. L'estinzione della pena successiva alla sentenza irrevocabile di condanna non ha effetto sull'applicazione della sanzione amministrativa accessoria. ((157))
 
-7. Nel caso di sentenza irrevocabile di proscioglimento, il prefetto, ovvero, nei casi di cui al comma 3, l'ufficio o il comando da cui dipende l'agente o l'organo accertatore della violazione, ricevuta la comunicazione della cancelleria, ordina la restituzione del veicolo all'intestatario. Fino a tale ordine, sono fatti salvi gli effetti del fermo amministrativo provvisorio disposto ai sensi del citato comma 3))
+7.
+
+Nel caso di sentenza irrevocabile di proscioglimento, il prefetto, ovvero, nei casi di cui al comma 3, l'ufficio o il comando da cui dipende l'agente o l'organo accertatore della violazione, ricevuta la comunicazione della cancelleria, ordina la restituzione del veicolo all'intestatario. Fino a tale ordine, sono fatti salvi gli effetti del fermo amministrativo provvisorio disposto ai sensi del citato comma 3.
+
+---------------
+
+AGGIORNAMENTO (157)
+
+La Corte Costituzionale, con sentenza 7 - 24 aprile 2020, n. 75 (in G.U. 1ª s.s. 29/04/2020, n. 18), ha dichiarato "l'illegittimita' costituzionale dell'art. 224-ter, comma 6, del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada), nella parte in cui prevede che il prefetto verifica la sussistenza delle condizioni di legge per l'applicazione della sanzione amministrativa accessoria della confisca del veicolo, anziche' disporne la restituzione all'avente diritto, in caso di estinzione del reato di guida sotto l'influenza dell'alcool per esito positivo della messa alla prova".
