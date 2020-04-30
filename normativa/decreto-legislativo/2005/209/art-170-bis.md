@@ -14,4 +14,4 @@ La risoluzione di cui al comma 1 si applica anche alle assicurazioni dei rischi 
 
 AGGIORNAMENTO (62)
 
-Il D.L. 17 marzo 2020, n. 18, ha disposto (con l'art. 125, comma 2) che "Fino al 31 luglio 2020, il termine di cui all'articolo 170-bis, comma 1, del decreto legislativo 7 settembre 2005, n. 209, entro cui l'impresa di assicurazione e' tenuta a mantenere operante la garanzia prestata con il contratto assicurativo fino all'effetto della nuova polizza, e' prorogato di ulteriori quindici giorni".
+Il D.L. 17 marzo 2020, n. 18, convertito con modificazioni dalla L. 24 aprile 2020, n. 27, ha disposto (con l'art. 125, comma 2) che "Per i contratti scaduti e non ancora rinnovati e per i contratti che scadono nel periodo compreso tra il 21 febbraio 2020 e il 31 luglio 2020, il termine di cui all'articolo 170-bis, comma 1, del codice di cui al decreto legislativo 7 settembre 2005, n. 209, entro cui l'impresa di assicurazione e' tenuta a mantenere operante la garanzia prestata con il contratto assicurativo fino all'effetto della nuova polizza, e' prorogato di ulteriori quindici giorni".
