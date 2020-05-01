@@ -8,9 +8,9 @@ Art. 89-bis
 
 3. All'archivio possono accedere, secondo quanto stabilito dal codice, il giudice che procede e i suoi ausiliari, il pubblico ministero e i suoi ausiliari, ivi compresi gli ufficiali di polizia giudiziaria delegati all'ascolto, i difensori delle parti, assistiti, se necessario, da un interprete. Ogni accesso e' annotato in apposito registro, gestito con modalita' informatiche; in esso sono indicate data, ora iniziale e finale, e gli atti specificamente consultati.
 
-4. I difensori delle parti possono ascoltare le registrazioni con apparecchio a disposizione dell'archivio e possono ottenere copia delle registrazioni e degli atti quando acquisiti a norma degli ((articoli 268, 415-bis e 454)) del codice. Ogni rilascio di copia e' annotato in apposito registro, gestito con modalita' informatiche; in esso sono indicate data e ora di rilascio e gli atti consegnati in copia.
+4. I difensori delle parti possono ascoltare le registrazioni con apparecchio a disposizione dell'archivio e possono ottenere copia delle registrazioni e degli atti quando acquisiti a norma degli articoli 268, 415-bis e 454 del codice. Ogni rilascio di copia e' annotato in apposito registro, gestito con modalita' informatiche; in esso sono indicate data e ora di rilascio e gli atti consegnati in copia.
 
-((90))
+(90) ((94))
 
 -------------
 
@@ -43,3 +43,9 @@ AGGIORNAMENTO (90)
 Il D.L. 30 dicembre 2019, n. 161, convertito con modificazioni dalla L. 28 febbraio 2020, n. 7, ha disposto (con l'art. 2, comma 8) che "Le disposizioni del presente articolo si applicano ai procedimenti penali iscritti successivamente al 30 aprile 2020".
 
 Il D.Lgs. 29 dicembre 2017, n. 216, come modificato dal D.L. 30 dicembre 2019, n. 161, convertito con modificazioni dalla L. 28 febbraio 2020, n. 7, ha disposto (con l'art. 9, comma 1) che "Le disposizioni di cui agli articoli 2, 3 4, 5 e 7 si applicano ai procedimenti penali iscritti dopo il 30 aprile 2020".
+
+---------------
+
+AGGIORNAMENTO (94)
+
+Il D.L. 30 dicembre 2019, n. 161, convertito con modificazioni dalla L. 28 febbraio 2020, n. 7, come modificato dal D.L. 30 aprile 2020, n. 28, ha disposto (con l'art. 2, comma 8) che "Le disposizioni del presente articolo si applicano ai procedimenti penali iscritti successivamente al 31 agosto 2020, ad eccezione delle disposizioni di cui al comma 6 che sono di immediata applicazione".
