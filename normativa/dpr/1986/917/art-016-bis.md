@@ -48,7 +48,7 @@ relativi all'adozione di misure antisismiche con particolare riguardo all'esecuz
 
 l)
 
-di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) (161) (169) (174) (181) (189) (193) ((200))
+di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) (161) (169) (174) (181) (189) (193) (200) ((202))
 
 2.
 
@@ -193,3 +193,15 @@ AGGIORNAMENTO (200)
 Il D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90, come modificato dalla L. 27 dicembre 2019, n. 160, ha disposto (con l'art. 16, comma 1) che "Ferme restando le ulteriori disposizioni contenute nell'articolo 16-bis del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, per le spese documentate, relative agli interventi indicati nel comma 1 del citato articolo 16-bis, spetta una detrazione dall'imposta lorda fino ad un ammontare complessivo delle stesse non superiore a 96.000 euro per unita' immobiliare. La detrazione e' pari al 50 per cento per le spese sostenute dal 26 giugno 2012 al 31 dicembre 2020".
 
 Ha inoltre disposto (con l'art. 16, comma 2) che "Ai contribuenti che fruiscono della detrazione di cui al comma 1, limitatamente agli interventi di recupero del patrimonio edilizio iniziati a decorrere dal 1° gennaio 2019, e' altresi' riconosciuta una detrazione dall'imposta lorda, fino a concorrenza del suo ammontare, per le ulteriori spese documentate sostenute nell' anno 2020 per l'acquisto di mobili e di grandi elettrodomestici di classe non inferiore ad A+, nonche' A per i forni, per le apparecchiature per le quali sia prevista l'etichetta energetica, finalizzati all'arredo dell'immobile oggetto di ristrutturazione. La detrazione di cui al presente comma, da ripartire tra gli aventi diritto in dieci quote annuali di pari importo, spetta nella misura del 50 per cento delle spese sostenute ed e' calcolata su un ammontare complessivo non superiore a 10.000 euro, considerato, per gli interventi effettuati nell' anno 2019 ovvero per quelli iniziati nel medesimo anno e proseguiti nel 2020, al netto delle spese sostenute nell' anno 2019 per le quali si e' fruito della detrazione. Ai fini della fruizione della detrazione dall'imposta, le spese di cui al presente comma sono computate indipendentemente dall'importo delle spese sostenute per i lavori di ristrutturazione che fruiscono delle detrazioni di cui al comma 1".
+
+------------
+
+AGGIORNAMENTO (202)
+
+Il D.L. 19 maggio 2020, n. 34 ha disposto (con l'art. 119, commi 5, 6 e 7) che "Per l'installazione di impianti solari fotovoltaici connessi alla rete elettrica su edifici ai sensi dell'articolo 1, comma 1, lettere a), b), c) e d), del decreto del Presidente della Repubblica 26 agosto 1993, n. 412, la detrazione di cui all'articolo 16-bis, comma 1 del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, spetta, per le spese sostenute dal 1° luglio 2020 al 31 dicembre 2021, nella misura del 110 per cento, fino ad un ammontare complessivo delle stesse spese non superiore a euro 48.000 e comunque nel limite di spesa di euro 2.400 per ogni kW di potenza nominale dell'impianto solare fotovoltaico, da ripartire tra gli aventi diritto in cinque quote annuali di pari importo, sempreche' l'installazione degli impianti sia eseguita congiuntamente ad uno degli interventi ai commi 1 o 4. In caso di interventi di cui all'articolo 3, comma 1, lettere d), e) ed f), del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, il predetto limite di spesa e' ridotto ad euro 1.600 per ogni kW di potenza nominale.
+
+La detrazione di cui al comma 5 e' riconosciuta anche per l'installazione contestuale o successiva di sistemi di accumulo integrati negli impianti solari fotovoltaici agevolati con la detrazione di cui al medesimo comma 5, alle stesse condizioni, negli stessi limiti di importo e ammontare complessivo e comunque nel limite di spesa di euro 1.000 per ogni kWh di capacita' di accumulo del sistema di accumulo.
+
+La detrazione di cui ai commi 5 e 6 e' subordinata alla cessione in favore del GSE dell'energia non auto-consumata in sito e non e' cumulabile con altri incentivi pubblici o altre forme di agevolazione di qualsiasi natura previste dalla normativa europea, nazionale e regionale, compresi i fondi di garanzia e di rotazione di cui all'articolo 11, comma 4, del decreto legislativo 3 marzo 2011, n. 28, e gli incentivi per lo scambio sul posto di cui all'articolo 25-bis del decreto-legge 24 giugno 2014, n. 91, convertito, con modificazioni, dalla legge 11 agosto 2014, n. 116".
+
+Ha inoltre disposto (con l'art. 119, comma 9) che le presenti modifiche si applicano agli interventi disposti dal comma 9 dell'art. 119 del medesimo D.L. 19 maggio 2020, n. 34.

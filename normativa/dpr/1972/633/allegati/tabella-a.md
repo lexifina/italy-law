@@ -244,6 +244,8 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare. (182)
 
+((1-ter.1. Ventilatori polmonari per terapia intensiva e subintensiva; monitor multiparametrico anche da trasporto; pompe infusionali per farmaci e pompe peristaltiche per nutrizione enterale; tubi endotracheali; caschi per ventilazione a pressione positiva continua; maschere per la ventilazione non invasiva; sistemi di aspirazione; umidificatori; laringoscopi; strumentazione per accesso vascolare; aspiratore elettrico; centrale di monitoraggio per terapia intensiva; ecotomografo portatile; elettrocardiografo; tomografo computerizzato; mascherine chirurgiche; mascherine Ffp2 e Ffp3; articoli di abbigliamento protettivo per finalita' sanitarie quali guanti in lattice, in vinile e in nitrile, visiere e occhiali protettivi, tute di protezione, calzari e soprascarpe, cuffie copricapo, camici impermeabili, camici chirurgici; termometri; detergenti disinfettanti per mani; dispenser a muro per disinfettanti; soluzione idroalcolica in litri; perossido al 3 per cento in litri; carrelli per emergenza; estrattori RNA; strumentazione per diagnostica per COVID-19; tamponi per analisi cliniche; provette sterili; attrezzature per la realizzazione di ospedali da campo;))
+
 1-quater) tartufi freschi o refrigerati.
 
 1-quinquies) prodotti per la protezione dell'igiene femminile compostabili secondo la norma UNI EN 13432:2002 o lavabili; coppette mestruali. (199)
@@ -550,7 +552,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-undevicies) le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi in esecuzione di contratti di appalto e di convenzioni in generale. (162)(166)
 
-(58) ((201))
+(58) (201)
 
 Visto, il Ministro delle finanze
 
