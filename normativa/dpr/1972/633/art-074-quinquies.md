@@ -1,16 +1,18 @@
 Art. 74-quinquies.
 
-(( (Regime speciale per i servizi di telecomunicazione, di teleradiodiffusione ed elettronici resi da soggetti non UE ).))
-
-((
+(Regime speciale per i servizi di telecomunicazione, di teleradiodiffusione ed elettronici resi da soggetti non UE ).
 
 1.
 
-I soggetti passivi domiciliati o residenti fuori dell'Unione europea, non stabiliti ne' identificati in alcuno Stato membro dell'Unione, possono identificarsi in Italia, con le modalita' previste dal presente articolo, per l'assolvimento degli obblighi in materia di imposta sul valore aggiunto relativamente ai servizi di telecomunicazione, di teleradiodiffusione o elettronici resi a committenti non soggetti passivi d'imposta domiciliati o residenti nell'Unione europea. A tal fine presentano apposita richiesta all'ufficio competente dell'Agenzia delle entrate, il quale comunica al soggetto richiedente il numero di identificazione attribuito.
+I soggetti passivi domiciliati o residenti fuori dell'Unione europea, non stabiliti ((...)) in alcuno Stato membro dell'Unione, possono identificarsi in Italia, con le modalita' previste dal presente articolo, per l'assolvimento degli obblighi in materia di imposta sul valore aggiunto relativamente ai servizi di telecomunicazione, di teleradiodiffusione o elettronici resi a committenti non soggetti passivi d'imposta domiciliati o residenti nell'Unione europea. A tal fine presentano apposita richiesta all'ufficio competente dell'Agenzia delle entrate, il quale comunica al soggetto richiedente il numero di identificazione attribuito.
+
+((
 
 2.
 
-I soggetti che si avvalgono del regime previsto dal presente articolo sono dispensati dagli obblighi di cui al titolo II.
+I soggetti che si avvalgono del regime previsto dal presente articolo sono dispensati dagli obblighi di cui al titolo II. Per le prestazioni di servizi di telecomunicazione, di teleradiodiffusione ed elettronici rese nei confronti di committenti domiciliati o residenti nel territorio dello Stato, non operanti in regime di impresa, arti e professioni, si applicano le disposizioni previste dall'articolo 22.
+
+))
 
 3.
 
@@ -30,7 +32,7 @@ numero di codice fiscale attribuito dallo Stato di residenza o domicilio, se pre
 
 d)
 
-dichiarazione sulla mancata identificazione ai fini dell'imposta sul valore aggiunto all'interno dell'Unione europea.
+dichiarazione di non essere stabiliti ai fini dell'imposta sul valore aggiunto all'interno dell'Unione europea.
 
 4.
 
@@ -94,9 +96,9 @@ I soggetti di cui al comma 1 conservano un'idonea documentazione delle relative 
 
 11.
 
-I soggetti di cui al comma 1 non possono detrarre dall'imposta dovuta ai sensi del presente articolo quella relativa agli acquisti di beni e servizi ed alle importazioni di beni; l'imposta relativa agli acquisti di beni e servizi ed alle importazioni di beni effettuati nel territorio dello Stato puo' essere in ogni caso chiesta a rimborso ai sensi dell'articolo 38-ter, comma 1-bis.))
+I soggetti di cui al comma 1 non possono detrarre dall'imposta dovuta ai sensi del presente articolo quella relativa agli acquisti di beni e servizi ed alle importazioni di beni; l'imposta relativa agli acquisti di beni e servizi ed alle importazioni di beni effettuati nel territorio dello Stato puo' essere in ogni caso chiesta a rimborso ai sensi dell'articolo 38-ter, comma 1-bis.
 
-((154))
+(154)
 
 -------------
 
