@@ -120,13 +120,15 @@ E. VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9.
 
 F. VOCE SOPPRESSA DAL DECRETO 22 DICEMBRE 2015, IN G.U. 13/01/2016, N. 9.
 
-G. ((LETTERA SOPPRESSA DAL D.P.R. 10 LUGLIO 2017, N. 139)).
+G. LETTERA SOPPRESSA DAL D.P.R. 10 LUGLIO 2017, N. 139.
 
 H. Malattie dell'apparato urogenitale.
 
 La patente di guida non deve essere rilasciata ne' confermata ai candidati o conducenti che soffrono di insufficienza renale grave.
 
-Limitatamente ai candidati o conducenti per patenti delle categorie A, B, la patente di guida puo' essere rilasciata o confermata quando l'insufficienza renale risulti positivamente corretta a seguito di trattamento dialitico o di trapianto. La certificazione relativa deve essere rilasciata dalla commissione medica locale. La validita' della patente non puo' essere superiore a due anni. Per la conferma e la revisione valgono le stesse modalita'. (41)
+Limitatamente ai candidati o conducenti per patenti delle categorie A, B, la patente di guida puo' essere rilasciata o confermata quando l'insufficienza renale risulti positivamente corretta a seguito di trattamento dialitico ((...)). La certificazione relativa deve essere rilasciata dalla commissione medica locale. La validita' della patente non puo' essere superiore a due anni. Per la conferma e la revisione valgono le stesse modalita'. (41)
+
+((H-bis. Trapianti di organo. - Il rilascio della patente di guida a soggetti trapiantati di organo, ovvero la prima conferma di validita' della patente di guida successiva al trapianto di organo, sono subordinati ad accertamento dei requisiti di idoneita' psicofisica svolto dalla commissione medica locale. Se, all'esito della visita, la commissione medica locale certifica che il conducente trapiantato presenta una condizione non suscettibile di aggravamento, la patente di guida puo' essere rilasciata per il periodo ordinariamente previsto dall'articolo 126 del codice e i successivi rinnovi sono subordinati ad accertamento delle condizioni di idoneita' psicofisica svolta da uno dei sanitari di cui all'articolo 119 del codice, salvo che questi ritenga necessaria una nuova visita collegiale qualora l'esito degli accertamenti clinici, strumentali e di laboratorio faccia sorgere dubbi circa l'idoneita' alla guida)).
 
 ---------------
 
