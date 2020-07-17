@@ -1,8 +1,6 @@
 Art. 27-bis.
 
-(( (Provvedimento autorizzatorio unico regionale). ))
-
-((
+(Provvedimento autorizzatorio unico regionale)
 
 1.
 
@@ -12,7 +10,7 @@ L'avviso al pubblico di cui all'articolo 24, comma 2, reca altresi' specifica in
 
 2.
 
-Entro quindici giorni dalla presentazione dell'istanza l'autorita' competente verifica l'avvenuto pagamento del contributo dovuto ai sensi dell'articolo 33, nonche' l'eventuale ricorrere della fattispecie di cui all'articolo 32, comma 1, e comunica per via telematica a tutte le amministrazioni ed enti potenzialmente interessati, e comunque competenti ad esprimersi sulla realizzazione e sull'esercizio del progetto, l'avvenuta pubblicazione della documentazione nel proprio sito web con modalita' tali da garantire la tutela della riservatezza di eventuali informazioni industriali o commerciali indicate dal proponente, in conformita' a quanto previsto dalla disciplina sull'accesso del pubblico all'informazione ambientale. In caso di progetti che possono avere impatti rilevanti sull'ambiente di un altro Stato, la pubblicazione e' notificata al medesimo con le modalita' di cui all'articolo 32.
+((Entro dieci giorni)) dalla presentazione dell'istanza l'autorita' competente verifica l'avvenuto pagamento del contributo dovuto ai sensi dell'articolo 33, nonche' l'eventuale ricorrere della fattispecie di cui all'articolo 32, comma 1, e comunica per via telematica a tutte le amministrazioni ed enti potenzialmente interessati, e comunque competenti ad esprimersi sulla realizzazione e sull'esercizio del progetto, l'avvenuta pubblicazione della documentazione nel proprio sito web con modalita' tali da garantire la tutela della riservatezza di eventuali informazioni industriali o commerciali indicate dal proponente, in conformita' a quanto previsto dalla disciplina sull'accesso del pubblico all'informazione ambientale. In caso di progetti che possono avere impatti rilevanti sull'ambiente di un altro Stato, la pubblicazione e' notificata al medesimo con le modalita' di cui all'articolo 32. ((134))
 
 3.
 
@@ -20,7 +18,7 @@ Entro trenta giorni dalla pubblicazione della documentazione nel sito web dell'a
 
 4.
 
-Successivamente alla verifica della completezza documentale, ovvero, in caso di richieste di integrazioni, dalla data di ricevimento delle stesse, l'autorita' competente pubblica l'avviso di cui all'articolo 23, comma 1, lettera e), di cui e' data comunque informazione nell'albo pretorio informatico delle amministrazioni comunali territorialmente interessate. Tale forma di pubblicita' tiene luogo delle comunicazioni di cui agli articoli 7 e 8, commi 3 e 4, della legge 7 agosto 1990, n. 241. Dalla data della pubblicazione del suddetto avviso, e per la durata di sessanta giorni, il pubblico interessato puo' presentare osservazioni concernenti la valutazione di impatto ambientale e, ove necessarie, la valutazione di incidenza e l'autorizzazione integrata ambientale.
+Successivamente alla verifica della completezza documentale, ovvero, in caso di richieste di integrazioni, dalla data di ricevimento delle stesse, l'autorita' competente pubblica l'avviso di cui all'articolo 23, comma 1, lettera e), di cui e' data comunque informazione nell'albo pretorio informatico delle amministrazioni comunali territorialmente interessate. Tale forma di pubblicita' tiene luogo delle comunicazioni di cui agli articoli 7 e 8, commi 3 e 4, della legge 7 agosto 1990, n. 241. Dalla data della pubblicazione del suddetto avviso, e per la durata di ((quarantacinque giorni)), il pubblico interessato puo' presentare osservazioni concernenti la valutazione di impatto ambientale e, ove necessarie, la valutazione di incidenza e l'autorizzazione integrata ambientale. ((134))
 
 5.
 
@@ -42,9 +40,11 @@ Fatto salvo il rispetto dei termini previsti dall'articolo 32 per il caso di con
 
 Tutti i termini del procedimento si considerano perentori ai sensi e per gli effetti di cui agli articoli 2, commi da 9 a 9-quater, e 2-bis della legge 7 agosto 1990, n. 241.
 
-9. Le condizioni e le misure supplementari relative all'autorizzazione integrata ambientale e contenute nel provvedimento autorizzatorio unico regionale, sono rinnovate e riesaminate, controllate e sanzionate con le modalita' di cui agli articoli 29-octies, 29-decies e 29-quattuordecies. Le condizioni e le misure supplementari relative agli altri titoli abilitativi di cui al comma 7, sono rinnovate e riesaminate, controllate e sanzionate con le modalita' previste dalle relative disposizioni di settore da parte delle amministrazioni competenti per materia.))
+9.
 
-((112))
+Le condizioni e le misure supplementari relative all'autorizzazione integrata ambientale e contenute nel provvedimento autorizzatorio unico regionale, sono rinnovate e riesaminate, controllate e sanzionate con le modalita' di cui agli articoli 29-octies, 29-decies e 29-quattuordecies. Le condizioni e le misure supplementari relative agli altri titoli abilitativi di cui al comma 7, sono rinnovate e riesaminate, controllate e sanzionate con le modalita' previste dalle relative disposizioni di settore da parte delle amministrazioni competenti per materia.
+
+(112)
 
 ---------------
 
@@ -53,3 +53,9 @@ AGGIORNAMENTO (112)
 Il D.Lgs. 16 giugno 2017, n. 104 ha disposto (con l'art. 23, comma 1) che "Le disposizioni del presente decreto si applicano ai procedimenti di verifica di assoggettabilita' a VIA e ai procedimenti di VIA avviati dal 16 maggio 2017".
 
 Ha inoltre disposto (con l'art. 23, comma 2) che "I procedimenti di verifica di assoggettabilita' a VIA pendenti alla data del 16 maggio 2017, nonche' i procedimenti di VIA per i progetti per i quali alla medesima data risulti avviata la fase di consultazione di cui all'articolo 21 del decreto legislativo 3 aprile 2006, n. 152, ovvero sia stata presentata l'istanza di cui all'articolo 23 del medesimo decreto legislativo, restano disciplinati dalla normativa previgente".
+
+--------------
+
+AGGIORNAMENTO (134)
+
+Il D.L. 16 luglio 2020, n. 76 ha disposto (con l'art. 50, comma 3) che le presenti modifiche si applicano alle istanze presentate a partire dal trentesimo giorno successivo alla data di entrata in vigore della legge di conversione del medesimo D.L.
