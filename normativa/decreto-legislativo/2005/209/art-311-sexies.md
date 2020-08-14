@@ -1,8 +1,6 @@
 Art. 311-sexies.
 
-(( (Sanzioni amministrative agli esponenti aziendali o al personale).))
-
-((
+(Sanzioni amministrative agli esponenti aziendali o al personale)
 
 1.
 
@@ -20,7 +18,7 @@ c)
 
 e 214-bis, comma 1;
 
-c) le violazioni riguardano obblighi imposti ai sensi dell'articolo 76 o dell'articolo 79, comma 3, o dell'articolo 191, comma 1, lettera g).
+c) le violazioni riguardano obblighi imposti ai sensi dell'articolo 76 o dell'articolo 79, comma 3, o dell'articolo 191, comma 1, lettera g) ((ovvero obblighi in materia di remunerazione e incentivazione, quando l'esponente o il personale e' la parte interessata)).
 
 2.
 
@@ -30,9 +28,11 @@ Nel caso in cui la condotta dei soggetti di cui al comma 1 abbia contribuito a d
 
 Con il provvedimento di applicazione della sanzione, tenuto conto dei criteri stabiliti dall'articolo 311-quinquies, l'IVASS puo' applicare la sanzione amministrativa accessoria dell'interdizione dallo svolgimento di funzioni di amministrazione, direzione e controllo presso imprese di assicurazione e di riassicurazione, per un periodo non inferiore a sei mesi e non superiore a tre anni.
 
-4. La misura della sanzione amministrativa pecuniaria puo' essere aumentata secondo quanto previsto all'articolo 310, comma 2.))
+4.
 
-((45))
+La misura della sanzione amministrativa pecuniaria puo' essere aumentata secondo quanto previsto all'articolo 310, comma 2.
+
+(45)
 
 ------------
 
