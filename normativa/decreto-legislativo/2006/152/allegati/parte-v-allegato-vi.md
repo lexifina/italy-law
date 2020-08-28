@@ -1,6 +1,8 @@
 ALLEGATO VI
 
-((Criteri per i controlli e per il monitoraggio delle emissioni)) 1. Definizioni
+Criteri per i controlli e per il monitoraggio delle emissioni
+
+1. Definizioni
 
 1.1. Ai fini del presente allegato si intende per:
 
@@ -14,7 +16,7 @@ d) ore di normale funzionamento: il numero delle ore in cui l'impianto e' in fun
 
 e) valore medio orario o media oraria: media aritmetica delle misure istantanee valide effettuate nel corso di un'ora solare;
 
-f) valore medio giornaliero o media di 24 ore: media aritmetica dei valori medi orari validi rilevati dalle ((ore 00:00:00 alle ore 23.59.59));
+f) valore medio giornaliero o media di 24 ore: media aritmetica dei valori medi orari validi rilevati dalle ore 00:00:00 alle ore 23.59.59;
 
 g) valore di 48 ore o media di 48 ore: media aritmetica dei valori medi orari validi rilevati nel corso di 48 ore di normale funzionamento, anche non consecutive; (76)
 
@@ -40,7 +42,9 @@ o) calibrazione: procedura di verifica dei segnali di un analizzatore a risposta
 
 2.2. Salvo diversamente indicato nel presente decreto, in caso di misure in continuo, le emissioni convogliate si considerano conformi ai valori limite se nessuna delle medie di 24 ore supera i valori limite di emissione e se nessuna delle medie orarie supera i valori limite di emissione di un fattore superiore a 1,25.
 
-((2.3. Salvo quanto diversamente previsto dal presente decreto, in caso di misure discontinue, le emissioni convogliate si considerano conformi ai valori limite se, nel corso di una misurazione, la concentrazione, calcolata come media dei valori analitici di almeno tre campioni consecutivi che siano effettuati secondo le prescrizioni dei metodi di campionamento individuati nell'autorizzazione e che siano rappresentativi di almeno un'ora di funzionamento dell'impianto nelle condizioni di esercizio piu' gravose, non supera il valore limite di emissione. Nel caso in cui i metodi di campionamento individuati nell'autorizzazione prevedano, per specifiche sostanze, un periodo minimo di campionamento superiore alle tre ore, e' possibile utilizzare un unico campione ai fini della valutazione della conformita' delle emissioni ai valori limite. L'autorizzazione puo' stabilire che, per ciascun prelievo, sia effettuato un numero di campioni o sia individuata una sequenza temporale differente rispetto a quanto previsto dal presente punto 2.3 nei casi in cui, per necessita' di natura analitica e per la durata e le caratteristiche del ciclo da cui deriva l'emissione, non sia possibile garantirne l'applicazione.))
+2.3. Salvo quanto diversamente previsto dal presente decreto, in caso di misure discontinue, le emissioni convogliate si considerano conformi ai valori limite se, nel corso di una misurazione, la concentrazione, calcolata come media dei valori analitici di almeno tre campioni consecutivi che siano effettuati secondo le prescrizioni dei metodi di campionamento individuati nell'autorizzazione e che siano rappresentativi di almeno un'ora di funzionamento dell'impianto ((...)), non supera il valore limite di emissione. Nel caso in cui i metodi di campionamento individuati nell'autorizzazione prevedano, per specifiche sostanze, un periodo minimo di campionamento superiore alle tre ore, e' possibile utilizzare un unico campione ai fini della valutazione della conformita' delle emissioni ai valori limite.
+
+L'autorizzazione puo' stabilire che, per ciascun prelievo, sia effettuato un numero di campioni o sia individuata una sequenza temporale differente rispetto a quanto previsto dal presente punto 2.3 nei casi in cui, per necessita' di natura analitica e per la durata e le caratteristiche del ciclo da cui deriva l'emissione, non sia possibile garantirne l'applicazione.
 
 2.4. Il sistema di misura in continuo di ciascun inquinante deve assicurare un indice di disponibilita' mensile delle medie orarie, come definito al punto 5.5, non inferiore all'80%. Nel caso in cui tale valore non sia raggiunto, il gestore e' tenuto a predisporre azioni correttive per migliorare il funzionamento del sistema di misura, dandone comunicazione all'autorita' competente per il controllo.
 
@@ -48,11 +52,11 @@ o) calibrazione: procedura di verifica dei segnali di un analizzatore a risposta
 
 2.6. 1 dati misurati o stimati con le modalita' di cui al punto 2.5 concorrono ai fini della verifica del rispetto dei valori limite.
 
-2.7. I dati relativi ai controlli analitici discontinui previsti nell'autorizzazione cd ai controlli previsti al punto 2.5 devono essere riportati dal gestore su appositi registri ai quali devono essere allegati i certificati analitici. I registri devono essere tenuti a disposizione dell'autorita' competente per il controllo. Uno schema esemplificativo per la redazione dei registri e' riportato in appendice 1. ((Per i medi impianti di combustione il registro e' sostituito dall'archiviazione prevista al punto 5-bis.2.))
+2.7. I dati relativi ai controlli analitici discontinui previsti nell'autorizzazione cd ai controlli previsti al punto 2.5 devono essere riportati dal gestore su appositi registri ai quali devono essere allegati i certificati analitici. I registri devono essere tenuti a disposizione dell'autorita' competente per il controllo. Uno schema esemplificativo per la redazione dei registri e' riportato in appendice 1. Per i medi impianti di combustione il registro e' sostituito dall'archiviazione prevista al punto 5-bis.2.
 
-2.8. Ogni interruzione del normale funzionamento degli impianti di abbattimento (manutenzione ordinaria e straordinaria, guasti, malfunzionamenti, interruzione del funzionamento dell'impianto produttivo) deve essere annotata su un apposito registro. Il registro deve essere tenuto a disposizione dell'autorita' competente per il controllo. Uno schema esemplificativo per la redazione del registro e' riportato in appendice 2. ((Per i medi impianti di combustione il registro e' sostituito dall'archiviazione prevista al punto 5-bis.2.))
+2.8. Ogni interruzione del normale funzionamento degli impianti di abbattimento (manutenzione ordinaria e straordinaria, guasti, malfunzionamenti, interruzione del funzionamento dell'impianto produttivo) deve essere annotata su un apposito registro. Il registro deve essere tenuto a disposizione dell'autorita' competente per il controllo. Uno schema esemplificativo per la redazione del registro e' riportato in appendice 2. Per i medi impianti di combustione il registro e' sostituito dall'archiviazione prevista al punto 5-bis.2.
 
-2.9. ((...)) ai fini della verifica del rispetto dei valori limite si applicano le procedure di calibrazione degli strumenti di misura stabilite dall'autorita' competente per il controllo sentito il gestore.
+2.9. ai fini della verifica del rispetto dei valori limite si applicano le procedure di calibrazione degli strumenti di misura stabilite dall'autorita' competente per il controllo sentito il gestore.
 
 3. Requisiti e prescrizioni funzionali dei sistemi di monitoraggio in continuo delle emissioni
 
@@ -64,11 +68,11 @@ b) il controllo e la correzione in campo delle normali derive strumentali o dell
 
 c) l'esecuzione degli interventi manutentivi periodici per il mantenimento dell'integrita' e dell'efficienza del sistema, riguardanti, ad esempio, la sostituzione dei componenti attivi soggetti ad esaurimento, la pulizia di organi filtranti, ecc.;
 
-d) la verifica periodica in campo delle curve di taratura degli analizzatori. ((In caso di grandi impianti di combustione, cementifici, vetrerie e acciaierie, le procedure di garanzia di qualita' dei sistemi di monitoraggio delle emissioni sono soggette alla norma UNI EN 14181. In tali casi non si applica il paragrafo 4 del presente allegato.))
+d) la verifica periodica in campo delle curve di taratura degli analizzatori. In caso di grandi impianti di combustione, cementifici, vetrerie e acciaierie, le procedure di garanzia di qualita' dei sistemi di monitoraggio delle emissioni sono soggette alla norma UNI EN 14181. In tali casi non si applica il paragrafo 4 del presente allegato.
 
-3.2. Per ogni strumento devono essere registrate le azioni di manutenzione periodica e straordinaria mediante la redazione di una tabella di riepilogo degli interventi, di cui e' riportato uno schema esemplificativo in appendice 3. ((Per i medi impianti di combustione la registrazione e' effettuata nell'ambito dell'archiviazione prevista al punto 5-bis.2.))
+3.2. Per ogni strumento devono essere registrate le azioni di manutenzione periodica e straordinaria mediante la redazione di una tabella di riepilogo degli interventi, di cui e' riportato uno schema esemplificativo in appendice 3. Per i medi impianti di combustione la registrazione e' effettuata nell'ambito dell'archiviazione prevista al punto 5-bis.2.
 
-((3.3 L'idoneita' degli analizzatori in continuo deve essere attestata, ai sensi della norma UNI EN 15267, sulla base del procedimento di valutazione standardizzata delle caratteristiche degli strumenti previsto da tale norma tecnica. Resta fermo l'utilizzo degli analizzatori autorizzati, sulla base delle norme all'epoca vigenti, prima dell'entrata in vigore della norma UNI EN 15267:2009.))
+3.3 L'idoneita' degli analizzatori in continuo deve essere attestata, ai sensi della norma UNI EN 15267, sulla base del procedimento di valutazione standardizzata delle caratteristiche degli strumenti previsto da tale norma tecnica. Resta fermo l'utilizzo degli analizzatori autorizzati, sulla base delle norme all'epoca vigenti, prima dell'entrata in vigore della norma UNI EN 15267:2009.
 
 3.4. La misura in continuo delle grandezze deve essere realizzata con un sistema che espleti le seguenti funzioni:
 
@@ -80,7 +84,7 @@ d) la verifica periodica in campo delle curve di taratura degli analizzatori. ((
 
 Tali funzioni possono essere svolte da sottosistemi a se' stanti, eventualmente comuni a piu' analizzatori, oppure da una singola apparecchiatura di analisi.
 
-3.5. La sezione di campionamento deve essere posizionata secondo la ((norma UNI EN 15259)). La sezione di campionamento deve essere resa accessibile e agibile, con le necessarie condizioni di sicurezza, per le operazioni di rilevazione.
+3.5. La sezione di campionamento deve essere posizionata secondo la norma UNI EN 15259. La sezione di campionamento deve essere resa accessibile e agibile, con le necessarie condizioni di sicurezza, per le operazioni di rilevazione.
 
 3.6. Ogni analizzatore installato deve avere un sistema di calibrazione in campo. Il sistema di calibrazione, ove tecnicamente possibile in relazione al tipo di analizzatore utilizzato, deve essere di tipo automatico e puo' utilizzare:
 
@@ -150,7 +154,7 @@ introdotti nel sistema dall'operatore
 
 3.9. Quando in un processo di produzione e' stato verificato che nelle emissioni la concentrazione di NO2 e' inferiore o uguale al 5% della concentrazione totale di NOx (NOx= NO + NO2 ), e' consentita la
 
-misura del solo monossido di azoto (NO). In tal caso la concentrazione degli ossidi di azoto NOx si ottiene tramite il seguente calcolo: NOx = NO/0,95.
+misura del solo monossido di azoto (NO). In tal caso la concentrazione degli ossidi di azoto NOx si ottiene tramite il seguente calcolo: NOx = NO/0,95. ((136))
 
 3.10. Ove opportuno puo' essere adottato un criterio analogo a quello del punto 3.9. per la misura degli ossidi di zolfo (SOx = SO2 + SO3 ).
 
@@ -238,7 +242,9 @@ Fermo restando il calcolo delle medie di 48 ore per gli impianti di combustione 
 
 Contestualmente deve essere calcolato, ai sensi dell'allegato II, parte I, paragrafo 3, e archiviato il valore limite relativo alle stesse 48 ore operative, Nel caso in cui la disponibilita' delle medie orarie nelle 48 ore considerate sia inferiore al 70% il valore medio non e' considerato valido ai fini della verifica del rispetto del limite sulle medie di 48 ore. Allo scadere di ognuno dei periodi di calcolo si provvede ad aggiornare e archiviare l'elenco dei casi in cui le medie di 48 ore hanno superato il 110% del limite corrispondente ed il numero delle medie di 48 ore valide dall'inizio dell'anno. Nel calcolare le percentuali delle medie di 48 ore da sottoporre a verifica si fa riferimento alle medie di 48 ore valide e si approssima il numero risultante per eccesso o per difetto al numero intero piu' vicino. (76)
 
-5.4. Il gestore e' tenuto a conservare e a mettere a disposizione dell'autorita' competente per il controllo, per un periodo minimo di cinque anni, salvo diversa disposizione autorizzativa, i dati rilevati ed elaborati secondo quanto previsto ai punti 5.1, 5.2. e 5.3 utilizzando, per l'archiviazione, appositi formati predisposti dall'autorita' competente per il controllo, sentito il gestore. Si riporta in appendice 4 un esempio di tale formato relativo ai grandi impianti di combustione. ((Per i medi impianti di combustione l'archiviazione dei dati e' effettuata ai sensi del punto 5-bis.2.)) 5.5. L'indice di disponibilita' mensile delle medie orarie del singolo inquinante, si calcola nel seguente modo:
+5.4. Il gestore e' tenuto a conservare e a mettere a disposizione dell'autorita' competente per il controllo, per un periodo minimo di cinque anni, salvo diversa disposizione autorizzativa, i dati rilevati ed elaborati secondo quanto previsto ai punti 5.1, 5.2. e 5.3 utilizzando, per l'archiviazione, appositi formati predisposti dall'autorita' competente per il controllo, sentito il gestore. Si riporta in appendice 4 un esempio di tale formato relativo ai grandi impianti di combustione. Per i medi impianti di combustione l'archiviazione dei dati e' effettuata ai sensi del punto 5-bis.2.
+
+5.5. L'indice di disponibilita' mensile delle medie orarie del singolo inquinante, si calcola nel seguente modo:
 
 Parte di provvedimento in formato grafico
 
@@ -252,7 +258,7 @@ Il gestore e' tenuto a riportare nella documentazione di cui al punto 5.4 le cau
 
 5.5.1. Qualora l'indice di cui al punto 5.5. sia inferiore all'80%, la verifica del rispetto dei valori limite deve essere effettuata integrando i dati rilevati automaticamente con i dati e le informazioni raccolti in conformita' a quanto indicato nei punti 2.5, 2.b e 2.7.
 
-((5-bis. Medi impianti di combustione
+5-bis. Medi impianti di combustione
 
 5-bis.1. Ai medi impianti di combustione si applicano, in aggiunta alle disposizioni dei paragrafi 1, 2, 3, 4, e 5, le specifiche disposizioni del presente paragrafo. Se e' utilizzato un sistema di monitoraggio in continuo delle emissioni si applicano, in luogo delle pertinenti disposizioni dei paragrafi 2, 3 e 5, i punti 4 e 5 della sezione 8 della Parte II dell'allegato II alla Parte Quinta ed i valori limite di emissione si considerano rispettati se, nelle ore di normale funzionamento, durante un anno civile:
 
@@ -280,7 +286,7 @@ nessun valore medio mensile convalidato supera i pertinenti valori limite di emi
 
 5-bis.10. Le misure periodiche del punto 5-bis.9 si effettuano per la prima volta entro quattro mesi dalla piu' recente tra la data di messa in esercizio dell'impianto e quella di rilascio dell'autorizzazione o di perfezionamento della procedura di adesione alle autorizzazioni generali, relative agli stabilimenti in cui sono ubicati medi impianti di combustione.
 
-5-bis.11. Il presente paragrafo si applica ai medi impianti di combustione esistenti a decorrere dalle date previste all'articolo 273-bis, comma 5. Fino a tali date continuano ad applicarsi le sole disposizioni dei paragrafi 1, 2, 3, 4, e 5.))
+5-bis.11. Il presente paragrafo si applica ai medi impianti di combustione esistenti a decorrere dalle date previste all'articolo 273-bis, comma 5. Fino a tali date continuano ad applicarsi le sole disposizioni dei paragrafi 1, 2, 3, 4, e 5.
 
 Appendice 1
 
@@ -364,7 +370,7 @@ Doti su base annuale:
 
 - numero delle medie di 48 ore che nell'anno hanno superato il 110% del limite corrispondente.
 
-((Appendice 4-bis
+Appendice 4-bis
 
 Schema dei dati da archiviare in caso di medi impianti di combustione
 
@@ -398,10 +404,16 @@ Schema dei dati da archiviare in caso di medi impianti di combustione
 
 - dati relativi alle comunicazioni effettuate ai sensi dell'articolo 271, commi 14 e 20;
 
-- dati relativi agli interventi effettuati ai sensi dell'articolo 271, commi 14, 20-bis e 20-ter.))
+- dati relativi agli interventi effettuati ai sensi dell'articolo 271, commi 14, 20-bis e 20-ter.
 
 ---------------
 
 AGGIORNAMENTO (76)
 
 Il D.Lgs. 4 marzo 2014, n. 46 ha disposto (con l'art. 28, comma 1) che "All'Allegato VI alla Parte Quinta del decreto legislativo 3 aprile 2006, n. 152, i riferimenti alle "ore di normale funzionamento" devono essere intesi, relativamente ai grandi impianti di combustione, come riferimenti alle "ore operative"".
+
+--------------
+
+AGGIORNAMENTO (136)
+
+Il D.Lgs. 30 luglio 2020, n. 102 ha disposto (con l'art. 3, comma 6) che "Agli allegati alla parte quinta del decreto legislativo n. 152 del 2006 le parole «ossidi di azoto» sono sostituite dalle seguenti: «ossidi di azoto (NOx)»".

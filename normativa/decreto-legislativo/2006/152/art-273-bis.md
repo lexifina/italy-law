@@ -1,8 +1,6 @@
 Art. 273-bis.
 
-(( (Medi impianti di combustione). ))
-
-((
+(Medi impianti di combustione)
 
 1.
 
@@ -26,9 +24,7 @@ A partire dal 1° gennaio 2025 e, in caso di impianti di potenza termica nominal
 
 6.
 
-Ai fini dell'adeguamento alle disposizioni del presente articolo il gestore di stabilimenti dotati di un'autorizzazione prevista all'articolo 269, in cui sono ubicati medi impianti di combustione esistenti, presenta una domanda autorizzativa almeno due anni prima delle date previste al comma 5. L'adeguamento puo' essere altresi' previsto nelle ordinarie domande di rinnovo periodico dell'autorizzazione presentate prima di tale termine di due anni.
-
-L'autorita' competente aggiorna l'autorizzazione dello stabilimento con un'istruttoria limitata ai medi impianti di combustione esistenti o la rinnova con un'istruttoria estesa all'intero stabilimento. In caso di autorizzazioni che gia' prescrivono valori limite e prescrizioni conformi a quelli previsti al comma 5 il gestore comunica tale condizione all'autorita' competente quantomeno due anni prima delle date previste dal comma 5.
+Ai fini dell'adeguamento alle disposizioni del presente articolo il gestore di stabilimenti dotati di un'autorizzazione prevista all'articolo 269, in cui sono ubicati medi impianti di combustione esistenti, presenta una domanda autorizzativa almeno due anni prima delle date previste al comma 5. ((L'adeguamento, anche su richiesta dell'autorita' competente, puo' essere altresi')) previsto nelle ordinarie domande di rinnovo periodico dell'autorizzazione presentate prima di tale termine di due anni. L'autorita' competente aggiorna l'autorizzazione dello stabilimento con un'istruttoria limitata ai medi impianti di combustione esistenti o la rinnova con un'istruttoria estesa all'intero stabilimento. In caso di autorizzazioni che gia' prescrivono valori limite e prescrizioni conformi a quelli previsti al comma 5 il gestore comunica tale condizione all'autorita' competente quantomeno due anni prima delle date previste dal comma 5. ((Fermo restando il rispetto dei termini di legge di cui al primo periodo, l'autorita' competente puo' stabilire appositi calendari e criteri temporali per la presentazione delle domande e delle comunicazioni previste dal presente comma.))
 
 7.
 
@@ -120,11 +116,23 @@ impianti di combustione disciplinati dalle norme europee in materia di motori o 
 
 q)
 
-impianti di incenerimento o coincenerimento previsti al titolo III-bis alla Parte Quarta.
+impianti di incenerimento o coincenerimento previsti al titolo III-bis alla Parte Quarta ((;))
+
+q-bis)
+
+impianti di combustione aventi potenza termica nominale pari o superiore a 1 MW per effetto delle norme di aggregazione previste dall'articolo 270 o dall'articolo 272, comma 1, salvo il caso in cui sia previsto l'effettivo convogliamento a punti di emissione comuni.
+
+((
+
+10-bis.
+
+Agli impianti previsti dal comma 10, lettera q-bis, si applicano i valori limite di emissione specificamente previsti dal presente decreto per gli impianti aventi potenza termica nominale inferiore a 1 MW e le norme sui controlli previste dall'articolo 272, comma 1-bis.
+
+))
 
 11.
 
-E' tenuto, presso ciascuna autorita' competente, con le forme da questa stabilite, un registro documentale nel quale sono riportati i dati previsti all'allegato I, Parte V, alla Parte Quinta per i medi impianti di combustione e per i medi impianti termici civili di cui all'articolo 284, commi 2-bis e 2-ter, nonche' i dati relativi alle modifiche di tali impianti. E' assicurato l'accesso del pubblico alle informazioni contenute nel registro, attraverso pubblicazione su siti internet, secondo le disposizioni del decreto legislativo 19 agosto 2005, n. 195.
+E' tenuto, presso ciascuna autorita' competente, con le forme da questa stabilite, un registro documentale nel quale sono riportati i dati previsti all'allegato I, ((Parte IV-bis)), alla Parte Quinta per i medi impianti di combustione e per i medi impianti termici civili di cui all'articolo 284, commi 2-bis e 2-ter, nonche' i dati relativi alle modifiche di tali impianti. E' assicurato l'accesso del pubblico alle informazioni contenute nel registro, attraverso pubblicazione su siti internet, secondo le disposizioni del decreto legislativo 19 agosto 2005, n. 195.
 
 12.
 
@@ -152,7 +160,7 @@ entro sessanta giorni dalla comunicazione delle modifiche non sostanziali di cui
 
 f)
 
-all'atto dell'iscrizione dei medi impianti termici civili di cui all'articolo 284, commi 3 e 4, nel relativo registro autorizzativo.
+all'atto dell'iscrizione dei medi impianti termici civili di cui all'((articolo 284, commi 2-bis e 2-ter)), nel relativo registro autorizzativo.
 
 13.
 
@@ -186,10 +194,12 @@ In caso di impossibilita' di rispettare i pertinenti valori limite di emissione 
 
 20.
 
-In caso di medi impianti nuovi ed esistenti, alimentati esclusivamente a combustibili gassosi, che a causa di un'improvvisa interruzione nella fornitura di gas debbano eccezionalmente utilizzare altri combustibili e dotarsi di un apposito sistema di abbattimento, l'autorita' competente puo' disporre una deroga, non superiore a 10 giorni, salvo giustificate proroghe, all'applicazione dei pertinenti valori limite di emissione previsti dall'allegato I alla Parte Quinta. L'autorizzazione individua i valori limite da applicare in tali periodi, assicurando che risultino non meno restrittivi di quelli autorizzati del 19 dicembre 2017.
+In caso di medi impianti nuovi ed esistenti, alimentati esclusivamente a combustibili gassosi, che a causa di un'improvvisa interruzione nella fornitura di gas debbano eccezionalmente utilizzare altri combustibili e dotarsi di un apposito sistema di abbattimento, l'autorita' competente puo' disporre una deroga, non superiore a 10 giorni, salvo giustificate proroghe, all'applicazione dei pertinenti valori limite di emissione previsti dall'allegato I alla Parte Quinta. L'autorizzazione individua i valori limite da applicare in tali periodi, assicurando che risultino non meno restrittivi di ((quelli autorizzati prima del 19 dicembre 2017)).
 
 21.
 
 Le deroghe previste ai commi 18 e 19 sono comunicate dal Ministero dell'ambiente e della tutela del territorio e del mare alla Commissione europea entro un mese dalla concessione. L'autorita' competente, se diversa dal Ministero dell'ambiente e della tutela del territorio e del mare, comunica al Ministero tali deroghe entro cinque giorni dalla concessione.».
 
-22. L'autorizzazione rilasciata ai sensi del comma 6 fissa al 1° gennaio 2030 l'obbligo di adeguarsi ai valori limite di emissione previsti al comma 5 per i medi impianti di combustione esistenti che fanno parte di un piccolo sistema isolato o di un microsistema isolato di cui all´articolo 2, punto 26 e punto 27, della direttiva 2009/72/CE. L'istruttoria autorizzativa di cui all'articolo 271, comma 5, individua, per le emissioni del periodo compreso tra il 1° gennaio 2025 ed il 1° gennaio 2030, valori limite non meno restrittivi di quelli precedentemente autorizzati))
+22.
+
+L'autorizzazione rilasciata ai sensi del comma 6 fissa al 1° gennaio 2030 l'obbligo di adeguarsi ai valori limite di emissione previsti al comma 5 per i medi impianti di combustione esistenti che fanno parte di un piccolo sistema isolato o di un microsistema isolato di cui all´articolo 2, punto 26 e punto 27, della direttiva 2009/72/CE. L'istruttoria autorizzativa di cui all'articolo 271, comma 5, individua, per le emissioni del periodo compreso tra il 1° gennaio 2025 ed il 1° gennaio 2030, valori limite non meno restrittivi di quelli precedentemente autorizzati.

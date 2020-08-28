@@ -142,7 +142,7 @@ E' ammesso che il rivestimento coibente venga omesso in corrispondenza dei giunt
 
 (88)
 
-((Parte III
+Parte III
 
 Valori di emissione
 
@@ -154,9 +154,9 @@ Valori limite per gli impianti che utilizzano i combustibili diversi da biomasse
 
 - per gli impianti termici civili di potenza termica nominale pari o superiore al valore di soglia e inferiore a 1 MW e per i medi impianti termici civili di cui all'eccezione prevista all'articolo 283, comma 1, lettera d-bis), si applica un valore limite per le polveri totali pari a 50 mg/Nm³.
 
-- per i medi impianti termici civili di cui all'articolo 284, comma 2-ter, si applica un valore limite per le polveri totali pari a 50 mg/Nm³ e, dalla data prevista dall'articolo 286, comma 1-bis, i valori limite di polveri, ossidi di azoto e ossidi di zolfo previsti dall'allegato I alla parte quinta del presente decreto per l'adeguamento dei medi impianti di combustione esistenti di potenza termica inferiore a 3 MW.
+- per i medi impianti termici civili di cui all'articolo 284, comma 2-ter, si applica un valore limite per le polveri totali pari a 50 mg/Nm³ e, dalla data prevista dall'articolo 286, comma 1-bis, i valori limite di polveri, (( ossidi di azoto (NOx) )) e ossidi di zolfo previsti dall'allegato I alla parte quinta del presente decreto per l'adeguamento dei medi impianti di combustione esistenti di potenza termica inferiore a 3 MW.
 
-- per i medi impianti termici civili di cui all'articolo 284, comma 2-bis, si applicano i valori limite di polveri, ossidi di azoto e ossidi di zolfo previsti dall'allegato I alla parte quinta del presente decreto per i medi impianti di combustione nuovi di potenza termica inferiore a 3 MW.
+- per i medi impianti termici civili di cui all'articolo 284, comma 2-bis, si applicano i valori limite di polveri, (( ossidi di azoto (NOx) )) e ossidi di zolfo previsti dall'allegato I alla parte quinta del presente decreto per i medi impianti di combustione nuovi di potenza termica inferiore a 3 MW.
 
 2. I controlli annuali dei valori di emissione di cui all'articolo 286, comma 2, e le verifiche di cui all'articolo 286, comma 4, non sono richiesti se l'impianto utilizza i combustibili di cui all'allegato X, parte I, sezione II, paragrafo I, lettere a), b), e), d), e) o i), e se sono regolarmente eseguite le operazioni di manutenzione previste dal decreto attuativo dell'articolo 4, comma 1, lettere a) e c), del decreto legislativo 19 agosto 2005, n. 192. E' fatto salvo quanto previsto dai punti 3 e 4.
 
@@ -172,53 +172,49 @@ Valori limite per gli impianti che utilizzano biomasse
 
 Medi impianti termici civili messi in esercizio prima del 20 dicembre 2018 alimentati a biomasse solide (valori da rispettare prima della data prevista dall'articolo 286, comma 1-bis) e impianti termici civili di potenza termica inferiore a 1 MW alimentati a biomasse solide. Valori riferiti ad un tenore di ossigeno nell'effluente gassoso del 11%.
 
-+------------------------------------------------------+------------+
+Potenza termica nominale MW
 
-|Potenza termica nominale MW | >0,15 ÷ ≤1 |
+((>0,15 ÷ ≤3))
 
-+------------------------------------------------------+------------+
+polveri [1]
 
-|polveri [1] | 100 mg/Nm³ |
+100 mg/Nm³
 
-+------------------------------------------------------+------------+
+monossido di carbonio (CO)
 
-|monossido di carbonio (CO) | 350 mg/Nm³ |
+350 mg/Nm³
 
-+------------------------------------------------------+------------+
+(( ossidi di azoto (NOx) )) (NO2)
 
-|ossidi di azoto (NO2) | 500 mg/Nm³ |
+500 mg/Nm³
 
-+------------------------------------------------------+------------+
+ossidi di zolfo (SO2)
 
-|ossidi di zolfo (SO2) | 200 mg/Nm³ |
-
-+------------------------------------------------------+------------+
+200 mg/Nm³
 
 [1] Agli impianti di potenza termica nominale compresa tra 0,035 MW e 0,15 MW si applica un valore di emissione per le polveri di 200 mg/Nm³.
 
 Medi impianti termici civili messi in esercizio prima del 20 dicembre 2018 alimentati a biomasse solide. Valori da rispettare entro la data prevista dall'articolo 286, comma 1bis. Valori riferiti ad un tenore di ossigeno nell'effluente gassoso del 6%.
 
-+------------------------------------------------------+------------+
+Potenza termica nominale MW
 
-|Potenza termica nominale MW | >0,15 ÷ >3 |
+>0,15 ÷ ((≤3))
 
-+------------------------------------------------------+------------+
+polveri [1]
 
-|polveri [1] | 50 mg/Nm³ |
+50 mg/Nm³
 
-+------------------------------------------------------+------------+
+monossido di carbonio (CO)
 
-|monossido di carbonio (CO) | 525 mg/Nm³ |
+525 mg/Nm³
 
-+------------------------------------------------------+------------+
+(( ossidi di azoto (NOx) )) (NO2)
 
-|ossidi di azoto (NO2) | 650 mg/Nm³ |
+650 mg/Nm³
 
-+------------------------------------------------------+------------+
+ossidi di zolfo (SO2) [2]
 
-|ossidi di zolfo (SO2) [2] | 200 mg/Nm³ |
-
-+------------------------------------------------------+------------+
+200 mg/Nm³
 
 [1] Agli impianti di potenza termica nominale compresa tra 0,035 MW e 0,15 MW si applica un valore di emissione per le polveri di 200 mg/Nm³.
 
@@ -228,27 +224,25 @@ Medi impianti termici civili messi in esercizio o soggetti a modifica a partire 
 
 Valori riferiti ad un tenore di ossigeno nell'effluente gassoso del 6%.
 
-+------------------------------------------------------+------------+
+Potenza termica nominale MW
 
-|Potenza termica nominale MW | >0,15 ÷ >3 |
+>0,15÷((≤3))
 
-+------------------------------------------------------+------------+
+polveri [1]
 
-|polveri [1] | 50 mg/Nm³ |
+50 mg/Nm³
 
-+------------------------------------------------------+------------+
+monossido di carbonio (CO)
 
-|monossido di carbonio (CO) | 525 mg/Nm³ |
+525 mg/Nm³
 
-+------------------------------------------------------+------------+
+(( ossidi di azoto (NOx) )) (NO2)
 
-|ossidi di azoto (NO2) | 500 mg/Nm³ |
+500 mg/Nm³
 
-+------------------------------------------------------+------------+
+ossidi di zolfo (SO2) [2]
 
-|ossidi di zolfo (SO2) [2] | 200 mg/Nm³ |
-
-+------------------------------------------------------+------------+
+200 mg/Nm³
 
 [1] Agli impianti di potenza termica nominale compresa tra 0,035 MW e 0,15 MW si applica un valore di emissione per le polveri di 200 mg/Nm³.
 
@@ -256,51 +250,43 @@ Valori riferiti ad un tenore di ossigeno nell'effluente gassoso del 6%.
 
 Medi impianti termici civili messi in esercizio prima del 20 dicembre 2018 alimentati a biomasse liquide. Valori da rispettare entro la data prevista dall'articolo 286, comma 1-bis. Valori riferiti ad un tenore di ossigeno nell'effluente gassoso del 3%.
 
-+------------------------------------------------------+------------+
+Potenza termica nominale MW
 
-|Potenza termica nominale MW | >1 ÷ >3 |
+>1 ÷ ((≤3))
 
-+------------------------------------------------------+------------+
+polveri
 
-|polveri | 50 mg/Nm³ |
+50 mg/Nm³
 
-+------------------------------------------------------+------------+
+monossido di carbonio (CO)
 
-|monossido di carbonio (CO) | |
+(( ossidi di azoto (NOx) )) (NO2)
 
-+------------------------------------------------------+------------+
+650 mg/Nm³
 
-|ossidi di azoto (NO2) | 650 mg/Nm³ |
+ossidi di zolfo (SO2)
 
-+------------------------------------------------------+------------+
-
-|ossidi di zolfo (SO2) | 350 mg/Nm³ |
-
-+------------------------------------------------------+------------+
+350 mg/Nm³
 
 Medi impianti termici civili messi in esercizio o soggetti a modifica a partire dal 20 dicembre 2018 alimentati a biomasse liquide.
 
-+------------------------------------------------------+------------+
+Potenza termica nominale MW
 
-|Potenza termica nominale MW | >1 ÷ >3 |
+>1 ÷ ((≤3))
 
-+------------------------------------------------------+------------+
+polveri
 
-|polveri | 50 mg/Nm³ |
+50 mg/Nm³
 
-+------------------------------------------------------+------------+
+monossido di carbonio (CO)
 
-|monossido di carbonio (CO) | |
+(( ossidi di azoto (NOx) )) (NO2)
 
-+------------------------------------------------------+------------+
+300 mg/Nm³
 
-|ossidi di azoto (NO2) | 300 mg/Nm³ |
+ossidi di zolfo (SO2)
 
-+------------------------------------------------------+------------+
-
-|ossidi di zolfo (SO2) | 350 mg/Nm³ |
-
-+------------------------------------------------------+------------+
+350 mg/Nm³
 
 Sezione 3
 
@@ -310,189 +296,139 @@ Valori limite per gli impianti che utilizzano biogas
 
 Medi impianti termici civili messi in esercizio prima del 20 dicembre 2018 alimentati a biogas (valori da rispettare prima della data prevista dall'articolo 286, comma 1-bis) e impianti termici civili di potenza termica pari o superiore al valore di soglia e inferiore a 1 MW alimentati a biogas. Il tenore di ossigeno di riferimento e' pari al 15% in volume nell'effluente gassoso anidro in caso di motori a combustione interna, pari al 15% in caso di turbine a gas e pari al 3% in caso di altri impianti di combustione.
 
-+----------+---------------------+----------+-----------------------+
+Motori a combustione interna
 
-| |Motori a combustione |Turbine a | Altri impianti di |
+Turbine a gas
 
-| | interna | gas | combustione |
+Altri impianti di combustione
 
-+----------+---------------------+----------+-----------------------+
+carbonio organico totale (COT)
 
-|carbonio | | | |
+55 mg/Nm³
 
-|organico | | | |
+-
 
-|totale | | | |
+30 mg/Nm³
 
-|(COT) | 55 mg/Nm³ | - | 30 mg/Nm³ |
+monossido di carbonio (CO)
 
-+----------+---------------------+----------+-----------------------+
+800 mg/Nm³
 
-|monossido | | | |
+100 mg/Nm³
 
-|di | | | |
+150 mg/Nm³
 
-|carbonio | | | |
+((ossidi di azoto (NOx) )) (NO2)
 
-|(CO) | 800 mg/Nm³ |100 mg/Nm³| 150 mg/Nm³ |
+500 mg/Nm³
 
-+----------+---------------------+----------+-----------------------+
+150 mg/Nm³
 
-|ossidi di | | | |
+300 mg/Nm³
 
-|azoto | | | |
+Composti inorganici del cloro sotto forma di gas o vapori (come HCI)
 
-|(NO2) | 500 mg/Nm³ |150 mg/Nm³| 300 mg/Nm³ |
+10 mg/Nm³
 
-+----------+---------------------+----------+-----------------------+
+5 mg/Nm³
 
-|Composti | | | |
-
-|inorganici| | | |
-
-|del cloro | | | |
-
-|sotto | | | |
-
-|forma di | | | |
-
-|gas o | | | |
-
-|vapori | | | |
-
-|(come HCI)| 10 mg/Nm³ | 5 mg/Nm³ | 30 mg/Nm³ |
-
-+----------+---------------------+----------+-----------------------+
+30 mg/Nm³
 
 Medi impianti termici civili messi in esercizio prima del 20 dicembre 2018 alimentati a biogas. Valori da rispettare entro la data prevista dall'articolo 286, comma 1bis. Il tenore di ossigeno di riferimento e' pari al 15% in volume nell'effluente gassoso anidro in caso di motori a combustione interna, pari al 15% in caso di turbine a gas e pari al 3% in caso di altri impianti di combustione.
 
-+----------+---------------------+----------+-----------------------+
+Motori a combustione interna
 
-| |Motori a combustione |Turbine a | Altri impianti di |
+Turbine a gas
 
-| | interna | gas | combustione |
+Altri impianti di combustione
 
-+----------+---------------------+----------+-----------------------+
+carbonio organico totale (COT)
 
-|carbonio | | | |
+55 mg/Nm³
 
-|organico | | | |
+30 mg/Nm³
 
-|totale | | | |
+monossido di carbonio (CO)
 
-|(COT) | 55 mg/Nm³ | | 30 mg/Nm³ |
+300 mg/Nm³
 
-+----------+---------------------+----------+-----------------------+
+100 mg/Nm³
 
-|monossido | | | |
+150 mg/Nm³
 
-|di | | | |
+((ossidi di azoto (NOx) )) (NO2)
 
-|carbonio | | | |
+190 mg/Nm³
 
-|(CO) | 300 mg/Nm³ |100 mg/Nm³| 150 mg/Nm³ |
+200 mg/Nm³ [1]
 
-+----------+---------------------+----------+-----------------------+
+250 mg/Nm³
 
-|ossidi di | | | |
+ossidi di zolfo (SO2)
 
-|azoto | |200 mg/Nm³| |
+60 mg/Nm³
 
-|(NO2) | 190 mg/Nm³ | [1] | 250 mg/Nm³ |
+60 mg/Nm³
 
-+----------+---------------------+----------+-----------------------+
+200 mg/Nm³
 
-|ossidi di | | | |
+Composti inorganici del cloro sotto forma di gas o vapori (come HCI)
 
-|zolfo | | | |
+4 mg/Nm³
 
-|(SO2) | 60 mg/Nm³ |60 mg/Nm³ | 200 mg/Nm³ |
+5 mg/Nm³
 
-+----------+---------------------+----------+-----------------------+
-
-|Composti | | | |
-
-|inorganici| | | |
-
-|del cloro | | | |
-
-|sotto | | | |
-
-|forma di | | | |
-
-|gas o | | | |
-
-|vapori | | | |
-
-|(come HCI)| 4 mg/Nm³ | 5 mg/Nm³ | 30 mg/Nm³ |
-
-+----------+---------------------+----------+-----------------------+
+30 mg/Nm³
 
 [1] Valore limite applicabile solo in caso di carico di processo superiore al 70%.
 
 Medi impianti termici civili messi in esercizio o soggetti a modifica a partire dal 20 dicembre 2018 alimentati a biogas. Il tenore di ossigeno di riferimento e' pari al 5% in volume nell'effluente gassoso anidro in caso di motori a combustione interna, pari al 15% in caso di turbine a gas e pari al 3% in caso di altri impianti di combustione.
 
-+----------+---------------------+----------+-----------------------+
+Motori a combustione interna
 
-| |Motori a combustione |Turbine a | Altri impianti di |
+Turbine a gas
 
-| | interna | gas | combustione |
+Altri impianti di combustione
 
-+----------+---------------------+----------+-----------------------+
+carbonio organico totale (COT)
 
-|carbonio | | | |
+60 mg/Nm³
 
-|organico | | | |
+-
 
-|totale | | | |
+30 mg/Nm³
 
-|(COT) | 60 mg/Nm³ | - | 30 mg/Nm³ |
+monossido di carbonio (CO)
 
-+----------+---------------------+----------+-----------------------+
+300 mg/Nm³
 
-|monossido | | | |
+100 mg/Nm³
 
-|di | | | |
+150 mg/Nm³
 
-|carbonio | | | |
+((ossidi di azoto (NOx) )) (NO2)
 
-|(CO) | 300 mg/Nm³ |100 mg/Nm³| 150 mg/Nm³ |
+190 mg/Nm³
 
-+----------+---------------------+----------+-----------------------+
+60 mg/Nm³ [1]
 
-|ossidi di | | | |
+200 mg/Nm³
 
-|azoto | |60 mg/Nm³ | |
+ossidi di zolfo (SO2)
 
-|(NO2) | 190 mg/Nm³ | [1] | 200 mg/Nm³ |
+40 mg/Nm³
 
-+----------+---------------------+----------+-----------------------+
+40 mg/Nm³
 
-|ossidi di | | | |
+100 mg/Nm³
 
-|zolfo | | | |
+Composti inorganici del cloro sotto forma di gas o vapori (come HCI)
 
-|(SO2) | 40 mg/Nm³ |40 mg/Nm³| 100 mg/Nm³ |
+4 mg/Nm³
 
-+----------+---------------------+----------+-----------------------+
+5 mg/Nm³
 
-|Composti | | | |
-
-|inorganici| | | |
-
-|del cloro | | | |
-
-|sotto | | | |
-
-|forma di | | | |
-
-|gas o | | | |
-
-|vapori | | | |
-
-|(come HCI)| 4 mg/Nm³ | 5 mg/Nm³ | 30 mg/Nm³ |
-
-+----------+---------------------+----------+-----------------------+
+30 mg/Nm³
 
 [1] Valore limite applicabile solo in caso di carico di processo superiore al 70%.
 
@@ -516,9 +452,9 @@ Metodi di campionamento, analisi e valutazione delle emissioni
 
 2. Per la determinazione delle concentrazioni delle polveri, le norme tecniche di cui al punto 1 non si applicano nelle parti relative ai punti di prelievo.
 
-3. Per la determinazione delle concentrazioni di ossidi di azoto, monossido di carbonio, ossidi di zolfo e carbonio organico totale, e' consentito anche l'utilizzo di strumenti di misura di tipo elettrochimico.
+3. Per la determinazione delle concentrazioni di (( ossidi di azoto (NOx) )), monossido di carbonio, ossidi di zolfo e carbonio organico totale, e' consentito anche l'utilizzo di strumenti di misura di tipo elettrochimico.
 
-4. Per gli impianti di cui alla sezione II o alla sezione III, in esercizio alla data di entrata in vigore del presente decreto, possono essere utilizzati i metodi in uso ai sensi della normativa previgente.))
+4. Per gli impianti di cui alla sezione II o alla sezione III, in esercizio alla data di entrata in vigore del presente decreto, possono essere utilizzati i metodi in uso ai sensi della normativa previgente.
 
 --------------
 

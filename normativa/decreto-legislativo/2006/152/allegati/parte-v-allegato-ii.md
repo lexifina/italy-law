@@ -46,7 +46,7 @@ Tutti i predetti provvedimenti autorizzativi indicano le ore operative approvate
 
 3. Impianti multicombustibili
 
-3.1 Per gli impianti multicombustibili che comportano l'impiego simultaneo di due o piu' combustibili, l'autorita' competente, in sede di autorizzazione, stabilisce i valori limite di emissione per il biossido di zolfo, gli ossidi di azoto, ((il monossido di carbonio,)) le polveri e i metalli nei modi previsti dal punto 3.2 o applicando le deroghe previste ai punti 3.3 e 3.4.
+3.1 Per gli impianti multicombustibili che comportano l'impiego simultaneo di due o piu' combustibili, l'autorita' competente, in sede di autorizzazione, stabilisce i valori limite di emissione per il biossido di zolfo, gli (( ossidi di azoto (NOx) )), il monossido di carbonio, le polveri e i metalli nei modi previsti dal punto 3.2 o applicando le deroghe previste ai punti 3.3 e 3.4.
 
 3.2. L'autorita' competente applica la seguente procedura:
 
@@ -76,7 +76,7 @@ Tali valori limite medi sono rispettati se superiori alla media, calcolata su ba
 
 4. Monitoraggio e controllo delle emissioni
 
-4.1 Negli impianti di combustione con una potenza termica nominale totale pari o superiore a 100 MW le misurazioni delle concentrazioni di biossido di zolfo, ossidi di azoto e polveri nell'effluente gassoso sono effettuate in continuo. Se l'impianto con una potenza termica nominale totale pari o superiore a 100 MW e' alimentato con combustibili gassosi, anche la misurazione della concentrazione di CO nell'effluente gassoso e' effettuata in continuo. 76
+4.1 Negli impianti di combustione con una potenza termica nominale totale pari o superiore a 100 MW le misurazioni delle concentrazioni di biossido di zolfo, (( ossidi di azoto (NOx) )) e polveri nell'effluente gassoso sono effettuate in continuo. Se l'impianto con una potenza termica nominale totale pari o superiore a 100 MW e' alimentato con combustibili gassosi, anche la misurazione della concentrazione di CO nell'effluente gassoso e' effettuata in continuo. 76
 
 4.2. In deroga al punto 4.1 le misurazioni continue non sono richieste nei seguenti casi:
 
@@ -90,13 +90,13 @@ a) per gli impianti di combustione con un ciclo di vita inferiore a 10.000 ore d
 
 b) per il biossido di zolfo degli impianti di combustione alimentati con biomassa se il gestore puo' provare che le emissioni di biossido di zolfo non possono in nessun caso superare i valori limite di emissione previsti dal presente decreto.
 
-4.4. Nei casi previsti dai punti 4.2 e 4.3, l'autorita' competente stabilisce, in sede di autorizzazione, l'obbligo di effettuare misurazioni discontinue degli inquinanti per cui vi e' la deroga almeno ogni sei mesi ovvero, in alternativa, individua opportune procedure di determinazione per valutare le concentrazioni del biossido di zolfo e ((degli ossidi di azoto)) nelle emissioni. Tali procedure devono essere conformi alle pertinenti norme CEN o, laddove queste non sono disponibili, alle pertinenti norme ISO, ovvero alle norme nazionali o internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.
+4.4. Nei casi previsti dai punti 4.2 e 4.3, l'autorita' competente stabilisce, in sede di autorizzazione, l'obbligo di effettuare misurazioni discontinue degli inquinanti per cui vi e' la deroga almeno ogni sei mesi ovvero, in alternativa, individua opportune procedure di determinazione per valutare le concentrazioni del biossido di zolfo e degli (( ossidi di azoto (NOx) )) nelle emissioni. Tali procedure devono essere conformi alle pertinenti norme CEN o, laddove queste non sono disponibili, alle pertinenti norme ISO, ovvero alle norme nazionali o internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.
 
 4.5. Per gli impianti di combustione alimentati a carbone o lignite, le emissioni di mercurio totale devono essere misurate almeno una volta all'anno.
 
 4.6 La modifiche relative al combustibile utilizzato e alle modalita' di esercizio costituiscono modifica ai sensi dell'articolo 268, comma 1, lettera m). In tal caso l'autorita' competente valuta anche, in sede di autorizzazione, se rivedere le prescrizioni imposte ai sensi dei punti da 4.1 a 4.5.
 
-4.7. L'autorita' competente in sede di autorizzazione puo' stabilire che le misurazioni di biossido di zolfo, ossidi di azoto e polveri nell'effluente gassoso siano effettuate in continuo anche nei casi non previsti dai paragrafi precedenti.
+4.7. L'autorita' competente in sede di autorizzazione puo' stabilire che le misurazioni di biossido di zolfo, (( ossidi di azoto (NOx) )) e polveri nell'effluente gassoso siano effettuate in continuo anche nei casi non previsti dai paragrafi precedenti.
 
 4.8. Il controllo del livello di inquinanti nelle emissioni degli impianti di combustione e di tutti gli altri parametri stabiliti dal presente decreto deve essere realizzato in conformita' alle prescrizioni contenute nella parte II, sezione 8, e alle prescrizioni dell'allegato VI.
 
@@ -106,7 +106,7 @@ b) per il biossido di zolfo degli impianti di combustione alimentati con biomass
 
 5. Conformita' ai valori limite di emissione
 
-((5.1. In caso di misurazioni continue, i valori limite di emissione indicati nella parte II, sezioni da 1 a 5, si considerano rispettati se la valutazione dei risultati evidenzia che, nelle ore operative, durante un anno civile:
+5.1. In caso di misurazioni continue, i valori limite di emissione indicati nella parte II, sezioni da 1 a 5, si considerano rispettati se la valutazione dei risultati evidenzia che, nelle ore operative, durante un anno civile:
 
 nessun valore medio mensile convalidato supera i pertinenti valori limite, e
 
@@ -114,11 +114,11 @@ nessun valore medio giornaliero convalidato degli impianti nuovi supera i pertin
 
 nessun valore medio giornaliero convalidato degli impianti anteriori al 2002 e anteriori al 2013 supera il 110 per cento dei pertinenti valori limite,
 
-il 95 per cento di tutti i valori medi orari convalidati nell'arco dell'anno non supera il 200 per cento dei pertinenti valori limite)).
+il 95 per cento di tutti i valori medi orari convalidati nell'arco dell'anno non supera il 200 per cento dei pertinenti valori limite.
 
 5.2. Nel caso in cui l'autorita' competente in sede di rilascio dell'autorizzazione, richieda soltanto misurazioni discontinue o altre opportune procedure di determinazione, i valori limite di emissione indicati nella parte II, sezioni da 1 a 6, si considerano rispettati se i risultati di ogni serie di misurazioni o delle altre procedure disciplinate nell'allegato VI non superano tali valori limite di emissione.
 
-5.3. ((PUNTO SOPPRESSO DALLA L. 20 NOVEMBRE 2017, N. 167)).
+5.3. PUNTO SOPPRESSO DALLA L. 20 NOVEMBRE 2017, N. 167.
 
 5.4. I valori medi convalidati di cui al punto 5.3. sono determinati in conformita' alle prescrizioni contenute nella parte II, sezione 8, paragrafo 5.
 
@@ -146,9 +146,7 @@ Sezione 1
 
 Valori limite di emissione di SO2 - Combustibili solidi
 
-A.
-
-1. Valori limite di emissione SO2 espressi in mg/Nm³ (tenore di O2 di riferimento: 6%) che devono essere applicati agli impianti anteriori al 2013 che utilizzano combustibili solidi, ad eccezione delle turbine a gas e dei motori a gas:
+A. 1. Valori limite di emissione SO2 espressi in mg/Nm³ (tenore di O2 di riferimento: 6%) che devono essere applicati agli impianti anteriori al 2013 che utilizzano combustibili solidi, ad eccezione delle turbine a gas e dei motori a gas:
 
 Potenza termica nominale totale (MWth)
 
@@ -220,9 +218,7 @@ Torba
 
 75
 
-C.
-
-1. Per gli impianti alimentati a combustibili solidi indigeni, se il gestore dimostra che i valori limite di emissione delle lettere A) e B) non possono essere rispettati a causa delle caratteristiche del combustibile, l'autorizzazione puo' prevedere un grado minimo di desolforazione quantomeno pari ai seguenti valori, intesi come valori limite medi mensili:
+C. 1. Per gli impianti alimentati a combustibili solidi indigeni, se il gestore dimostra che i valori limite di emissione delle lettere A) e B) non possono essere rispettati a causa delle caratteristiche del combustibile, l'autorizzazione puo' prevedere un grado minimo di desolforazione quantomeno pari ai seguenti valori, intesi come valori limite medi mensili:
 
 Potenza termica nominale totale (MW)
 
@@ -448,7 +444,7 @@ Per le turbine a gas (comprese le CCGT) alimentate a gas naturale che non rientr
 
 3. In deroga ai paragrafi 1, 2 e 4, l'autorizzazione puo' prevedere, per le turbine a gas (comprese le CCGT) anteriori al 2002 che, negli anni successivi al rilascio, non saranno in funzione per piu' di 1.500 ore operative annue calcolate come media mobile su ciascun periodo di cinque anni e, comunque, per piu' di 3.000 ore operative all'anno, un valore limite di emissione di NOx pari a 150 mg/Nm³ se le turbine sono alimentate a gas naturale e a 200 mg/Nm³ se le turbine sono alimentate con altri gas o combustibili liquidi. Il gestore e' tenuto a presentare, entro il 31 maggio di ogni anno, all'autorita' competente e, comunque, al Ministero dell'ambiente e della tutela del territorio e del mare un documento in cui sono registrate le ore operative annue degli impianti soggetti alla deroga.
 
-4. Per le turbine a gas di potenza termica nominale maggiore o uguale a 300 MW ubicate nelle zone nelle quali i livelli di ossidi di azoto comportano il rischio di superamento dei valori di qualita' dell'aria previsti dalla vigente normativa, l'autorizzazione deve prevedere un valore limite di ossidi di azoto pari o inferiore a 40 mg/ Nm³.
+4. Per le turbine a gas di potenza termica nominale maggiore o uguale a 300 MW ubicate nelle zone nelle quali i livelli di (( ossidi di azoto (NOx) )) comportano il rischio di superamento dei valori di qualita'dell'aria previsti dalla vigente normativa, l'autorizzazione deve prevedere un valore limite di (( ossidi di azoto (NOx) )) pari o inferiore a 40 mg/ Nm³.
 
 5. Le turbine a gas e i motori a gas per casi di emergenza che sono in funzione per meno di 500 ore operative annue non sono soggette ai valori limite di emissione di cui alla presente lettera A-bis. Il gestore e' tenuto a presentare ogni anno all'autorita' competente un documento in cui sono registrate le ore operative annue utilizzate.
 
@@ -646,7 +642,7 @@ Misurazione e valutazione delle emissioni
 
 Biossido di zolfo 20%
 
-Ossidi di azoto 20%
+(( ossidi di azoto (NOx) )) 20%
 
 Polveri 30%
 
@@ -664,9 +660,9 @@ Parte di provvedimento in formato grafico
 
 Parte IV
 
-Determinazione delle emissioni totali di biossido di zolfo, ossidi di azoto e polveri per la elaborazione della relazione alla Commissione europea.
+Determinazione delle emissioni totali di biossido di zolfo, (( ossidi di azoto (NOx) )) e polveri per la elaborazione della relazione alla Commissione europea.
 
-1. Il Ministero dell'ambiente e della tutela del territorio e del mare elabora la relazione di cui all'articolo 274, comma 1, sulla base dei dati sulle emissioni totali annue di biossido di zolfo e ossidi d'azoto, trasmessi dai gestori ai sensi dell'articolo 274, comma 4. Qualora si usi il controllo continuo, il gestore dell'impianto di combustione addiziona separatamente, per ogni inquinante, la massa di inquinante emesso quotidianamente, sulla base delle portate volumetriche degli effluenti gassosi. Qualora non si usi il controllo continuo, le stime delle emissioni annue totali sono determinate dal gestore sulla base delle disposizioni di cui alla parte I, paragrafo 4, secondo quanto stabilito dalle autorita' competenti in sede di rilascio delle autorizzazioni. Ai fini della trasmissione dei dati previsti dall'articolo 274, le emissioni annue e le concentrazioni delle sostanze inquinanti negli effluenti gassosi sono determinate nel rispetto di quanto stabilito dalle disposizioni della parte I, paragrafi 4 e 5.
+1. Il Ministero dell'ambiente e della tutela del territorio e del mare elabora la relazione di cui all'articolo 274, comma 1, sulla base dei dati sulle emissioni totali annue di biossido di zolfo e (( ossidi di azoto (NOx) )), trasmessi dai gestori ai sensi dell'articolo 274, comma 4. Qualora si usi il controllo continuo, il gestore dell'impianto di combustione addiziona separatamente, per ogni inquinante, la massa di inquinante emesso quotidianamente, sulla base delle portate volumetriche degli effluenti gassosi. Qualora non si usi il controllo continuo, le stime delle emissioni annue totali sono determinate dal gestore sulla base delle disposizioni di cui alla parte I, paragrafo 4, secondo quanto stabilito dalle autorita' competenti in sede di rilascio delle autorizzazioni. Ai fini della trasmissione dei dati previsti dall'articolo 274, le emissioni annue e le concentrazioni delle sostanze inquinanti negli effluenti gassosi sono determinate nel rispetto di quanto stabilito dalle disposizioni della parte I, paragrafi 4 e 5.
 
 Parte V
 

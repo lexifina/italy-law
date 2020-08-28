@@ -62,7 +62,7 @@ u) Trasformazione e conservazione, esclusa la surgelazione, di carne con produzi
 
 v) Molitura di cereali con produzione giornaliera massima non superiore a 500 kg.
 
-v-bis) impianti di essiccazione di materiali vegetali impiegati da imprese agricole o a servizio delle stesse con potenza termica nominale, ((...)), uguale o inferiore a 1 MW, se alimentati a bio-masse o a biodiesel o a gasolio come tale o in emulsione con biodiesel, e uguale o inferiore a 3 MW, se alimentati a metano o a gpl o a biogas.
+v-bis) impianti di essiccazione di materiali vegetali impiegati da imprese agricole o a servizio delle stesse con potenza termica nominale, uguale o inferiore a 1 MW, se alimentati a bio-masse o a biodiesel o a gasolio come tale o in emulsione con biodiesel, e uguale o inferiore a 3 MW, se alimentati a metano o a gpl o a biogas.
 
 w) Lavorazione e conservazione, esclusa surgelazione, di pesce ed altri prodotti alimentari marini con produzione giornaliera massima non superiore a 350 kg.
 
@@ -132,33 +132,35 @@ Struzzi Meno di 700
 
 aa) Allevamenti effettuati in ambienti non confinati.
 
-bb) Impianti di combustione, compresi i gruppi elettrogeni e i gruppi elettrogeni di cogenerazione, di potenza termica nominale ((...)) inferiore a 1 MW, alimentati a biomasse di cui all'allegato X alla parte quinta del presente decreto, e di potenza termica inferiore a 1 MW, alimentati a gasolio, come tale o in emulsione, o a biodiesel.
+bb) Impianti di combustione, compresi i gruppi elettrogeni e i gruppi elettrogeni di cogenerazione, di potenza termica nominale inferiore a 1 MW, alimentati a biomasse di cui all'allegato X alla parte quinta del presente decreto, e di potenza termica inferiore a 1 MW, alimentati a gasolio, come tale o in emulsione, o a biodiesel.
 
 cc) Impianti di combustione alimentati ad olio combustibile, come tale o in emulsione, di potenza termica nominale inferiore a 0,3 MW.
 
-dd) Impianti di combustione alimentati a metano o a GPL, di potenza termica nominale inferiore a ((1 MW)).
+dd) Impianti di combustione alimentati a metano o a GPL, di potenza termica nominale inferiore a 1 MW.
 
 ee) Impianti di combustione, compresi i gruppi elettrogeni e i gruppi elettrogeni di cogenerazione, ubicati all'interno di impianti di smaltimento dei rifiuti, alimentati da gas di discarica, gas residuati dai processi di depurazione e biogas, di potenza termica nominale non superiore a 3 MW, se l'attivita' di recupero e' soggetta alle procedure autorizzative semplificate previste dalla parte quarta del presente decreto e tali procedure sono state espletate .
 
-ff) Impianti di combustione, compresi i gruppi elettrogeni e i gruppi elettrogeni di cogenerazione, alimentati a biogas di cui all'allegato X alla parte quinta del presente decreto, di potenza termica nominale inferiore o uguale a ((1 MW)).
+ff) Impianti di combustione, compresi i gruppi elettrogeni e i gruppi elettrogeni di cogenerazione, alimentati a biogas di cui all'allegato X alla parte quinta del presente decreto, di potenza termica nominale inferiore o uguale a 1 MW.
 
-gg) Gruppi elettrogeni e gruppi elettrogeni di cogenerazione alimentati a metano o a GPL, di potenza termica nominale inferiore a ((1 MW)).
+gg) Gruppi elettrogeni e gruppi elettrogeni di cogenerazione alimentati a metano o a GPL, di potenza termica nominale inferiore a 1 MW.
 
 hh) Gruppi elettrogeni e gruppi elettrogeni di cogenerazione alimentati a benzina di potenza termica nominale inferiore a 1 MW.
 
-ii) Impianti di combustione connessi alle attivita' di stoccaggio dei prodotti petroliferi funzionanti per meno di 2200 ore annue, di potenza termica nominale inferiore a ((1 MW)) se alimentati a metano o GPL ed inferiore a ((1 MW)) se alimentati a gasolio.
+ii) Impianti di combustione connessi alle attivita' di stoccaggio dei prodotti petroliferi funzionanti per meno di 2200 ore annue, di potenza termica nominale inferiore a 1 MW se alimentati a metano o GPL ed inferiore a 1 MW se alimentati a gasolio.
 
-jj) Laboratori di analisi e ricerca, impianti pilota per prove, ricerche, sperimentazioni, individuazione di prototipi. ((PERIODO SOPPRESSO DAL D.LGS. 15 NOVEMBRE 2017, N. 183)).
+jj) Laboratori di analisi e ricerca, impianti pilota per prove, ricerche, sperimentazioni, individuazione di prototipi. PERIODO SOPPRESSO DAL D.LGS. 15 NOVEMBRE 2017, N. 183.
 
 kk) Dispostivi mobili utilizzati all'interno di uno stabilimento da un gestore diverso da quello dello stabilimento o non utilizzati all'interno di uno stabilimento.
 
-kk-bis) Cantine che trasformano fino a 600 tonnellate l'anno di uva nonche' stabilimenti di produzione di aceto o altre bevande fermentate, con una produzione annua di 250 ettolitri per i distillati e di 1.000 ettolitri per gli altri prodotti. ((Nelle cantine e negli stabilimenti che superano tali soglie sono comunque sempre escluse)), indipendentemente dalla produzione annua, le fasi di fermentazione, movimentazione, travaso, addizione, trattamento meccanico, miscelazione, confezionamento e stoccaggio delle materie prime e dei residui effettuate negli stabilimenti di cui alla presente lettera.
+kk-bis) Cantine che trasformano fino a 600 tonnellate l'anno di uva nonche' stabilimenti di produzione di aceto o altre bevande fermentate, con una produzione annua di 250 ettolitri per i distillati e di 1.000 ettolitri per gli altri prodotti. Nelle cantine e negli stabilimenti che superano tali soglie sono comunque sempre escluse, indipendentemente dalla produzione annua, le fasi di fermentazione, movimentazione, travaso, addizione, trattamento meccanico, miscelazione, confezionamento e stoccaggio delle materie prime e dei residui effettuate negli stabilimenti di cui alla presente lettera.
 
-((kk-ter: Frantoi di materiali vegetali)).
+kk-ter: Frantoi di materiali vegetali.
 
-((kk-quater) Attivita' di stampa «3d» e stampa «ink jet»;
+kk-quater) Attivita' di stampa «3d» e stampa «ink jet»;
 
-kk-quinquies) Attivita' di taglio, incisione e marcatura laser su carta o tessuti.))
+kk-quinquies) Attivita' di taglio, incisione e marcatura laser su carta o tessuti.
+
+((kk-sexies) turbine a gas e motori a gas esclusivamente usati su piattaforme off-shore, inclusi gruppi elettrogeni e gruppi elettrogeni di cogenerazione, di potenza termica nominale inferiore a 3 MW se alimentati a metano o a GPL, inferiore o uguale a 3 MW se alimentati a biogas.))
 
 Parte II
 
@@ -228,9 +230,7 @@ hh) Saldatura di oggetti e superfici metalliche.
 
 ii) Trasformazioni lattiero-casearie con produzione giornaliera non superiore a 1000 kg.
 
-ll) Impianti termici civili aventi potenza termica nominale non
-
-inferiore a 3 MW e inferiore a 10 50 MW
+((ll) Impianti termici civili aventi potenza termica nominale non inferiore a 3 MW e inferiore a 10 MW.))
 
 mm) impianti a ciclo chiuso per la pulizia a secco di tessuti e di pellami, escluse le pellicce, e delle pulitintolavanderie a ciclo chiuso.
 
