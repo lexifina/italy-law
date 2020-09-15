@@ -1,8 +1,6 @@
 Art. 242-ter.
 
-(( (Interventi e opere nei siti oggetto di bonifica) ))
-
-((
+(Interventi e opere nei siti oggetto di bonifica)
 
 1.
 
@@ -22,7 +20,7 @@ Ai fini del rispetto delle condizioni previste dal comma 1, anche nelle more del
 
 a)
 
-nel caso in cui non sia stata ancora realizzata la caratterizzazione dell'area oggetto dell'intervento ai sensi dell'articolo 242, il soggetto proponente accerta lo stato di potenziale contaminazione del sito mediante un Piano di indagini preliminari Il Piano, comprensivo della lista degli analiti da ricercare, e' concordato con l'Agenzia di protezione ambientale territorialmente competente che si pronuncia entro e non oltre il termine di trenta giorni dalla richiesta del proponente, eventualmente stabilendo particolari prescrizioni in relazione alla specificita' del sito. In caso di mancata pronuncia nei termini da parte dell'Agenzia di protezione ambientale territorialmente competente, il Piano di indagini preliminari e' concordato con l'ISPRA che si pronuncia entro i quindici giorni successivi su segnalazione del proponente. Il proponente, trenta giorni prima dell'avvio delle attivita' d'indagine, trasmette agli enti interessati il piano con la data di inizio delle operazioni. Qualora l'indagine preliminare accerti l'avvenuto superamento delle CSC anche per un solo parametro, il soggetto proponente ne da' immediata comunicazione con le forme e le modalita' di cui all'articolo 245, comma 2, con la descrizione delle misure di prevenzione e di messa in sicurezza di emergenza adottate;
+nel caso in cui non sia stata ancora realizzata la caratterizzazione dell'area oggetto dell'intervento ai sensi dell'articolo 242, il soggetto proponente accerta lo stato di potenziale contaminazione del sito mediante un Piano di indagini preliminari ((.)) Il Piano, comprensivo della lista degli analiti da ricercare, e' concordato con l'Agenzia di protezione ambientale territorialmente competente che si pronuncia entro e non oltre il termine di trenta giorni dalla richiesta del proponente, eventualmente stabilendo particolari prescrizioni in relazione alla specificita' del sito. In caso di mancata pronuncia nei termini da parte dell'Agenzia di protezione ambientale territorialmente competente, il Piano di indagini preliminari e' concordato con l'ISPRA che si pronuncia entro i quindici giorni successivi su segnalazione del proponente. Il proponente, trenta giorni prima dell'avvio delle attivita' d'indagine, trasmette agli enti interessati il piano con la data di inizio delle operazioni. Qualora l'indagine preliminare accerti l'avvenuto superamento delle CSC anche per un solo parametro, il soggetto proponente ne da' immediata comunicazione con le forme e le modalita' di cui all'articolo 245, comma 2, con la descrizione delle misure di prevenzione e di messa in sicurezza di emergenza adottate;
 
 b)
 
@@ -30,10 +28,8 @@ in presenza di attivita' di messa in sicurezza operativa gia' in essere, il prop
 
 c)
 
-le attivita' di scavo sono effettuate con le precauzioni necessarie a non aumentare i livelli di inquinamento delle matrici ambientali interessate e, in particolare, delle acque sotterranee. Le eventuali fonti attive di contaminazione, quali rifiuti o prodotto libero, rilevate nel corso delle attivita' di scavo, sono rimosse e gestite nel rispetto delle norme in materia di gestione rifiuti. I terreni e i materiali provenienti dallo scavo sono gestiti nel rispetto del decreto del Presidente della Repubblica 13 giugno 2017, n. 120.
+le attivita' di scavo sono effettuate con le precauzioni necessarie a non aumentare i livelli di inquinamento delle matrici ambientali interessate e, in particolare, delle acque sotterranee. Le eventuali fonti attive di contaminazione, quali rifiuti o prodotto libero, rilevate nel corso delle attivita' di scavo, sono rimosse e gestite nel rispetto delle norme in materia di ((gestione dei rifiuti)). I terreni e i materiali provenienti dallo scavo sono gestiti nel rispetto del decreto del Presidente della Repubblica 13 giugno 2017, n. 120.
 
 5.
 
 All'attuazione del presente articolo le amministrazioni interessate provvedono con le risorse umane, finanziarie e strumentali disponibili a legislazione vigente, senza nuovi o maggiori oneri a carico della finanza pubblica.
-
-))

@@ -10,13 +10,21 @@ La verifica di assoggettabilita' a VIA e la VIA vengono effettuate ai diversi li
 
 Sono sottoposti a VIA in sede statale i progetti di cui all'allegato II alla parte seconda del presente decreto. Sono sottoposti a verifica di assoggettabilita' a VIA in sede statale i progetti di cui all'allegato II-bis alla parte seconda del presente decreto.
 
-((2-bis. Entro trenta giorni dalla data di entrata in vigore della presente disposizione, il Presidente del Consiglio dei ministri, su proposta del Ministro dell'ambiente e della tutela del territorio e del mare, del Ministro dello sviluppo economico, del Ministro delle infrastrutture e dei trasporti e del Ministro per i beni e le attivita' culturali e per il turismo, previa intesa con la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e Bolzano, individua, con uno piu' decreti, successivamente aggiornati, ove necessario, con cadenza semestrale, le tipologie di progetti e le opere necessarie per l'attuazione del Piano Nazionale Integrato per l'Energia e il Clima (PNIEC), nonche' le aree non idonee alla realizzazione di tali progetti o opere, tenendo conto delle caratteristiche del territorio, sociali, industriali, urbanistiche, paesaggistiche e morfologiche, con particolare riferimento all'assetto idrogeologico e alle vigenti pianificazioni, da sottoporre a verifica di assoggettabilita' o a VIA in sede statale ai sensi del comma 2.))
+2-bis.
+
+Entro ((centoventi giorni)) dalla data di entrata in vigore della presente disposizione, il Presidente del Consiglio dei ministri, su proposta del Ministro dell'ambiente e della tutela del territorio e del mare, del Ministro dello sviluppo economico, del Ministro delle infrastrutture e dei trasporti e del Ministro per i beni e le attivita' culturali e per il turismo, previa intesa con la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e Bolzano, individua, con uno piu' decreti, successivamente aggiornati, ove necessario, con cadenza semestrale, le tipologie di progetti e le opere necessarie per l'attuazione del Piano Nazionale Integrato per l'Energia e il Clima (PNIEC), nonche' le aree non idonee alla realizzazione di tali progetti o opere, tenendo conto delle caratteristiche del territorio, sociali, industriali, urbanistiche, paesaggistiche e morfologiche ((e delle aree sia a terra che a mare caratterizzate dalla presenza di siti di interesse nazionale da bonificare ovvero limitrofe)), con particolare riferimento all'assetto idrogeologico e alle vigenti pianificazioni, da sottoporre a ((verifica di assoggettabilita' a VIA o a VIA)) in sede statale ai sensi del comma 2. ((134))
+
+((2-ter. L'individuazione delle aree di cui al comma 2-bis deve avvenire nel rispetto delle esigenze di mitigazione degli effetti dei cambiamenti climatici, nonche' delle esigenze di tutela del patrimonio culturale e del paesaggio, delle aree agricole e forestali, della qualita' dell'aria e dei corpi idrici e del suolo, tenuto conto dei suoli degradati le cui funzioni ecosistemiche risultano pregiudicate in modo irreversibile e definitivo.))
+
+((134))
+
+((2-quater. Per la realizzazione delle opere di cui al comma 2-bis occorre privilegiare, ove possibile, l'utilizzo di superfici di strutture edificate, comprese le piattaforme petrolifere in disuso))
 
 ((134))
 
 3.
 
-((Fatto salvo quanto previsto dal comma 2-bis, sono sottoposti a VIA)) in sede regionale, i progetti di cui all'allegato III alla parte seconda del presente decreto. Sono sottoposti a verifica di assoggettabilita' a VIA in sede regionale i progetti di cui all'allegato IV alla parte seconda del presente decreto. ((134))
+Fatto salvo quanto previsto dal comma 2-bis, sono sottoposti a VIA in sede regionale, i progetti di cui all'allegato III alla parte seconda del presente decreto. Sono sottoposti a verifica di assoggettabilita' a VIA in sede regionale i progetti di cui all'allegato IV alla parte seconda del presente decreto. (134)
 
 4.
 
@@ -28,9 +36,7 @@ In sede regionale, l'autorita' competente e' la pubblica amministrazione con com
 
 6.
 
-Qualora nei procedimenti di VIA o di verifica di assoggettabilita' a VIA l'autorita' competente coincida con l'autorita' proponente di un progetto, le autorita' medesime provvedono a separare in maniera appropriata, nell'ambito della propria organizzazione delle competenze amministrative, le funzioni confliggenti in relazione all'assolvimento dei compiti derivanti dal presente decreto. ((Le autorita' competenti evitano l'insorgenza di situazioni che diano origine a un conflitto di interessi e provvedono a segnalare ogni situazione di conflitto, anche potenziale, alle competenti autorita'.))
-
-((134))
+Qualora nei procedimenti di VIA o di verifica di assoggettabilita' a VIA l'autorita' competente coincida con l'autorita' proponente di un progetto, le autorita' medesime provvedono a separare in maniera appropriata, nell'ambito della propria organizzazione delle competenze amministrative, le funzioni confliggenti in relazione all'assolvimento dei compiti derivanti dal presente decreto. Le autorita' competenti evitano l'insorgenza di situazioni che diano origine a un conflitto di interessi e provvedono a segnalare ogni situazione di conflitto, anche potenziale, alle competenti autorita'. (134)
 
 7.
 
@@ -40,9 +46,9 @@ Qualora un progetto sia sottoposto a verifica di assoggettabilita' a VIA o a VIA
 
 Le Regioni e le Province autonome di Trento e di Bolzano disciplinano con proprie leggi o regolamenti l'organizzazione e le modalita' di esercizio delle funzioni amministrative ad esse attribuite in materia di VIA, nonche' l'eventuale conferimento di tali funzioni o di compiti specifici agli altri enti territoriali sub-regionali. La potesta' normativa di cui al presente comma e' esercitata in conformita' alla legislazione europea e nel rispetto di quanto previsto nel presente decreto, fatto salvo il potere di stabilire regole particolari ed ulteriori per la semplificazione dei procedimenti, per le modalita' della consultazione del pubblico e di tutti i soggetti pubblici potenzialmente interessati, per il coordinamento dei provvedimenti e delle autorizzazioni di competenza regionale e locale, nonche' per la destinazione alle finalita' di cui all'articolo 29, comma 8, dei proventi derivanti dall'applicazione delle sanzioni amministrative pecuniarie. In ogni caso non sono derogabili i termini procedimentali massimi di cui agli articoli 19 e 27-bis.
 
-((8-bis. Limitatamente agli interventi necessari per il superamento di sentenze di condanna della Corte di Giustizia dell'Unione Europea, in caso di inerzia regionale per i progetti sottoposti a verifica di assoggettabilita' a VIA o a VIA ai sensi del comma 3, lo Stato esercita i poteri sostitutivi di cui all'articolo 41 della legge 24 dicembre 2012 n. 234.))
+8-bis.
 
-((134))
+Limitatamente agli interventi necessari per il superamento di sentenze di condanna della Corte di Giustizia dell'Unione Europea, in caso di inerzia regionale per i progetti sottoposti a verifica di assoggettabilita' a VIA o a VIA ai sensi del comma 3, lo Stato esercita i poteri sostitutivi di cui all'articolo 41 della legge 24 dicembre 2012 n. 234. (134)
 
 9.
 
@@ -86,4 +92,4 @@ Ha inoltre disposto (con l'art. 23, comma 2) che "I procedimenti di verifica di 
 
 AGGIORNAMENTO (134)
 
-Il D.L. 16 luglio 2020, n. 76 ha disposto (con l'art. 50, comma 3) che le presenti modifiche si applicano alle istanze presentate a partire dal trentesimo giorno successivo alla data di entrata in vigore della legge di conversione del medesimo D.L.
+Il D.L. 16 luglio 2020, n. 76, convertito con modificazioni dalla L. 11 settembre 2020, n. 120, ha disposto (con l'art. 50, comma 3) che le presenti modifiche si applicano alle istanze presentate a partire dal trentesimo giorno successivo alla data di entrata in vigore della legge di conversione del medesimo D.L.

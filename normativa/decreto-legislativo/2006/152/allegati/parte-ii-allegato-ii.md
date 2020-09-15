@@ -132,7 +132,7 @@ sostanze radioattive. (112)
 
 8) Stoccaggio:
 
-((di petrolio, prodotti chimici, prodotti petroliferi e prodotti petrolchimici con capacita' complessiva superiore a 200.000 tonnellate)); ((134))
+((di petrolio con capacita' complessiva superiore a 40.000 m³; di prodotti chimici, prodotti petroliferi e prodotti petrolchimici con capacita' complessiva superiore a 200.000 tonnellate)); ((134))
 
 superficiale di gas naturali con una capacita' complessiva superiore a 40.000 m3 ;
 
@@ -178,11 +178,7 @@ esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezz
 
 16) Opere ed interventi relativi a trasferimenti d'acqua che prevedano o possano prevedere trasferimento d'acqua tra regioni diverse e cio' travalichi i comprensori di riferimento dei bacini idrografici istituiti a norma della legge 18 maggio 1989, n. 183.
 
-17) Stoccaggio di gas combustibile in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi, nonche' siti per lo stoccaggio geologico del biossido di carbonio di cui all'articolo 3, comma 1, lettera c), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio.
-
-17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato e nell'allegato III al presente decreto o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di
-
-tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio; (112)
+17) Stoccaggio di gas combustibile in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi, nonche' siti per lo stoccaggio geologico del biossido di carbonio di cui all'articolo 3, comma 1, lettera c), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio. 17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato e nell'allegato III al presente decreto o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio; (112)
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 
@@ -216,4 +212,4 @@ Ha inoltre disposto (con l'art. 23, comma 2) che "I procedimenti di verifica di 
 
 AGGIORNAMENTO (134)
 
-Il D.L. 16 luglio 2020, n. 76 ha disposto (con l'art. 50, comma 3) che la presente modifica si applica alle istanze presentate a partire dal trentesimo giorno successivo alla data di entrata in vigore della legge di conversione del medesimo D.L.
+Il D.L. 16 luglio 2020, n. 76, convertito con modificazioni dalla L. 11 settembre 2020, n. 120, ha disposto (con l'art. 50, comma 3) che la presente modifica si applica alle istanze presentate a partire dal trentesimo giorno successivo alla data di entrata in vigore della legge di conversione del medesimo D.L.

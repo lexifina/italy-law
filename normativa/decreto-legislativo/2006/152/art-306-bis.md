@@ -1,12 +1,10 @@
 Art. 306-bis.
 
-(( (Determinazione delle misure per il risarcimento del danno ambientale e il ripristino ambientale dei siti di interesse nazionale). ))
-
-((
+(Determinazione delle misure per il risarcimento del danno ambientale e il ripristino ambientale dei siti di interesse nazionale)
 
 1.
 
-Nel rispetto dei criteri di cui al comma 2 e tenuto conto del quadro comune da rispettare di cui all'allegato 3 alla presente parte sesta, il soggetto nei cui confronti il Ministero dell'ambiente e della tutela del territorio e del mare ha avviato le procedure di bonifica e di riparazione del danno ambientale di siti inquinati di interesse nazionale ai sensi dell'articolo 18 della legge 8 luglio 1986, n. 349, dell'articolo 17 del decreto legislativo 5 febbraio 1997, n. 22, nonche' ai sensi del titolo V della parte quarta e della parte sesta del presente decreto, ovvero ha intrapreso la relativa azione giudiziaria, puo' formulare una proposta transattiva.
+((Salvo che la transazione avvenga in sede giudiziale a norma dell'articolo 185 del codice di procedura civile,)) Nel rispetto dei criteri di cui al comma 2 e tenuto conto del quadro comune da rispettare di cui all'allegato 3 alla presente parte sesta, il soggetto nei cui confronti il Ministero dell'ambiente e della tutela del territorio e del mare ha avviato le procedure di bonifica e di riparazione del danno ambientale di siti inquinati di interesse nazionale ai sensi dell'articolo 18 della legge 8 luglio 1986, n. 349, dell'articolo 17 del decreto legislativo 5 febbraio 1997, n. 22, nonche' ai sensi del titolo V della parte quarta e della parte sesta del presente decreto, ovvero ha intrapreso la relativa azione giudiziaria, puo' formulare una proposta transattiva ((in sede amministrativa)).
 
 2.
 
@@ -64,4 +62,6 @@ Sulla base della deliberazione della conferenza accettata dall'interessato, il M
 
 Acquisito il parere di cui al comma 6, lo schema di transazione, sottoscritto per accettazione dal proponente, e' adottato con decreto del Ministro dell'ambiente e della tutela del territorio e del mare e sottoposto al controllo preventivo di legittimita' della Corte dei conti ai sensi dell'articolo 3, comma 1, della legge 14 gennaio 1994, n. 20.
 
-8. Nel caso di inadempimento, anche parziale, da parte dei soggetti privati, delle obbligazioni dagli stessi assunte in sede di transazione nei confronti del Ministero dell'ambiente e della tutela del territorio e del mare, quest'ultimo, previa diffida ad adempiere nel termine di trenta giorni e previa escussione delle garanzie finanziarie prestate, puo' dichiarare risolto il contratto di transazione. In tal caso, le somme eventualmente gia' corrisposte dai contraenti sono trattenute dal Ministero in acconto dei maggiori importi definitivamente dovuti per i titoli di cui al comma 1))
+8.
+
+Nel caso di inadempimento, anche parziale, da parte dei soggetti privati, delle obbligazioni dagli stessi assunte in sede di transazione nei confronti del Ministero dell'ambiente e della tutela del territorio e del mare, quest'ultimo, previa diffida ad adempiere nel termine di trenta giorni e previa escussione delle garanzie finanziarie prestate, puo' dichiarare risolto il contratto di transazione. In tal caso, le somme eventualmente gia' corrisposte dai contraenti sono trattenute dal Ministero in acconto dei maggiori importi definitivamente dovuti per i titoli di cui al comma 1.
