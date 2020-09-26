@@ -1,34 +1,74 @@
 Articolo 188-bis
 
-(Controllo della tracciabilita' dei rifiuti)
+(( (Sistema di tracciabilita' dei rifiuti). ))
+
+((
 
 1.
 
-In attuazione di quanto stabilito all'articolo 177, comma 4, la tracciabilita' dei rifiuti deve essere garantita dalla loro produzione sino alla loro destinazione finale.
+Il sistema di tracciabilita' dei rifiuti si compone delle procedure e degli strumenti di tracciabilita' dei rifiuti integrati nel Registro elettronico nazionale per la tracciabilita' dei rifiuti istituito ai sensi dell'articolo 6 del decreto-legge 14 dicembre 2018, n. 135, convertito, con modificazioni, dalla legge 11 febbraio 2019, n. 12, e gestito con il supporto tecnico operativo dell'Albo nazionale dei gestori di cui all'articolo 212. Per consentire la lettura integrata dei dati, gli adempimenti relativi alle modalita' di compilazione e tenuta del registro di carico e scarico e del formulario identificativo di trasporto dei rifiuti, di cui agli articoli 190 e 193, sono effettuati secondo le modalita' dettate con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, adottati ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, di concerto con il Ministro dell'economia e delle finanze, sentiti il Ministro dello sviluppo economico, il Ministro della pubblica amministrazione, il Ministro delle infrastrutture e dei trasporti nonche', per gli aspetti di competenza, il Ministro delle politiche agricole alimentari e forestali.
 
 2.
 
-A tale fine, la gestione dei rifiuti deve avvenire:
-
-a)
-
-nel rispetto degli obblighi istituiti attraverso il sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui all'articolo 14-bis del decreto-legge 1° luglio 2009, n.78, convertito, con modificazioni, dalla legge 3 agosto 2009, n. 102, e al decreto del Ministro dell'ambiente e della tutela del territorio e del mare in data 17 dicembre 2009; oppure
-
-b)
-
-nel rispetto degli obblighi relativi alla tenuta dei registri di carico e scarico nonche' del formulario di identificazione di cui agli articoli 190 e 193.
+In relazione alle esigenze organizzative e operative delle Forze armate, delle Forze di polizia e del Corpo nazionale dei vigili del fuoco, connesse rispettivamente alla difesa e alla sicurezza militare dello Stato, alla tutela dell'ordine e della sicurezza pubblica, al soccorso pubblico e alla difesa civile, le procedure e le modalita' con le quali il sistema di tracciabilita' dei rifiuti si applica alle corrispondenti Amministrazioni centrali sono individuate con decreto del Ministro dell'ambiente e della tutela del territorio e del mare e del Ministro dell'economia e delle finanze e, per quanto di competenza, del Ministro della difesa e del Ministro dell'interno, sentita la Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province autonome di Trento e Bolzano di cui al decreto legislativo 28 agosto 1997, n. 281, da adottare ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400.
 
 3.
 
-Il soggetto che aderisce al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui al comma 2, lett. a), non e' tenuto ad adempiere agli obblighi relativi alla tenuta dei registri di carico e scarico di cui all'articolo 190, nonche' dei formulari di identificazione dei rifiuti di cui all'articolo 193.
+Il Registro elettronico nazionale per la tracciabilita' dei rifiuti, collocato presso la competente struttura organizzativa del Ministero dell'ambiente e della tutela del territorio e del mare, e' articolato in:
 
-Durante il trasporto effettuato da enti o imprese i rifiuti sono accompagnati dalla copia cartacea della scheda di movimentazione del sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui al comma 2, lett. a). Il registro cronologico e le schede di movimentazione del predetto sistema di controllo della tracciabilita' dei rifiuti (SISTRI) sono resi disponibili all'autorita' di controllo in qualsiasi momento ne faccia richiesta e sono conservate in formato elettronico da parte del soggetto obbligato per almeno tre anni dalla rispettiva data di registrazione o di movimentazione dei rifiuti, ad eccezione dei quelli relativi alle operazioni di smaltimento dei rifiuti in discarica, che devono essere conservati a tempo indeterminato ed al termine dell'attivita' devono essere consegnati all'autorita' che ha rilasciato l'autorizzazione. Per gli impianti di discarica, fermo restando quanto disposto dal decreto legislativo 13 gennaio 2003, n. 36, il registro cronologico deve essere conservato fino al termine della fase di gestione post operativa della discarica.
+a)
+
+una sezione Anagrafica, comprensiva dei dati dei soggetti iscritti e delle informazioni relative alle specifiche autorizzazioni rilasciate agli stessi per l'esercizio di attivita' inerenti alla gestione dei rifiuti;
+
+b)
+
+una sezione Tracciabilita', comprensiva dei dati ambientali relativi agli adempimenti di cui agli articoli 190 e 193 e dei dati afferenti ai percorsi dei mezzi di trasporto nei casi stabiliti dal decreto di cui al comma 1.
 
 4.
 
-Il soggetto che non aderisce al sistema di controllo della tracciabilita' dei rifiuti (SISTRI) di cui al comma 2, lett. a), deve adempiere agli obblighi relativi alla tenuta dei registri di carico e scarico di cui all'articolo 190, nonche' dei formulari di identificazione dei rifiuti nella misura stabilita dall'articolo 193.
+I decreti di cui ai commi 1 e 2 disciplinano anche l'organizzazione ed il funzionamento del sistema di tracciabilita' di cui al presente articolo, consentendo il colloquio con i sistemi gestionali degli utenti, pubblici e privati, attraverso apposite interfacce, favorendo la semplificazione amministrativa, garantendo un periodo preliminare di sperimentazione e la sostenibilita' dei costi a carico degli aderenti al sistema, disponendo in particolare:
 
-((4-bis. Con decreto del Ministro dell'ambiente e della tutela del territorio e del mare si procede periodicamente, sulla base dell'evoluzione tecnologica e comunque nel rispetto della disciplina comunitaria, alla semplificazione e all'ottimizzazione del sistema di controllo della tracciabilita' dei rifiuti, anche alla luce delle proposte delle associazioni rappresentative degli utenti, ovvero delle risultanze delle rilevazioni di soddisfazione dell'utenza; le semplificazioni e l'ottimizzazione sono adottate previa verifica tecnica e della congruita' dei relativi costi da parte dell'Agenzia per l'Italia Digitale. Le semplificazioni e l'ottimizzazione sono finalizzate ad assicurare un'efficace tracciabilita' dei rifiuti e a ridurre i costi di esercizio del sistema, laddove cio' non intralci la corretta tracciabilita' dei rifiuti ne' comporti un aumento di rischio ambientale o sanitario, anche mediante integrazioni con altri sistemi che trattano dati di logistica e mobilita' delle merci e delle persone ed innovazioni di processo che consentano la delega della gestione operativa alle associazioni di utenti, debitamente accreditate dal Ministero dell'ambiente e della tutela del territorio e del mare sulla base dei requisiti tecnologici ed organizzativi individuati con il decreto di cui al presente comma, e ad assicurare la modifica, la sostituzione o l'evoluzione degli apparati tecnologici, anche con riferimento ai dispositivi periferici per la misura e certificazione dei dati. Al fine della riduzione dei costi e del miglioramento dei processi produttivi degli utenti, il concessionario del sistema informativo, o altro soggetto subentrante, puo' essere autorizzato dal Ministero dell'ambiente e della tutela del territorio e del mare, previo parere del Garante per la privacy, a rendere disponibile l'informazione territoriale, nell'ambito della integrazione dei sistemi informativi pubblici, a favore di altri enti pubblici o societa' interamente a capitale pubblico, opportunamente elaborata in conformita' alle regole tecniche recate dai regolamenti attuativi della direttiva 2007/2/CE del Parlamento europeo e del Consiglio, anche al fine di fornire servizi aggiuntivi agli utenti, senza nuovi o maggiori oneri per gli stessi. Sono comunque assicurate la sicurezza e l'integrita' dei dati di tracciabilita'. Con il decreto di cui al presente comma sono, altresi', rideterminati i contributi da porre a carico degli utenti in relazione alla riduzione dei costi conseguita, con decorrenza dall'esercizio fiscale successivo a quello di emanazione del decreto, o determinate le remunerazioni dei fornitori delle singole componenti dei servizi))
+a)
+
+i modelli ed i formati relativi al registro di carico e scarico dei rifiuti ed al formulario di identificazione di cui agli articoli 190 e 193 con l'indicazione altresi' delle modalita' di compilazione, vidimazione e tenuta in formato digitale degli stessi;
+
+b)
+
+le modalita' di iscrizione al Registro elettronico nazionale, e relativi adempimenti, da parte dei soggetti obbligati ovvero di coloro che intendano volontariamente aderirvi, ai sensi del comma 3, dell'articolo 6 del decreto-legge 14 dicembre 2018, n. 135, con la previsione di criteri di gradualita' per la progressiva partecipazione degli operatori;
+
+c)
+
+il funzionamento del Registro elettronico nazionale, ivi incluse le modalita' di trasmissione dei dati relativi ai documenti di cui alla lettera a), nonche' dei dati relativi ai percorsi dei mezzi di trasporto;
+
+d)
+
+le modalita' per la condivisione dei dati del Registro elettronico con l'Istituto superiore per la ricerca ambientale (ISPRA) al fine del loro inserimento nel Catasto di cui all'articolo 189;
+
+e)
+
+le modalita' di interoperabilita' per l'acquisizione della documentazione di cui al regolamento (CE) n. 1013/2006, nonche' le modalita' di coordinamento tra le comunicazioni di cui alla legge 25 gennaio 1994, n. 70 e gli adempimenti trasmessi al Registro elettronico nazionale;
+
+f)
+
+le modalita' di svolgimento delle funzioni da parte dell'Albo nazionale indicate al comma 1;
+
+g)
+
+le modalita' di accesso ai dati del Registro elettronico nazionale da parte degli organi di controllo;
+
+h)
+
+le modalita' per la verifica e l'invio della comunicazione dell'avvenuto recupero o smaltimento dei rifiuti, di cui all'articolo 188, comma 5, nonche' le responsabilita' da attribuire all'intermediario.
+
+5.
+
+Gli adempimenti relativi agli articoli 190 e 193 sono effettuati digitalmente da parte dei soggetti obbligati ovvero di coloro che intendano volontariamente aderirvi ai sensi del comma 3 dell'articolo 6 del decreto-legge 14 dicembre 2018, n. 135; negli altri casi i suddetti adempimenti possono essere assolti mediante il formato cartaceo. In entrambi i casi la modulistica e' scaricabile direttamente dal Registro elettronico nazionale.
+
+6.
+
+Al fine di garantire tempestivi adeguamenti dei modelli di cui alla lettera a) del comma 2, in caso di intervenute novita' tecniche o operative, gli aggiornamenti sono adottati con decreto del Ministro dell'ambiente e della tutela del territorio e del mare, di natura non regolamentare, sentiti i Ministri indicati al comma 1 e sentita la Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province autonome di Trento e Bolzano.
+
+7. Fino all'entrata in vigore del decreto previsto al comma 1 continuano ad applicarsi i decreti del Ministro dell'ambiente 1° aprile 1998, n. 145 e 1° aprile 1998, n. 148, recanti i modelli di registro di carico e scarico e di formulario di identificazione del rifiuto.))
 
 -------------
 

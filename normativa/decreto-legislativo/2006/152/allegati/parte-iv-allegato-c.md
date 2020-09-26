@@ -6,11 +6,11 @@ R1 Utilizzazione principalmente come combustibile o come altro mezzo per produrr
 
 R2 Rigenerazione/recupero di solventi
 
-R3 Riciclaggio/recupero delle sostanze organiche non utilizzate come solventi (comprese le operazioni di compostaggio e altre trasformazioni biologiche)5
+(( R3 - Riciclaggio/recupero delle sostanze organiche non utilizzate come solventi (comprese le operazioni di compostaggio e altre trasformazioni biologiche (**);
 
-R4 Riciclaggio /recupero dei metalli e dei composti metallici
+R4 - Riciclaggio /recupero dei metalli e dei composti metallici (***);
 
-R5 Riciclaggio/recupero di altre sostanze inorganiche6
+R5 - Riciclaggio/recupero di altre sostanze inorganiche (****) ))
 
 R6 Rigenerazione degli acidi o delle basi
 
@@ -30,7 +30,13 @@ R13 Messa in riserva di rifiuti per sottoporli a una delle operazioni indicate n
 
 -----
 
-(((4) Gli impianti di incenerimento dei rifiuti solidi urbani sono
+(( (**) Sono compresi la preparazione per il riutilizzo, la gassificazione e la pirolisi che utilizzano i componenti come sostanze chimiche e il recupero di materia organica sotto forma di riempimento.
+
+(***) E' compresa la preparazione per il riutilizzo.
+
+(****) Sono compresi la preparazione per il riutilizzo, il riciclaggio di materiali da costruzione inorganici, il recupero di sostanze inorganiche sotto forma di riempimento e la pulizia del suolo risultante in un recupero del suolo. ))
+
+(4) Gli impianti di incenerimento dei rifiuti solidi urbani sono
 
 compresi solo se la loro efficienza energetica e' uguale o superiore a:
 
@@ -92,12 +98,6 @@ Essendo Tm la temperatura media giornaliera, calcolata come (Tmin + Tmax)/2, del
 
 I valori di temperatura sono quelli ufficiali dell'aeronautica militare della stazione meteorologica piu' rappresentativa in termini di prossimita' e quota del sito dell'impianto di incenerimento. Se nessuna stazione dell'aeronautica militare e' rappresentativa del sito dell'impianto di incenerimento o non presenta una sufficiente disponibilita' di dati e' possibile fare riferimento a dati di temperatura acquisiti da altre istituzioni del territorio, quali ad esempio le ARPA regionali o altre reti locali.
 
-La formula si applica conformemente al documento di riferimento sulle migliori tecniche disponibili per l'incenerimento dei rifiuti.))
+La formula si applica conformemente al documento di riferimento sulle migliori tecniche disponibili per l'incenerimento dei rifiuti. 7 In mancanza di un altro codice R appropriato, puo' comprendere le
 
-5 Sono comprese la gassificazione e la pirolisi che utilizzano i
-
-componenti come sostanze chimiche.
-
-6 E' compresa la pulizia risultante in un recupero del suolo e il riciclaggio dei materiali da costruzione inorganici.
-
-6 E' compresa la pulizia risultante in un recupero del suolo e il riciclaggio dei materiali da costruzione inorganici.7 In mancanza di un altro codice R appropriato, puo' comprendere le operazioni preliminari precedenti al recupero, incluso il pretrattamento come, tra l'altro, la cernita, la frammentazione, la compattazione, la pellettizzazione, l'essiccazione, la triturazione, il condizionamento, il ricondizionamento, la separazione, il raggruppamento prima di una delle operazioni indicate da R 1 a R 11.
+operazioni preliminari precedenti al recupero, incluso il pretrattamento come, tra l'altro, la cernita, la frammentazione, la compattazione, la pellettizzazione, l'essiccazione, la triturazione, il condizionamento, il ricondizionamento, la separazione, il raggruppamento prima di una delle operazioni indicate da R 1 a R 11.

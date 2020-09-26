@@ -1,72 +1,64 @@
-ALLEGATO D
+((Allegato D - Elenco dei rifiuti.
 
-Elenco dei rifiuti istituito dalla Decisione della Commissione
+Classificazione dei rifiuti.
 
-2000/532/CE del 3 maggio 2000.
+Definizioni.
 
-Classificazione dei rifiuti:
+Ai fini del presente allegato, si intende per:
 
-((1. La classificazione dei rifiuti e' effettuata dal produttore assegnando ad essi il competente codice CER ed applicando le disposizioni contenute nella decisione 2014/955/UE e nel regolamento (UE) n. 1357/2014 della Commissione, del 18 dicembre 2014, nonche' nel regolamento (UE) 2017/997 del Consiglio, dell'8 giugno 2017)).
+1. «sostanza pericolosa», una sostanza classificata come pericolosa in quanto conforme ai criteri di cui alle parti da 2 a 5 dell'allegato I del regolamento (CE) n. 1272/2008;
 
-Introduzione
+2. «metallo pesante», qualunque composto di antimonio, arsenico, cadmio, cromo (VI), rame, piombo, mercurio, nichel, selenio, tellurio, tallio e stagno, anche quando tali metalli appaiono in forme metalliche nella misura in cui questi sono classificate come pericolose;
 
-Il presente elenco armonizzato di rifiuti verra' rivisto periodicamente, sulla base delle nuove conoscenze ed in particolare di quelle prodotte dall'attivita' di ricerca, e se necessario modificato in conformita' dell'articolo 39 della direttiva 2008/98/CE. L'inclusione di una sostanza o di un oggetto nell'elenco non significa che esso sia un rifiuto in tutti i casi. Una sostanza o un oggetto e' considerato un rifiuto solo se rientra nella definizione di cui all'articolo 3, punto 1 della direttiva 2008/98/CE.
+3. «policlorodifenili e policlorotrifenili» (PCB), i PCB, conformemente alla definizione di cui all'articolo 2, lettera a), della direttiva 96/59/CE del Consiglio;
 
-1. Ai rifiuti inclusi nell'elenco si applicano le disposizioni di cui alla direttiva 2008/98/CE, a condizione che non trovino applicazione le disposizioni di cui agli articoli 2, 5 e 7 della direttiva 2008/98/CE.
+4. «metalli di transizione», uno dei metalli seguenti: qualsiasi composto di scandio vanadio, manganese, cobalto, rame, ittrio, niobio, afnio, tungsteno, titanio, cromo, ferro, nichel, zinco, zirconio, molibdeno e tantalio, anche quando tali metalli appaiono in forme metalliche, nella misura in cui questi sono classificati come pericolosi;
 
-2. I diversi tipi di rifiuto inclusi nell'elenco sono definiti specificatamente mediante un codice a sei cifre per ogni singolo rifiuto e i corrispondenti codici a quattro e a due cifre per i rispettivi capitoli. Di conseguenza, per identificare un rifiuto nell'elenco occorre procedere come segue:
+5. «stabilizzazione», i processi che modificano la pericolosita' dei componenti dei rifiuti e trasformano i rifiuti pericolosi in rifiuti non pericolosi;
 
-3. Identificare la fonte che genera il rifiuto consultando i titoli dei capitoli da 01 a 12 o da 17 a 20 per risalire al codice a sei cifre riferito al rifiuto in questione, ad eccezione dei codici dei suddetti capitoli che terminano con le cifre 99. E' possibile che un determinato impianto o stabilimento debba classificare le proprie attivita' riferendosi a capitoli diversi. Per esempio un fabbricante di automobili puo' reperire i rifiuti che produce sia nel capitolo 12 (rifiuti dalla lavorazione e dal trattamento superficiale di metalli), che nel capitolo 11 (rifiuti inorganici contenenti metalli provenienti da trattamento e ricopertura di metalli) o ancora nel capitolo 08 (rifiuti da uso di rivestimenti), in funzione delle varie fasi della produzione. Nota: I rifiuti di imballaggio oggetto di raccolta differenziata (comprese combinazioni di diversi materiali di imballaggio) vanno classificati alla voce 15 01 e non alla voce 20 01.
+6. «solidificazione», processi che influiscono esclusivamente sullo stato fisico dei rifiuti per mezzo di appositi additivi, senza modificare le proprieta' chimiche dei rifiuti stessi;
 
-3.1 Se nessuno dei codici dei capitoli da 01 a 12 o da 17 a 20 si presta per la classificazione di un determinato rifiuto, occorre esaminare i capitoli 13, 14 e 15 per identificare il codice corretto.
+7. «rifiuto parzialmente stabilizzato», un rifiuto che contiene, dopo il processo di stabilizzazione, componenti pericolosi, che non sono stati completamente trasformati in componenti non pericolosi e che potrebbero essere rilasciati nell'ambiente nel breve, medio o lungo periodo.
 
-3.2. Se nessuno di questi codici risulta adeguato, occorre definire il rifiuto utilizzando i codici di cui al capitolo 16.
+Valutazione e classificazione.
 
-3.3. Se un determinato rifiuto non e' classificabile neppure mediante i codici del capitolo 16, occorre utilizzare il codice 99 (rifiuti non altrimenti specificati) preceduto dalle cifre del capitolo che corrisponde all'attivita' identificata al punto 3.1.
+1. Valutazione delle caratteristiche di pericolo dei rifiuti.
 
-3.4. I rifiuti contrassegnati nell'elenco con un asterisco "*" sono rifiuti pericolosi ai sensi della direttiva 2008/98/CE e ad essi si applicano le disposizioni della medesima direttiva, a condizione che non trovi applicazione l'articolo 20. Si ritiene che tali rifiuti presentino una o piu' caratteristiche indicate nell'Allegato III della direttiva 2008/98/CE e, in riferimento ai codici da H3 a H8, H10 e H11 del medesimo allegato, una o piu' delle seguenti caratteristiche:
+Nel valutare le caratteristiche di pericolo dei rifiuti, si applicano i criteri di cui all'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006. Per le caratteristiche di pericolo HP 4, HP 6 e HP 8, ai fini della valutazione si applicano i valori soglia per le singole sostanze come indicato nell'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006. Quando una sostanza e' presente nei rifiuti in quantita' inferiori al suo valore soglia, non viene presa in considerazione per il calcolo del valore limite di concentrazione. Laddove una caratteristica di pericolo di un rifiuto e' stata valutata sia mediante una prova che utilizzando le concentrazioni di sostanze pericolose come indicato nell'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006, prevalgono i risultati della prova.
 
-- punto di infiammabilita' < o = 55 °C,
+2. Classificazione di un rifiuto come pericoloso.
 
-- una o piu' sostanze classificate come molto tossiche in concentrazione totale > o = 0,1%,
+I rifiuti contrassegnati da un asterisco (*) nell'elenco di rifiuti sono considerati rifiuti pericolosi a meno che non si applichino le esclusioni di cui all'articolo 20 della direttiva 2008/98/CE.
 
-- una o piu' sostanze classificate come tossiche in concentrazione totale > o = 3%,
+Ai rifiuti cui potrebbero essere assegnati codici di rifiuti pericolosi e non pericolosi, si applicano le seguenti disposizioni: l'iscrizione di una voce nell'elenco armonizzato di rifiuti contrassegnata come pericolosa, con un riferimento specifico o generico a «sostanze pericolose», e' opportuna solo quando questo rifiuto contiene sostanze pericolose pertinenti che determinano nel rifiuto una o piu' delle caratteristiche di pericolo da HP 1 a HP 8 e/o da HP 10 a HP 15 di cui all'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006. La valutazione della caratteristica di pericolo HP 9 «infettivo» e' effettuata conformemente al decreto del Presidente della Repubblica 15 luglio 2003, n. 254;
 
-- una o piu' sostanze classificate come nocive in concentrazione totale > o = 25%,
+una caratteristica di pericolo puo' essere valutata utilizzando la concentrazione di sostanze nei rifiuti, come specificato nell'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006 o, se non diversamente specificato nel regolamento (CE) n. 1272/2008, eseguendo una prova conformemente al regolamento (CE) n. 440/2008 o altri metodi di prova e linee guida riconosciuti a livello internazionale, tenendo conto dell'articolo 7 del regolamento (CE) n. 1272/2008 per quanto riguarda la sperimentazione animale e umana;
 
-- una o piu' sostanze corrosive classificate come R35 in concentrazione totale > o = 1%,
+i rifiuti contenenti dibenzo-p-diossine e i dibenzofurani policlorurati (PCDD/PCDF), DDT (1,1,1-tricloro-2,2-bis (4- clorofenil) etano), clordano, esaclorocicloesani (compreso il lindano), dieldrin, endrin, eptacloro, esaclorobenzene, clordecone, aldrin, pentaclorobenzene, mirex, toxafene esabromobifenile e/o PCB in quantita' superiori ai limiti di concentrazione di cui all'allegato IV del regolamento (CE) n. 850/2004 del Parlamento europeo e del Consiglio (1) devono essere classificati come pericolosi;
 
-- una o piu' sostanze corrosive classificate come R34 in concentrazione totale > o = 5%,
+i limiti di concentrazione di cui all'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006 non sono applicabili alle leghe di metalli puri in forma massiva (non contaminati da sostanze pericolose). I residui di leghe che sono considerati rifiuti pericolosi sono specificamente menzionati nel presente elenco e contrassegnati con un asterisco (*);
 
-- una o piu' sostanze irritanti classificate come R41 in concentrazione totale > o = 10%,
+se del caso, al momento di stabilire le caratteristiche di pericolo dei rifiuti si possono prendere in considerazione le seguenti note contenute nell'allegato VI del regolamento (CE) n. 1272/2008:
 
-- una o piu' sostanze irritanti classificate come R36, R37 e R38 in concentrazione totale > o = 20%,
+1.1.3.1. Note relative all'identificazione, alla classificazione e all'etichettatura delle sostanze: note B, D, F, J, L, M, P, Q, R, e U;
 
-- una sostanza riconosciuta come cancerogena (categorie 1 o 2) in concentrazione > o = 0,1%,
+1.1.3.2. Note relative alla classificazione e all'etichettatura delle miscele: note 1, 2, 3 e 5;
 
-- una sostanza riconosciuta come cancerogena (categoria 3) in concentrazione > o = 1%,
+dopo la valutazione delle caratteristiche di pericolo di un tipo di rifiuti in base a questo metodo, si assegnera' l'adeguata voce di pericolosita' o non pericolosita' dall'elenco dei rifiuti. Tutte le altre voci dell'elenco armonizzato di rifiuti sono considerate rifiuti non pericolosi.
 
-- una sostanza riconosciuta come tossica per il ciclo riproduttivo (categorie 1 o 2) classificata come R60 o R61 in concentrazione > o =
+Elenco dei rifiuti.
 
-0,5%,
+I diversi tipi di rifiuti inclusi nell'elenco sono definiti specificatamente mediante il codice a sei cifre per ogni singolo rifiuto e i corrispondenti codici a quattro e a due cifre per i rispettivi capitoli. Di conseguenza, per identificare un rifiuto nell'elenco occorre procedere come segue:
 
-- una sostanza riconosciuta come tossica per il ciclo riproduttivo (categoria 3) classificata come R62 o R63 in concentrazione > o = 5%,
+identificare la fonte che genera il rifiuto consultando i capitoli da 01 a 12 o da 17 a 20 per risalire al codice a sei cifre riferito al rifiuto in questione, ad eccezione dei codici dei suddetti capitoli che terminano con le cifre 99. Occorre rilevare che e' possibile che un determinato impianto o stabilimento debba classificare le proprie attivita' in capitoli diversi. Per esempio, un costruttore di automobili puo' reperire i rifiuti che produce sia nel capitolo 12 (rifiuti dalla lavorazione e dal trattamento superficiale di metalli), che nel capitolo 11 (rifiuti inorganici contenenti metalli provenienti da trattamento e rivestimento di metalli) o ancora nel capitolo 08 (rifiuti da uso di rivestimenti), in funzione delle varie fasi della produzione;
 
-- una sostanza mutagena della categoria 1 o 2 classificata come R46 in concentrazione > o = 0,1%,
+se nessuno dei codici dei capitoli da 01 a 12 o da 17 a 20 si presta per la classificazione di un determinato rifiuto, occorre esaminare i capitoli 13, 14 e 15 per identificare il codice corretto;
 
-- una sostanza mutagena della categoria 3 classificata come R40 in concentrazione > o = 1%;
+se nessuno di questi codici risulta adeguato, occorre definire il rifiuto utilizzando i codici di cui al capitolo 16;
 
-Ai fini del presente Allegato per "sostanza pericolosa" si intende qualsiasi sostanza che e' o sara' classificata come pericolosa ai sensi della direttiva 67/548/CEE e successive modifiche; per "metallo pesante" si intende qualunque composto di antimonio, arsenico, cadmio, cromo (VI), rame, piombo, mercurio, nichel, selenio, tellurio, tallio e stagno, anche quando tali metalli appaiono in forme metalliche classificate come pericolose.
+se un determinato rifiuto non e' classificabile neppure mediante i codici del capitolo 16, occorre utilizzare il codice 99 (rifiuti non specificati altrimenti) preceduto dalle cifre del capitolo che corrisponde all'attivita' identificata nella prima fase.
 
-5. Se un rifiuto e' identificato come pericoloso mediante riferimento specifico o generico a sostanze pericolose, esso e' classificato come pericoloso solo se le sostanze raggiungono determinate concentrazioni (ad esempio, percentuale in peso), tali da conferire al rifiuto in questione una o piu' delle proprieta' di cui all'allegato I. Per le caratteristiche da H3 a H8, H10 e H11, di cui all'allegato I, si applica quanto previsto al punto 3.4 del presente allegato. Per le caratteristiche H1, H2, H9, H12, H13 e H14, di cui all'allegato I, la decisione 2000/532/CE non prevede al momento alcuna specifica. Nelle more dell'adozione, da parte del Ministero dell'ambiente e della tutela del territorio e del mare, di uno specifico decreto che stabilisca la procedura tecnica per l'attribuzione della caratteristica H14, sentito il parere dell'ISPRA, tale caratteristica viene attribuita ai rifiuti secondo le modalita' dell'accordo ADR per la classe 9 - M6 e M7.
-
-6. Uno Stato membro puo' considerare come pericolosi i rifiuti che, pur non figurando come tali nell'elenco dei rifiuti, presentano una o piu' caratteristiche fra quelle elencate nell'allegato III. Lo Stato membro notifica senza indugio tali casi alla Commissione. Esso li iscrive nella relazione di cui all'articolo 37, paragrafo 1, fornendole tutte le informazioni pertinenti. Alla luce delle notifiche ricevute, l'elenco e' riesaminato per deciderne l'eventuale adeguamento.
-
-7. Uno Stato membro puo' considerare come non pericoloso uno specifico rifiuto che nell'elenco e' indicato come pericoloso se dispone di prove che dimostrano che esso non possiede nessuna delle caratteristiche elencate nell'allegato III. Lo Stato membro notifica senza indugio tali casi alla Commissione fornendole tutte le prove necessarie. Alla luce delle notifiche ricevute, l'elenco e' riesaminato per deciderne l'eventuale adeguamento.
-
-8. Come dichiarato in uno dei considerando della direttiva 99/45/CE, occorre riconoscere che le caratteristiche delle leghe sono tali che la determinazione precisa delle loro proprieta' mediante i metodi convenzionali attualmente disponibili puo' risultare impossibile: le disposizioni di cui al punto 3.4 non trovano dunque applicazione per le leghe di metalli puri (ovvero non contaminati da sostanze pericolose). Cio' in attesa dei risultati di ulteriori attivita' che la Commissione e gli Stati membri si sono impegnati ad avviare per studiare uno specifico approccio di classificazione delle leghe. I rifiuti specificamente menzionati nel presente elenco continuano ad essere classificati come in esso indicato.
-
-9. Indice
+Indice.
 
 Capitoli dell'elenco
 
@@ -126,9 +118,11 @@ Capitoli dell'elenco
 
 01 03 08 polveri e residui affini diversi da quelli di cui alla voce 01 03 07
 
-01 03 09 fanghi rossi derivanti dalla produzione di allumina, diversi da quelli di cui alla voce 01 03 07
+01 03 09 `fanghi rossi derivanti dalla produzione di allumina, diversi da quelli di cui alla voce 01 03 10"
 
-01 03 99 rifiuti non specificati altrimenti
+01 03 10* fanghi rossi derivanti dalla produzione di allumina contenenti sostanze pericolose, diversi da quelli di cui alla voce 01 03 07 01 03 99 rifiuti non specificati altrimenti
+
+01 04 rifiuti prodotti da trattamenti chimici e fisici di minerali non metalliferi
 
 01 04 rifiuti prodotti da trattamenti chimici e fisici di minerali non metalliferi
 
@@ -146,7 +140,9 @@ Capitoli dell'elenco
 
 01 04 13 rifiuti prodotti dalla lavorazione della pietra, diversi da quelli di cui alla voce 01 04 07
 
-01 04 99 rifiuti non specificati altrimenti 01 05 fanghi di perforazione ed altri rifiuti di perforazione
+01 04 99 rifiuti non specificati altrimenti
+
+01 05 fanghi di perforazione ed altri rifiuti di perforazione
 
 01 05 04 fanghi e rifiuti di perforazione di pozzi per acque dolci 01 05 05 * fanghi e rifiuti di perforazione contenenti oli
 
@@ -178,7 +174,7 @@ Capitoli dell'elenco
 
 02 01 99 rifiuti non specificati altrimenti
 
-02 02 rifiuti della preparazione e del trattamento di carne, pesce ed altri alimenti di origine animale
+02 02 rifiuti della preparazione e della lavorazione di carne, pesce ed altri alimenti di origine animale
 
 02 02 01 fanghi da operazioni di lavaggio e pulizia
 
@@ -248,7 +244,7 @@ Capitoli dell'elenco
 
 03 02 rifiuti dei trattamenti conservativi del legno
 
-03 02 01 * prodotti per i trattamenti conservativi del legno contenenti composti organici non Alogenati
+03 02 01 * prodotti per i trattamenti conservativi del legno contenenti composti organici non alogenati
 
 03 02 02 * prodotti per i trattamenti conservativi del legno contenenti composti organici clorurati
 
@@ -278,7 +274,9 @@ Capitoli dell'elenco
 
 03 03 11 fanghi prodotti dal trattamento in loco degli effluenti, diversi da quelli di cui alla voce 03 03 10
 
-03 03 99 rifiuti non specificati altrimenti 04 Rifiuti della lavorazione di pelli e pellicce, nonche' dell'industria tessile
+03 03 99 rifiuti non specificati altrimenti
+
+04 Rifiuti della lavorazione di pelli e pellicce, nonche' dell'industria tessile
 
 04 01 rifiuti della lavorazione di pelli e pellicce
 
@@ -454,7 +452,7 @@ Capitoli dell'elenco
 
 06 07 03 * fanghi di solfati di bario, contenenti mercurio
 
-06 07 04 * soluzioni ed acidi, ad es. acido di contatto
+06 07 04 * soluzioni ed acidi, ad esempio acido di contatto
 
 06 07 99 rifiuti non specificati altrimenti
 
@@ -524,7 +522,9 @@ Capitoli dell'elenco
 
 07 02 rifiuti della produzione, formulazione, fornitura ed uso (PFFU) di plastiche, gomme sintetiche e fibre artificiali
 
-07 02 01 * soluzioni acquose di lavaggio ed acque madri 07 02 03 * solventi organici alogenati, soluzioni di lavaggio ed acque madri
+07 02 01 * soluzioni acquose di lavaggio ed acque madri
+
+07 02 03 * solventi organici alogenati, soluzioni di lavaggio ed acque madri
 
 07 02 04 * altri solventi organici, soluzioni di lavaggio ed acque madri
 
@@ -544,9 +544,11 @@ Capitoli dell'elenco
 
 07 02 15 rifiuti prodotti da additivi, diversi da quelli di cui alla voce 07 02 14
 
-07 02 16 * rifiuti contenenti silicone pericoloso
+07 02 16 * rifiuti contenenti siliconi pericoloso
 
-07 02 17 rifiuti contenenti silicone diversi da quelli di cui alla voce 07 02 16
+07 02 17 rifiuti contenenti siliconi diversi da quelli di cui alla voce 07 02 16
+
+07 02 18 scarti di gomma
 
 07 02 99 rifiuti non specificati altrimenti
 
@@ -666,9 +668,7 @@ Capitoli dell'elenco
 
 08 01 14 fanghi prodotti da pitture e vernici, diversi da quelli di cui alla voce 08 01 13
 
-08 01 15 * fanghi acquosi contenenti pitture e vernici, contenenti solventi organici o altre sostanze pericolose
-
-08 01 16 fanghi acquosi contenenti pitture e vernici, diversi da quelli di cui alla voce 08 01 15
+08 01 15 * fanghi acquosi contenenti pitture e vernici, contenenti solventi organici o altre sostanze pericolose 08 01 16 fanghi acquosi contenenti pitture e vernici, diversi da quelli di cui alla voce 08 01 15
 
 08 01 17 * fanghi prodotti dalla rimozione di pitture e vernici, contenenti solventi organici o altre sostanze pericolose
 
@@ -676,7 +676,7 @@ Capitoli dell'elenco
 
 08 01 19 * sospensioni acquose contenenti pitture e vernici, contenenti solventi organici o altre sostanze pericolose
 
-08 01 20 sospensioni acquose contenenti pitture e vernici, diverse da quelle di cui alla voce 08 0119
+08 01 20 sospensioni acquose contenenti pitture e vernici, diverse da quelle di cui alla voce 08 01 19
 
 08 01 21 * residui di vernici o di sverniciatori
 
@@ -752,7 +752,7 @@ Capitoli dell'elenco
 
 09 01 04 * soluzioni fissative
 
-09 01 05* soluzioni di sbianca e soluzioni di sbianca-fissaggio
+09 01 05* soluzioni di lavaggio e soluzioni di arresto-fissaggio
 
 09 01 06 * rifiuti contenenti argento prodotti dal trattamento in loco di rifiuti fotografici
 
@@ -854,9 +854,7 @@ Capitoli dell'elenco
 
 10 03 09 * scorie nere della produzione secondaria
 
-10 03 15 * schiumature infiammabili o che rilasciano, al contatto con l'acqua, gas infiammabili in quantita' pericolose
-
-10 03 16 schiumature diverse da quelle di cui alla voce 10 03 15
+10 03 15 * schiumature infiammabili o che rilasciano, al contatto con l'acqua, gas infiammabili in quantita' pericolose 10 03 16 schiumature diverse da quelle di cui alla voce 10 03 15
 
 10 03 17 * rifiuti contenenti catrame della produzione degli anodi 10 03 18 rifiuti contenenti carbone della produzione degli anodi, diversi da quelli di cui alla voce 10 03 17
 
@@ -988,9 +986,7 @@ Capitoli dell'elenco
 
 10 08 16 polveri dei gas di combustione, diverse da quelle di cui alla voce 10 08 15
 
-10 08 17 * fanghi e residui di filtrazione prodotti dal trattamento
-
-dei fumi, contenenti sostanze pericolose
+10 08 17 * fanghi e residui di filtrazione prodotti dal trattamento dei fumi, contenenti sostanze pericolose
 
 10 08 18 fanghi e residui di filtrazione prodotti dal trattamento dei fumi, diversi da quelli di cui alla voce 10 08 17
 
@@ -1068,7 +1064,7 @@ dei fumi, contenenti sostanze pericolose
 
 10 11 10 scarti di mescole non sottoposte a trattamento termico, diverse da quelle di cui alla voce 10 11 09
 
-10 11 11 * rifiuti di vetro in forma di particolato e polveri di vetro contenenti metalli pesanti (provenienti ad es. da tubi a raggi catodici)
+10 11 11 * rifiuti di vetro in forma di particolato e polveri di vetro contenenti metalli pesanti (provenienti ad esempio da tubi a raggi catodici)
 
 10 11 12 rifiuti di vetro diversi da quelli di cui alla voce 10 11 11
 
@@ -1214,7 +1210,7 @@ dei fumi, contenenti sostanze pericolose
 
 12 01 04 polveri e particolato di materiali non ferrosi
 
-12 01 05 limatura e trucioli di materiali plastici (5)
+12 01 05 limatura e trucioli di materiali plastici
 
 12 01 06 * oli minerali per macchinari, contenenti alogeni (eccetto emulsioni e soluzioni)
 
@@ -1258,7 +1254,7 @@ dei fumi, contenenti sostanze pericolose
 
 13 01 scarti di oli per circuiti idraulici
 
-13 01 01 * oli per circuiti idraulici contenenti PCB (1)
+13 01 01 * oli per circuiti idraulici contenenti PCB
 
 13 01 04 * emulsioni clorurate
 
@@ -1274,8 +1270,6 @@ dei fumi, contenenti sostanze pericolose
 
 13 01 13 * altri oli per circuiti idraulici
 
-(1) La definizione di PCB adottata nel presente elenco di rifiuti e' quella contenuta nella direttiva 96/59/CE.
-
 13 02 scarti di olio motore, olio per ingranaggi e oli lubrificanti
 
 13 02 04 * scarti di olio minerale per motori, ingranaggi e lubrificazione, clorurati
@@ -1288,7 +1282,7 @@ dei fumi, contenenti sostanze pericolose
 
 13 02 08 * altri oli per motori, ingranaggi e lubrificazione
 
-13 03 oli isolanti e termoconduttori di scarto
+13 03 oli isolanti e oli termoconduttori usati
 
 13 03 01 * oli isolanti e termoconduttori, contenenti PCB
 
@@ -1296,13 +1290,11 @@ dei fumi, contenenti sostanze pericolose
 
 13 03 07 * oli minerali isolanti e termoconduttori non clorurati
 
-13 03 08 * oli sintetici isolanti e termoconduttori
+13 03 08 * oli sintetici isolanti e oli termoconduttori
 
-13 03 09 * oli isolanti e termoconduttori, facilmente biodegradabili
+13 03 09 * oli isolanti e oli termoconduttori, facilmente biodegradabili
 
-13 03 10 * altri oli isolanti e termoconduttori
-
-13 04 oli di sentina
+13 03 10 * altri oli isolanti e oli termoconduttori
 
 13 04 01 * oli di sentina della navigazione interna
 
@@ -1326,9 +1318,7 @@ dei fumi, contenenti sostanze pericolose
 
 13 07 rifiuti di carburanti liquidi
 
-13 07 01 * olio combustibile e carburante diesel
-
-13 07 02 * petrolio
+13 07 01 * olio combustibile e carburante diesel 13 07 02 * petrolio
 
 13 07 03 * altri carburanti (comprese le miscele)
 
@@ -1376,7 +1366,9 @@ dei fumi, contenenti sostanze pericolose
 
 15 01 11 * imballaggi metallici contenenti matrici solide porose pericolose (ad esempio amianto), compresi i contenitori a pressione vuoti
 
-15 02 assorbenti, materiali filtranti, stracci e indumenti protettivi 15 02 02 * assorbenti, materiali filtranti (inclusi filtri dell'olio non specificati altrimenti), stracci e indumenti protettivi, contaminati da sostanze pericolose
+15 02 assorbenti, materiali filtranti, stracci e indumenti protettivi
+
+15 02 02 * assorbenti, materiali filtranti (inclusi filtri dell'olio non specificati altrimenti), stracci e indumenti protettivi, contaminati da sostanze pericolose
 
 15 02 03 assorbenti, materiali filtranti, stracci e indumenti protettivi, diversi da quelli di cui alla voce 15 02 02
 
@@ -1390,9 +1382,7 @@ dei fumi, contenenti sostanze pericolose
 
 16 01 06 veicoli fuori uso, non contenenti liquidi ne' altre componenti pericolose
 
-16 01 07 * filtri dell'olio
-
-16 01 08 * componenti contenenti mercurio
+16 01 07 * filtri dell'olio 16 01 08 * componenti contenenti mercurio
 
 16 01 09 * componenti contenenti PCB
 
@@ -1430,19 +1420,15 @@ dei fumi, contenenti sostanze pericolose
 
 16 02 10 * apparecchiature fuori uso contenenti PCB o da essi contaminate, diverse da quelle di cui alla voce 16 02 09
 
-16 02 11 * apparecchiature fuori uso, contenenti clorofluorocarburi, HCFC, HFC
+16 02 11 * apparecchiature fuori uso, contenenti clorofluorocarburi, HCFC, HFC 16 02 12 * apparecchiature fuori uso, contenenti amianto in fibre libere
 
-16 02 12 * apparecchiature fuori uso, contenenti amianto in fibre libere
-
-16 02 13 * apparecchiature fuori uso, contenenti componenti pericolosi (2) diversi da quelli di cui alle voci 16 02 09 e 16 02 12
+16 02 13 * apparecchiature fuori uso, contenenti componenti pericolosi diversi da quelli di cui alle voci 16 02 09 e 16 02 12
 
 16 02 14 apparecchiature fuori uso, diverse da quelle di cui alle voci da 16 02 09 a 16 02 13
 
 16 02 15 * componenti pericolosi rimossi da apparecchiature fuori uso
 
 16 02 16 componenti rimossi da apparecchiature fuori uso, diversi da quelli di cui alla voce 16 02 15
-
-(2) Possono rientrare fra i componenti pericolosi di apparecchiature elettriche ed elettroniche gli accumulatori e le batterie di cui alle voci 16 06 contrassegnati come pericolosi, i commutatori a mercurio, i vetri di tubi a raggi catodici ed altri vetri radioattivi, ecc.
 
 16 03 prodotti fuori specifica e prodotti inutilizzati
 
@@ -1454,6 +1440,8 @@ dei fumi, contenenti sostanze pericolose
 
 16 03 06 rifiuti organici, diversi da quelli di cui alla voce 16 03 05
 
+16 03 07* mercurio metallico
+
 16 04 esplosivi di scarto
 
 16 04 01 * munizioni di scarto
@@ -1462,7 +1450,9 @@ dei fumi, contenenti sostanze pericolose
 
 16 04 03 * altri esplosivi di scarto
 
-16 05 gas in contenitori a pressione e prodotti chimici di scarto 16 05 04 * gas in contenitori a pressione (compresi gli halon), contenenti sostanze pericolose
+16 05 gas e polveri in contenitori a pressione e prodotti chimici di scarto
+
+16 05 04 * gas in contenitori a pressione (compresi gli halon), contenenti sostanze pericolose
 
 16 05 05 gas in contenitori a pressione, diversi da quelli di cui alla voce 16 05 04
 
@@ -1500,7 +1490,7 @@ dei fumi, contenenti sostanze pericolose
 
 16 08 01 catalizzatori esauriti contenenti oro, argento, renio, rodio, palladio, iridio o platino (tranne 16 08 07)
 
-16 08 02 * catalizzatori esauriti contenenti metalli di transizione (3) pericolosi o composti di metalli di transizione pericolosi
+16 08 02 * catalizzatori esauriti contenenti metalli di transizione pericolosi o composti di metalli di transizione pericolosi
 
 16 08 03 catalizzatori esauriti contenenti metalli di transizione o composti di metalli di transizione, non specificati altrimenti
 
@@ -1511,8 +1501,6 @@ dei fumi, contenenti sostanze pericolose
 16 08 06 * liquidi esauriti usati come catalizzatori
 
 16 08 07 * catalizzatori esauriti contaminati da sostanze pericolose
-
-(3) Ai fini della presente voce sono considerati metalli di transizione: scandio, vanadio, manganese, cobalto, rame, ittrio, niobio, afnio, tungsteno, titanio, cromo, ferro, nichel, zinco, zirconio, molibdeno, tantalio. Tali metalli o i loro composti sono considerati pericolosi se classificati come sostanze pericolose. La classificazione delle sostanze pericolose determina quali metalli di transizione e quali composti di metalli di transizione sono da considerare pericolosi.
 
 16 09 sostanze ossidanti
 
@@ -1548,7 +1536,7 @@ dei fumi, contenenti sostanze pericolose
 
 16 11 06 rivestimenti e materiali refrattari provenienti da lavorazioni non metallurgiche, diversi da quelli di cui alla voce 16 11 05
 
-17 Rifiuti delle operazioni di costruzione e demolizione (compreso il terreno proveniente da siti contaminati)
+17 Rifiuti delle operazioni di costruzione e demolizione (compreso il terreno escavato proveniente da siti contaminati
 
 17 01 cemento, mattoni, mattonelle e ceramiche
 
@@ -1602,7 +1590,7 @@ dei fumi, contenenti sostanze pericolose
 
 17 04 11 cavi, diversi da quelli di cui alla voce 17 04 10
 
-17 05 terra (compreso il terreno proveniente da siti contaminati), rocce e fanghi di dragaggio
+17 05 terra, rocce e fanghi di dragaggio
 
 17 05 03 * terra e rocce, contenenti sostanze pericolose
 
@@ -1624,9 +1612,7 @@ dei fumi, contenenti sostanze pericolose
 
 17 06 04 materiali isolanti diversi da quelli di cui alle voci 17 06 01 e 17 06 03
 
-17 06 05 * materiali da costruzione contenenti amianto(i)
-
-(i) Per quanto riguarda il deposito dei rifiuti in discarica, la classificazione di tale rifiuto come "pericoloso" e' posticipata fino all'adozione delle norme regolamentari di recepimento della direttiva 99/31/CE sulle discariche, e comunque non oltre il 16 luglio 2002.
+17 06 05 * materiali da costruzione contenenti amianto
 
 17 08 materiali da costruzione a base di gesso
 
@@ -1664,7 +1650,7 @@ dei fumi, contenenti sostanze pericolose
 
 18 01 10 * rifiuti di amalgama prodotti da interventi odontoiatrici
 
-18 02 rifiuti legati alle attivita' di ricerca e diagnosi, trattamento e prevenzione delle malattie negli animali
+18 02 Rifiuti legati alle attivita' di ricerca e diagnosi, trattamento e prevenzione delle malattie negli animali
 
 18 02 01 oggetti da taglio (eccetto 18 02 02)
 
@@ -1710,11 +1696,9 @@ dei fumi, contenenti sostanze pericolose
 
 19 01 99 rifiuti non specificati altrimenti
 
-19 02 rifiuti prodotti da specifici trattamenti chimico-fisici di rifiuti industriali (comprese decromatazione, decianizzazione, neutralizzazione)
+19 02 Rifiuti prodotti da specifici trattamenti chimico-fisici di rifiuti industriali (comprese decromatazione, decianizzazione, neutralizzazione)
 
-19 02 03 miscugli di rifiuti composti esclusivamente da rifiuti non pericolosi
-
-19 02 04 * miscugli di rifiuti contenenti almeno un rifiuto pericoloso
+19 02 03 miscugli di rifiuti composti esclusivamente da rifiuti non pericolosi 19 02 04 * miscugli di rifiuti contenenti almeno un rifiuto pericoloso
 
 19 02 05 * fanghi prodotti da trattamenti chimico-fisici, contenenti sostanze pericolose
 
@@ -1732,9 +1716,9 @@ dei fumi, contenenti sostanze pericolose
 
 19 02 99 rifiuti non specificati altrimenti
 
-19 03 rifiuti stabilizzati/solidificati (4)
+19 03 Rifiuti stabilizzati/solidificati
 
-19 03 04 * rifiuti contrassegnati come pericolosi, parzialmente (5) stabilizzati
+19 03 04 * rifiuti contrassegnati come pericolosi, parzialmente stabilizzati diversi da quelli di cui al punto 19 03 08
 
 19 03 05 rifiuti stabilizzati diversi da quelli di cui alla voce 19 03 04
 
@@ -1742,11 +1726,9 @@ dei fumi, contenenti sostanze pericolose
 
 19 03 07 rifiuti solidificati diversi da quelli di cui alla voce 19 03 06
 
-(4) I processi di stabilizzazione modificano la pericolosita' delle sostanze contenute nei rifiuti e trasformano i rifiuti pericolosi in rifiuti non pericolosi. I processi di solidificazione influiscono esclusivamente sullo stato fisico dei rifiuti (dallo stato liquido a quello solido, ad esempio) per mezzo di appositi additivi senza modificare le proprieta' chimiche dei rifiuti stessi.
+19 03 08* mercurio parzialmente stabilizzato
 
-(5) Un rifiuto e' considerato parzialmente stabilizzato se le sue componenti pericolose, che non sono state completamente trasformate in sostanze non pericolose grazie al processo di stabilizzazione, possono essere disperse nell'ambiente nel breve, medio o lungo periodo.
-
-19 04 rifiuti vetrificati e rifiuti di vetrificazione
+19 04 Rifiuti vetrificati e rifiuti di vetrificazione
 
 19 04 01 rifiuti vetrificati
 
@@ -1764,7 +1746,7 @@ dei fumi, contenenti sostanze pericolose
 
 19 05 99 rifiuti non specificati altrimenti
 
-19 06 rifiuti prodotti dal trattamento anaerobico dei rifiuti
+19 06 Rifiuti prodotti dal trattamento anaerobico dei rifiuti
 
 19 06 03 liquidi prodotti dal trattamento anaerobico di rifiuti urbani
 
@@ -1776,13 +1758,11 @@ dei fumi, contenenti sostanze pericolose
 
 19 06 99 rifiuti non specificati altrimenti
 
-19 07 percolato di discarica
+19 07 Percolato di discarica
 
-19 07 02 * percolato di discarica, contenente sostanze pericolose 19 07 03 percolato di discarica, diverso da quello di cui alla voce
+19 07 02 * percolato di discarica, contenente sostanze pericolose 19 07 03 percolato di discarica, diverso da quello di cui alla voce 19 07 02
 
-19 07 02
-
-19 08 rifiuti prodotti dagli impianti per il trattamento delle acque reflue, non specificati altrimenti
+19 08 Rifiuti prodotti dagli impianti per il trattamento delle acque reflue, non specificati altrimenti
 
 19 08 01 vaglio
 
@@ -1808,7 +1788,7 @@ dei fumi, contenenti sostanze pericolose
 
 19 08 99 rifiuti non specificati altrimenti
 
-19 09 rifiuti prodotti dalla potabilizzazione dell'acqua o dalla sua preparazione per uso industriale
+19 09 Rifiuti prodotti dalla potabilizzazione dell'acqua o dalla sua preparazione per uso industriale
 
 19 09 01 rifiuti solidi prodotti dai processi di filtrazione e vaglio primari
 
@@ -1824,7 +1804,7 @@ dei fumi, contenenti sostanze pericolose
 
 19 09 99 rifiuti non specificati altrimenti
 
-19 10 rifiuti prodotti da operazioni di frantumazione di rifiuti contenenti metallo
+19 10 Rifiuti prodotti da operazioni di frantumazione di rifiuti contenenti metallo
 
 19 10 01 rifiuti di ferro e acciaio
 
@@ -1838,7 +1818,7 @@ dei fumi, contenenti sostanze pericolose
 
 19 10 06 altre frazioni, diverse da quelle di cui alla voce 19 10 05
 
-19 11 rifiuti prodotti dalla rigenerazione dell'olio
+19 11 Rifiuti prodotti dalla rigenerazione dell'olio
 
 19 11 01 * filtri di argilla esauriti
 
@@ -1856,7 +1836,7 @@ dei fumi, contenenti sostanze pericolose
 
 19 11 99 rifiuti non specificati altrimenti
 
-19 12 rifiuti prodotti dal trattamento meccanico dei rifiuti (ad esempio selezione, triturazione, compattazione, riduzione in pellet) non specificati altrimenti
+19 12 Rifiuti prodotti dal trattamento meccanico dei rifiuti (ad esempio selezione, triturazione, compattazione, riduzione in pellet) non specificati altrimenti
 
 19 12 01 carta e cartone
 
@@ -1882,7 +1862,7 @@ dei fumi, contenenti sostanze pericolose
 
 19 12 12 altri rifiuti (compresi materiali misti) prodotti dal trattamento meccanico dei rifiuti, diversi da quelli di cui alla voce 19 12 11
 
-19 13 rifiuti prodotti dalle operazioni di bonifica di terreni e risanamento delle acque di falda
+19 13 Rifiuti prodotti dalle operazioni di bonifica di terreni e risanamento delle acque di falda
 
 19 13 01 * rifiuti solidi prodotti dalle operazioni di bonifica dei terreni, contenenti sostanze pericolose
 
@@ -1940,15 +1920,11 @@ dei fumi, contenenti sostanze pericolose
 
 20 01 32 medicinali diversi da quelli di cui alla voce 20 01 31
 
-20 01 33 * batterie e accumulatori di cui alle voci 16 06 01, 16 06
+20 01 33 * batterie e accumulatori di cui alle voci 16 06 01, 16 06 02 e 16 06 03, nonche' batterie e accumulatori non suddivisi contenenti tali batterie
 
-02 e 16 06 03 nonche' batterie e accumulatori non suddivisi contenenti tali batterie
+20 01 34 batterie e accumulatori diversi da quelli di cui alla voce 20 01 33
 
-20 01 34 batterie e accumulatori diversi da quelli di cui alla voce
-
-20 01 33
-
-20 01 35 * apparecchiature elettriche ed elettroniche fuori uso, diverse da quelle di cui alla voce 20 01 21 e 20 01 23, contenenti componenti pericolosi (6)
+20 01 35 * apparecchiature elettriche ed elettroniche fuori uso, diverse da quelle di cui alla voce 20 01 21 e 20 01 23, contenenti componenti pericolosi
 
 20 01 36 apparecchiature elettriche ed elettroniche fuori uso, diverse da quelle di cui alle voci 20 01 21, 20 01 23 e 20 01 35
 
@@ -1964,9 +1940,7 @@ dei fumi, contenenti sostanze pericolose
 
 20 01 99 altre frazioni non specificate altrimenti
 
-(6) Possono rientrare fra i componenti pericolosi di apparecchiature elettriche ed elettroniche gli accumulatori e le batterie di cui alle voci 16 06 contrassegnati come pericolosi, i commutatori a mercurio, i vetri di tubi a raggi catodici ed altri vetri radioattivi, ecc."
-
-20 02 rifiuti prodotti da giardini e parchi (inclusi i rifiuti provenienti da cimiteri)
+20 02 Rifiuti prodotti da giardini e parchi (inclusi i rifiuti provenienti da cimiteri)
 
 20 02 01 rifiuti biodegradabili
 
@@ -1974,7 +1948,7 @@ dei fumi, contenenti sostanze pericolose
 
 20 02 03 altri rifiuti non biodegradabili
 
-20 03 altri rifiuti urbani
+20 03 Altri rifiuti urbani
 
 20 03 01 rifiuti urbani non differenziati
 
@@ -1988,7 +1962,7 @@ dei fumi, contenenti sostanze pericolose
 
 20 03 07 rifiuti ingombranti
 
-20 03 99 rifiuti urbani non specificati altrimenti
+20 03 99 rifiuti urbani non specificati altrimenti))
 
 -------------
 

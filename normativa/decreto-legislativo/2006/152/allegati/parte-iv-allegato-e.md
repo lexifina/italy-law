@@ -4,7 +4,7 @@ ALLEGATO E
 
 Entro il 31 dicembre 2008 almeno il 60 % in peso dei rifiuti di imballaggio sara' recuperato o sara' incenerito in impianti di incenerimento rifiuti con recupero di energia;
 
-entro il 31 dicembre 2008 sara' riciclato almeno il 55 % e fino all'80 % in peso dei rifiuti di imballaggio ((; entro il 31 dicembre 2008 saranno raggiunti i seguenti obiettivi minimi di riciclaggio per i)) materiali contenuti nei rifiuti di' imballaggio:
+entro il 31 dicembre 2008 sara' riciclato almeno il 55 % e fino all'80 % in peso dei rifiuti di imballaggio; entro il 31 dicembre 2008 saranno raggiunti i seguenti obiettivi minimi di riciclaggio per i materiali contenuti nei rifiuti di' imballaggio:
 
 60 % in peso per il vetro;
 
@@ -15,6 +15,46 @@ entro il 31 dicembre 2008 sara' riciclato almeno il 55 % e fino all'80 % in peso
 26% in peso per la plastica, tenuto conto esclusivamente dei materiali riciclati sottoforma di plastica;
 
 35% in peso per il legno.
+
+((Entro il 31 dicembre 2025 almeno il 65% in peso di tutti i rifiuti di imballaggio sara' riciclato entro il 31 dicembre 2025, saranno conseguiti i seguenti obiettivi minimi di riciclaggio, in termini di peso, per quanto concerne i seguenti materiali specifici contenuti nei rifiuti di imballaggio:
+
+50% per la plastica;
+
+25% per il legno;
+
+70% per i metalli ferrosi;
+
+50% per l'alluminio;
+
+70% per il vetro;
+
+75% per la carta e il cartone;
+
+entro il 31 dicembre 2030 almeno il 70% in peso di tutti i rifiuti di imballaggio sara' riciclato;
+
+entro il 31 dicembre 2030, saranno conseguiti i seguenti obiettivi minimi di riciclaggio, in termini di peso, per quanto concerne i seguenti materiali specifici contenuti nei rifiuti di imballaggio:
+
+55% per la plastica;
+
+30% per il legno;
+
+80% per i metalli ferrosi;
+
+60% per l'alluminio;
+
+75% per il vetro;
+
+85% per la carta e il cartone.
+
+Il calcolo del livello rettificato, di cui all'articolo 219, comma 5-bis, e' effettuato come segue:
+
+sottraendo dagli obiettivi di riciclaggio relativi a tutti i rifiuti di imballaggio da conseguire entro il 31 dicembre 2025 ed entro il 31 dicembre 2030, la quota media, nei tre anni precedenti, di imballaggi riutilizzabili e riutilizzati nell'ambito di un sistema di riutilizzo degli imballaggi, rispetto alla totalita' degli imballaggi per la vendita immessi sul mercato;
+
+sottraendo dagli obiettivi di riciclaggio relativi ai materiali specifici contenuti nei rifiuti di imballaggio da conseguire entro il 31 dicembre 2025 ed entro il 31 dicembre 2030, la medesima quota media nei tre anni precedenti, di imballaggi riutilizzabili e riutilizzati nell'ambito di un sistema di riutilizzo degli imballaggi di cui sopra costituiti dal rispettivo materiale di imballaggio, rispetto alla totalita' degli imballaggi per la vendita, costituiti da tale materiale, immessi sul mercato.
+
+Non si tengono in considerazione piu' di cinque punti percentuali di tale quota ai fini del calcolo del corrispondente livello rettificato degli obiettivi.
+
+Ai fini del calcolo degli obiettivi di riciclaggio di cui al presente allegato, relativi a tutti i rifiuti di imballaggio da conseguire entro il 31 dicembre 2025 ed entro il 31 dicembre 2030, nonche' di quelli relativi al legno contenuto nei rifiuti di imballaggio da conseguire entro il 31 dicembre 2025 ed entro il 31 dicembre 2030, possono essere prese in considerazione le quantita' di imballaggi in legno riparati per il riutilizzo.))
 
 2) Criteri interpretativi per la definizione di imballaggio ai sensi della Direttiva 2004/12/CE
 

@@ -24,8 +24,10 @@ l'ulteriore utilizzo e' legale, ossia la sostanza o l'oggetto soddisfa, per l'ut
 
 2.
 
-Sulla base delle condizioni previste al comma 1, possono essere adottate misure per stabilire criteri qualitativi o quantitativi da soddisfare affinche' specifiche tipologie di sostanze o oggetti siano considerati sottoprodotti e non rifiuti. All'adozione di tali criteri si provvede con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, in conformita' a quanto previsto dalla disciplina comunitaria.
+Sulla base delle condizioni previste al comma 1, possono essere adottate misure per stabilire criteri qualitativi o quantitativi da soddisfare affinche' specifiche tipologie di sostanze o oggetti siano considerati sottoprodotti e non rifiuti ((garantendo un elevato livello di protezione dell'ambiente e della salute umana favorendo, altresi', l'utilizzazione attenta e razionale delle risorse naturale dando priorita' alle pratiche replicabili di simbiosi industriale)).
+
+All'adozione di tali criteri si provvede con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, in conformita' a quanto previsto dalla disciplina comunitaria.
 
 2-bis.
 
-((COMMA ABROGATO DAL D.P.R. 13 GIUGNO 2017, N. 120)).
+COMMA ABROGATO DAL D.P.R. 13 GIUGNO 2017, N. 120.

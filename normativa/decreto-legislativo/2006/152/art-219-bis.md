@@ -1,19 +1,23 @@
 Art. 219-bis.
 
-(( (Sistema di restituzione di specifiche tipologie di imballaggi destinati all'uso alimentare). ))
+(( (Sistema di riutilizzo di specifiche tipologie di imballaggi). ))
 
 ((
 
 1.
 
-Al fine di prevenire la produzione di rifiuti di imballaggio e di favorire il riutilizzo degli imballaggi usati, entro sei mesi dalla data di entrata in vigore della presente disposizione e' introdotto, in via sperimentale e su base volontaria del singolo esercente, il sistema del vuoto a rendere su cauzione per gli imballaggi contenenti birra o acqua minerale serviti al pubblico da alberghi e residenze di villeggiatura, ristoranti, bar e altri punti di consumo.
+Conformemente alla gerarchia dei rifiuti di cui all'articolo 179, gli operatori economici adottano misure volte ad assicurare l'aumento della percentuale di imballaggi riutilizzabili immessi sul mercato anche attraverso l'utilizzo di sistemi di restituzione con cauzione, nonche' dei sistemi per il riutilizzo degli imballaggi senza causare pregiudizio alla salute umana e nel rispetto della normativa europea, senza compromettere l'igiene degli alimenti ne' la sicurezza dei consumatori, nel rispetto della normativa nazionale in materia. Al fine di perseguire le predette finalita', gli operatori economici possono stipulare appositi accordi e contratti di programma ai sensi dell'articolo 206 del presente decreto.
 
 2.
 
-La sperimentazione di cui al comma 1 ha una durata di dodici mesi.
+Con decreto del Ministro dell'ambiente e della tutela del territorio e del mare, di concerto con il Ministro dello sviluppo economico, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, sono adottate misure atte ad incentivare forme di riutilizzo attraverso, tra l'altro:
 
-3.
+1) la fissazione di obiettivi qualitativi e/o quantitativi;
 
-Ai fini del comma 1, al momento dell'acquisto dell'imballaggio pieno l'utente versa una cauzione con diritto di ripetizione della stessa al momento della restituzione dell'imballaggio usato.
+2) l'impiego di premialita' e di incentivi economici;
 
-4. Con regolamento adottato, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, con decreto del Ministro dell'ambiente e della tutela del territorio e del mare, di concerto con il Ministro dello sviluppo economico, entro novanta giorni dalla data di entrata in vigore della presente disposizione, sono disciplinate le modalita' della sperimentazione di cui al presente articolo. Con il medesimo regolamento sono determinate le forme di incentivazione e le loro modalita' di applicazione nonche' i valori cauzionali per ogni singola tipologia di imballaggi di cui al presente articolo. Al termine della fase sperimentale si valutera', sulla base degli esiti della sperimentazione stessa e sentite le categorie interessate, se confermare e se estendere il sistema del vuoto a rendere ad altri tipi di prodotto nonche' ad altre tipologie di consumo))
+3) la fissazione di una percentuale minima di imballaggi riutilizzabili immessi sul mercato ogni anno per ciascun flusso di imballaggi;
+
+4) la promozione di campagne di sensibilizzazione rivolte ai consumatori.
+
+))

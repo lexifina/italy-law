@@ -1,4 +1,4 @@
-((ALLEGATO I
+ALLEGATO I
 
 Caratteristiche di pericolo per i rifiuti
 
@@ -60,4 +60,14 @@ I metodi da utilizzare sono quelli descritti nell'allegato V della direttiva 67/
 
 -----
 
-9 Se disponibili metodi di prova.))
+9 Se disponibili metodi di prova.
+
+((137))
+
+---------------
+
+AGGIORNAMENTO (137)
+
+Il D.Lgs. 3 settembre 2020, n. 116 ha disposto (con l'art. 8, comma 5) che "L'allegato I della Parte IV del decreto legislativo 3 aprile 2006, n. 152, e' sostituito dall'Allegato III della direttiva 2008/98/CE come modificato dal regolamento (UE) n. 1357/2014 della Commissione, del 18 dicembre 2014 e dal regolamento (UE) 2017/997 del Consiglio, dell'8 giugno 2017.
+
+* Sotto la voce HP6 «Tossicita' acuta» al secondo capoverso le parole «i seguenti valori limite sono da prendere in considerazione» sono sostituite dalle seguenti: «i seguenti valori soglia sono da prendere in considerazione»".
