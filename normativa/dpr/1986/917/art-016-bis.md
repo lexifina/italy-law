@@ -40,15 +40,15 @@ relativi alla realizzazione di opere finalizzate alla cablatura degli edifici, a
 
 h)
 
-relativi alla realizzazione di opere finalizzate al conseguimento di risparmi energetici con particolare riguardo all'installazione di impianti basati sull'impiego delle fonti rinnovabili di energia. Le predette opere possono essere realizzate anche in assenza di opere edilizie propriamente dette, acquisendo idonea documentazione attestante il conseguimento di risparmi energetici in applicazione della normativa vigente in materia; (147) (152) ((202))
+relativi alla realizzazione di opere finalizzate al conseguimento di risparmi energetici con particolare riguardo all'installazione di impianti basati sull'impiego delle fonti rinnovabili di energia. Le predette opere possono essere realizzate anche in assenza di opere edilizie propriamente dette, acquisendo idonea documentazione attestante il conseguimento di risparmi energetici in applicazione della normativa vigente in materia; (147) (152) (202)
 
 i)
 
-relativi all'adozione di misure antisismiche con particolare riguardo all'esecuzione di opere per la messa in sicurezza statica, in particolare sulle parti strutturali, per la redazione della documentazione obbligatoria atta a comprovare la sicurezza statica del patrimonio edilizio, nonche' per la realizzazione degli interventi necessari al rilascio della suddetta documentazione. Gli interventi relativi all'adozione di misure antisismiche e all'esecuzione di opere per la messa in sicurezza statica devono essere realizzati sulle parti strutturali degli edifici o complessi di edifici collegati strutturalmente e comprendere interi edifici e, ove riguardino i centri storici, devono essere eseguiti sulla base di progetti unitari e non su singole unita' immobiliari; (174) (181)
+relativi all'adozione di misure antisismiche con particolare riguardo all'esecuzione di opere per la messa in sicurezza statica, in particolare sulle parti strutturali, per la redazione della documentazione obbligatoria atta a comprovare la sicurezza statica del patrimonio edilizio, nonche' per la realizzazione degli interventi necessari al rilascio della suddetta documentazione. Gli interventi relativi all'adozione di misure antisismiche e all'esecuzione di opere per la messa in sicurezza statica devono essere realizzati sulle parti strutturali degli edifici o complessi di edifici collegati strutturalmente e comprendere interi edifici e, ove riguardino i centri storici, devono essere eseguiti sulla base di progetti unitari e non su singole unita' immobiliari; (174) (181) ((204))
 
 l)
 
-di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) (161) (169) (174) (181) (189) (193) (200) ((202))
+di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) (161) (169) (174) (181) (189) (193) (200) (202) ((204))
 
 2.
 
@@ -57,6 +57,8 @@ Tra le spese sostenute di cui al comma 1 sono comprese quelle di progettazione e
 3.
 
 La detrazione di cui al comma 1 spetta anche nel caso di interventi di restauro e risanamento conservativo e di ristrutturazione edilizia di cui di cui alle lettere c) e d) del comma 1 dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, riguardanti interi fabbricati, eseguiti da imprese di costruzione o ristrutturazione immobiliare e da cooperative edilizie, che provvedano entro diciotto mesi dalla data di termine dei lavori alla successiva alienazione o assegnazione dell'immobile. La detrazione spetta al successivo acquirente o assegnatario delle singole unita' immobiliari, in ragione di un'aliquota del 36 per cento del valore degli interventi eseguiti, che si assume in misura pari al 25 per cento del prezzo dell'unita' immobiliare risultante nell'atto pubblico di compravendita o di assegnazione e, comunque, entro l'importo massimo di 48.000 euro.
+
+((3-bis. La detrazione di cui al comma 1 spetta, nella misura del 50 per cento, anche per interventi di sostituzione del gruppo elettrogeno di emergenza esistente con generatori di emergenza a gas di ultima generazione))
 
 4.
 
@@ -215,3 +217,17 @@ Il D.L. 19 maggio 2020, n. 34, convertito con modificazioni dalla L. 17 luglio 2
 - (con l'art. 119, comma 16-ter) che "Le disposizioni del comma 5 si applicano all'installazione degli impianti di cui al comma 16-bis.
 
 L'aliquota di cui al medesimo comma 5 si applica alla quota di spesa corrispondente alla potenza massima di 20 kW e per la quota di spesa corrispondente alla potenza eccedente 20 kW spetta la detrazione stabilita dall'articolo 16-bis, comma 1, lettera h), del testo unico di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, nel limite massimo di spesa complessivo di euro 96.000 riferito all'intero impianto".
+
+------------
+
+AGGIORNAMENTO (204)
+
+Il D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90, come modificato dalla L. 30 dicembre 2020, n. 178, ha disposto:
+
+- (con l'art. 16, comma 1) che "Ferme restando le ulteriori disposizioni contenute nell'articolo 16-bis del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, per le spese documentate, relative agli interventi indicati nel comma 1 del citato articolo 16-bis, spetta una detrazione dall'imposta lorda fino ad un ammontare complessivo delle stesse non superiore a 96.000 euro per unita' immobiliare. La detrazione e' pari al 50 per cento per le spese sostenute dal 26 giugno 2012 al 31 dicembre 2021";
+
+- (con l'art. 16, comma 1-bis) che "Per le spese sostenute dal 1º gennaio 2017 al 31 dicembre 2021 per gli interventi di cui all'articolo 16-bis, comma 1, lettera i), del testo unico di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, le cui procedure autorizzatorie sono iniziate dopo la data di entrata in vigore della presente disposizione ovvero per i quali sia stato rilasciato il titolo edilizio, su edifici ubicati nelle zone sismiche ad alta pericolosita' (zone 1 e 2) di cui all'ordinanza del Presidente del Consiglio dei ministri n. 3274 del 20 marzo 2003, pubblicata nel supplemento ordinario n. 72 alla Gazzetta Ufficiale n. 105 dell'8 maggio 2003, riferite a costruzioni adibite ad abitazione e ad attivita' produttive, spetta una detrazione dall'imposta lorda nella misura del 50 per cento, fino ad un ammontare complessivo delle stesse spese non superiore a 96.000 euro per unita' immobiliare per ciascun anno. La detrazione e' ripartita in cinque quote annuali di pari importo nell'anno di sostenimento delle spese e in quelli successivi. Nel caso in cui gli interventi di cui al presente comma realizzati in ciascun anno consistano nella mera prosecuzione di interventi iniziati in anni precedenti, ai fini del computo del limite massimo delle spese ammesse a fruire della detrazione si tiene conto anche delle spese sostenute negli stessi anni per le quali si e' gia' fruito della detrazione";
+
+- (con l'art. 16, comma 2) che "Ai contribuenti che fruiscono della detrazione di cui al comma 1, limitatamente agli interventi di recupero del patrimonio edilizio iniziati a decorrere dal 1° gennaio 2020, e' altresi' riconosciuta una detrazione dall'imposta lorda, fino a concorrenza del suo ammontare, per le ulteriori spese documentate sostenute nell'anno 2021 per l'acquisto di mobili e di grandi elettrodomestici di classe non inferiore ad A+, nonche' A per i forni, per le apparecchiature per le quali sia prevista l'etichetta energetica, finalizzati all'arredo dell'immobile oggetto di ristrutturazione. La detrazione di cui al presente comma, da ripartire tra gli aventi diritto in dieci quote annuali di pari importo, spetta nella misura del 50 per cento delle spese sostenute ed e' calcolata su un ammontare complessivo non superiore a 16.000 euro, considerato, per gli interventi effettuati nell'anno 2020 ovvero per quelli iniziati nel medesimo anno e proseguiti nel 2021, al netto delle spese sostenute nell'anno 2020 per le quali si e' fruito della detrazione. Ai fini della fruizione della detrazione dall'imposta, le spese di cui al presente comma sono computate indipendentemente dall'importo delle spese sostenute per i lavori di ristrutturazione che fruiscono delle detrazioni di cui al comma 1".
+
+La L. 30 dicembre 2020, n. 178, nel modificare l'art. 16, comma 1-bis del D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90, ha conseguentemente disposto (con l'art. 1, comma 74) che "L'efficacia delle proroghe di cui ai commi da 66 a 72 resta subordinata alla definitiva approvazione da parte del Consiglio dell'Unione europea. Restano fermi gli obblighi di monitoraggio e di rendicontazione previsti nel Piano nazionale per la ripresa e la resilienza per tale progetto".
