@@ -8,7 +8,7 @@ La carta di circolazione di cui all'articolo 93 e il certificato di circolazione
 
 2.
 
-Salvo che il fatto costituisca reato, chiunque richieda o abbia ottenuto il rilascio dei documenti di cui al comma 1 in violazione di quanto disposto dal medesimo comma 1 e' punito con la sanzione amministrativa del pagamento di una somma ((da € 544 a € 2.174)). La sanzione di cui al periodo precedente si applica anche a chi abbia la materiale disponibilita' del veicolo al quale si riferisce l'operazione, nonche' al soggetto proprietario dissimulato. (114) (124) (133) ((145))
+Salvo che il fatto costituisca reato, chiunque richieda o abbia ottenuto il rilascio dei documenti di cui al comma 1 in violazione di quanto disposto dal medesimo comma 1 e' punito con la sanzione amministrativa del pagamento di una somma ((da € 543 a € 2.170)). La sanzione di cui al periodo precedente si applica anche a chi abbia la materiale disponibilita' del veicolo al quale si riferisce l'operazione, nonche' al soggetto proprietario dissimulato. (114) (124) (133) (145) ((163))
 
 3.
 
@@ -53,3 +53,9 @@ Il D.Lgs. 29 maggio 2017, n. 98, come modificato dalla L. 30 dicembre 2018, n. 1
 AGGIORNAMENTO (145)
 
 Il Decreto 27 dicembre 2018 (in G.U. 29/12/2018, n. 301) ha disposto (con l'art. 3, comma 1) che la presente modifica avra' effetto a decorrere dal 1° gennaio 2019.
+
+--------------
+
+AGGIORNAMENTO (163)
+
+Il Decreto 31 dicembre 2020 (in G.U. 31/12/2020, n. 323) ha disposto (con l'art. 3, comma 1) che la presente modifica avra' effetto a decorrere dal 1° gennaio 2021.
