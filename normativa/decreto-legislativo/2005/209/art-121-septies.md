@@ -1,8 +1,6 @@
 Art. 121-septies.
 
-(( (Valutazione dell'adeguatezza e dell'appropriatezza del prodotto assicurativo e comunicazione ai clienti).))
-
-((
+(Valutazione dell'adeguatezza e dell'appropriatezza del prodotto assicurativo e comunicazione ai clienti)
 
 1.
 
@@ -30,7 +28,7 @@ L'intermediario assicurativo o l'impresa di assicurazione informa il contraente 
 
 7.
 
-Se il contraente non fornisce le informazioni di cui ai commi 2 e 4 o fornisce informazioni insufficienti circa le sue conoscenze ed esperienze, l'intermediario assicurativo o l'impresa di assicurazione lo informa che tale circostanza pregiudica la capacita' dell'intermediario assicurativo o dell'impresa di assicurazione di valutare se il prodotto sia appropriato alle esigenze del contraente stesso.
+Se il contraente non fornisce ((le informazioni di cui al comma 4)) o fornisce informazioni insufficienti circa le sue conoscenze ed esperienze, l'intermediario assicurativo o l'impresa di assicurazione lo informa che tale circostanza pregiudica la capacita' dell'intermediario assicurativo o dell'impresa di assicurazione di valutare se il prodotto sia appropriato alle esigenze del contraente stesso.
 
 8.
 
@@ -60,9 +58,11 @@ l'intermediario assicurativo o l'impresa di assicurazione abbia dato al contraen
 
 Se l'intermediario assicurativo o l'impresa di assicurazione ha informato il contraente che effettuera' periodicamente la valutazione di adeguatezza, la relazione periodica contiene una dichiarazione aggiornata che spieghi in che modo il prodotto di investimento assicurativo corrisponde alle preferenze, agli obiettivi e alle altre caratteristiche del contraente stesso.
 
-13. Le disposizioni del presente articolo si applicano in conformita' alle disposizioni direttamente applicabili dell'Unione europea. L'IVASS disciplina con il regolamento di cui all'articolo 121-quater le modalita' applicative del presente articolo, inclusa la possibilita' di fornire le relative informazioni in formato standardizzato.))
+13.
 
-((45))
+Le disposizioni del presente articolo si applicano in conformita' alle disposizioni direttamente applicabili dell'Unione europea. L'IVASS disciplina con il regolamento di cui all'articolo 121-quater le modalita' applicative del presente articolo, inclusa la possibilita' di fornire le relative informazioni in formato standardizzato.
+
+(45)
 
 --------------
 

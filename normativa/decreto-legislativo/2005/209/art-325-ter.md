@@ -1,8 +1,6 @@
 Art. 325-ter.
 
-(( (Pubblicazione delle sanzioni).))
-
-((
+(Pubblicazione delle sanzioni)
 
 1.
 
@@ -28,13 +26,19 @@ possa causare un danno sproporzionato ai soggetti coinvolti, purche' tale danno 
 
 Se le situazioni descritte al comma 2 hanno carattere temporaneo, la pubblicazione puo' essere rimandata ed effettuata quando dette esigenze sono venute meno.
 
-4. L'IVASS, fatto salvo quanto previsto al comma 1, puo' escludere la pubblicazione del provvedimento sanzionatorio nel caso in cui le opzioni stabilite dai commi 2 e 3 siano ritenute insufficienti ad assicurare:
+4.
 
-a) che la stabilita' dei mercati finanziari sia messa a rischio;
+L'IVASS ((...)) puo' escludere la pubblicazione del provvedimento sanzionatorio nel caso in cui le opzioni stabilite dai commi 2 e 3 siano ritenute insufficienti ad assicurare:
 
-b) la proporzionalita' della pubblicazione delle decisioni rispetto all'irrogazione delle sanzioni previste.))
+a)
 
-((45))
+che la stabilita' dei mercati finanziari ((non)) sia messa a rischio;
+
+b)
+
+la proporzionalita' della pubblicazione delle decisioni rispetto all'irrogazione delle sanzioni previste.
+
+(45)
 
 ------------
 

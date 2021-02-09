@@ -1,8 +1,6 @@
 Art. 344-decies.
 
-(( (Misura transitoria sulle riserve tecniche) ))
-
-((
+(Misura transitoria sulle riserve tecniche)
 
 1.
 
@@ -44,16 +42,8 @@ La deduzione di cui al comma 3 puo' essere limitata dall'IVASS qualora la sua ap
 
 L'impresa che applica il comma 1:
 
-a)
+((a) non applica l'articolo 344-novies;))
 
-non applica l'articolo 244-decies;
+b) se non puo' soddisfare il Requisito Patrimoniale di Solvibilita' senza applicare la deduzione transitoria, presenta una relazione annuale all'IVASS concernente le misure adottate e i progressi realizzati per ristabilire, alla fine del periodo di transizione di cui al comma 4, un livello di fondi propri ammissibili a copertura del Requisito Patrimoniale di Solvibilita' o per ridurre il profilo di rischio dell'impresa al fine di ripristinare l'osservanza del Requisito Patrimoniale di Solvibilita';
 
-b)
-
-se non puo' soddisfare il Requisito Patrimoniale di Solvibilita' senza applicare la deduzione transitoria, presenta una relazione annuale all'IVASS concernente le misure adottate e i progressi realizzati per ristabilire, alla fine del periodo di transizione di cui al comma 4, un livello di fondi propri ammissibili a copertura del Requisito Patrimoniale di Solvibilita' o per ridurre il profilo di rischio dell'impresa al fine di ripristinare l'osservanza del Requisito Patrimoniale di Solvibilita';
-
-c)
-
-nell'ambito della relazione sulla solvibilita' e sulla condizione finanziaria di cui all'articolo 47-septies, rende pubblico il fatto che applica la deduzione transitoria alle riserve tecniche e quantifica l'impatto che la mancata applicazione di tale deduzione avrebbe sulla posizione finanziaria dell'impresa.
-
-))
+c) nell'ambito della relazione sulla solvibilita' e sulla condizione finanziaria di cui all'articolo 47-septies, rende pubblico il fatto che applica la deduzione transitoria alle riserve tecniche e quantifica l'impatto che la mancata applicazione di tale deduzione avrebbe sulla posizione finanziaria dell'impresa.

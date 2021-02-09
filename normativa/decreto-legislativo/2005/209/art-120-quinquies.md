@@ -1,12 +1,14 @@
 Art. 120-quinquies.
 
-(( (Vendita abbinata).))
+(Vendita abbinata)
 
 ((
 
 1.
 
-Il distributore che propone un prodotto assicurativo insieme a un prodotto o servizio accessorio diverso da una assicurazione, come parte di un pacchetto o dello stesso accordo, informa il contraente dell'eventuale possibilita' di acquistare separatamente le due componenti. Nel caso in cui il contraente abbia optato per l'acquisto separato, il distributore fornisce una descrizione adeguata delle diverse componenti dell'accordo o del pacchetto e i giustificativi separati dei costi e degli oneri di ciascuna componente.
+Il distributore che propone un prodotto assicurativo insieme a un prodotto o servizio accessorio diverso da una assicurazione, come parte di un pacchetto o dello stesso accordo, informa il contraente dell'eventuale possibilita' di acquistare separatamente le due componenti e fornisce una descrizione adeguata delle diverse componenti dell'accordo o del pacchetto e i giustificativi separati dei costi e degli oneri di ciascuna componente.
+
+))
 
 2.
 
@@ -18,19 +20,25 @@ Se un prodotto assicurativo e' accessorio rispetto a un bene o servizio diverso 
 
 4.
 
-Nei casi di cui ai commi 1 e 3, il distributore di prodotti assicurativi specifica al contraente i motivi per cui il prodotto assicurativo che e' parte del pacchetto complessivo o dello stesso accordo e' ritenuto piu' indicato a soddisfare le richieste e le esigenze del contraente medesimo.
+Nei casi di cui ai commi 1 e 3, il distributore di prodotti assicurativi specifica al contraente i motivi per cui il prodotto assicurativo che e' parte del pacchetto complessivo o dello stesso accordo e' ritenuto ((...)) indicato a soddisfare le richieste e le esigenze del contraente medesimo.
+
+((
 
 5.
 
-Nei casi di cui ai commi 1 e 3, in relazione all'obiettivo di protezione degli assicurati, l'IVASS, con riferimento all'attivita' di distribuzione assicurativa, puo' applicare le misure cautelari ed interdittive previste dal presente codice, ivi incluso il potere di vietare la vendita di una assicurazione insieme a un servizio o prodotto accessorio diverso da una assicurazione, come parte di un pacchetto o dello stesso accordo, quando tale pratica sia dannosa per i consumatori. Con riferimento ai prodotti di investimento assicurativi, i suddetti poteri sono esercitati da IVASS e CONSOB coerentemente con le rispettive competenze.
+Nei casi di cui ai commi 1 e 3, in relazione all'obiettivo di protezione degli assicurati, l'IVASS, con riferimento all'attivita' di distribuzione assicurativa, puo' applicare le misure cautelari e interdittive previste dal presente codice, ivi incluso il potere di vietare la vendita, come parte di un pacchetto o dello stesso accordo, di una assicurazione insieme a un servizio o prodotto diverso dall'assicurazione indipendentemente dal fatto che l'accessorieta' afferisca all'assicurazione o al servizio o prodotto diverso dall'assicurazione, quando tale pratica sia dannosa per i consumatori. Con riferimento ai prodotti di investimento assicurativi, i suddetti poteri sono esercitati da IVASS e CONSOB, coerentemente con le rispettive competenze.
+
+))
 
 6.
 
 Le disposizioni di cui al presente articolo non si applicano alla distribuzione di prodotti assicurativi che offrono copertura per diversi tipi di rischio.».
 
-7. Sono fatte salve le previsioni del Codice del Consumo di cui al decreto legislativo 6 settembre 2005, n. 206, ove applicabili))
+7.
 
-((45))
+Sono fatte salve le previsioni del Codice del Consumo di cui al decreto legislativo 6 settembre 2005, n. 206, ove applicabili.
+
+(45)
 
 --------------
 

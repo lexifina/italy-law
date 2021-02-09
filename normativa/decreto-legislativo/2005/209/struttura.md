@@ -130,9 +130,9 @@
 
 - Capo II Obblighi di informazione (Art. 185.)
 
-- ((Capo IIbis Controversie)) (Art. 187-ter.)
+- ((Capo IIbis Controversie)) (Art. 187.1.)
 
-- Titolo XIV VIGILANZA SULLE IMPRESE E SUGLI INTERMEDIARI Capo I Disposizioni generali (Art. 188.)
+- Titolo XIV VIGILANZA SULLE IMPRESE E SUGLI INTERMEDIARI Capo I Disposizioni generali (Art. 187-bis.)
 
 - Capo II Vigilanza sulla gestione tecnica, finanziaria e patrimoniale delle imprese di assicurazione e di riassicurazione. (Art. 192.)
 

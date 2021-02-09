@@ -1,12 +1,10 @@
 Art. 324-octies.
 
-(( (Procedura di applicazione delle sanzioni amministrative nei confronti degli intermediari e degli esponenti aziendali o del personale della societa' di intermediazione assicurativa o riassicurativa).))
-
-((
+(Procedura di applicazione delle sanzioni amministrative nei confronti degli intermediari e degli esponenti aziendali o del personale della societa' di intermediazione assicurativa o riassicurativa)
 
 1.
 
-L'IVASS, fermo restando quanto previsto dagli articoli 324-ter e 324-quinquies, ai fini dell'irrogazione delle sanzioni amministrative di cui all'articolo 324, nel termine di centoventi giorni dall'accertamento dell'infrazione, ovvero nel termine di centottanta giorni per i soggetti residenti all'estero, provvede alla contestazione degli addebiti nei confronti dei soggetti iscritti nel registro degli intermediari, i collaboratori e gli altri soggetti ausiliari dell'intermediario di assicurazione o di riassicurazione, possibili responsabili della violazione e trasmette i relativi atti al Collegio di garanzia.
+L'IVASS, fermo restando quanto previsto dagli articoli 324-ter e 324-quinquies, ai fini dell'irrogazione delle sanzioni amministrative di cui all'((agli articoli 324, 324-quater nei confronti degli intermediari e 324-septies, comma 5,)), nel termine di centoventi giorni dall'accertamento dell'infrazione, ovvero nel termine di centottanta giorni per i soggetti residenti all'estero, provvede alla contestazione degli addebiti nei confronti dei soggetti iscritti nel registro degli intermediari, i collaboratori e gli altri soggetti ausiliari dell'intermediario di assicurazione o di riassicurazione, possibili responsabili della violazione e trasmette i relativi atti al Collegio di garanzia.
 
 2.
 
@@ -18,7 +16,7 @@ Il Collegio di garanzia e' istituito presso l'IVASS ed e' composto da un magistr
 
 4.
 
-A seguito dell'esercizio delle facolta' difensive di cui al comma 2 ovvero decorso inutilmente il relativo termine, il Collegio di garanzia acquisisce le risultanze istruttorie, esamina gli scritti difensivi e dispone l'audizione, alla quale le parti possono partecipare anche con l'assistenza di avvocati ed esperti di fiducia.
+A seguito dell'esercizio delle facolta' difensive di cui al comma 2 ovvero decorso inutilmente il relativo termine, il Collegio di garanzia ((, acquisiti i documenti in atti)), esamina gli scritti difensivi e dispone l'audizione, alla quale le parti possono partecipare anche con l'assistenza di avvocati ed esperti di fiducia.
 
 Se non ritiene provata la violazione, il Collegio di garanzia puo' proporre l'archiviazione della contestazione o chiedere all'IVASS di disporre l'integrazione delle risultanze istruttorie. Se, invece, ritiene provata la violazione, trasmette per competenza all'IVASS la proposta motivata di determinazione della sanzione.
 
@@ -34,9 +32,11 @@ Il procedimento sanzionatorio e' retto dai principi del contraddittorio, della c
 
 Le controversie relative ai ricorsi avverso i provvedimenti che applicano la sanzione sono devolute alla giurisdizione esclusiva del giudice amministrativo. L'IVASS provvede alla difesa in giudizio con propri legali. L'opposizione non sospende l'esecuzione del provvedimento.
 
-8. La procedura di cui al presente articolo si applica anche nel caso di violazioni commesse da esponenti aziendali o dal personale delle societa' di intermediazione assicurativa o riassicurativa.))
+8.
 
-((45))
+La procedura di cui al presente articolo si applica anche nel caso di violazioni commesse da esponenti aziendali o dal personale delle societa' di intermediazione assicurativa o riassicurativa.
+
+(45)
 
 ------------
 
