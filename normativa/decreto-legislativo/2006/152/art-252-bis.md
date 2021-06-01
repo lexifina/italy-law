@@ -4,7 +4,9 @@ Siti inquinati nazionali di preminente interesse pubblico per la riconversione i
 
 1.
 
-Il Ministro dell'ambiente e della tutela del territorio e del mare e il Ministro dello sviluppo economico, d'intesa con la regione territorialmente interessata e, per le materie di competenza, con il Ministro del lavoro e delle politiche sociali, nonche' con il Ministro dei beni e delle attivita' culturali e del turismo per gli aspetti di competenza in relazione agli eventuali specifici vincoli di tutela insistenti sulle aree e sugli immobili, possono stipulare accordi di programma con uno o piu' proprietari di aree contaminate o altri soggetti interessati ad attuare progetti integrati di messa in sicurezza o bonifica, e di riconversione industriale e sviluppo economico in siti di interesse nazionale individuati entro il 30 aprile 2007 ai sensi della legge 9 dicembre 1998, n. 426, al fine di promuovere il riutilizzo di tali siti in condizioni di sicurezza sanitaria e ambientale, e di preservare le matrici ambientali non contaminate. Sono escluse le aree interessate dalle misure di cui al decreto-legge 4 giugno 2013, n. 61, convertito, con modificazioni, dalla legge 3 agosto 2013, n. 89, e successive modificazioni. ((L'esclusione cessa di avere effetto nel caso in cui l'impresa e' ammessa alla procedura di amministrazione straordinaria di cui al decreto-legge 23 dicembre 2003, n. 347, convertito, con modificazioni, dalla legge 18 febbraio 2004, n. 39.))
+Il Ministro dell'ambiente e della tutela del territorio e del mare e il Ministro dello sviluppo economico, d'intesa con la regione territorialmente interessata e, per le materie di competenza, con il Ministro del lavoro e delle politiche sociali, nonche' con il Ministro dei beni e delle attivita' culturali e del turismo per gli aspetti di competenza in relazione agli eventuali specifici vincoli di tutela insistenti sulle aree e sugli immobili, possono stipulare accordi di programma con uno o piu' proprietari di aree contaminate o altri soggetti interessati ad attuare progetti integrati di messa in sicurezza o bonifica, e di riconversione industriale e sviluppo economico in siti di interesse nazionale individuati entro il 30 aprile 2007 ai sensi della legge 9 dicembre 1998, n. 426, al fine di promuovere il riutilizzo di tali siti in condizioni di sicurezza sanitaria e ambientale, e di preservare le matrici ambientali non contaminate. Sono escluse le aree interessate dalle misure di cui al decreto-legge 4 giugno 2013, n. 61, convertito, con modificazioni, dalla legge 3 agosto 2013, n. 89, e successive modificazioni.
+
+L'esclusione cessa di avere effetto nel caso in cui l'impresa e' ammessa alla procedura di amministrazione straordinaria di cui al decreto-legge 23 dicembre 2003, n. 347, convertito, con modificazioni, dalla legge 18 febbraio 2004, n. 39.
 
 2.
 
@@ -84,11 +86,11 @@ Al di fuori dei casi che rientrano nel campo di applicazione del comma 5, la pub
 
 8.
 
-Gli interventi per l'attuazione del progetto integrato sono autorizzati e approvati con decreto del Ministro dell'ambiente e della tutela del territorio e del mare e del Ministro dello sviluppo economico sulla base delle determinazioni assunte in Conferenza di Servizi indetta dal Ministero dell'ambiente e della tutela del territorio e del mare ai sensi dell'articolo 14 e seguenti della legge 7 agosto 1990, n. 241. Alla Conferenza di Servizi partecipano tutti i soggetti pubblici firmatari dell'accordo di programma o titolari dei procedimenti di approvazione e autorizzazione, comunque denominati, aventi ad oggetto gli interventi, le opere e le attivita' previste dall'accordo medesimo, nonche' i soggetti interessati proponenti. L'assenso espresso dai rappresentanti degli enti locali sulla base delle determinazioni a provvedere degli organi competenti, sostituisce ogni atto di competenza di detti enti.
+Gli interventi per l'attuazione del progetto integrato sono autorizzati e approvati con decreto del Ministro dell'ambiente e della tutela del territorio e del mare e del Ministro dello sviluppo economico sulla base delle determinazioni assunte in Conferenza di Servizi indetta dal Ministero dell'ambiente e della tutela del territorio e del mare ai sensi dell'articolo 14 e seguenti della legge 7 agosto 1990, n. 241. ((Alla conferenza di servizi partecipano anche i soggetti pubblici firmatari dell'accordo di programma. Si applicano i commi 6 e 7 dell'articolo 252.))
 
 9.
 
-Fatta salva l'applicazione delle norme in materia di valutazione di impatto ambientale e di autorizzazione ambientale integrata, i decreti di cui al comma 8 autorizzano gli interventi di messa in sicurezza e di bonifica nonche' la costruzione e l'esercizio degli impianti e delle opere connesse.
+((COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77)).
 
 10.
 

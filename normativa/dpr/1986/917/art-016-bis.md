@@ -28,7 +28,7 @@ d) relativi alla realizzazione di autorimesse o posti auto pertinenziali anche a
 
 e)
 
-finalizzati alla eliminazione delle barriere architettoniche, aventi ad oggetto ascensori e montacarichi, alla realizzazione di ogni strumento che, attraverso la comunicazione, la robotica e ogni altro mezzo di tecnologia piu' avanzata, sia adatto a favorire la mobilita' interna ed esterna all'abitazione per le persone portatrici di handicap in situazione di gravita', ai sensi dell'articolo 3, comma 3, della legge 5 febbraio 1992, n. 104;
+finalizzati alla eliminazione delle barriere architettoniche, aventi ad oggetto ascensori e montacarichi, alla realizzazione di ogni strumento che, attraverso la comunicazione, la robotica e ogni altro mezzo di tecnologia piu' avanzata, sia adatto a favorire la mobilita' interna ed esterna all'abitazione per le persone portatrici di handicap in situazione di gravita', ai sensi dell'articolo 3, comma 3, della legge 5 febbraio 1992, n. 104; ((209))
 
 f)
 
@@ -44,11 +44,11 @@ relativi alla realizzazione di opere finalizzate al conseguimento di risparmi en
 
 i)
 
-relativi all'adozione di misure antisismiche con particolare riguardo all'esecuzione di opere per la messa in sicurezza statica, in particolare sulle parti strutturali, per la redazione della documentazione obbligatoria atta a comprovare la sicurezza statica del patrimonio edilizio, nonche' per la realizzazione degli interventi necessari al rilascio della suddetta documentazione. Gli interventi relativi all'adozione di misure antisismiche e all'esecuzione di opere per la messa in sicurezza statica devono essere realizzati sulle parti strutturali degli edifici o complessi di edifici collegati strutturalmente e comprendere interi edifici e, ove riguardino i centri storici, devono essere eseguiti sulla base di progetti unitari e non su singole unita' immobiliari; (174) (181) ((204))
+relativi all'adozione di misure antisismiche con particolare riguardo all'esecuzione di opere per la messa in sicurezza statica, in particolare sulle parti strutturali, per la redazione della documentazione obbligatoria atta a comprovare la sicurezza statica del patrimonio edilizio, nonche' per la realizzazione degli interventi necessari al rilascio della suddetta documentazione. Gli interventi relativi all'adozione di misure antisismiche e all'esecuzione di opere per la messa in sicurezza statica devono essere realizzati sulle parti strutturali degli edifici o complessi di edifici collegati strutturalmente e comprendere interi edifici e, ove riguardino i centri storici, devono essere eseguiti sulla base di progetti unitari e non su singole unita' immobiliari; (174) (181) (204)
 
 l)
 
-di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) (161) (169) (174) (181) (189) (193) (200) (202) ((204))
+di bonifica dall'amianto e di esecuzione di opere volte ad evitare gli infortuni domestici. (152) (155) (158) (161) (169) (174) (181) (189) (193) (200) (202) (204)
 
 2.
 
@@ -58,7 +58,9 @@ Tra le spese sostenute di cui al comma 1 sono comprese quelle di progettazione e
 
 La detrazione di cui al comma 1 spetta anche nel caso di interventi di restauro e risanamento conservativo e di ristrutturazione edilizia di cui di cui alle lettere c) e d) del comma 1 dell'articolo 3 del decreto del Presidente della Repubblica 6 giugno 2001, n. 380, riguardanti interi fabbricati, eseguiti da imprese di costruzione o ristrutturazione immobiliare e da cooperative edilizie, che provvedano entro diciotto mesi dalla data di termine dei lavori alla successiva alienazione o assegnazione dell'immobile. La detrazione spetta al successivo acquirente o assegnatario delle singole unita' immobiliari, in ragione di un'aliquota del 36 per cento del valore degli interventi eseguiti, che si assume in misura pari al 25 per cento del prezzo dell'unita' immobiliare risultante nell'atto pubblico di compravendita o di assegnazione e, comunque, entro l'importo massimo di 48.000 euro.
 
-((3-bis. La detrazione di cui al comma 1 spetta, nella misura del 50 per cento, anche per interventi di sostituzione del gruppo elettrogeno di emergenza esistente con generatori di emergenza a gas di ultima generazione))
+3-bis.
+
+La detrazione di cui al comma 1 spetta, nella misura del 50 per cento, anche per interventi di sostituzione del gruppo elettrogeno di emergenza esistente con generatori di emergenza a gas di ultima generazione.
 
 4.
 
@@ -231,3 +233,9 @@ Il D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 201
 - (con l'art. 16, comma 2) che "Ai contribuenti che fruiscono della detrazione di cui al comma 1, limitatamente agli interventi di recupero del patrimonio edilizio iniziati a decorrere dal 1° gennaio 2020, e' altresi' riconosciuta una detrazione dall'imposta lorda, fino a concorrenza del suo ammontare, per le ulteriori spese documentate sostenute nell'anno 2021 per l'acquisto di mobili e di grandi elettrodomestici di classe non inferiore ad A+, nonche' A per i forni, per le apparecchiature per le quali sia prevista l'etichetta energetica, finalizzati all'arredo dell'immobile oggetto di ristrutturazione. La detrazione di cui al presente comma, da ripartire tra gli aventi diritto in dieci quote annuali di pari importo, spetta nella misura del 50 per cento delle spese sostenute ed e' calcolata su un ammontare complessivo non superiore a 16.000 euro, considerato, per gli interventi effettuati nell'anno 2020 ovvero per quelli iniziati nel medesimo anno e proseguiti nel 2021, al netto delle spese sostenute nell'anno 2020 per le quali si e' fruito della detrazione. Ai fini della fruizione della detrazione dall'imposta, le spese di cui al presente comma sono computate indipendentemente dall'importo delle spese sostenute per i lavori di ristrutturazione che fruiscono delle detrazioni di cui al comma 1".
 
 La L. 30 dicembre 2020, n. 178, nel modificare l'art. 16, comma 1-bis del D.L. 4 giugno 2013, n. 63, convertito con modificazioni dalla L. 3 agosto 2013, n. 90, ha conseguentemente disposto (con l'art. 1, comma 74) che "L'efficacia delle proroghe di cui ai commi da 66 a 72 resta subordinata alla definitiva approvazione da parte del Consiglio dell'Unione europea. Restano fermi gli obblighi di monitoraggio e di rendicontazione previsti nel Piano nazionale per la ripresa e la resilienza per tale progetto".
+
+------------
+
+AGGIORNAMENTO (209)
+
+Il D.L. 19 maggio 2020, n. 34, convertito con modificazioni dalla L. 17 luglio 2020, n. 77, come modificato dal D.L. 31 maggio 2021, n. 77, ha disposto (con l'art. 119, comma 4) che l'aliquota delle detrazioni spettanti, elevata al 110 per cento per le spese sostenute dal 1° luglio 2020 al 30 giugno 2022, "si applica anche agli interventi previsti dall'articolo 16-bis, comma 1, lettera e), del testo unico di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, anche ove effettuati in favore di persone di eta' superiore a sessantacinque anni ed a condizione che siano eseguiti congiuntamente ad almeno uno degli interventi indicati nel primo periodo e che non siano gia' richiesti ai sensi del comma 2 della presente disposizione".

@@ -1,106 +1,14 @@
-((Allegato D - Elenco dei rifiuti.
+((Allegati alla Parte Quarta
+
+Allegato D - Elenco dei rifiuti.
 
 Classificazione dei rifiuti.
 
-Definizioni.
-
-Ai fini del presente allegato, si intende per:
-
-1. «sostanza pericolosa», una sostanza classificata come pericolosa in quanto conforme ai criteri di cui alle parti da 2 a 5 dell'allegato I del regolamento (CE) n. 1272/2008;
-
-2. «metallo pesante», qualunque composto di antimonio, arsenico, cadmio, cromo (VI), rame, piombo, mercurio, nichel, selenio, tellurio, tallio e stagno, anche quando tali metalli appaiono in forme metalliche nella misura in cui questi sono classificate come pericolose;
-
-3. «policlorodifenili e policlorotrifenili» (PCB), i PCB, conformemente alla definizione di cui all'articolo 2, lettera a), della direttiva 96/59/CE del Consiglio;
-
-4. «metalli di transizione», uno dei metalli seguenti: qualsiasi composto di scandio vanadio, manganese, cobalto, rame, ittrio, niobio, afnio, tungsteno, titanio, cromo, ferro, nichel, zinco, zirconio, molibdeno e tantalio, anche quando tali metalli appaiono in forme metalliche, nella misura in cui questi sono classificati come pericolosi;
-
-5. «stabilizzazione», i processi che modificano la pericolosita' dei componenti dei rifiuti e trasformano i rifiuti pericolosi in rifiuti non pericolosi;
-
-6. «solidificazione», processi che influiscono esclusivamente sullo stato fisico dei rifiuti per mezzo di appositi additivi, senza modificare le proprieta' chimiche dei rifiuti stessi;
-
-7. «rifiuto parzialmente stabilizzato», un rifiuto che contiene, dopo il processo di stabilizzazione, componenti pericolosi, che non sono stati completamente trasformati in componenti non pericolosi e che potrebbero essere rilasciati nell'ambiente nel breve, medio o lungo periodo.
-
-Valutazione e classificazione.
-
-1. Valutazione delle caratteristiche di pericolo dei rifiuti.
-
-Nel valutare le caratteristiche di pericolo dei rifiuti, si applicano i criteri di cui all'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006. Per le caratteristiche di pericolo HP 4, HP 6 e HP 8, ai fini della valutazione si applicano i valori soglia per le singole sostanze come indicato nell'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006. Quando una sostanza e' presente nei rifiuti in quantita' inferiori al suo valore soglia, non viene presa in considerazione per il calcolo del valore limite di concentrazione. Laddove una caratteristica di pericolo di un rifiuto e' stata valutata sia mediante una prova che utilizzando le concentrazioni di sostanze pericolose come indicato nell'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006, prevalgono i risultati della prova.
-
-2. Classificazione di un rifiuto come pericoloso.
-
-I rifiuti contrassegnati da un asterisco (*) nell'elenco di rifiuti sono considerati rifiuti pericolosi a meno che non si applichino le esclusioni di cui all'articolo 20 della direttiva 2008/98/CE.
-
-Ai rifiuti cui potrebbero essere assegnati codici di rifiuti pericolosi e non pericolosi, si applicano le seguenti disposizioni: l'iscrizione di una voce nell'elenco armonizzato di rifiuti contrassegnata come pericolosa, con un riferimento specifico o generico a «sostanze pericolose», e' opportuna solo quando questo rifiuto contiene sostanze pericolose pertinenti che determinano nel rifiuto una o piu' delle caratteristiche di pericolo da HP 1 a HP 8 e/o da HP 10 a HP 15 di cui all'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006. La valutazione della caratteristica di pericolo HP 9 «infettivo» e' effettuata conformemente al decreto del Presidente della Repubblica 15 luglio 2003, n. 254;
-
-una caratteristica di pericolo puo' essere valutata utilizzando la concentrazione di sostanze nei rifiuti, come specificato nell'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006 o, se non diversamente specificato nel regolamento (CE) n. 1272/2008, eseguendo una prova conformemente al regolamento (CE) n. 440/2008 o altri metodi di prova e linee guida riconosciuti a livello internazionale, tenendo conto dell'articolo 7 del regolamento (CE) n. 1272/2008 per quanto riguarda la sperimentazione animale e umana;
-
-i rifiuti contenenti dibenzo-p-diossine e i dibenzofurani policlorurati (PCDD/PCDF), DDT (1,1,1-tricloro-2,2-bis (4- clorofenil) etano), clordano, esaclorocicloesani (compreso il lindano), dieldrin, endrin, eptacloro, esaclorobenzene, clordecone, aldrin, pentaclorobenzene, mirex, toxafene esabromobifenile e/o PCB in quantita' superiori ai limiti di concentrazione di cui all'allegato IV del regolamento (CE) n. 850/2004 del Parlamento europeo e del Consiglio (1) devono essere classificati come pericolosi;
-
-i limiti di concentrazione di cui all'Allegato I alla Parte IV del decreto legislativo n. 152 del 2006 non sono applicabili alle leghe di metalli puri in forma massiva (non contaminati da sostanze pericolose). I residui di leghe che sono considerati rifiuti pericolosi sono specificamente menzionati nel presente elenco e contrassegnati con un asterisco (*);
-
-se del caso, al momento di stabilire le caratteristiche di pericolo dei rifiuti si possono prendere in considerazione le seguenti note contenute nell'allegato VI del regolamento (CE) n. 1272/2008:
-
-1.1.3.1. Note relative all'identificazione, alla classificazione e all'etichettatura delle sostanze: note B, D, F, J, L, M, P, Q, R, e U;
-
-1.1.3.2. Note relative alla classificazione e all'etichettatura delle miscele: note 1, 2, 3 e 5;
-
-dopo la valutazione delle caratteristiche di pericolo di un tipo di rifiuti in base a questo metodo, si assegnera' l'adeguata voce di pericolosita' o non pericolosita' dall'elenco dei rifiuti. Tutte le altre voci dell'elenco armonizzato di rifiuti sono considerate rifiuti non pericolosi.
-
-Elenco dei rifiuti.
-
-I diversi tipi di rifiuti inclusi nell'elenco sono definiti specificatamente mediante il codice a sei cifre per ogni singolo rifiuto e i corrispondenti codici a quattro e a due cifre per i rispettivi capitoli. Di conseguenza, per identificare un rifiuto nell'elenco occorre procedere come segue:
-
-identificare la fonte che genera il rifiuto consultando i capitoli da 01 a 12 o da 17 a 20 per risalire al codice a sei cifre riferito al rifiuto in questione, ad eccezione dei codici dei suddetti capitoli che terminano con le cifre 99. Occorre rilevare che e' possibile che un determinato impianto o stabilimento debba classificare le proprie attivita' in capitoli diversi. Per esempio, un costruttore di automobili puo' reperire i rifiuti che produce sia nel capitolo 12 (rifiuti dalla lavorazione e dal trattamento superficiale di metalli), che nel capitolo 11 (rifiuti inorganici contenenti metalli provenienti da trattamento e rivestimento di metalli) o ancora nel capitolo 08 (rifiuti da uso di rivestimenti), in funzione delle varie fasi della produzione;
-
-se nessuno dei codici dei capitoli da 01 a 12 o da 17 a 20 si presta per la classificazione di un determinato rifiuto, occorre esaminare i capitoli 13, 14 e 15 per identificare il codice corretto;
-
-se nessuno di questi codici risulta adeguato, occorre definire il rifiuto utilizzando i codici di cui al capitolo 16;
-
-se un determinato rifiuto non e' classificabile neppure mediante i codici del capitolo 16, occorre utilizzare il codice 99 (rifiuti non specificati altrimenti) preceduto dalle cifre del capitolo che corrisponde all'attivita' identificata nella prima fase.
-
-Indice.
-
-Capitoli dell'elenco
+"Indice. Capitoli dell'elenco
 
 01 Rifiuti derivanti da prospezione, estrazione da miniera o cava, nonche' dal trattamento fisico o chimico di minerali
 
-02 Rifiuti prodotti da agricoltura, orticoltura, acquacoltura, selvicoltura, caccia e pesca, trattamento e preparazione di alimenti 03 Rifiuti della lavorazione del legno e della produzione di pannelli, mobili, polpa, carta e cartone
-
-04 Rifiuti della lavorazione di pelli e pellicce e dell'industria tessile
-
-05 Rifiuti della raffinazione del petrolio, purificazione del gas naturale e trattamento pirolitico del carbone
-
-06 Rifiuti dei processi chimici inorganici
-
-07 Rifiuti dei processi chimici organici
-
-08 Rifiuti della produzione, formulazione, fornitura ed uso di rivestimenti (pitture, vernici e smalti vetrati), adesivi, sigillanti, e inchiostri per stampa
-
-09 Rifiuti dell'industria fotografica
-
-10 Rifiuti provenienti da processi termici
-
-11 Rifiuti prodotti dal trattamento chimico superficiale e dal rivestimento di metalli ed altri materiali; idrometallurgia non ferrosa
-
-12 Rifiuti prodotti dalla lavorazione e dal trattamento fisico e meccanico superficiale di metalli e plastica
-
-13 Oli esauriti e residui di combustibili liquidi (tranne oli commestibili, 05 e 12)
-
-14 Solventi organici, refrigeranti e propellenti di scarto (tranne le voci 07 e 08)
-
-15 Rifiuti di imballaggio, assorbenti, stracci, materiali filtranti e indumenti protettivi (non specificati altrimenti)
-
-16 Rifiuti non specificati altrimenti nell'elenco
-
-17 Rifiuti delle operazioni di costruzione e demolizione (compreso il terreno proveniente da siti contaminati)
-
-18 Rifiuti prodotti dal settore sanitario e veterinario o da attivita' di ricerca collegate (tranne i rifiuti di cucina e di ristorazione che non derivino direttamente da trattamento terapeutico)
-
-19 Rifiuti prodotti da impianti di trattamento dei rifiuti, impianti di trattamento delle acque reflue fuori sito, nonche' dalla potabilizzazione dell'acqua e dalla sua preparazione per uso industriale
-
-20 Rifiuti urbani (rifiuti domestici e assimilabili prodotti da attivita' commerciali e industriali nonche' dalle istituzioni) inclusi i rifiuti della raccolta differenziata
-
-01 Rifiuti derivanti da prospezione, estrazione da miniera o cava, nonche' dal trattamento fisico o chimico di minerali
+01 01 Rifiuti da estrazione di minerali
 
 01 01 01 rifiuti da estrazione di minerali metalliferi
 
@@ -118,11 +26,11 @@ Capitoli dell'elenco
 
 01 03 08 polveri e residui affini diversi da quelli di cui alla voce 01 03 07
 
-01 03 09 `fanghi rossi derivanti dalla produzione di allumina, diversi da quelli di cui alla voce 01 03 10"
+01 03 09 fanghi rossi derivanti dalla produzione di allumina, diversi da quelli di cui alla voce 01 03 10
 
-01 03 10* fanghi rossi derivanti dalla produzione di allumina contenenti sostanze pericolose, diversi da quelli di cui alla voce 01 03 07 01 03 99 rifiuti non specificati altrimenti
+01 03 10* fanghi rossi derivanti dalla produzione di allumina contenenti sostanze pericolose, diversi da quelli di cui alla voce 01 03 07
 
-01 04 rifiuti prodotti da trattamenti chimici e fisici di minerali non metalliferi
+01 03 99 rifiuti non specificati altrimenti
 
 01 04 rifiuti prodotti da trattamenti chimici e fisici di minerali non metalliferi
 
@@ -136,9 +44,11 @@ Capitoli dell'elenco
 
 01 04 11 rifiuti della lavorazione di potassa e salgemma, diversi da quelli di cui alla voce 01 04 07
 
-01 04 12 sterili ed altri residui del lavaggio e della pulitura di minerali, diversi da quelli di cui alle voci 01 04 07 e 01 04 11
+01 04 12 sterili ed altri residui del lavaggio e della pulitura di minerali, diversi da quelli di cui alle voci 0104 07 e 01 04 11
 
-01 04 13 rifiuti prodotti dalla lavorazione della pietra, diversi da quelli di cui alla voce 01 04 07
+01 04 13 rifiuti prodotti dal taglio e dalla segagione della pietra, diversi da quelli di cui alla voce
+
+01 04 07
 
 01 04 99 rifiuti non specificati altrimenti
 
@@ -154,7 +64,7 @@ Capitoli dell'elenco
 
 01 05 99 rifiuti non specificati altrimenti
 
-02 Rifiuti prodotti da agricoltura, orticoltura, acquacoltura, selvicoltura, caccia e pesca, trattamento e preparazione di alimenti 02 01 rifiuti prodotti da agricoltura, orticoltura, acquacoltura, selvicoltura, caccia e pesca
+02 Rifiuti prodotti da agricoltura, orticoltura, acquacoltura, selvicoltura, caccia e pesca, preparazione e lavorazione di alimenti 02 01 rifiuti prodotti da agricoltura, orticoltura, acquacoltura, selvicoltura, caccia e pesca
 
 02 01 01 fanghi da operazioni di lavaggio e pulizia
 
@@ -166,7 +76,7 @@ Capitoli dell'elenco
 
 02 01 06 feci animali, urine e letame (comprese le lettiere usate), effluenti, raccolti separatamente e trattati fuori sito
 
-02 01 07 rifiuti della silvicoltura
+02 01 07 rifiuti derivanti dalla silvicoltura
 
 02 01 08 * rifiuti agrochimici contenenti sostanze pericolose
 
@@ -174,25 +84,29 @@ Capitoli dell'elenco
 
 02 01 99 rifiuti non specificati altrimenti
 
-02 02 rifiuti della preparazione e della lavorazione di carne, pesce ed altri alimenti di origine animale
+02 02 rifiuti della preparazione e della trasformazione di carne, pesce ed altri alimenti di origine animale
 
 02 02 01 fanghi da operazioni di lavaggio e pulizia
 
 02 02 02 scarti di tessuti animali
 
-02 02 03 scarti inutilizzabili per il consumo o la trasformazione 02 02 04 fanghi prodotti dal trattamento in loco degli effluenti
+02 02 03 scarti inutilizzabili per il consumo o la trasformazione
+
+02 02 04 fanghi da trattamento in loco degli effluenti
 
 02 02 99 rifiuti non specificati altrimenti
 
 02 03 rifiuti della preparazione e del trattamento di frutta, verdura, cereali, oli alimentari, cacao, caffe', te' e tabacco; della produzione di conserve alimentari; della produzione di lievito ed estratto di lievito; della preparazione e fermentazione di melassa
 
-02 03 01 fanghi prodotti da operazioni di lavaggio, pulizia, sbucciatura, centrifugazione e separazione di componenti
+02 03 01 fanghi prodotti da operazioni di lavaggio, pulizia, sbucciatura, centrifugazione e separazione
 
 02 03 02 rifiuti legati all'impiego di conservanti
 
 02 03 03 rifiuti prodotti dall'estrazione tramite solvente
 
-02 03 04 scarti inutilizzabili per il consumo o la trasformazione 02 03 05 fanghi prodotti dal trattamento in loco degli effluenti
+02 03 04 scarti inutilizzabili per il consumo o la trasformazione
+
+02 03 05 fanghi da trattamento in loco degli effluenti
 
 02 03 99 rifiuti non specificati altrimenti
 
@@ -202,31 +116,37 @@ Capitoli dell'elenco
 
 02 04 02 carbonato di calcio fuori specifica
 
-02 04 03 fanghi prodotti dal trattamento in loco degli effluenti
+02 04 03 fanghi da trattamento in loco degli effluenti
 
 02 04 99 rifiuti non specificati altrimenti
 
 02 05 rifiuti dell'industria lattiero-casearia
 
-02 05 01 scarti inutilizzabili per il consumo o la trasformazione 02 05 02 fanghi prodotti dal trattamento in loco degli effluenti
+02 05 01 scarti inutilizzabili per il consumo o la trasformazione
+
+02 05 02 fanghi da trattamento in loco degli effluenti
 
 02 05 99 rifiuti non specificati altrimenti
 
 02 06 rifiuti dell'industria dolciaria e della panificazione
 
-02 06 01 scarti inutilizzabili per il consumo o la trasformazione 02 06 02 rifiuti legati all'impiego di conservanti
+02 06 01 scarti inutilizzabili per il consumo o la trasformazione
 
-02 06 03 fanghi prodotti dal trattamento in loco degli effluenti
+02 06 02 rifiuti prodotti dall'impiego di conservanti
+
+02 06 03 fanghi da trattamento in loco degli effluenti
 
 02 06 99 rifiuti non specificati altrimenti
 
-02 07 rifiuti della produzione di bevande alcoliche ed analcoliche (tranne caffe', te' e cacao)
+02 07 rifiuti della produzione di bevande alcoliche e analcoliche (tranne caffe', te' e cacao)
 
 02 07 01 rifiuti prodotti dalle operazioni di lavaggio, pulizia e macinazione della materia prima
 
 02 07 02 rifiuti prodotti dalla distillazione di bevande alcoliche 02 07 03 rifiuti prodotti dai trattamenti chimici
 
-02 07 04 scarti inutilizzabili per il consumo o la trasformazione 02 07 05 fanghi prodotti dal trattamento in loco degli effluenti
+02 07 04 scarti inutilizzabili per il consumo o la trasformazione
+
+02 07 05 fanghi da trattamento in loco degli effluenti
 
 02 07 99 rifiuti non specificati altrimenti
 
@@ -244,25 +164,23 @@ Capitoli dell'elenco
 
 03 02 rifiuti dei trattamenti conservativi del legno
 
-03 02 01 * prodotti per i trattamenti conservativi del legno contenenti composti organici non alogenati
+03 02 01 * preservanti del legno contenenti composti organici non alogenati
 
-03 02 02 * prodotti per i trattamenti conservativi del legno contenenti composti organici clorurati
+03 02 02 * prodotti per trattamenti conservativi del legno contenenti composti organici clorurati
 
-03 02 03 * prodotti per i trattamenti conservativi del legno contenenti composti organometallici
+03 02 03 * prodotti per trattamenti conservativi del legno contenenti composti organometallici
 
-03 02 04 * prodotti per i trattamenti conservativi del legno contenenti composti inorganici
+03 02 04 * prodotti per trattamenti conservativi del legno contenenti composti inorganici
 
-03 02 05 * altri prodotti per i trattamenti conservativi del legno contenenti sostanze pericolose
+03 02 05 * altri prodotti per trattamenti conservativi del legno contenenti sostanze pericolose
 
-03 02 99 prodotti per i trattamenti conservativi del legno non specificati altrimenti
+03 02 99 prodotti per trattamenti conservativi del legno non specificati altrimenti
 
 03 03 rifiuti della produzione e della lavorazione di polpa, carta e cartone
 
 03 03 01 scarti di corteccia e legno
 
-03 03 02 fanghi di recupero dei bagni di macerazione (green liquor)
-
-03 03 05 fanghi prodotti dai processi di disinchiostrazione nel riciclaggio della carta
+03 03 02 fanghi di recupero dei bagni di macerazione (green liquor) 03 03 05 fanghi derivanti da processi di deinchiostrazione nel riciclaggio della carta
 
 03 03 07 scarti della separazione meccanica nella produzione di polpa da rifiuti di carta e cartone
 
@@ -276,7 +194,7 @@ Capitoli dell'elenco
 
 03 03 99 rifiuti non specificati altrimenti
 
-04 Rifiuti della lavorazione di pelli e pellicce, nonche' dell'industria tessile
+04 Rifiuti della lavorazione di pelli e pellicce, e dell'industria tessile
 
 04 01 rifiuti della lavorazione di pelli e pellicce
 
@@ -294,7 +212,7 @@ Capitoli dell'elenco
 
 04 01 07 fanghi, prodotti in particolare dal trattamento in loco degli effluenti, non contenenti cromo
 
-04 01 08 cuoio conciato (scarti, cascami, ritagli, polveri di lucidatura) contenenti cromo
+04 01 08 rifiuti di cuoio conciato (scarti, cascami, ritagli, polveri di lucidatura) contenenti cromo
 
 04 01 09 rifiuti delle operazioni di confezionamento e finitura
 
@@ -310,7 +228,7 @@ Capitoli dell'elenco
 
 04 02 15 rifiuti da operazioni di finitura, diversi da quelli di cui alla voce 04 02 14
 
-04 02 16 * tinture e pigmenti, contenenti sostanze pericolose
+04 02 16 * tinture e pigmenti contenenti sostanze pericolose
 
 04 02 17 tinture e pigmenti, diversi da quelli di cui alla voce 04 02 16
 
@@ -330,7 +248,7 @@ Capitoli dell'elenco
 
 05 01 02 * fanghi da processi di dissalazione
 
-05 01 03 * morchie depositate sul fondo dei serbatoi
+05 01 03 * morchie da fondi di serbatoi
 
 05 01 04 * fanghi acidi prodotti da processi di alchilazione
 
@@ -346,17 +264,19 @@ Capitoli dell'elenco
 
 05 01 10 fanghi prodotti dal trattamento in loco degli effluenti, diversi da quelli di cui alla voce 05 01 09
 
-05 01 11 * rifiuti prodotti dalla purificazione di carburanti tramite basi
+05 01 11 * rifiuti prodotti dalla purificazione di carburanti mediante basi
 
 05 01 12 * acidi contenenti oli
 
-05 01 13 fanghi residui dell'acqua di alimentazione delle caldaie 05 01 14 rifiuti prodotti dalle torri di raffreddamento
+05 01 13 fanghi residui dell'acqua di alimentazione delle caldaie
+
+05 01 14 rifiuti prodotti dalle torri di raffreddamento
 
 05 01 15 * filtri di argilla esauriti
 
 05 01 16 rifiuti contenenti zolfo prodotti dalla desolforizzazione del petrolio
 
-05 01 17 bitumi
+05 01 17 bitume
 
 05 01 99 rifiuti non specificati altrimenti
 
@@ -380,7 +300,7 @@ Capitoli dell'elenco
 
 06 Rifiuti dei processi chimici inorganici
 
-06 01 rifiuti della produzione, formulazione, fornitura ed uso di acidi
+06 01 rifiuti della produzione, formulazione, fornitura e uso di acidi
 
 06 01 01 * acido solforico ed acido solforoso
 
@@ -396,7 +316,7 @@ Capitoli dell'elenco
 
 06 01 99 rifiuti non specificati altrimenti
 
-06 02 rifiuti della produzione, formulazione, fornitura ed uso di basi
+06 02 rifiuti della produzione, formulazione, fornitura e uso di basi
 
 06 02 01 * idrossido di calcio
 
@@ -408,7 +328,7 @@ Capitoli dell'elenco
 
 06 02 99 rifiuti non specificati altrimenti
 
-06 03 rifiuti della produzione, formulazione, fornitura ed uso di sali, loro soluzioni e ossidi metallici
+06 03 rifiuti della produzione, formulazione, fornitura e uso di sali, loro soluzioni e ossidi metallici
 
 06 03 11 * sali e loro soluzioni, contenenti cianuri
 
@@ -432,13 +352,13 @@ Capitoli dell'elenco
 
 06 04 99 rifiuti non specificati altrimenti
 
-06 05 fanghi prodotti dal trattamento in loco degli effluenti
+06 05 fanghi da trattamento in loco degli effluenti
 
-06 05 02 * fanghi prodotti dal trattamento in loco degli effluenti, contenenti sostanze pericolose
+06 05 02 * fanghi da trattamento in loco di effluenti, contenenti sostanze pericolose
 
 06 05 03 fanghi prodotti dal trattamento in loco degli effluenti, diversi da quelli di cui alla voce 06 05 02
 
-06 06 rifiuti della produzione, formulazione, fornitura ed uso di prodotti chimici contenenti zolfo, dei processi chimici dello zolfo e dei processi di desolforazione
+06 06 rifiuti della produzione, formulazione, fornitura e uso di prodotti chimici contenenti zolfo, dei processi chimici dello zolfo e dei processi di desolforazione
 
 06 06 02 * rifiuti contenenti solfuri pericolosi
 
@@ -446,9 +366,11 @@ Capitoli dell'elenco
 
 06 06 99 rifiuti non specificati altrimenti
 
-06 07 rifiuti della produzione, formulazione, fornitura ed uso di prodotti alogeni e dei processi chimici degli alogeni
+06 07 rifiuti della produzione, formulazione, fornitura e uso di prodotti alogeni e dei processi chimici degli alogeni
 
-06 07 01 * rifiuti dei processi elettrolitici, contenenti amianto 06 07 02 * carbone attivato dalla produzione di cloro
+06 07 01 * rifiuti dei processi elettrolitici, contenenti amianto
+
+06 07 02 * carbone attivato dalla produzione di cloro
 
 06 07 03 * fanghi di solfati di bario, contenenti mercurio
 
@@ -456,13 +378,13 @@ Capitoli dell'elenco
 
 06 07 99 rifiuti non specificati altrimenti
 
-06 08 rifiuti della produzione, formulazione, fornitura ed uso del silicio e dei suoi derivati
+06 08 rifiuti della produzione, formulazione, fornitura e uso del silicio e dei suoi derivati
 
-06 08 02 * rifiuti contenenti clorosilano pericoloso
+06 08 02 * rifiuti contenenti clorosilani pericolosi
 
 06 08 99 rifiuti non specificati altrimenti
 
-06 09 rifiuti della produzione, formulazione, fornitura ed uso di prodotti fosforosi e dei processi chimici del fosforo
+06 09 rifiuti della produzione, formulazione, fornitura e uso di prodotti fosforosi e dei processi chimici del fosforo
 
 06 09 02 scorie fosforose
 
@@ -472,13 +394,13 @@ Capitoli dell'elenco
 
 06 09 99 rifiuti non specificati altrimenti
 
-06 10 rifiuti della produzione, formulazione, fornitura ed uso di prodotti chimici contenenti azoto, dei processi chimici dell'azoto e della produzione di fertilizzanti
+06 10 rifiuti della produzione, formulazione, fornitura e uso di prodotti chimici contenenti azoto, dei processi chimici dell'azoto e della produzione di fertilizzanti
 
 06 10 02 * rifiuti contenenti sostanze pericolose
 
 06 10 99 rifiuti non specificati altrimenti
 
-06 11 rifiuti dalla produzione di pigmenti inorganici ed opacificanti
+06 11 rifiuti dalla produzione di pigmenti inorganici e opacificanti
 
 06 11 01 rifiuti prodotti da reazioni a base di calcio nella produzione di diossido di titanio
 
@@ -488,11 +410,11 @@ Capitoli dell'elenco
 
 06 13 01 * prodotti fitosanitari, agenti conservativi del legno ed altri biocidi inorganici
 
-06 13 02 * carbone attivato esaurito (tranne 06 07 02)
+06 13 02 * carbone attivo esaurito (tranne 06 07 02)
 
 06 13 03 nerofumo
 
-06 13 04 * rifiuti della lavorazione dell'amianto
+06 13 04 * rifiuti derivanti dai processi di lavorazione dell'amianto
 
 06 13 05 * fuliggine
 
@@ -500,7 +422,7 @@ Capitoli dell'elenco
 
 07 Rifiuti dei processi chimici organici
 
-07 01 rifiuti della produzione, formulazione, fornitura ed uso di prodotti chimici organici di base
+07 01 rifiuti della produzione, formulazione, fornitura e uso di prodotti chimici organici di base
 
 07 01 01 * soluzioni acquose di lavaggio ed acque madri
 
@@ -512,15 +434,19 @@ Capitoli dell'elenco
 
 07 01 08 * altri fondi e residui di reazione
 
-07 01 09 * residui di filtrazione e assorbenti esauriti, alogenati 07 01 10 * altri residui di filtrazione e assorbenti esauriti
+07 01 09 * residui di filtrazione e assorbenti esauriti alogenati
+
+07 01 10 * altri residui di filtrazione e assorbenti esauriti
 
 07 01 11 * fanghi prodotti dal trattamento in loco degli effluenti, contenenti sostanze pericolose
 
-07 01 12 fanghi prodotti dal trattamento in loco degli effluenti, diversi da quelli di cui alla voce 07 01 11
+07 01 12 fanghi prodotti dal trattamento in loco degli effluenti, diversi da quelli di cui alla voce 07
+
+01 11
 
 07 01 99 rifiuti non specificati altrimenti
 
-07 02 rifiuti della produzione, formulazione, fornitura ed uso (PFFU) di plastiche, gomme sintetiche e fibre artificiali
+07 02 rifiuti della produzione, formulazione, fornitura ed uso di plastiche, gomme sintetiche e fibre artificiali
 
 07 02 01 * soluzioni acquose di lavaggio ed acque madri
 
@@ -532,7 +458,9 @@ Capitoli dell'elenco
 
 07 02 08 * altri fondi e residui di reazione
 
-07 02 09 * residui di filtrazione e assorbenti esauriti, alogenati 07 02 10 * altri residui di filtrazione e assorbenti esauriti
+07 02 09 * residui di filtrazione e assorbenti esauriti alogenati
+
+07 02 10 * altri residui di filtrazione e assorbenti esauriti
 
 07 02 11 * fanghi prodotti dal trattamento in loco degli effluenti, contenenti sostanze pericolose
 
@@ -544,11 +472,11 @@ Capitoli dell'elenco
 
 07 02 15 rifiuti prodotti da additivi, diversi da quelli di cui alla voce 07 02 14
 
-07 02 16 * rifiuti contenenti siliconi pericoloso
+07 02 16 * rifiuti contenenti siliconi pericolosi
 
 07 02 17 rifiuti contenenti siliconi diversi da quelli di cui alla voce 07 02 16
 
-07 02 18 scarti di gomma
+07 02 17* rifiuti contenenti siliconi, diversi da quelli di cui alla voce 07 02 16
 
 07 02 99 rifiuti non specificati altrimenti
 
@@ -560,11 +488,11 @@ Capitoli dell'elenco
 
 07 03 04 * altri solventi organici, soluzioni di lavaggio ed acque madri
 
-07 03 07 * fondi e residui di reazione alogenati
+07 03 07 * fondi e residui di reazione, alogenati
 
 07 03 08 * altri fondi e residui di reazione
 
-07 03 09 * residui di filtrazione e assorbenti esauriti alogenati 07 03 10 * altri residui di filtrazione e assorbenti esauriti
+07 03 09 * residui di filtrazione e assorbenti esauriti, alogenati 07 03 10 * altri residui di filtrazione e assorbenti esauriti
 
 07 03 11 * fanghi prodotti dal trattamento in loco degli effluenti, contenenti sostanze pericolose
 
@@ -572,7 +500,7 @@ Capitoli dell'elenco
 
 07 03 99 rifiuti non specificati altrimenti
 
-07 04 rifiuti della produzione, formulazione, fornitura ed uso di prodotti fitosanitari (tranne 02 01 08 e 02 01 09), agenti conservativi del legno (tranne 03 02) ed altri biocidi organici
+07 04 rifiuti della produzione, formulazione, fornitura ed uso di prodotti fitosanitari (tranne 02 01 08 e 02 01 09), agenti conservativi del legno (tranne 03 02) ed altri biocidi, organici
 
 07 04 01 * soluzioni acquose di lavaggio ed acque madri
 
@@ -580,11 +508,11 @@ Capitoli dell'elenco
 
 07 04 04 * altri solventi organici, soluzioni di lavaggio ed acque madri
 
-07 04 07 * fondi e residui di reazione alogenati
+07 04 07 * fondi e residui di reazione, alogenati
 
 07 04 08 * altri fondi e residui di reazione
 
-07 04 09 * residui di filtrazione e assorbenti esauriti alogenati 07 04 10 * altri residui di filtrazione e assorbenti esauriti
+07 04 09 * residui di filtrazione e assorbenti esauriti, alogenati 07 04 10 * altri residui di filtrazione e assorbenti esauriti
 
 07 04 11 * fanghi prodotti dal trattamento in loco degli effluenti, contenenti sostanze pericolose
 
@@ -594,7 +522,7 @@ Capitoli dell'elenco
 
 07 04 99 rifiuti non specificati altrimenti
 
-07 05 rifiuti della produzione, formulazione, fornitura ed uso di prodotti farmaceutici
+07 05 rifiuti della produzione, formulazione, fornitura e uso di prodotti farmaceutici
 
 07 05 01 * soluzioni acquose di lavaggio ed acque madri
 
@@ -614,11 +542,11 @@ Capitoli dell'elenco
 
 07 05 13 * rifiuti solidi contenenti sostanze pericolose
 
-07 05 14 rifiuti solidi, diversi da quelli di cui alla voce 07 05 13
+07 05 14 rifiuti solidi diversi da quelli di cui alla voce 07 05 13 07 05 99 rifiuti non specificati altrimenti
 
-07 05 99 rifiuti non specificati altrimenti
+07 06 rifiuti della produzione, formulazione, fornitura ed uso di grassi, lubrificanti, saponi, detergenti, disinfettanti e cosmetici
 
-07 06 rifiuti della produzione, formulazione, fornitura ed uso di grassi, lubrificanti, saponi, detergenti, disinfettanti e cosmetici 07 06 01 * soluzioni acquose di lavaggio ed acque madri
+07 06 01 * soluzioni acquose di lavaggio ed acque madri
 
 07 06 03 * solventi organici alogenati, soluzioni di lavaggio ed acque madri
 
@@ -628,7 +556,9 @@ Capitoli dell'elenco
 
 07 06 08 * altri fondi e residui di reazione
 
-07 06 09 * residui di filtrazione e assorbenti esauriti, alogenati 07 06 10 * altri residui di filtrazione e assorbenti esauriti
+07 06 09 * residui di filtrazione e assorbenti esauriti alogenati
+
+07 06 10 * altri residui di filtrazione e assorbenti esauriti
 
 07 06 11 * fanghi prodotti dal trattamento in loco degli effluenti, contenenti sostanze pericolose
 
@@ -636,7 +566,7 @@ Capitoli dell'elenco
 
 07 06 99 rifiuti non specificati altrimenti
 
-07 07 rifiuti della produzione, formulazione, fornitura ed uso di prodotti della chimica fine e di prodotti chimici non specificati altrimenti
+07 07 rifiuti della produzione, formulazione, fornitura e uso di prodotti della chimica fine e di prodotti chimici non specificati altrimenti
 
 07 07 01 * soluzioni acquose di lavaggio ed acque madri
 
@@ -658,7 +588,7 @@ Capitoli dell'elenco
 
 08 Rifiuti della produzione, formulazione, fornitura ed uso di rivestimenti (pitture, vernici e smalti vetrati), adesivi, sigillanti e inchiostri per stampa
 
-08 01 rifiuti della produzione, formulazione, fornitura ed uso e della rimozione di pitture e vernici
+08 01 rifiuti della produzione, formulazione, fornitura ed uso nonche' della rimozione di pitture e vernici
 
 08 01 11 * pitture e vernici di scarto, contenenti solventi organici o altre sostanze pericolose
 
@@ -668,7 +598,9 @@ Capitoli dell'elenco
 
 08 01 14 fanghi prodotti da pitture e vernici, diversi da quelli di cui alla voce 08 01 13
 
-08 01 15 * fanghi acquosi contenenti pitture e vernici, contenenti solventi organici o altre sostanze pericolose 08 01 16 fanghi acquosi contenenti pitture e vernici, diversi da quelli di cui alla voce 08 01 15
+08 01 15 * fanghi acquosi contenenti pitture e vernici, contenenti solventi organici o altre sostanze pericolose
+
+08 01 16 fanghi acquosi contenenti pitture e vernici, diversi da quelli di cui alla voce 08 01 15
 
 08 01 17 * fanghi prodotti dalla rimozione di pitture e vernici, contenenti solventi organici o altre sostanze pericolose
 
@@ -678,13 +610,13 @@ Capitoli dell'elenco
 
 08 01 20 sospensioni acquose contenenti pitture e vernici, diverse da quelle di cui alla voce 08 01 19
 
-08 01 21 * residui di vernici o di sverniciatori
+08 01 21 * residui di pittura o di sverniciatori
 
 08 01 99 rifiuti non specificati altrimenti
 
-08 02 rifiuti della produzione, formulazione, fornitura ed uso di altri rivestimenti (inclusi materiali ceramici)
+08 02 rifiuti della produzione, formulazione, fornitura e uso di altri rivestimenti (inclusi materiali ceramici)
 
-08 02 01 polveri di scarto di rivestimenti
+08 02 01 polveri di scarti di rivestimenti
 
 08 02 02 fanghi acquosi contenenti materiali ceramici
 
@@ -692,7 +624,7 @@ Capitoli dell'elenco
 
 08 02 99 rifiuti non specificati altrimenti
 
-08 03 rifiuti della produzione, formulazione, fornitura ed uso di inchiostri per stampa
+08 03 rifiuti della produzione, formulazione, fornitura e uso di inchiostri per stampa
 
 08 03 07 fanghi acquosi contenenti inchiostro
 
@@ -706,7 +638,7 @@ Capitoli dell'elenco
 
 08 03 15 fanghi di inchiostro, diversi da quelli di cui alla voce 08 03 14
 
-08 03 16 * residui di soluzioni chimiche per incisione
+08 03 16 * residui di soluzioni per incisione
 
 08 03 17 * toner per stampa esauriti, contenenti sostanze pericolose
 
@@ -716,7 +648,7 @@ Capitoli dell'elenco
 
 08 03 99 rifiuti non specificati altrimenti
 
-08 04 rifiuti della produzione, formulazione, fornitura ed uso di adesivi e sigillanti (inclusi i prodotti impermeabilizzanti)
+08 04 rifiuti della produzione, formulazione, fornitura e uso di adesivi e sigillanti (inclusi i prodotti impermeabilizzanti)
 
 08 04 09 * adesivi e sigillanti di scarto, contenenti solventi organici o altre sostanze pericolose
 
@@ -726,13 +658,13 @@ Capitoli dell'elenco
 
 08 04 12 fanghi di adesivi e sigillanti, diversi da quelli di cui alla voce 08 04 11
 
-08 04 13 * fanghi acquosi contenenti adesivi e sigillanti, contenenti solventi organici o altre sostanze pericolose
+08 04 13 * fanghi acquosi contenenti adesivi o sigillanti, contenenti solventi organici o altre sostanze pericolose
 
-08 04 14 fanghi acquosi contenenti adesivi e sigillanti, diversi da quelli di cui alla voce 08 04 13
+08 04 14 fanghi acquosi contenenti adesivi o sigillanti, diversi da quelli di cui alla voce 08 04 13
 
-08 04 15 * rifiuti liquidi acquosi contenenti adesivi e sigillanti, contenenti solventi organici o altre sostanze pericolose
+08 04 15 * rifiuti liquidi acquosi contenenti adesivi o sigillanti, contenenti solventi organici o altre sostanze pericolose
 
-08 04 16 rifiuti liquidi acquosi contenenti adesivi e sigillanti, diversi da quelli di cui alla voce 08 04 15
+08 04 16 rifiuti liquidi acquosi contenenti adesivi o sigillanti, diversi da quelli di cui alla voce 08 04 15
 
 08 04 17 * olio di resina
 
@@ -746,11 +678,13 @@ Capitoli dell'elenco
 
 09 01 rifiuti dell'industria fotografica
 
-09 01 01 * soluzioni di sviluppo e attivanti a base acquosa
+09 01 01 * soluzioni di sviluppo e soluzioni attivanti a base acquosa
 
-09 01 02 * soluzioni di sviluppo per lastre offset a base acquosa 09 01 03 * soluzioni di sviluppo a base di solventi
+09 01 02 * soluzioni di sviluppo per lastre offset a base acquosa
 
-09 01 04 * soluzioni fissative
+09 01 03 * soluzioni di sviluppo a base di solventi
+
+09 01 04 * soluzioni di fissaggio
 
 09 01 05* soluzioni di lavaggio e soluzioni di arresto-fissaggio
 
@@ -770,7 +704,7 @@ Capitoli dell'elenco
 
 09 01 99 rifiuti non specificati altrimenti
 
-10 Rifiuti prodotti da processi termici
+10 Rifiuti provenienti da processi termici
 
 10 01 rifiuti prodotti da centrali termiche ed altri impianti termici (tranne 19)
 
@@ -780,19 +714,17 @@ Capitoli dell'elenco
 
 10 01 03 ceneri leggere di torba e di legno non trattato
 
-10 01 04 * ceneri leggere di olio combustibile e polveri di caldaia
-
-10 01 05 rifiuti solidi prodotti da reazioni a base di calcio nei processi di desolforazione dei fumi
+10 01 04 * ceneri leggere di olio combustibile e polveri di caldaia 10 01 05 rifiuti solidi prodotti da reazioni a base di calcio nei processi di desolforazione dei fumi
 
 10 01 07 rifiuti fangosi prodotti da reazioni a base di calcio nei processi di desolforazione dei fumi
 
 10 01 09 * acido solforico
 
-10 01 13 * ceneri leggere prodotte da idrocarburi emulsionati usati come carburante
+10 01 13 * ceneri leggere prodotte da idrocarburi emulsionati usati come combustibile
 
 10 01 14 * ceneri pesanti, scorie e polveri di caldaia prodotte dal coincenerimento, contenenti sostanze pericolose
 
-10 01 15 ceneri pesanti, scorie e polveri di caldaia prodotte dal coincenerimento, diverse da quelli di cui alla voce 10 01 14
+10 01 15 ceneri pesanti, scorie e polveri di caldaia prodotte dal coincenerimento, diversi da quelli di cui alla voce 10 01 14
 
 10 01 16 * ceneri leggere prodotte dal coincenerimento, contenenti sostanze pericolose
 
@@ -806,9 +738,9 @@ Capitoli dell'elenco
 
 10 01 21 fanghi prodotti dal trattamento in loco degli effluenti, diversi da quelli di cui alla voce 10 01 20
 
-10 01 22 * fanghi acquosi da operazioni di pulizia caldaie, contenenti sostanze pericolose
+10 01 22 * fanghi acquosi da operazioni di pulizia di caldaie, contenenti sostanze pericolose
 
-10 01 23 fanghi acquosi da operazioni di pulizia caldaie, diversi da quelli di cui alla voce 10 01 22
+10 01 23 fanghi acquosi da operazioni di pulizia di caldaie, diversi da quelli di cui alla voce 10 01 22
 
 10 01 24 sabbie dei reattori a letto fluidizzato
 
@@ -818,7 +750,7 @@ Capitoli dell'elenco
 
 10 01 99 rifiuti non specificati altrimenti
 
-10 02 rifiuti dell'industria del ferro e dell'acciaio
+10 02 rifiuti dell'industria siderurgica
 
 10 02 01 rifiuti del trattamento delle scorie
 
@@ -826,11 +758,11 @@ Capitoli dell'elenco
 
 10 02 07 * rifiuti solidi prodotti dal trattamento dei fumi, contenenti sostanze pericolose
 
-10 02 08 rifiuti prodotti dal trattamento dei fumi, diversi da quelli di cui alla voce 10 02 07
+10 02 08 rifiuti solidi prodotti dal trattamento dei fumi, diversi da quelli di cui alla voce 10 02 07
 
 10 02 10 scaglie di laminazione
 
-10 02 11 * rifiuti prodotti dal trattamento delle acque di raffreddamento, contenti oli
+10 02 11 * rifiuti prodotti dal trattamento delle acque di raffreddamento, contenenti oli
 
 10 02 12 rifiuti prodotti dal trattamento delle acque di raffreddamento, diversi da quelli di cui alla voce 10 02 11
 
@@ -854,21 +786,25 @@ Capitoli dell'elenco
 
 10 03 09 * scorie nere della produzione secondaria
 
-10 03 15 * schiumature infiammabili o che rilasciano, al contatto con l'acqua, gas infiammabili in quantita' pericolose 10 03 16 schiumature diverse da quelle di cui alla voce 10 03 15
+10 03 15 * schiumature infiammabili o che rilasciano, al contatto con l'acqua, gas infiammabili in quantita' pericolose
 
-10 03 17 * rifiuti contenenti catrame della produzione degli anodi 10 03 18 rifiuti contenenti carbone della produzione degli anodi, diversi da quelli di cui alla voce 10 03 17
+10 03 16 schiumature diverse da quelle di cui alla voce 10 03 15
+
+10 03 17 * rifiuti contenenti catrame derivanti dalla produzione di anodi
+
+10 03 18 rifiuti contenenti carbonio derivanti dalla produzione degli anodi, diversi da quelli di cui alla voce 10 03 17
 
 10 03 19 * polveri dei gas di combustione, contenenti sostanze pericolose
 
 10 03 20 polveri dei gas di combustione, diverse da quelle di cui alla voce 10 03 19
 
-10 03 21 * altre polveri e particolati (comprese quelle prodotte da mulini a palle), contenenti sostanze pericolose
+10 03 21 * altre polveri e particolati (compresi quelli prodotti da mulini a palle), contenenti sostanze pericolose
 
-10 03 22 altre polveri e particolati (comprese quelle prodotte da mulini a palle), diverse da quelle di cui alla voce 10 03 21
+10 03 22 altre polveri e particolati (compresi quelli prodotti da mulini a palle), diverse da quelle di cui alla voce 10 03 21
 
 10 03 23 * rifiuti solidi prodotti dal trattamento dei fumi, contenenti sostanze pericolose
 
-10 03 24 rifiuti prodotti dal trattamento dei fumi, diversi da quelli di cui alla voce 10 03 23
+10 03 24 rifiuti solidi prodotti dal trattamento dei fumi, diversi da quelli di cui alla voce 10 03 23
 
 10 03 25 * fanghi e residui di filtrazione prodotti dal trattamento dei fumi, contenenti sostanze pericolose
 
@@ -888,7 +824,7 @@ Capitoli dell'elenco
 
 10 04 01 * scorie della produzione primaria e secondaria
 
-10 04 02 * impurita' e schiumature della produzione primaria e secondaria
+10 04 02 * scorie e schiumature della produzione primaria e secondaria
 
 10 04 03 * arsenato di calcio
 
@@ -914,7 +850,7 @@ Capitoli dell'elenco
 
 10 05 04 altre polveri e particolato
 
-10 05 05 * rifiuti solidi prodotti dal trattamento dei fumi
+10 05 05 * rifiuti solidi derivanti dal trattamento dei fumi
 
 10 05 06 * fanghi e residui di filtrazione prodotti dal trattamento dei fumi
 
@@ -932,7 +868,7 @@ Capitoli dell'elenco
 
 10 06 01 scorie della produzione primaria e secondaria
 
-10 06 02 impurita' e schiumature della produzione primaria e secondaria
+10 06 02 scorie e schiumature della produzione primaria e secondaria
 
 10 06 03 * polveri dei gas di combustione
 
@@ -948,9 +884,11 @@ Capitoli dell'elenco
 
 10 06 99 rifiuti non specificati altrimenti
 
-10 07 rifiuti della metallurgia termica di argento, oro e platino 10 07 01 scorie della produzione primaria e secondaria
+10 07 rifiuti della metallurgia termica di argento, oro e platino
 
-10 07 02 impurita' e schiumature della produzione primaria e secondaria
+10 07 01 scorie della produzione primaria e secondaria
+
+10 07 02 scorie e schiumature della produzione primaria e secondaria
 
 10 07 03 rifiuti solidi prodotti dal trattamento dei fumi
 
@@ -968,17 +906,17 @@ Capitoli dell'elenco
 
 10 08 04 polveri e particolato
 
-10 08 08 * scorie salate della produzione primaria e secondaria
+10 08 08 * scorie saline della produzione primaria e secondaria
 
 10 08 09 altre scorie
 
-10 08 10 * impurita' e schiumature infiammabili o che rilasciano, al contatto con l'acqua, gas infiammabili in quantita' pericolose
+10 08 10 * scorie e schiumature infiammabili o che rilasciano, al contatto con l'acqua, gas infiammabili in quantita' pericolose
 
-10 08 11 impurita' e schiumature diverse da quelle di cui alla voce 10 08 10
+10 08 11 scorie e schiumature diverse da quelle di cui alla voce 10 08 10
 
 10 08 12 * rifiuti contenenti catrame derivante dalla produzione degli anodi
 
-10 08 13 rifiuti contenenti carbone della produzione degli anodi, diversi da quelli di cui alla voce 10 08 12
+10 08 13 rifiuti contenenti carbonio della produzione degli anodi, diversi da quelli di cui alla voce 10 08 12
 
 10 08 14 frammenti di anodi
 
@@ -1000,9 +938,9 @@ Capitoli dell'elenco
 
 10 09 03 scorie di fusione
 
-10 09 05 * forme e anime da fonderia non utilizzate, contenenti sostanze pericolose
+10 09 05 * forme e anime da fonderia inutilizzate, contenenti sostanze pericolose
 
-10 09 06 forme e anime da fonderia non utilizzate, diverse da quelle di cui alla voce 10 09 05
+10 09 06 forme e anime da fonderia inutilizzate, diverse da quelle di cui alla voce 10 09 05
 
 10 09 07 * forme e anime da fonderia utilizzate, contenenti sostanze pericolose
 
@@ -1010,19 +948,19 @@ Capitoli dell'elenco
 
 10 09 09 * polveri dei gas di combustione contenenti sostanze pericolose
 
-10 09 10 polveri dei gas di combustione diverse da quelle di cui alla voce 10 09 09
+10 09 10 polveri dei gas di combustione diverse, da quelle di cui alla voce 10 09 09
 
 10 09 11 * altri particolati contenenti sostanze pericolose
 
 10 09 12 altri particolati diversi da quelli di cui alla voce 10 09 11
 
-10 09 13 * leganti per rifiuti contenenti sostanze pericolose
+10 09 13 * scarti di leganti contenenti sostanze pericolose
 
-10 09 14 leganti per rifiuti diversi da quelli di cui alla voce 10 09 13
+10 09 14 scarti di leganti diversi da quelli di cui alla voce 10 09 13
 
-10 09 15 * scarti di prodotti rilevatori di crepe, contenenti sostanze pericolose
+10 09 15 * scarti di rilevatori di crepe, contenenti sostanze pericolose
 
-10 09 16 scarti di prodotti rilevatori di crepe, diversi da quelli di cui alla voce 10 09 15
+10 09 16 scarti di rilevatori di crepe, diversi da quelli di cui alla voce 10 09 15
 
 10 09 99 rifiuti non specificati altrimenti
 
@@ -1030,15 +968,15 @@ Capitoli dell'elenco
 
 10 10 03 scorie di fusione
 
-10 10 05 * forme e anime da fonderia non utilizzate, contenenti sostanze pericolose
+10 10 05 * forme e anime da fonderia inutilizzate, contenenti sostanze pericolose
 
-10 10 06 forme e anime da fonderia non utilizzate, diverse da quelle di cui alla voce 10 10 05
+10 10 06 forme e anime da fonderia inutilizzate, diverse da quelle di cui alla voce 10 10 05
 
 10 10 07 * forme e anime da fonderia utilizzate, contenenti sostanze pericolose
 
 10 10 08 forme e anime da fonderia utilizzate, diverse da quelle di cui alla voce 10 10 07
 
-10 10 09 * polveri dei gas di combustione, contenenti sostanze pericolose
+10 10 09 * polveri di gas di combustione, contenenti sostanze pericolose
 
 10 10 10 polveri dei gas di combustione, diverse da quelle di cui alla voce 10 10 09
 
@@ -1046,13 +984,13 @@ Capitoli dell'elenco
 
 10 10 12 altri particolati diversi da quelli di cui alla voce 10 10 11
 
-10 10 13 * leganti per rifiuti contenenti sostanze pericolose
+10 10 13 * scarti di leganti contenenti sostanze pericolose
 
-10 10 14 leganti per rifiuti diversi da quelli di cui alla voce 10 10 13
+10 10 14 scarti di leganti diversi da quelli di cui alla voce 10 10 13
 
-10 10 15 * scarti di prodotti rilevatori di crepe, contenenti sostanze pericolose
+10 10 15 * scarti di rilevatori di crepe, contenenti sostanze pericolose
 
-10 10 16 scarti di prodotti rilevatori di crepe, diversi da quelli di cui alla voce 10 10 15
+10 10 16 scarti di rilevatori di crepe, diversi da quelli di cui alla voce 10 10 15
 
 10 10 99 rifiuti non specificati altrimenti
 
@@ -1060,25 +998,25 @@ Capitoli dell'elenco
 
 10 11 05 polveri e particolato
 
-10 11 09 * scarti di mescole non sottoposte a trattamento termico, contenenti sostanze pericolose
+10 11 09 * residui di miscela di preparazione non sottoposti a trattamento termico, contenenti sostanze pericolose
 
-10 11 10 scarti di mescole non sottoposte a trattamento termico, diverse da quelle di cui alla voce 10 11 09
+10 11 10 residui di miscela di preparazione non sottoposti a trattamento termico, diverse da quelle di cui alla voce 10 11 09
 
 10 11 11 * rifiuti di vetro in forma di particolato e polveri di vetro contenenti metalli pesanti (provenienti ad esempio da tubi a raggi catodici)
 
 10 11 12 rifiuti di vetro diversi da quelli di cui alla voce 10 11 11
 
-10 11 13 * lucidature di vetro e fanghi di macinazione, contenenti sostanze pericolose
+10 11 13 * fanghi provenienti dalla lucidatura e dalla macinazione del vetro, contenenti sostanze pericolose
 
-10 11 14 lucidature di vetro e fanghi di macinazione, diversi da quelli di cui alla voce 10 11 13
+10 11 14 fanghi provenienti dalla lucidatura e dalla macinazione del vetro, diversi da quelli di cui alla voce 10 11 13
 
-10 11 15 * rifiuti solidi prodotti dal trattamento dei fumi, contenenti sostanze pericolose
+10 11 15 * rifiuti solidi prodotti dal trattamento di fumi, contenenti sostanze pericolose
 
-10 11 16 rifiuti prodotti dal trattamento dei fumi, diversi da quelli di cui alla voce 10 11 15
+10 11 16 rifiuti prodotti dal trattamento di fumi, diversi da quelli di cui alla voce 10 11 15
 
-10 11 17 * fanghi e residui di filtrazione prodotti dal trattamento dei fumi, contenenti sostanze pericolose
+10 11 17 * fanghi e residui di filtrazione prodotti dal trattamento di fumi, contenenti sostanze pericolose
 
-10 11 18 fanghi e residui di filtrazione prodotti dal trattamento dei fumi, diversi da quelli di cui alla voce 10 11 17
+10 11 18 fanghi e residui di filtrazione prodotti dal trattamento di fumi, diversi da quelli di cui alla voce 10 11 17
 
 10 11 19 * rifiuti solidi prodotti dal trattamento in loco degli effluenti, contenenti sostanze pericolose
 
@@ -1088,7 +1026,7 @@ Capitoli dell'elenco
 
 10 12 rifiuti della fabbricazione di prodotti di ceramica, mattoni, mattonelle e materiali da costruzione
 
-10 12 01 scarti di mescole non sottoposte a trattamento termico
+10 12 01 residui di miscela non sottoposti a trattamento termico
 
 10 12 03 polveri e particolato
 
@@ -1112,7 +1050,7 @@ Capitoli dell'elenco
 
 10 13 rifiuti della fabbricazione di cemento, calce e gesso e manufatti di tali materiali
 
-10 13 01 scarti di mescole non sottoposte a trattamento termico
+10 13 01 residui di miscela non sottoposti a trattamento termico
 
 10 13 04 rifiuti di calcinazione e di idratazione della calce
 
@@ -1120,9 +1058,9 @@ Capitoli dell'elenco
 
 10 13 07 fanghi e residui di filtrazione prodotti dal trattamento dei fumi
 
-10 13 09 * rifiuti della fabbricazione di amianto cemento, contenenti amianto
+10 13 09 * rifiuti della fabbricazione di cemento-amianto, contenenti amianto
 
-10 13 10 rifiuti della fabbricazione di amianto cemento, diversi da quelli di cui alla voce 10 13 09
+10 13 10 rifiuti della fabbricazione di cemento-amianto, diversi da quelli di cui alla voce 10 13 09
 
 10 13 11 rifiuti della produzione di materiali compositi a base di cemento, diversi da quelli di cui alle voci 10 13 09 e 10 13 10
 
@@ -1140,7 +1078,9 @@ Capitoli dell'elenco
 
 11 Rifiuti prodotti dal trattamento chimico superficiale e dal rivestimento di metalli ed altri materiali; idrometallurgia non ferrosa
 
-11 01 rifiuti prodotti dal trattamento e ricopertura di metalli (ad esempio, processi galvanici, zincatura, decapaggio, pulitura elettrolitica, fosfatazione, sgrassaggio con alcali, anodizzazione) 11 01 05 * acidi di decappaggio
+11 01 rifiuti prodotti dal trattamento chimico superficiale e rivestimento di metalli (ad esempio, processi galvanici, zincatura, decappaggio, pulitura elettrolitica, fosfatazione, sgrassaggio con alcali, anodizzazione)
+
+11 01 05 * acidi di decappaggio
 
 11 01 06 * acidi non specificati altrimenti
 
@@ -1160,7 +1100,7 @@ Capitoli dell'elenco
 
 11 01 14 rifiuti di sgrassaggio diversi da quelli di cui alla voce 11 01 13
 
-11 01 15 * eluati e fanghi di sistemi a membrana e sistemi a scambio ionico, contenenti sostanze pericolose
+11 01 15 * eluati e fanghi di sistemi a membrana o sistemi a scambio ionico, contenenti sostanze pericolose
 
 11 01 16 * resine a scambio ionico saturate o esaurite
 
@@ -1170,7 +1110,7 @@ Capitoli dell'elenco
 
 11 02 rifiuti prodotti dalla lavorazione idrometallurgica di metalli non ferrosi
 
-11 02 02 * rifiuti della lavorazione idrometallurgica dello zinco (compresi jarosite, goethite)
+11 02 02 * fanghi della lavorazione idrometallurgica dello zinco (compresi jarosite, goethite)
 
 11 02 03 rifiuti della produzione di anodi per processi elettrolitici acquosi
 
@@ -1198,17 +1138,17 @@ Capitoli dell'elenco
 
 11 05 99 rifiuti non specificati altrimenti
 
-12 Rifiuti prodotti dalla lavorazione e dal trattamento fisico e meccanico superficiale di metalli e plastica
+12 Rifiuti prodotti dalla sagomatura e dal trattamento fisico e meccanico superficiale di metalli e plastica
 
-12 01 rifiuti prodotti dalla lavorazione e dal trattamento fisico e meccanico superficiale di metalli e plastiche
+12 01 rifiuti prodotti dalla lavorazione e dal trattamento fisico e meccanico superficiale di metalli e plastica
 
-12 01 01 limatura e trucioli di materiali ferrosi
+12 01 01 limatura e trucioli di metalli ferrosi
 
-12 01 02 polveri e particolato di materiali ferrosi
+12 01 02 polveri e particolato di metalli ferrosi
 
-12 01 03 limatura e trucioli di materiali non ferrosi
+12 01 03 limatura e trucioli di metalli non ferrosi
 
-12 01 04 polveri e particolato di materiali non ferrosi
+12 01 04 polveri e particolato di metalli non ferrosi
 
 12 01 05 limatura e trucioli di materiali plastici
 
@@ -1216,9 +1156,7 @@ Capitoli dell'elenco
 
 12 01 07 * oli minerali per macchinari, non contenenti alogeni (eccetto emulsioni e soluzioni)
 
-12 01 08 * emulsioni e soluzioni per macchinari, contenenti alogeni
-
-12 01 09 * emulsioni e soluzioni per macchinari, non contenenti alogeni
+12 01 08 * emulsioni e soluzioni per macchinari, contenenti alogeni 12 01 09 * emulsioni e soluzioni per macchinari, non contenenti alogeni
 
 12 01 10 * oli sintetici per macchinari
 
@@ -1230,11 +1168,11 @@ Capitoli dell'elenco
 
 12 01 15 fanghi di lavorazione, diversi da quelli di cui alla voce 12 01 14
 
-12 01 16 * materiale abrasivo di scarto, contenente sostanze pericolose
+12 01 16 * residui di materiale di sabbiatura, contenente sostanze pericolose
 
-12 01 17 materiale abrasivo di scarto, diverso da quello di cui alla voce 12 01 16
+12 01 17 residui di materiale di sabbiatura, diversi da quelli di cui alla voce 12 01 16
 
-12 01 18 * fanghi metallici (fanghi di rettifica, affilatura e lappatura) contenenti olio
+12 01 18 * fanghi metallici (fanghi di rettifica, affilatura e lappatura) contenenti oli
 
 12 01 19 * oli per macchinari, facilmente biodegradabili
 
@@ -1270,21 +1208,19 @@ Capitoli dell'elenco
 
 13 01 13 * altri oli per circuiti idraulici
 
-13 02 scarti di olio motore, olio per ingranaggi e oli lubrificanti
+13 02 scarti di olio motore, olio per ingranaggi e oli lubrificanti 13 02 04 * oli minerali per motori, ingranaggi e lubrificazione, clorurati
 
-13 02 04 * scarti di olio minerale per motori, ingranaggi e lubrificazione, clorurati
+13 02 05 * oli minerali per motori, ingranaggi e lubrificazione, non clorurati
 
-13 02 05 * scarti di olio minerale per motori, ingranaggi e lubrificazione, non clorurati
+13 02 06 * oli sintetici per motori, ingranaggi e lubrificazione
 
-13 02 06 * scarti di olio sintetico per motori, ingranaggi e lubrificazione
-
-13 02 07 * olio per motori, ingranaggi e lubrificazione, facilmente biodegradabile
+13 02 07 * oli per motori, ingranaggi e lubrificazione, facilmente biodegradabili
 
 13 02 08 * altri oli per motori, ingranaggi e lubrificazione
 
 13 03 oli isolanti e oli termoconduttori usati
 
-13 03 01 * oli isolanti e termoconduttori, contenenti PCB
+13 03 01 * oli isolanti o oli termoconduttori, contenenti PCB
 
 13 03 06 * oli minerali isolanti e termoconduttori clorurati, diversi da quelli di cui alla voce 13 03 01
 
@@ -1296,11 +1232,13 @@ Capitoli dell'elenco
 
 13 03 10 * altri oli isolanti e oli termoconduttori
 
-13 04 01 * oli di sentina della navigazione interna
+13 04 oli di sentina
 
-13 04 02 * oli di sentina delle fognature dei moli
+13 04 01 * oli di sentina da navigazione interna
 
-13 04 03 * altri oli di sentina della navigazione
+13 04 02 * oli di sentina derivanti dalle fognature dei moli
+
+13 04 03 * oli di sentina da un altro tipo di navigazione
 
 13 05 prodotti di separazione olio/acqua
 
@@ -1310,21 +1248,23 @@ Capitoli dell'elenco
 
 13 05 03 * fanghi da collettori
 
-13 05 06 * oli prodotti dalla separazione olio/acqua
+13 05 06 * oli prodotti da separatori olio/acqua
 
-13 05 07 * acque oleose prodotte dalla separazione olio/acqua
+13 05 07 * acque oleose prodotte da separatori olio/acqua
 
-13 05 08 * miscugli di rifiuti delle camere a sabbia e dei prodotti di separazione olio/acqua
+13 05 08 * miscugli di rifiuti prodotti da camere a sabbia e separatori olio/acqua
 
-13 07 rifiuti di carburanti liquidi
+13 07 residui di combustibili liquidi
 
-13 07 01 * olio combustibile e carburante diesel 13 07 02 * petrolio
+13 07 01 * olio combustibile e carburante diesel
+
+13 07 02 * benzina
 
 13 07 03 * altri carburanti (comprese le miscele)
 
 13 08 rifiuti di oli non specificati altrimenti
 
-13 08 01 * fanghi ed emulsioni prodotti dai processi di dissalazione
+13 08 01 * fanghi ed emulsioni da processi di dissalazione
 
 13 08 02 * altre emulsioni
 
@@ -1332,7 +1272,7 @@ Capitoli dell'elenco
 
 14 Solventi organici, refrigeranti e propellenti di scarto (tranne 07 e 08)
 
-14 06 solventi organici, refrigeranti e propellenti di schiuma/aerosol di scarto
+14 06 rifiuti di solventi organici, refrigeranti e propellenti di schiuma/aerosol
 
 14 06 01 * clorofluorocarburi, HCFC, HFC
 
@@ -1340,25 +1280,27 @@ Capitoli dell'elenco
 
 14 06 03 * altri solventi e miscele di solventi
 
-14 06 04 * fanghi o rifiuti solidi, contenenti solventi alogenati 14 06 05 * fanghi o rifiuti solidi, contenenti altri solventi
+14 06 04 * fanghi o rifiuti solidi, contenenti solventi alogenati
 
-15 Rifiuti di imballaggio, assorbenti, stracci, materiali filtranti e indumenti protettivi (non specificati altrimenti)
+14 06 05 * fanghi o rifiuti solidi, contenenti altri solventi
+
+15 Rifiuti di imballaggio; assorbenti, stracci, materiali filtranti e indumenti protettivi (non specificati altrimenti)
 
 15 01 imballaggi (compresi i rifiuti urbani di imballaggio oggetto di raccolta differenziata)
 
-15 01 01 imballaggi in carta e cartone
+15 01 01 imballaggi di carta e cartone
 
-15 01 02 imballaggi in plastica
+15 01 02 imballaggi di plastica
 
 15 01 03 imballaggi in legno
 
 15 01 04 imballaggi metallici
 
-15 01 05 imballaggi in materiali compositi
+15 01 05 imballaggi compositi
 
 15 01 06 imballaggi in materiali misti
 
-15 01 07 imballaggi in vetro
+15 01 07 imballaggi di vetro
 
 15 01 09 imballaggi in materia tessile
 
@@ -1382,7 +1324,9 @@ Capitoli dell'elenco
 
 16 01 06 veicoli fuori uso, non contenenti liquidi ne' altre componenti pericolose
 
-16 01 07 * filtri dell'olio 16 01 08 * componenti contenenti mercurio
+16 01 07 * filtri dell'olio
+
+16 01 08 * componenti contenenti mercurio
 
 16 01 09 * componenti contenenti PCB
 
@@ -1398,7 +1342,7 @@ Capitoli dell'elenco
 
 16 01 15 liquidi antigelo diversi da quelli di cui alla voce 16 01 14
 
-16 01 16 serbatoi per gas liquido
+16 01 16 serbatoi per gas liquefatto
 
 16 01 17 metalli ferrosi
 
@@ -1414,29 +1358,33 @@ Capitoli dell'elenco
 
 16 01 99 rifiuti non specificati altrimenti
 
-16 02 scarti provenienti da apparecchiature elettriche ed elettroniche
+16 02 rifiuti provenienti da apparecchiature elettriche ed elettroniche
 
 16 02 09 * trasformatori e condensatori contenenti PCB
 
 16 02 10 * apparecchiature fuori uso contenenti PCB o da essi contaminate, diverse da quelle di cui alla voce 16 02 09
 
-16 02 11 * apparecchiature fuori uso, contenenti clorofluorocarburi, HCFC, HFC 16 02 12 * apparecchiature fuori uso, contenenti amianto in fibre libere
+16 02 11 * apparecchiature fuori uso, contenenti clorofluorocarburi, HCFC, HFC
 
-16 02 13 * apparecchiature fuori uso, contenenti componenti pericolosi diversi da quelli di cui alle voci 16 02 09 e 16 02 12
+16 02 12 * apparecchiature fuori uso, contenenti amianto in fibre libere
+
+16 02 13 * apparecchiature fuori uso, contenenti componenti pericolosi (1) diversi da quelli di cui alle voci 16 02 09 e 16 02 12 ________
+
+(1) Fra i componenti pericolosi di apparecchiature elettriche ed elettroniche possono rientrare gli accumulatori e le batterie di cui alle voci 16 06, contrassegnati come pericolosi; commutatori a mercurio, vetri di tubi a raggi catodici ed altri vetri radioattivi ecc.
 
 16 02 14 apparecchiature fuori uso, diverse da quelle di cui alle voci da 16 02 09 a 16 02 13
 
 16 02 15 * componenti pericolosi rimossi da apparecchiature fuori uso
 
-16 02 16 componenti rimossi da apparecchiature fuori uso, diversi da quelli di cui alla voce 16 02 15
+16 02 16 componenti rimossi da apparecchiature fuori uso diversi da quelli di cui alla voce 16 02 15
 
 16 03 prodotti fuori specifica e prodotti inutilizzati
 
-16 03 03 * rifiuti inorganici, contenenti sostanze pericolose
+16 03 03 * rifiuti inorganici contenenti sostanze pericolose
 
 16 03 04 rifiuti inorganici, diversi da quelli di cui alla voce 16 03 03
 
-16 03 05 * rifiuti organici, contenenti sostanze pericolose
+16 03 05 * rifiuti organici contenenti sostanze pericolose
 
 16 03 06 rifiuti organici, diversi da quelli di cui alla voce 16 03 05
 
@@ -1450,9 +1398,7 @@ Capitoli dell'elenco
 
 16 04 03 * altri esplosivi di scarto
 
-16 05 gas e polveri in contenitori a pressione e prodotti chimici di scarto
-
-16 05 04 * gas in contenitori a pressione (compresi gli halon), contenenti sostanze pericolose
+16 05 gas in contenitori a pressione e sostanze chimiche di scarto 16 05 04 * gas in contenitori a pressione (compresi gli halon), contenenti sostanze pericolose
 
 16 05 05 gas in contenitori a pressione, diversi da quelli di cui alla voce 16 05 04
 
@@ -1478,9 +1424,9 @@ Capitoli dell'elenco
 
 16 06 06 * elettroliti di batterie ed accumulatori, oggetto di raccolta differenziata
 
-16 07 rifiuti della pulizia di serbatoi per trasporto e stoccaggio e di fusti (tranne 05 e 13)
+16 07 rifiuti della pulizia di serbatoi e di fusti per trasporto e stoccaggio (tranne 05 e 13)
 
-16 07 08 * rifiuti contenenti olio
+16 07 08 * rifiuti contenenti oli
 
 16 07 09 * rifiuti contenenti altre sostanze pericolose
 
@@ -1490,11 +1436,11 @@ Capitoli dell'elenco
 
 16 08 01 catalizzatori esauriti contenenti oro, argento, renio, rodio, palladio, iridio o platino (tranne 16 08 07)
 
-16 08 02 * catalizzatori esauriti contenenti metalli di transizione pericolosi o composti di metalli di transizione pericolosi
+16 08 02* catalizzatori esauriti contenenti metalli di transizione pericolosi o composti di metalli di transizione pericolosi
 
 16 08 03 catalizzatori esauriti contenenti metalli di transizione o composti di metalli di transizione, non specificati altrimenti
 
-16 08 04 catalizzatori esauriti da cracking catalitico fluido (tranne 16 08 07)
+16 08 04 catalizzatori liquidi esauriti per il cracking catalitico (tranne 16 08 07)
 
 16 08 05 * catalizzatori esauriti contenenti acido fosforico
 
@@ -1514,29 +1460,25 @@ Capitoli dell'elenco
 
 16 10 rifiuti liquidi acquosi destinati ad essere trattati fuori sito
 
-16 10 01 * soluzioni acquose di scarto, contenenti sostanze pericolose
-
-16 10 02 soluzioni acquose di scarto, diverse da quelle di cui alla voce 16 10 01
+16 10 01 * rifiuti liquidi acquosi, contenenti sostanze pericolose 16 10 02 rifiuti liquidi acquosi, diversi da quelle di cui alla voce 16 10 01
 
 16 10 03 * concentrati acquosi, contenenti sostanze pericolose
 
 16 10 04 concentrati acquosi, diversi da quelli di cui alla voce 16 10 03
 
-16 11 scarti di rivestimenti e materiali refrattari
+16 11 rifiuti di rivestimenti e materiali refrattari
 
-16 11 01 * rivestimenti e materiali refrattari a base di carbone provenienti dalle lavorazioni metallurgiche, contenenti sostanze pericolose
+16 11 01 * rivestimenti e materiali refrattari a base di carbone provenienti da processi metallurgici, contenenti sostanze pericolose 16 11 02 rivestimenti e materiali refrattari a base di carbone provenienti dalle lavorazioni metallurgiche, diversi da quelli di cui alla voce 16 11 01
 
-16 11 02 rivestimenti e materiali refrattari a base di carbone provenienti dalle lavorazioni metallurgiche, diversi da quelli di cui alla voce 16 11 01
+16 11 03 * altri rivestimenti e materiali refrattari provenienti da processi metallurgici, contenenti sostanze pericolose
 
-16 11 03 * altri rivestimenti e materiali refrattari provenienti dalle lavorazioni metallurgiche, contenenti sostanze pericolose
-
-16 11 04 altri rivestimenti e materiali refrattari provenienti dalle lavorazioni metallurgiche, diversi da quelli di cui alla voce 16 11 03
+16 11 04 altri rivestimenti e materiali refrattari provenienti da processi metallurgici, diversi da quelli di cui alla voce 16 11 03
 
 16 11 05 * rivestimenti e materiali refrattari provenienti da lavorazioni non metallurgiche, contenenti sostanze pericolose
 
 16 11 06 rivestimenti e materiali refrattari provenienti da lavorazioni non metallurgiche, diversi da quelli di cui alla voce 16 11 05
 
-17 Rifiuti delle operazioni di costruzione e demolizione (compreso il terreno escavato proveniente da siti contaminati
+17 Rifiuti dalle attivita' di costruzione e demolizione (compreso il terreno prelevato da siti contaminati
 
 17 01 cemento, mattoni, mattonelle e ceramiche
 
@@ -1546,9 +1488,11 @@ Capitoli dell'elenco
 
 17 01 03 mattonelle e ceramiche
 
-17 01 06 * miscugli o scorie di cemento, mattoni, mattonelle e ceramiche, contenenti sostanze pericolose
+17 01 06 * miscugli o frazioni separate di cemento, mattoni, mattonelle e ceramiche, contenenti sostanze pericolose
 
-17 01 07 miscugli o scorie di cemento, mattoni, mattonelle e ceramiche, diverse da quelle di cui alla voce 17 01 06
+17 01 07 miscugli di cemento, mattoni, mattonelle e ceramiche, diversi da quelle di cui alla voce
+
+17 01 06
 
 17 02 legno, vetro e plastica
 
@@ -1586,19 +1530,17 @@ Capitoli dell'elenco
 
 17 04 09 * rifiuti metallici contaminati da sostanze pericolose
 
-17 04 10 * cavi, impregnati di olio, di catrame di carbone o di altre sostanze pericolose
+17 04 10 * cavi impregnati di olio, di catrame di carbone o di altre sostanze pericolose
 
 17 04 11 cavi, diversi da quelli di cui alla voce 17 04 10
 
-17 05 terra, rocce e fanghi di dragaggio
+17 05 terra (compresa quella proveniente da siti contaminati), rocce e materiale di dragaggio
 
 17 05 03 * terra e rocce, contenenti sostanze pericolose
 
-17 05 04 terra e rocce, diverse da quelle di cui alla voce 17 05 03
+17 05 04 terra e rocce, diverse da quelle di cui alla voce 17 05 03 17 05 05 * materiale di dragaggio, contenente sostanze pericolose
 
-17 05 05 * fanghi di dragaggio, contenente sostanze pericolose
-
-17 05 06 fanghi di dragaggio, diversa da quella di cui alla voce 17 05 05
+17 05 06 materiale di dragaggio, diverso da quello di cui alla voce 17 05 05
 
 17 05 07 * pietrisco per massicciate ferroviarie, contenente sostanze pericolose
 
@@ -1606,11 +1548,11 @@ Capitoli dell'elenco
 
 17 06 materiali isolanti e materiali da costruzione contenenti amianto
 
-17 06 01 * materiali isolanti contenenti amianto
+17 06 01 * materiali isolanti, contenenti amianto
 
 17 06 03 * altri materiali isolanti contenenti o costituiti da sostanze pericolose
 
-17 06 04 materiali isolanti diversi da quelli di cui alle voci 17 06 01 e 17 06 03
+17 06 04 materiali isolanti, diversi da quelli di cui alle voci 17 06 01 e 17 06 03
 
 17 06 05 * materiali da costruzione contenenti amianto
 
@@ -1618,7 +1560,7 @@ Capitoli dell'elenco
 
 17 08 01 * materiali da costruzione a base di gesso contaminati da sostanze pericolose
 
-17 08 02 materiali da costruzione a base di gesso diversi da quelli di cui alla voce 17 08 01
+17 08 02 materiali da costruzione a base di gesso, diversi da quelli di cui alla voce 17 08 01
 
 17 09 altri rifiuti dell'attivita' di costruzione e demolizione
 
@@ -1626,13 +1568,11 @@ Capitoli dell'elenco
 
 17 09 02 * rifiuti dell'attivita' di costruzione e demolizione, contenenti PCB (ad esempio sigillanti contenenti PCB, pavimentazioni a base di resina contenenti PCB, elementi stagni in vetro contenenti PCB, condensatori contenenti PCB)
 
-17 09 03 * altri rifiuti dell'attivita' di costruzione e demolizione (compresi rifiuti misti) contenenti sostanze pericolose 17 09 04 rifiuti misti dell'attivita' di costruzione e demolizione, diversi da quelli di cui alle voci 17 09 01, 17 09 02 e 17 09 03
+17 09 03 * altri rifiuti dell'attivita' di costruzione e demolizione (compresi rifiuti misti) contenenti sostanze pericolose
 
-18 Rifiuti prodotti dal settore sanitario e veterinario o da attivita' di ricerca collegate (tranne i rifiuti di cucina e di ristorazione non direttamente provenienti da trattamento terapeutico)
+17 09 04 rifiuti misti dell'attivita' di costruzione e demolizione, diversi da quelli di cui alle voci 17 09 01, 17 09 02 e 17 09 03
 
-18 01 rifiuti dei reparti di maternita' e rifiuti legati a diagnosi, trattamento e prevenzione delle malattie negli esseri umani
-
-18 01 01 oggetti da taglio (eccetto 18 01 03)
+18 Rifiuti prodotti dal settore sanitario e veterinario o da attivita' di ricerca collegate (tranne i rifiuti di cucina e di ristorazione non direttamente provenienti da trattamento terapeutico) 18 01 rifiuti dei reparti di maternita' e rifiuti legati a diagnosi, trattamento e prevenzione delle malattie negli esseri umani 18 01 01 oggetti da taglio (eccetto 18 01 03)
 
 18 01 02 parti anatomiche ed organi incluse le sacche per il plasma e le riserve di sangue (tranne 18 01 03)
 
@@ -1648,9 +1588,7 @@ Capitoli dell'elenco
 
 18 01 09 medicinali diversi da quelli di cui alla voce 18 01 08
 
-18 01 10 * rifiuti di amalgama prodotti da interventi odontoiatrici
-
-18 02 Rifiuti legati alle attivita' di ricerca e diagnosi, trattamento e prevenzione delle malattie negli animali
+18 01 10 * rifiuti di amalgama prodotti da interventi odontoiatrici 18 02 Rifiuti legati alle attivita' di ricerca, diagnosi, trattamento e prevenzione delle malattie negli animali
 
 18 02 01 oggetti da taglio (eccetto 18 02 02)
 
@@ -1672,13 +1610,11 @@ Capitoli dell'elenco
 
 19 01 02 materiali ferrosi estratti da ceneri pesanti
 
-19 01 05 * residui di filtrazione prodotti dal trattamento dei fumi
-
-19 01 06 * rifiuti liquidi acquosi prodotti dal trattamento dei fumi e di altri rifiuti liquidi acquosi
+19 01 05 * residui di filtrazione prodotti dal trattamento dei fumi 19 01 06 * rifiuti liquidi acquosi prodotti dal trattamento dei fumi e altri rifiuti liquidi acquosi
 
 19 01 07 * rifiuti solidi prodotti dal trattamento dei fumi
 
-19 01 10 * carbone attivo esaurito, impiegato per il trattamento dei fumi
+19 01 10 * carbone attivo esaurito, prodotto dal trattamento dei fumi
 
 19 01 11 * ceneri pesanti e scorie, contenenti sostanze pericolose 19 01 12 ceneri pesanti e scorie, diverse da quelle di cui alla voce 19 01 11
 
@@ -1686,19 +1622,23 @@ Capitoli dell'elenco
 
 19 01 14 ceneri leggere, diverse da quelle di cui alla voce 19 01 13
 
-19 01 15 * ceneri di caldaia, contenenti sostanze pericolose
+19 01 15 * polveri di caldaia, contenenti sostanze pericolose
 
 19 01 16 polveri di caldaia, diverse da quelle di cui alla voce 19 01 15
 
-19 01 17 * rifiuti della pirolisi, contenenti sostanze pericolose 19 01 18 rifiuti della pirolisi, diversi da quelli di cui alla voce 19 01 17
+19 01 17 * rifiuti della pirolisi, contenenti sostanze pericolose
+
+19 01 18 rifiuti della pirolisi, diversi da quelli di cui alla voce 19 01 17
 
 19 01 19 sabbie dei reattori a letto fluidizzato
 
 19 01 99 rifiuti non specificati altrimenti
 
-19 02 Rifiuti prodotti da specifici trattamenti chimico-fisici di rifiuti industriali (comprese decromatazione, decianizzazione, neutralizzazione)
+19 02 Rifiuti prodotti da trattamenti chimico-fisici di rifiuti (comprese decromatazione, decianizzazione, neutralizzazione)
 
-19 02 03 miscugli di rifiuti composti esclusivamente da rifiuti non pericolosi 19 02 04 * miscugli di rifiuti contenenti almeno un rifiuto pericoloso
+19 02 03 rifiuti premiscelati composti esclusivamente da rifiuti non pericolosi
+
+19 02 04 * rifiuti premiscelati contenenti almeno un rifiuto pericoloso
 
 19 02 05 * fanghi prodotti da trattamenti chimico-fisici, contenenti sostanze pericolose
 
@@ -1732,13 +1672,13 @@ Capitoli dell'elenco
 
 19 04 01 rifiuti vetrificati
 
-19 04 02 * ceneri leggere ed altri rifiuti dal trattamento dei fumi
-
-19 04 03 * fase solida non vetrificata
+19 04 02 * ceneri leggere ed altri rifiuti dal trattamento dei fumi 19 04 03 * fase solida non vetrificata
 
 19 04 04 rifiuti liquidi acquosi prodotti dalla tempra di rifiuti vetrificati
 
-19 05 rifiuti prodotti dal trattamento aerobico di rifiuti solidi 19 05 01 parte di rifiuti urbani e simili non compostata
+19 05 rifiuti prodotti dal trattamento aerobico di rifiuti solidi
+
+19 05 01 parte di rifiuti urbani e simili non compostata
 
 19 05 02 parte di rifiuti animali e vegetali non compostata
 
@@ -1760,17 +1700,19 @@ Capitoli dell'elenco
 
 19 07 Percolato di discarica
 
-19 07 02 * percolato di discarica, contenente sostanze pericolose 19 07 03 percolato di discarica, diverso da quello di cui alla voce 19 07 02
+19 07 02 * percolato di discarica, contenente sostanze pericolose
+
+19 07 03 percolato di discarica, diverso da quello di cui alla voce 19 07 02
 
 19 08 Rifiuti prodotti dagli impianti per il trattamento delle acque reflue, non specificati altrimenti
 
-19 08 01 vaglio
+19 08 01 residui di vagliatura
 
-19 08 02 rifiuti dell'eliminazione della sabbia
+19 08 02 rifiuti da dissabbiamento
 
 19 08 05 fanghi prodotti dal trattamento delle acque reflue urbane 19 08 06 * resine a scambio ionico saturate o esaurite
 
-19 08 07 * soluzioni e fanghi di rigenerazione delle resine a scambio ionico
+19 08 07 * soluzioni e fanghi di rigenerazione degli scambiatori di ioni
 
 19 08 08 * rifiuti prodotti da sistemi a membrana, contenenti sostanze pericolose
 
@@ -1792,9 +1734,7 @@ Capitoli dell'elenco
 
 19 09 01 rifiuti solidi prodotti dai processi di filtrazione e vaglio primari
 
-19 09 02 fanghi prodotti dai processi di chiarificazione dell'acqua
-
-19 09 03 fanghi prodotti dai processi di decarbonatazione
+19 09 02 fanghi prodotti dai processi di chiarificazione dell'acqua 19 09 03 fanghi prodotti dai processi di decarbonatazione
 
 19 09 04 carbone attivo esaurito
 
@@ -1812,13 +1752,13 @@ Capitoli dell'elenco
 
 19 10 03 * fluff - frazione leggera e polveri, contenenti sostanze pericolose
 
-19 10 04 fluff - frazione leggera e polveri, diversi da quelli di cui alla voce 19 10 03
+19 10 04 fluff - frazione leggera e polveri, diverse da quelle di cui alla voce 19 10 03
 
 19 10 05 * altre frazioni, contenenti sostanze pericolose
 
 19 10 06 altre frazioni, diverse da quelle di cui alla voce 19 10 05
 
-19 11 Rifiuti prodotti dalla rigenerazione dell'olio
+19 11 Rifiuti prodotti dalla rigenerazione degli oli
 
 19 11 01 * filtri di argilla esauriti
 
@@ -1832,7 +1772,7 @@ Capitoli dell'elenco
 
 19 11 06 fanghi prodotti dal trattamento in loco degli effluenti, diversi da quelli di cui alla voce 19 11 05
 
-19 11 07 * rifiuti prodotti dalla purificazione dei fumi
+19 11 07 * rifiuti prodotti dalla depurazione di fumi
 
 19 11 99 rifiuti non specificati altrimenti
 
@@ -1848,7 +1788,7 @@ Capitoli dell'elenco
 
 19 12 05 vetro
 
-19 12 06 * legno contenente sostanze pericolose
+19 12 06 * legno, contenente sostanze pericolose
 
 19 12 07 legno diverso da quello di cui alla voce 19 12 06
 
@@ -1856,7 +1796,7 @@ Capitoli dell'elenco
 
 19 12 09 minerali (ad esempio sabbia, rocce)
 
-19 12 10 rifiuti combustibili (CDR: combustibile derivato da rifiuti)
+19 12 10 rifiuti combustibili (combustibile da rifiuti)
 
 19 12 11 * altri rifiuti (compresi materiali misti) prodotti dal trattamento meccanico dei rifiuti, contenenti sostanze pericolose
 
@@ -1876,9 +1816,9 @@ Capitoli dell'elenco
 
 19 13 06 fanghi prodotti dalle operazioni di risanamento delle acque di falda, diversi da quelli di cui alla voce 19 13 05
 
-19 13 07 * rifiuti liquidi acquosi e concentrati acquosi prodotti dalle operazioni di risanamento delle acque di falda, contenenti sostanze pericolose
+19 13 07 * rifiuti liquidi acquosi e rifiuti concentrati acquosi prodotti dalle operazioni di risanamento delle acque di falda, contenenti sostanze pericolose
 
-19 13 08 rifiuti liquidi acquosi e concentrati acquosi prodotti dalle operazioni di risanamento delle acque di falda, diversi da quelli di cui alla voce 19 13 07
+19 13 08 rifiuti liquidi acquosi e rifiuti concentrati acquosi prodotti dalle operazioni di risanamento delle acque di falda, diversi da quelli di cui alla voce 19 13 07
 
 20 Rifiuti urbani (rifiuti domestici e assimilabili prodotti da attivita' commerciali e industriali nonche' dalle istituzioni) inclusi i rifiuti della raccolta differenziata
 
@@ -1904,15 +1844,15 @@ Capitoli dell'elenco
 
 20 01 19 * pesticidi
 
-20 01 21 * tubi fluorescenti ed altri rifiuti contenenti mercurio 20 01 23 * apparecchiature fuori uso contenenti clorofluorocarburi 20 01 25 oli e grassi commestibili
+20 01 21 * tubi fluorescenti ed altri rifiuti contenenti mercurio
 
-20 01 26 * oli e grassi diversi da quelli di cui alla voce 20 01 25
+20 01 23 * apparecchiature fuori uso contenenti clorofluorocarburi 20 01 25 oli e grassi commestibili
 
-20 01 27 * vernici, inchiostri, adesivi e resine contenenti sostanze pericolose
+20 01 26 * oli e grassi diversi da quelli di cui alla voce 20 01 25 20 01 27 * vernici, inchiostri, adesivi e resine contenenti sostanze pericolose
 
-20 01 28 vernici, inchiostri, adesivi e resine diversi da quelli di cui alla voce 20 01 27
+20 01 28 vernici, inchiostri, adesivi e resine, diversi da quelli di cui alla voce 20 01 27
 
-20 01 29 * detergenti contenenti sostanze pericolose
+20 01 29 * detergenti, contenenti sostanze pericolose
 
 20 01 30 detergenti diversi da quelli di cui alla voce 20 01 29
 
@@ -1922,19 +1862,25 @@ Capitoli dell'elenco
 
 20 01 33 * batterie e accumulatori di cui alle voci 16 06 01, 16 06 02 e 16 06 03, nonche' batterie e accumulatori non suddivisi contenenti tali batterie
 
-20 01 34 batterie e accumulatori diversi da quelli di cui alla voce 20 01 33
+20 01 34 batterie e accumulatori, diversi da quelli di cui alla voce 20 01 33
 
-20 01 35 * apparecchiature elettriche ed elettroniche fuori uso, diverse da quelle di cui alla voce 20 01 21 e 20 01 23, contenenti componenti pericolosi
+20 01 35 * apparecchiature elettriche ed elettroniche fuori uso, diverse da quelle di cui alla voce 20
+
+01 21 e 20 01 23, contenenti componenti pericolosi (2)
+
+_______
+
+(2) Fra i componenti pericolosi di apparecchiature elettriche ed elettroniche possono rientrare gli accumulatori e le batterie di cui alle voci 16 06, contrassegnati come pericolosi; commutatori a mercurio, vetri di tubi a raggi catodici ed altri vetri radioattivi ecc.
 
 20 01 36 apparecchiature elettriche ed elettroniche fuori uso, diverse da quelle di cui alle voci 20 01 21, 20 01 23 e 20 01 35
 
-20 01 37 * legno, contenente sostanze pericolose
+20 01 37 * legno contenente sostanze pericolose
 
-20 01 38 legno, diverso da quello di cui alla voce 20 01 37
+20 01 38 legno diverso da quello di cui alla voce 20 01 37
 
 20 01 39 plastica
 
-20 01 40 metallo
+20 01 40 metalli
 
 20 01 41 rifiuti prodotti dalla pulizia di camini e ciminiere
 
@@ -1962,7 +1908,7 @@ Capitoli dell'elenco
 
 20 03 07 rifiuti ingombranti
 
-20 03 99 rifiuti urbani non specificati altrimenti))
+20 03 99 rifiuti urbani non specificati altrimenti.))
 
 -------------
 

@@ -4,7 +4,7 @@ Articolo 184-ter
 
 1.
 
-Un rifiuto cessa di essere tale, quando e' stato sottoposto a un'operazione di recupero, incluso il riciclaggio ((...)), e soddisfi i criteri specifici, da adottare nel rispetto delle seguenti condizioni:
+Un rifiuto cessa di essere tale, quando e' stato sottoposto a un'operazione di recupero, incluso il riciclaggio, e soddisfi i criteri specifici, da adottare nel rispetto delle seguenti condizioni:
 
 a)
 
@@ -28,7 +28,7 @@ L'operazione di recupero puo' consistere semplicemente nel controllare i rifiuti
 
 3.
 
-In mancanza di criteri specifici adottati ai sensi del comma 2, le autorizzazioni di cui agli articoli 208, 209 e 211 e di cui al titolo III-bis della parte seconda del presente decreto, per lo svolgimento di operazioni di recupero ai sensi del presente articolo, sono rilasciate o rinnovate nel rispetto delle condizioni di cui all'articolo 6, paragrafo 1, della direttiva 2008/98/CE del Parlamento europeo e del Consiglio, del 19 novembre 2008, e sulla base di criteri dettagliati, definiti nell'ambito dei medesimi procedimenti autorizzatori, che includono:
+In mancanza di criteri specifici adottati ai sensi del comma 2, le autorizzazioni di cui agli articoli 208, 209 e 211 e di cui al titolo III-bis della parte seconda del presente decreto, per lo svolgimento di operazioni di recupero ai sensi del presente articolo, sono rilasciate o rinnovate nel rispetto delle condizioni di cui all'articolo 6, paragrafo 1, della direttiva 2008/98/CE del Parlamento europeo e del Consiglio, del 19 novembre 2008, e sulla base di criteri dettagliati, definiti nell'ambito dei medesimi procedimenti autorizzatori ((previo parere obbligatorio e vincolante dell'ISPRA o dell'Agenzia regionale per la protezione ambientale territorialmente competente)), che includono:
 
 a)
 
@@ -58,15 +58,15 @@ Le autorita' competenti al rilascio delle autorizzazioni di cui al comma 3 comun
 
 3-ter.
 
-L'ISPRA, o l'Agenzia regionale per la protezione dell'ambiente territorialmente competente delegata dal predetto Istituto, controlla a campione, sentita l'autorita' competente di cui al comma 3-bis, in contraddittorio con il soggetto interessato, la conformita' delle modalita' operative e gestionali degli impianti, ivi compresi i rifiuti in ingresso, i processi di recupero e le sostanze o oggetti in uscita, agli atti autorizzatori rilasciati nonche' alle condizioni di cui al comma 1, redigendo, in caso di non conformita', apposita relazione. Il procedimento di controllo si conclude entro sessanta giorni dall'inizio della verifica. L'ISPRA o l'Agenzia regionale per la protezione dell'ambiente delegata comunica entro quindici giorni gli esiti della verifica al Ministero dell'ambiente e della tutela del territorio e del mare. Al fine di assicurare l'armonizzazione, l'efficacia e l'omogeneita' dei controlli di cui al presente comma sul territorio nazionale, si applicano gli articoli 4, comma 4, e 6 della legge 28 giugno 2016, n. 132.
+L'ISPRA, o l'Agenzia regionale per la protezione dell'ambiente territorialmente competente delegata dal predetto Istituto, controlla a campione, sentita l'autorita' competente di cui al comma 3-bis, in contraddittorio con il soggetto interessato, la conformita' delle modalita' operative e gestionali degli impianti, ivi compresi i rifiuti in ingresso, i processi di recupero e le sostanze o oggetti in uscita, agli atti autorizzatori rilasciati nonche' alle condizioni di cui al comma 1, redigendo, in caso di non conformita', apposita relazione. ((PERIODO SOPPRESSO DAL D.L. 31 MAGGIO 2021, N. 77)). ((PERIODO SOPPRESSO DAL D.L. 31 MAGGIO 2021, N. 77)). Al fine di assicurare l'armonizzazione, l'efficacia e l'omogeneita' dei controlli di cui al presente comma sul territorio nazionale, si applicano gli articoli 4, comma 4, e 6 della legge 28 giugno 2016, n. 132.
 
 3-quater.
 
-Ricevuta la comunicazione di cui al comma 3-ter, il Ministero dell'ambiente e della tutela del territorio e del mare, nei sessanta giorni successivi, adotta proprie conclusioni, motivando l'eventuale mancato recepimento degli esiti dell'istruttoria contenuti nella relazione di cui al comma 3-ter, e le trasmette all'autorita' competente. L'autorita' competente avvia un procedimento finalizzato all'adeguamento degli impianti, da parte del soggetto interessato, alle conclusioni di cui al presente comma, disponendo, in caso di mancato adeguamento, la revoca dell'autorizzazione e dando tempestiva comunicazione della conclusione del procedimento al Ministero medesimo. Resta salva la possibilita' per l'autorita' competente di adottare provvedimenti di natura cautelare.
+((COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77)).
 
 3-quinquies.
 
-Decorsi centottanta giorni dalla comunicazione all'autorita' competente, ove il procedimento di cui al comma 3-quater non risulti avviato o concluso, il Ministro dell'ambiente e della tutela del territorio e del mare puo' provvedere, in via sostitutiva e previa diffida, anche mediante un commissario ad acta, all'adozione dei provvedimenti di cui al comma 3-quater. Al commissario non e' dovuto alcun compenso per lo svolgimento delle funzioni attribuite ai sensi del presente comma e il medesimo commissario non ha diritto a gettoni, rimborsi di spese o altri emolumenti, comunque denominati.
+((COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77)).
 
 3-sexies.
 
@@ -84,7 +84,9 @@ Un rifiuto che cessa di essere tale ai sensi e per gli effetti del presente arti
 
 La disciplina in materia di gestione dei rifiuti si applica fino alla cessazione della qualifica di rifiuto.
 
-((5-bis. La persona fisica o giuridica che utilizza, per la prima volta, un materiale che ha cessato di essere considerato rifiuto e che non e' stato immesso sul mercato o che immette un materiale sul mercato per la prima volta dopo che cessa di essere considerato rifiuto, provvede affinche' il materiale soddisfi i pertinenti requisiti ai sensi della normativa applicabile in materia di sostanze chimiche e prodotti collegati. Le condizioni di cui al comma 1 devono essere soddisfatte prima che la normativa sulle sostanze chimiche e sui prodotti si applichi al materiale che ha cessato di essere considerato un rifiuto.))
+5-bis.
+
+La persona fisica o giuridica che utilizza, per la prima volta, un materiale che ha cessato di essere considerato rifiuto e che non e' stato immesso sul mercato o che immette un materiale sul mercato per la prima volta dopo che cessa di essere considerato rifiuto, provvede affinche' il materiale soddisfi i pertinenti requisiti ai sensi della normativa applicabile in materia di sostanze chimiche e prodotti collegati. Le condizioni di cui al comma 1 devono essere soddisfatte prima che la normativa sulle sostanze chimiche e sui prodotti si applichi al materiale che ha cessato di essere considerato un rifiuto.
 
 --------------
 

@@ -1,8 +1,6 @@
 Articolo 188-bis
 
-(( (Sistema di tracciabilita' dei rifiuti). ))
-
-((
+(Sistema di tracciabilita' dei rifiuti)
 
 1.
 
@@ -58,7 +56,7 @@ le modalita' di accesso ai dati del Registro elettronico nazionale da parte degl
 
 h)
 
-le modalita' per la verifica e l'invio della comunicazione dell'avvenuto recupero o smaltimento dei rifiuti, di cui all'articolo 188, comma 5, nonche' le responsabilita' da attribuire all'intermediario.
+le modalita' per la verifica e l'invio della comunicazione ((dell'avvio a recupero)) o smaltimento dei rifiuti, di cui all'articolo 188, comma 5, nonche' le responsabilita' da attribuire all'intermediario.
 
 5.
 
@@ -68,7 +66,9 @@ Gli adempimenti relativi agli articoli 190 e 193 sono effettuati digitalmente da
 
 Al fine di garantire tempestivi adeguamenti dei modelli di cui alla lettera a) del comma 2, in caso di intervenute novita' tecniche o operative, gli aggiornamenti sono adottati con decreto del Ministro dell'ambiente e della tutela del territorio e del mare, di natura non regolamentare, sentiti i Ministri indicati al comma 1 e sentita la Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province autonome di Trento e Bolzano.
 
-7. Fino all'entrata in vigore del decreto previsto al comma 1 continuano ad applicarsi i decreti del Ministro dell'ambiente 1° aprile 1998, n. 145 e 1° aprile 1998, n. 148, recanti i modelli di registro di carico e scarico e di formulario di identificazione del rifiuto.))
+7.
+
+Fino all'entrata in vigore del decreto previsto al comma 1 continuano ad applicarsi i decreti del Ministro dell'ambiente 1° aprile 1998, n. 145 e 1° aprile 1998, n. 148, recanti i modelli di registro di carico e scarico e di formulario di identificazione del rifiuto.
 
 -------------
 

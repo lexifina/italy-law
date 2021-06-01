@@ -10,17 +10,21 @@ La verifica di assoggettabilita' a VIA e la VIA vengono effettuate ai diversi li
 
 Sono sottoposti a VIA in sede statale i progetti di cui all'allegato II alla parte seconda del presente decreto. Sono sottoposti a verifica di assoggettabilita' a VIA in sede statale i progetti di cui all'allegato II-bis alla parte seconda del presente decreto.
 
+((
+
 2-bis.
 
-Entro ((centoventi giorni)) dalla data di entrata in vigore della presente disposizione, il Presidente del Consiglio dei ministri, su proposta del Ministro dell'ambiente e della tutela del territorio e del mare, del Ministro dello sviluppo economico, del Ministro delle infrastrutture e dei trasporti e del Ministro per i beni e le attivita' culturali e per il turismo, previa intesa con la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e Bolzano, individua, con uno piu' decreti, successivamente aggiornati, ove necessario, con cadenza semestrale, le tipologie di progetti e le opere necessarie per l'attuazione del Piano Nazionale Integrato per l'Energia e il Clima (PNIEC), nonche' le aree non idonee alla realizzazione di tali progetti o opere, tenendo conto delle caratteristiche del territorio, sociali, industriali, urbanistiche, paesaggistiche e morfologiche ((e delle aree sia a terra che a mare caratterizzate dalla presenza di siti di interesse nazionale da bonificare ovvero limitrofe)), con particolare riferimento all'assetto idrogeologico e alle vigenti pianificazioni, da sottoporre a ((verifica di assoggettabilita' a VIA o a VIA)) in sede statale ai sensi del comma 2. ((134))
+Le opere, gli impianti e le infrastrutture necessari alla realizzazione dei progetti strategici per la transizione energetica del Paese inclusi nel Piano nazionale di ripresa e resilienza (PNRR) e al raggiungimento degli obiettivi fissati dal Piano nazionale integrato per l'energia e il clima (PNIEC), predisposto in attuazione del Regolamento (UE) 2018/1999, come individuati nell'Allegato I-bis, e le opere ad essi connesse costituiscono interventi di pubblica utilita', indifferibili e urgenti.
 
-((2-ter. L'individuazione delle aree di cui al comma 2-bis deve avvenire nel rispetto delle esigenze di mitigazione degli effetti dei cambiamenti climatici, nonche' delle esigenze di tutela del patrimonio culturale e del paesaggio, delle aree agricole e forestali, della qualita' dell'aria e dei corpi idrici e del suolo, tenuto conto dei suoli degradati le cui funzioni ecosistemiche risultano pregiudicate in modo irreversibile e definitivo.))
+))
 
-((134))
+2-ter.
 
-((2-quater. Per la realizzazione delle opere di cui al comma 2-bis occorre privilegiare, ove possibile, l'utilizzo di superfici di strutture edificate, comprese le piattaforme petrolifere in disuso))
+((COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77)).
 
-((134))
+2-quater.
+
+Per la realizzazione delle opere di cui al comma 2-bis occorre privilegiare, ove possibile, l'utilizzo di superfici di strutture edificate, comprese le piattaforme petrolifere in disuso. (134)
 
 3.
 
@@ -29,6 +33,34 @@ Fatto salvo quanto previsto dal comma 2-bis, sono sottoposti a VIA in sede regio
 4.
 
 In sede statale, l'autorita' competente e' il Ministero dell'ambiente e della tutela del territorio e del mare, che esercita le proprie competenze in collaborazione con il Ministero dei beni e delle attivita' culturali e del turismo per le attivita' istruttorie relative al procedimento di VIA. Il provvedimento di verifica di assoggettabilita' a VIA e' adottato dal Ministero dell'ambiente e della tutela del territorio e del mare. Il provvedimento di VIA e' adottato nelle forme e con le modalita' di cui all'articolo 25, comma 2, e all'articolo 27, comma 8.
+
+((
+
+4-bis.
+
+Nel caso di opere o interventi caratterizzati da piu' elementi progettuali corrispondenti a diverse tipologie soggette a VIA ovvero a verifica di assoggettabilita' a VIA rientranti in parte nella competenza statale e in parte in quella regionale, il proponente, con riferimento alle voci elencate negli allegati II, II-bis, III e IV alla parte seconda del presente decreto, invia in formato elettronico al Ministero della transizione ecologica e alla Regione o Provincia autonoma interessata una comunicazione contenente:
+
+a)
+
+oggetto/titolo del progetto o intervento proposto;
+
+b)
+
+tipologia progettuale individuata come principale;
+
+c)
+
+altre tipologie progettuali coinvolte;
+
+d)
+
+autorita' (stato o regione/provincia autonoma) che egli individua come competente allo svolgimento della procedura di VIA o verifica di assoggettabilita' a VIA.
+
+4-ter.
+
+Entro e non oltre trenta giorni dal ricevimento della comunicazione, la Regione o la Provincia autonoma ha la facolta' di trasmettere valutazioni di competenza al Ministero, dandone contestualmente comunicazione al proponente. Entro e non oltre i successivi trenta giorni, in base ai criteri di cui agli allegati II, II-bis, III e IV alla parte seconda del presente decreto, il competente ufficio del Ministero comunica al proponente e alla Regione o Provincia autonoma la determinazione in merito all'autorita' competente, alla quale il proponente stesso dovra' presentare l'istanza per l'avvio del procedimento. Decorso tale termine, si considera acquisito l'assenso del Ministero sulla posizione formulata dalla Regione o Provincia autonoma o, in assenza di questa, dal proponente.
+
+))
 
 5.
 

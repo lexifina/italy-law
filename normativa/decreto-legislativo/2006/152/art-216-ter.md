@@ -6,21 +6,25 @@ Articolo 216-ter
 
 1.
 
-I piani di gestione ed i programmi di prevenzione di cui all'articolo 199, commi 1 e 3, lettera r) e le loro eventuali revisioni sostanziali, sono comunicati al Ministero dell'ambiente e della tutela del territorio e del mare, utilizzando il formato adottato in sede comunitaria, per la successiva trasmissione alla Commissione europea.
+I piani di gestione e i programmi di prevenzione di cui all'articolo 199, commi 1 e 3, lettera r), e le loro eventuali revisioni sostanziali, sono comunicati al Ministero della transizione ecologica, utilizzando il formato adottato in sede comunitaria, per la successiva trasmissione alla Commissione europea.
 
 2.
 
-Con cadenza triennale, il Ministero dell'ambiente e della tutela del territorio e del mare comunica alla Commissione europea le informazioni sull'applicazione della direttiva 2008/98/CE, inviando una relazione settoriale in formato elettronico sulla base di un questionario o di uno schema inviato dalla Commissione europea stessa sei mesi prima del periodo contemplato dalla citata relazione settoriale.
+Il Ministero della transizione ecologica comunica alla Commissione europea, per ogni anno civile, i dati relativi all'attuazione dell'articolo 181, comma 4. I dati sono raccolti e comunicati per via elettronica entro diciotto mesi dalla fine dell'anno a cui si riferiscono, secondo il formato di cui alla decisione di esecuzione (UE) 2019/1004 del 7 giugno 2019. Il primo periodo di comunicazione ha inizio il primo anno civile completo dopo l'adozione della suddetta decisione di esecuzione.
 
 3.
 
-La relazione di cui al comma 2, trasmessa la prima volta alla Commissione europea entro nove mesi dalla fine del triennio che decorre dal 12 dicembre 2010, prevede, tra l'altro, le informazioni sulla gestione degli oli usati, sui progressi compiuti nell'attuazione dei programmi di prevenzione dei rifiuti, di cui all'articolo 199, comma 3, lettera r), e sulla misure previste dall'eventuale attuazione del principio della responsabilita' estesa del produttore, di cui all'articolo 178-bis, comma 1, lettera a).
+Il Ministero della transizione ecologica comunica alla Commissione europea, per ogni anno civile, i dati relativi all'attuazione dell'articolo 180, commi 5 e 6. I dati sono comunicati per via elettronica entro diciotto mesi dalla fine dell'anno per il quale sono raccolti e secondo il formato di cui alla decisione di esecuzione (UE) 2021/19 del 18 dicembre 2020 in materia di riutilizzo e alla decisione di esecuzione (UE) 2019/2000 del 28 novembre 2019 sui rifiuti alimentari. Il primo periodo di comunicazione ha inizio il primo anno civile completo dopo l'adozione delle suddette decisioni di esecuzione.
 
 4.
 
-Gli obiettivi di cui all'articolo 181 relativi alla preparazione per il riutilizzo e al riciclaggio di rifiuti, sono comunicati alla Commissione europea con i tempi e le modalita' descritte nei commi 2 e 3.
+Il Ministero della transizione ecologica comunica alla Commissione europea, per ogni anno civile, i dati relativi agli olii industriali o lubrificanti, minerali o sintetici, immessi sul mercato nonche' sulla raccolta e trattamento degli oli usati. I dati sono comunicati per via elettronica entro diciotto mesi dalla fine dell'anno per il quale sono raccolti e secondo il formato di cui all'allegato VI della decisione di esecuzione 2019/1004 (UE) del 7 giugno 2019. Il primo periodo di comunicazione ha inizio il primo anno civile completo dopo l'adozione della suddetta decisione di esecuzione.
 
 5.
+
+I dati di cui ai commi 2, 3 e 4 sono corredati da una relazione di controllo della qualita' secondo il formato per la comunicazione stabilito dagli allegati alle rispettive decisioni di esecuzione, nonche' da una relazione sulle misure adottate per il raggiungimento degli obiettivi di cui agli articoli 205-bis e 182-ter, che comprende informazioni dettagliate sui tassi di scarto medio. Tali informazioni sono comunicate secondo il formato per la comunicazione stabilito dagli allegati alle rispettive decisioni di esecuzione.
+
+6.
 
 La parte quarta del presente decreto nonche' i provvedimenti inerenti la gestione dei rifiuti, sono comunicati alla Commissione europea.
 
