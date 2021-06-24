@@ -18,7 +18,7 @@ Progetti di competenza statale
 
 -impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 30 MW. (112)
 
-((- impianti fotovoltaici per la produzione di energia elettrica con potenza complessiva superiore a 10 MW.))
+- impianti fotovoltaici per la produzione di energia elettrica con potenza complessiva superiore a 10 MW. ((146))
 
 3) Impianti destinati:
 
@@ -182,7 +182,9 @@ esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezz
 
 17) Stoccaggio di gas combustibile in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi, nonche' siti per lo stoccaggio geologico del biossido di carbonio di cui all'articolo 3, comma 1, lettera c), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio.
 
-17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato e nell'allegato III al presente decreto o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio; (112)
+17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato e nell'allegato III al presente decreto o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di
+
+tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio; (112)
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 
@@ -217,3 +219,11 @@ Ha inoltre disposto (con l'art. 23, comma 2) che "I procedimenti di verifica di 
 AGGIORNAMENTO (134)
 
 Il D.L. 16 luglio 2020, n. 76, convertito con modificazioni dalla L. 11 settembre 2020, n. 120, ha disposto (con l'art. 50, comma 3) che la presente modifica si applica alle istanze presentate a partire dal trentesimo giorno successivo alla data di entrata in vigore della legge di conversione del medesimo D.L.
+
+--------------
+
+AGGIORNAMENTO (146)
+
+- Il D.L. 23 giugno 2021, n. 92, nel modificare l'art. 31, comma 6 del D.L. 31 maggio 2021, n. 77, ha conseguentemente disposto (con l'art. 7, comma 1) che la modifica del paragrafo 2 del presente allegato, prevista dal medesimo D.L. 31 maggio 2021, n. 77, si applica alle istanze presentate a partire dal 31 luglio 2021.
+
+- L'aggiornamento in calce, disposto dall'art. 7, comma 1 del D.L. 23 giugno 2021, n. 92, ha perso efficacia per effetto dell'abrogazione del D.L. medesimo ad opera della L. 6 agosto 2021, n. 113, la quale ne ha contestualmente fatti salvi gli effetti.
