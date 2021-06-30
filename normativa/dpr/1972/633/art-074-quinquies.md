@@ -1,18 +1,18 @@
 Art. 74-quinquies.
 
-(Regime speciale per i servizi di telecomunicazione, di teleradiodiffusione ed elettronici resi da soggetti non UE ).
+((Regime speciale per i servizi resi da soggetti non UE)).
+
+((209))
 
 1.
 
-I soggetti passivi domiciliati o residenti fuori dell'Unione europea, non stabiliti ((...)) in alcuno Stato membro dell'Unione, possono identificarsi in Italia, con le modalita' previste dal presente articolo, per l'assolvimento degli obblighi in materia di imposta sul valore aggiunto relativamente ai servizi di telecomunicazione, di teleradiodiffusione o elettronici resi a committenti non soggetti passivi d'imposta domiciliati o residenti nell'Unione europea. A tal fine presentano apposita richiesta all'ufficio competente dell'Agenzia delle entrate, il quale comunica al soggetto richiedente il numero di identificazione attribuito.
-
-((
+I soggetti passivi domiciliati o residenti fuori dell'Unione europea, non stabiliti in alcuno Stato membro dell'Unione, possono identificarsi in Italia, con le modalita' previste dal presente articolo, per l'assolvimento degli obblighi in materia di imposta sul valore aggiunto relativamente ((a tutti i servizi resi nell'Unione europea a committenti non soggetti passivi d'imposta)). A tal fine presentano apposita richiesta ((all'Agenzia delle entrate, la quale)) comunica al soggetto richiedente il numero di identificazione attribuito.((209))
 
 2.
 
-I soggetti che si avvalgono del regime previsto dal presente articolo sono dispensati dagli obblighi di cui al titolo II. Per le prestazioni di servizi di telecomunicazione, di teleradiodiffusione ed elettronici rese nei confronti di committenti domiciliati o residenti nel territorio dello Stato, non operanti in regime di impresa, arti e professioni, si applicano le disposizioni previste dall'articolo 22.
+I soggetti che si avvalgono del regime previsto dal presente articolo sono dispensati dagli obblighi di cui ((al titolo II; qualora sia emessa fattura si applicano le disposizioni di cui agli articoli 21 e seguenti.))
 
-))
+((209))
 
 3.
 
@@ -36,7 +36,7 @@ dichiarazione di non essere stabiliti ai fini dell'imposta sul valore aggiunto a
 
 4.
 
-In caso di variazione dei dati presentati, i soggetti di cui al comma 1 ne danno comunicazione all'Agenzia delle entrate. Gli stessi soggetti presentano un'analoga comunicazione se non intendono piu' fornire servizi di telecomunicazione, di teleradiodiffusione ed elettronici o non soddisfano piu' i requisiti per avvalersi del regime speciale previsto dal presente articolo.
+In caso di variazione dei dati presentati, i soggetti di cui al comma 1 ne danno comunicazione all'Agenzia delle entrate. Gli stessi soggetti presentano un'analoga comunicazione se non intendono piu' fornire servizi ((di cui al comma 1)) o non soddisfano piu' i requisiti per avvalersi del regime speciale previsto dal presente articolo. ((209))
 
 5.
 
@@ -44,11 +44,11 @@ I soggetti identificati ai sensi del presente articolo sono esclusi dal regime s
 
 a)
 
-comunicano di non fornire piu' servizi di telecomunicazione, di teleradiodiffusione o elettronici;
+comunicano di non fornire piu' servizi ((di cui al comma 1)); ((209))
 
 b)
 
-si puo' altrimenti presumere che le loro attivita' di fornitura di servizi di telecomunicazione, di teleradiodiffusione o elettronici siano cessate;
+si puo' altrimenti presumere che le loro attivita' di fornitura di servizi ((di cui al comma 1)) siano cessate; ((209))
 
 c)
 
@@ -60,7 +60,7 @@ persistono a non osservare le norme relative al presente regime speciale.
 
 6.
 
-I soggetti di cui al comma 1 presentano, per ciascun trimestre dell'anno solare ed entro il giorno venti del mese successivo al trimestre di riferimento, anche in mancanza di operazioni, una dichiarazione dalla quale risultano:
+I soggetti di cui al comma 1 presentano, per ciascun trimestre dell'anno solare ed entro ((la fine)) del mese successivo al trimestre di riferimento, anche in mancanza di operazioni, una dichiarazione dalla quale risultano: ((209))
 
 a)
 
@@ -68,15 +68,21 @@ il numero di identificazione;
 
 b)
 
-l'ammontare delle prestazioni di servizi di telecomunicazione, di teleradiodiffusione o elettronici effettuate nel periodo di riferimento, distintamente per ciascuno Stato membro di domicilio o residenza dei committenti e suddiviso per aliquote, al netto dell'imposta sul valore aggiunto;
+l'ammontare delle prestazioni di servizi ((di servizi di cui al comma 1 effettuate nel periodo di riferimento, distintamente per ciascuno Stato membro in cui la prestazione di servizi si considera effettuata)) e suddiviso per aliquote, al netto dell'imposta sul valore aggiunto;((209))
 
 c)
 
-le aliquote applicate in relazione allo Stato membro di domicilio o di residenza dei committenti;
+le aliquote applicate in relazione allo Stato membro ((in cui la prestazione di servizi si considera effettuata));((209))
 
 d)
 
-l'ammontare dell'imposta sul valore aggiunto, suddiviso per aliquote, spettante a ciascuno Stato membro di domicilio o residenza dei committenti.
+l'ammontare dell'imposta sul valore aggiunto, suddiviso per aliquote, spettante a ciascuno Stato membro ((in cui la prestazione di servizi si considera effettuata)).((209))
+
+6-bis.
+
+((La dichiarazione puo' essere modificata entro tre anni dalla data in cui doveva essere presentata la dichiarazione iniziale con una dichiarazione relativa a periodi d'imposta successivi, indicando il pertinente Stato membro in cui la prestazione di servizi si considera effettuata, il periodo di imposta e l'importo dell'imposta in relazione ai quali sono richieste le modifiche.))
+
+((209))
 
 7.
 
@@ -96,7 +102,9 @@ I soggetti di cui al comma 1 conservano un'idonea documentazione delle relative 
 
 11.
 
-I soggetti di cui al comma 1 non possono detrarre dall'imposta dovuta ai sensi del presente articolo quella relativa agli acquisti di beni e servizi ed alle importazioni di beni; l'imposta relativa agli acquisti di beni e servizi ed alle importazioni di beni effettuati nel territorio dello Stato puo' essere in ogni caso chiesta a rimborso ai sensi dell'articolo 38-ter, comma 1-bis.
+I soggetti di cui al comma 1 non possono detrarre dall'imposta dovuta ai sensi del presente articolo quella relativa agli acquisti di beni e servizi ed alle importazioni di beni; l'imposta relativa agli acquisti di beni e servizi ed alle importazioni di beni effettuati nel territorio dello Stato puo' essere in ogni caso chiesta a rimborso ai sensi dell'articolo 38-ter, comma 1-bis. ((Detti soggetti passivi possono esercitare il diritto alla detrazione relativa agli acquisti di beni e servizi ed alle importazioni di beni effettuati nel territorio dello Stato, qualora spettante ai sensi degli articoli 19 e seguenti, dall'ammontare dell'imposta applicata alle operazioni effettuate nell'ambito delle attivita' non assoggettate al regime speciale svolte dai soggetti passivi stessi.))
+
+((209))
 
 (154)
 
@@ -105,3 +113,9 @@ I soggetti di cui al comma 1 non possono detrarre dall'imposta dovuta ai sensi d
 AGGIORNAMENTO (154)
 
 Il D.Lgs. 31 marzo 2015, n. 42 ha disposto (con l'art. 8, comma 1) che "Le disposizioni del presente decreto si applicano alle operazioni effettuate a partire dal 1° gennaio 2015. Sono valide le opzioni di cui all'articolo 74-quinquies, comma 1, ed all'articolo 74-sexies, comma 1, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, esercitate a partire dal 1° ottobre 2014".
+
+-------------
+
+AGGIORNAMENTO (209)
+
+Il D.Lgs. 25 maggio 2021, n. 83 ha disposto (con l'art. 10, comma 1) che le presenti modifiche si applicano "alle operazioni, disciplinate dal decreto stesso, effettuate a partire dal 1° luglio 2021".

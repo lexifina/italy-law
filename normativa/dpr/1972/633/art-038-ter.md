@@ -8,9 +8,9 @@ stabiliti in Stati non appartenenti alla Comunita').
 
 La disposizione del primo comma dell'articolo 38-bis2 si applica, a condizione di reciprocita', anche ai soggetti esercenti un'attivita' d'impresa, arte o professione, stabiliti in Stati non appartenenti alla Comunita', limitatamente all'imposta relativa agli acquisti e importazioni di beni mobili e servizi inerenti alla loro attivita'.
 
-((1-bis. I rimborsi di cui al comma 1 sono concessi a soggetti domiciliati o residenti fuori dell'Unione europea, e che abbiano aderito al regime speciale di cui agli articoli 74-quinquies e seguenti, anche in assenza della condizione di reciprocita' ed ancorche' abbiano effettuato nel territorio dello Stato prestazioni di servizi di telecomunicazione, teleradiodiffusione ed elettronici.))
+1-bis.
 
-((154))
+I rimborsi di cui al comma 1 sono concessi a soggetti domiciliati o residenti fuori dell'Unione europea, e che abbiano aderito ((ai regimi speciali)) di cui agli articoli 74-quinquies e seguenti, anche in assenza della condizione di reciprocita' ed ancorche' abbiano effettuato nel territorio dello Stato ((operazioni nell'ambito di detti regimi speciali)). (154) ((209))
 
 2.
 
@@ -47,3 +47,9 @@ Il Decreto 18 febbraio 1999, (in G.U. 11/3/1999, n. 58), ha disposto (con l'art.
 AGGIORNAMENTO (154)
 
 Il D.Lgs. 31 marzo 2015, n. 42 ha disposto (con l'art. 8, comma 1) che "Le disposizioni del presente decreto si applicano alle operazioni effettuate a partire dal 1° gennaio 2015".
+
+---------------
+
+AGGIORNAMENTO (209)
+
+Il D.Lgs. 25 maggio 2021, n. 83 ha disposto (con l'art. 10, comma 1) che le presenti modifiche si applicano "alle operazioni, disciplinate dal decreto stesso, effettuate a partire dal 1° luglio 2021".

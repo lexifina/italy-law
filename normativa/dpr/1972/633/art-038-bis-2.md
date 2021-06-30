@@ -4,7 +4,7 @@ Esecuzione dei rimborsi a soggetti non residenti stabiliti in un altro Stato mem
 
 1.
 
-I soggetti stabiliti in altri Stati membri della Comunita', assoggettati all'imposta nello Stato in cui hanno il domicilio o la residenza chiedono il rimborso dell'imposta assolta sulle importazioni di beni e sugli acquisti di beni e servizi, sempre che sia detraibile a norma degli articoli 19, 19-bis1 e 19-bis2, secondo le disposizioni del presente articolo. ((Il rimborso non puo' essere richiesto dai soggetti che nel periodo di riferimento disponevano di una stabile organizzazione nel territorio dello Stato ovvero dai soggetti che hanno ivi effettuato operazioni diverse da quelle per le quali debitore dell'imposta e' il committente o cessionario, da quelle non imponibili di trasporto o accessorie ai trasporti e da quelle di servizi di telecomunicazione, teleradiodiffusione ed elettronici rese ai sensi dell'articolo 74-septies.)) L'ammontare complessivo della richiesta di rimborso relativa a periodi infrannuali non puo' essere inferiore a quattrocento euro; se detto ammontare risulta inferiore a quattrocento euro il rimborso spetta annualmente, sempreche' di importo non inferiore a cinquanta euro. ((154))
+I soggetti stabiliti in altri Stati membri della Comunita', assoggettati all'imposta nello Stato in cui hanno il domicilio o la residenza chiedono il rimborso dell'imposta assolta sulle importazioni di beni e sugli acquisti di beni e servizi, sempre che sia detraibile a norma degli articoli 19, 19-bis1 e 19-bis2, secondo le disposizioni del presente articolo. Il rimborso non puo' essere richiesto dai soggetti che nel periodo di riferimento disponevano di una stabile organizzazione nel territorio dello Stato ovvero dai soggetti che hanno ivi effettuato operazioni diverse da quelle per le quali debitore dell'imposta e' il committente o cessionario, da quelle non imponibili di trasporto o accessorie ai trasporti e da quelle ((effettuate)) ai sensi dell'articolo 74-septies. L'ammontare complessivo della richiesta di rimborso relativa a periodi infrannuali non puo' essere inferiore a quattrocento euro; se detto ammontare risulta inferiore a quattrocento euro il rimborso spetta annualmente, sempreche' di importo non inferiore a cinquanta euro. (154) ((209))
 
 2.
 
@@ -69,3 +69,9 @@ Con provvedimento del Direttore dell'Agenzia delle entrate, da emanarsi entro no
 AGGIORNAMENTO (154)
 
 Il D.Lgs. 31 marzo 2015, n. 42 ha disposto (con l'art. 8, comma 1) che "Le disposizioni del presente decreto si applicano alle operazioni effettuate a partire dal 1° gennaio 2015".
+
+---------------
+
+AGGIORNAMENTO (209)
+
+Il D.Lgs. 25 maggio 2021, n. 83 ha disposto (con l'art. 10, comma 1) che la presente modifica si applica "alle operazioni, disciplinate dal decreto stesso, effettuate a partire dal 1° luglio 2021".
