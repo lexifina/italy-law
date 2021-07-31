@@ -6,9 +6,9 @@ a) Recupero di suoli dal mare per una superficie che superi i 200 ettari.
 
 b) Utilizzo non energetico di acque superficiali nei casi in cui la derivazione superi i 1.000 litri al secondo e di acque sotterranee ivi comprese acque minerali e termali, nei casi in cui la derivazione superi i 100 litri al secondo.
 
-c) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104));
+c) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104;
 
-((c-bis) Impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 1 MW, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 19)); ((112))
+c-bis) Impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 1 MW, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 19;(112)
 
 d) Impianti industriali destinati:
 
@@ -34,13 +34,13 @@ f) Trattamento di prodotti intermedi e fabbricazione di prodotti chimici per una
 
 g) Produzione di pesticidi, prodotti farmaceutici, pitture e vernici, elastomeri e perossidi, per insediamenti produttivi di capacita' superiore alle 35.000 t/anno di materie prime lavorate.
 
-h) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
+h) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104.
 
-h-bis) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
+h-bis) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104.
 
 i) Impianti per la concia del cuoio e del pellame qualora la capacita' superi le 12 tonnellate di prodotto finito al giorno.
 
-l) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
+l) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104.
 
 m) Impianti di smaltimento e recupero di rifiuti pericolosi, mediante operazioni di cui all'allegato B, lettere D1, D5, D9, D10 e D11, ed all'allegato C, lettera R1, della parte quarta del decreto legislativo 3 aprile 2006, n. 152.
 
@@ -62,15 +62,15 @@ t) Dighe ed altri impianti destinati a trattenere, regolare o accumulare le acqu
 
 con esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati.
 
-u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2 del R.D. 29 luglio 1927, n. 1443.
+u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2 del R.D. 29 luglio 1927, n. 1443 (( , fatta salva la disciplina delle acque minerali e termali di cui alla precedente lettera b) )).
 
 v) Attivita' di coltivazione sulla terraferma delle risorse geotermiche, con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni.
 
-z) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
+z) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104.
 
 aa) Impianti di smaltimento di rifiuti mediante operazioni di iniezione in profondita', lagunaggio, scarico di rifiuti solidi nell'ambiente idrico, compreso il seppellimento nel sottosuolo marino, deposito permanente (operazioni di cui all'allegato B, lettere D3, D4, D6, D7 e Dl2, della parte quarta del decreto legislativo 3 aprile 2006, n. 152).
 
-ab) ((LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104)).
+ab) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104.
 
 ac) Impianti per l'allevamento intensivo di pollame o di suini con piu' di:
 
@@ -86,7 +86,7 @@ ae) Sistemi di ricarica artificiale delle acque freatiche in cui il volume annua
 
 af) Opere per il trasferimento di risorse idriche tra bacini imbriferi inteso a prevenire un'eventuale penuria di acqua, per un volume di acque trasferite superiore a 100 milioni di metri cubi all'anno. In tutti gli altri casi, opere per il trasferimento di risorse idriche tra bacini imbriferi con un'erogazione media pluriennale del bacino in questione superiore a 2000 milioni di metri cubi all'anno e per un volume di acque trasferite superiore al 5% di detta erogazione. In entrambi i casi sono esclusi i trasferimenti di acqua potabile convogliata in tubazioni.
 
-((af-bis) strade urbane di scorrimento)). ((112))
+af-bis) strade urbane di scorrimento. (112
 
 ag) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 

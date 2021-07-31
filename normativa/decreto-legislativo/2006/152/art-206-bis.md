@@ -8,11 +8,11 @@ Al fine di garantire l'attuazione delle norme di cui alla parte quarta del prese
 
 a)
 
-vigila sulla gestione dei rifiuti, degli imballaggi e dei rifiuti di imballaggio ((anche tramite audit nei confronti dei sistemi di gestione dei rifiuti di cui ai Titoli I, II e III della parte quarta del presente decreto));
+vigila sulla gestione dei rifiuti, degli imballaggi e dei rifiuti di imballaggio anche tramite audit nei confronti dei sistemi di gestione dei rifiuti di cui ai Titoli I, II e III della parte quarta del presente decreto;
 
 b)
 
-provvede all'elaborazione ed all'aggiornamento ((periodico di misure)) sulla prevenzione e sulla gestione dei rifiuti, anche attraverso l'elaborazione di linee guida sulle modalita' di gestione dei rifiuti per migliorarne ((la qualita' e la riciclabilita', al fine di promuovere la diffusione delle buone pratiche e delle migliori tecniche disponibili per la prevenzione, la preparazione al riutilizzo, il riutilizzo, i sistemi di restituzione, le raccolte differenziate, il riciclo e lo smaltimento dei rifiuti;))
+provvede all'elaborazione ed all'aggiornamento periodico di misure sulla prevenzione e sulla gestione dei rifiuti, anche attraverso l'elaborazione di linee guida sulle modalita' di gestione dei rifiuti per migliorarne la qualita' e la riciclabilita', al fine di promuovere la diffusione delle buone pratiche e delle migliori tecniche disponibili per la prevenzione, la preparazione al riutilizzo, il riutilizzo, i sistemi di restituzione, le raccolte differenziate, il riciclo e lo smaltimento dei rifiuti;
 
 c)
 
@@ -36,19 +36,19 @@ effettua il monitoraggio dell'attuazione del Programma Nazionale di prevenzione 
 
 g-bis)
 
-((LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77));
+LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108;
 
 g-ter)
 
-((LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77));
+LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108;
 
 g-quater)
 
-((LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77));
+LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108;
 
 g-quinquies)
 
-((LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77));
+LETTERA NON PIU' PREVISTA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108;
 
 h)
 
@@ -72,6 +72,6 @@ COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221.
 
 6.
 
-All'onere derivante dall'esercizio delle funzioni di vigilanza e controllo di cui al comma 4 dell'articolo 178-ter e al presente articolo, pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234, ((...)) 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228 ((, e i sistemi di cui agli articoli 178-bis e 178-ter)). Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti.
+All'onere derivante dall'esercizio delle funzioni di vigilanza e controllo di cui al comma 4 dell'articolo 178-ter e al presente articolo, pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234 ((e)) 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228, e i sistemi di cui agli articoli 178-bis e 178-ter. Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti.
 
 Dette somme sono versate dal Consorzio Nazionale Imballaggi e dagli altri soggetti e Consorzi all'entrata del bilancio dello Stato per essere riassegnate, con decreto del Ministro dell'economia e della finanze, ad apposito capitolo dello stato di previsione del Ministero dell'ambiente e della tutela del territorio e del mare.

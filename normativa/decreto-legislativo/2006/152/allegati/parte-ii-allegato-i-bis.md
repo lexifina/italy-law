@@ -1,4 +1,4 @@
-((Allegati alla Parte Seconda
+Allegati alla Parte Seconda
 
 ALLEGATO I-bis
 
@@ -36,7 +36,7 @@ ALLEGATO I-bis
 
 a. Ricarica elettrica;
 
-b. Rifornimento Idrogeno (per utilizzo conFuel cell, motori endotermici e vettori derivati, quali ammoniaca);
+b. Rifornimento Idrogeno (per utilizzo ((con Fuel)) cell, motori endotermici e vettori derivati, quali ammoniaca);
 
 c. Rifornimento Gas Naturale Compresso / Gas Naturale Compresso di origine Biologica;
 
@@ -94,4 +94,4 @@ c. Telecontrollo e Metering.
 
 3.3 Settore dei prodotti petroliferi
 
-3.3.1 Interventi per la riconversione delle raffinerie esistenti e nuovi impianti per la produzione di prodotti energetici derivanti da fonti rinnovabili, residui e rifiuti, nonche' l'ammodernamento e l'incremento della capacita' esistente anche finalizzata alla produzione di carburanti rinnovabili non biologici (idrogeno, e-fuels), carburanti da carbonio riciclato (recycled carbon fuels); 3.3.2 Interventi di decommissioning delle piattaforme di coltivazione di idrocarburi ed infrastrutture connesse.))
+3.3.1 Interventi per la riconversione delle raffinerie esistenti e nuovi impianti per la produzione di prodotti energetici derivanti da fonti rinnovabili, residui e rifiuti, nonche' l'ammodernamento e l'incremento della capacita' esistente anche finalizzata alla produzione di carburanti rinnovabili non biologici (idrogeno, e-fuels), carburanti da carbonio riciclato (recycled carbon fuels); 3.3.2 Interventi di decommissioning delle piattaforme di coltivazione di idrocarburi ed infrastrutture connesse.
