@@ -18,7 +18,7 @@ Progetti di competenza statale
 
 -impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 30 MW. (112)
 
-- impianti fotovoltaici per la produzione di energia elettrica con potenza complessiva superiore a 10 MW. ((146))
+- impianti fotovoltaici per la produzione di energia elettrica con potenza complessiva superiore a 10 MW. ((145))
 
 3) Impianti destinati:
 
@@ -36,7 +36,7 @@ Progetti di competenza statale
 
 - al trattamento e allo stoccaggio di residui radioattivi (impianti non compresi tra quelli gia' individuati nel presente punto), qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 20.
 
-4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri".
+4) Elettrodotti aerei con tensione nominale di esercizio superiore a 150 kV e con tracciato di lunghezza superiore a 15 km. ed elettrodotti in cavo interrato in corrente alternata, con tracciato di lunghezza superiore a 40 chilometri.
 
 4-bis) Elettrodotti aerei per il trasporto di energia elettrica, con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 10 Km; (88) (112)
 
@@ -222,8 +222,6 @@ Il D.L. 16 luglio 2020, n. 76, convertito con modificazioni dalla L. 11 settembr
 
 --------------
 
-AGGIORNAMENTO (146)
+AGGIORNAMENTO (145)
 
-- Il D.L. 23 giugno 2021, n. 92, nel modificare l'art. 31, comma 6 del D.L. 31 maggio 2021, n. 77, ha conseguentemente disposto (con l'art. 7, comma 1) che la modifica del paragrafo 2 del presente allegato, prevista dal medesimo D.L. 31 maggio 2021, n. 77, si applica alle istanze presentate a partire dal 31 luglio 2021.
-
-- L'aggiornamento in calce, disposto dall'art. 7, comma 1 del D.L. 23 giugno 2021, n. 92, ha perso efficacia per effetto dell'abrogazione del D.L. medesimo ad opera della L. 6 agosto 2021, n. 113, la quale ne ha contestualmente fatti salvi gli effetti.
+Il D.L. 9 giugno 2021, n. 80, convertito con modificazioni dalla L. 6 agosto 2021, n. 113, nel modificare l'art. 31, comma 6 del D.L. 31 maggio 2021, n. 77, convertito con modificazioni dalla L. 29 luglio 2021, n. 108, ha conseguentemente disposto (con l'art. 17-undecies, comma 1) che "L'articolo 31, comma 6, del decreto-legge 31 maggio 2021, n. 77, che trasferisce alla competenza statale i progetti relativi agli impianti fotovoltaici per la produzione di energia elettrica con potenza complessiva superiore a 10 MW, di cui all'allegato II alla parte seconda, paragrafo 2), ultimo punto, del decreto legislativo 3 aprile 2006, n. 152, si applica alle istanze presentate a partire dal 31 luglio 2021".
