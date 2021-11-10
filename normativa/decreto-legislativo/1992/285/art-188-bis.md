@@ -1,8 +1,6 @@
 Art. 188-bis.
 
-(( (Sosta dei veicoli al servizio delle donne in stato di gravidanza o di genitori con un bambino di eta' non superiore a due anni). ))
-
-((
+(Sosta dei veicoli al servizio delle donne in stato di gravidanza o di genitori con un bambino di eta' non superiore a due anni)
 
 1.
 
@@ -14,10 +12,8 @@ Per usufruire delle strutture di cui al comma 1, le donne in stato di gravidanza
 
 3.
 
-Chiunque usufruisce delle strutture di cui al comma 1, senza avere l'autorizzazione prescritta dal comma 2 o ne faccia uso improprio, e' soggetto alla sanzione amministrativa del pagamento di una somma da euro 87 a euro 344.
+Chiunque usufruisce delle strutture di cui al comma 1, senza avere l'autorizzazione prescritta dal comma 2 ((, o ne fa uso improprio)) e' soggetto alla sanzione amministrativa del pagamento di una somma da euro 87 a euro 344.
 
 4.
 
 Chiunque, pur avendone diritto, usa delle strutture di cui al comma 1 non osservando le condizioni ed i limiti indicati nell'autorizzazione prescritta dal comma 2, e' soggetto alla sanzione amministrativa del pagamento di una somma da euro 42 a euro 173.
-
-))

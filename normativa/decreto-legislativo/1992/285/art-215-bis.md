@@ -1,12 +1,10 @@
 Art. 215-bis.
 
-(( (Censimento dei veicoli sequestrati, fermati, rimossi, dissequestrati e confiscati). ))
-
-((
+(Censimento dei veicoli sequestrati, fermati, ((...)) dissequestrati e confiscati).
 
 1.
 
-I prefetti, con cadenza semestrale, provvedono a censire, sentiti anche gli organi accertatori per quanto di competenza, i veicoli giacenti da oltre sei mesi presso le depositerie di cui all'articolo 8 del decreto del Presidente della Repubblica 29 luglio 1982, n. 571, a seguito dell'applicazione, ai sensi del presente codice, di misure di sequestro e fermo, nonche' per effetto di provvedimenti amministrativi di confisca non ancora definitivi e di dissequestro. Di tali veicoli, individuati secondo il tipo, il modello e il numero di targa o di telaio, indipendentemente dalla documentazione dello stato di conservazione, e' formato apposito elenco, pubblicato nel sito internet istituzionale della prefettura-ufficio territoriale del Governo competente per territorio, in cui, per ciascun veicolo, sono riportati altresi' i dati identificativi del proprietario risultanti al pubblico registro automobilistico.
+I prefetti, con cadenza semestrale, provvedono a censire, sentiti anche gli organi accertatori per quanto di competenza, i veicoli giacenti da oltre sei mesi presso le depositerie di cui all'articolo 8 del decreto del Presidente della Repubblica 29 luglio 1982, n. 571, a seguito dell'applicazione, ai sensi del presente codice, di misure di sequestro e fermo, nonche' per effetto di provvedimenti amministrativi di confisca non ancora definitivi e di dissequestro. Di tali veicoli, individuati secondo il tipo, il modello e il numero di targa o di telaio, indipendentemente dalla documentazione dello stato di conservazione, e' formato apposito elenco, pubblicato nel sito internet istituzionale della prefettura-ufficio territoriale del Governo competente per territorio ((...)).
 
 2.
 
@@ -16,4 +14,6 @@ Nei trenta giorni successivi alla pubblicazione dell'elenco di cui al comma 1, i
 
 La somma ricavata dall'alienazione e' depositata, sino alla definizione del procedimento in relazione al quale e' stato disposto il sequestro o il fermo, in un autonomo conto fruttifero presso la tesoreria dello Stato. In caso di confisca, questa ha a oggetto la somma depositata; in ogni altro caso la somma depositata e' restituita all'avente diritto.
 
-4. Con decreto dirigenziale, di concerto fra il Ministero dell'interno e l'Agenzia del demanio, sono stabilite le modalita' di comunicazione, tra gli uffici interessati, dei dati necessari all'espletamento delle procedure di cui al presente articolo))
+4.
+
+Con decreto dirigenziale, di concerto fra il Ministero dell'interno e l'Agenzia del demanio, sono stabilite le modalita' di ((attuazione delle disposizioni del)) presente articolo.
