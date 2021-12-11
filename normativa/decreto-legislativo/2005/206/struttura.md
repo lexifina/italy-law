@@ -54,6 +54,8 @@
 
 - Titolo III GARANZIA LEGALE DI CONFORMITA' E GARANZIE COMMERCIALI PER I BENI DI CONSUMO Capo I ((Della vendita di beni)) (Art. 128.)
 
+- ((Capo Ibis Dei contratti di fornitura di contenuto digitale e di servizi digitali)) (Art. 135-octies.)
+
 - Parte V ASSOCIAZIONI DEI CONSUMATORI E ACCESSO ALLA GIUSTIZIA - - Titolo I LE ASSOCIAZIONI RAPPRESENTATIVE A LIVELLO NAZIONALE (Art. 136.)
 
 - Titolo II ((ACCESSO ALLA GIUSTIZIA)) (Art. 139.)
