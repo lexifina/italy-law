@@ -244,7 +244,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare. (182)
 
-1-ter.1. Ventilatori polmonari per terapia intensiva e subintensiva; monitor multiparametrico anche da trasporto; pompe infusionali per farmaci e pompe peristaltiche per nutrizione enterale; tubi endotracheali; caschi per ventilazione a pressione positiva continua; maschere per la ventilazione non invasiva; sistemi di aspirazione; umidificatori; laringoscopi; strumentazione per accesso vascolare; aspiratore elettrico; centrale di monitoraggio per terapia intensiva; ecotomografo portatile; elettrocardiografo; tomografo computerizzato; mascherine chirurgiche; mascherine Ffp2 e Ffp3; articoli di abbigliamento protettivo per finalita' sanitarie quali guanti in lattice, in vinile e in nitrile, visiere e occhiali protettivi, tute di protezione, calzari e soprascarpe, cuffie copricapo, camici impermeabili, camici chirurgici; termometri; detergenti disinfettanti per mani; dispenser a muro per disinfettanti; soluzione idroalcolica in litri; perossido al 3 per cento in litri; carrelli per emergenza; estrattori RNA; strumentazione per diagnostica per COVID-19; tamponi per analisi cliniche; provette sterili; attrezzature per la realizzazione di ospedali da campo; ((207))
+1-ter.1. Ventilatori polmonari per terapia intensiva e subintensiva; monitor multiparametrico anche da trasporto; pompe infusionali per farmaci e pompe peristaltiche per nutrizione enterale; tubi endotracheali; caschi per ventilazione a pressione positiva continua; maschere per la ventilazione non invasiva; sistemi di aspirazione; umidificatori; laringoscopi; strumentazione per accesso vascolare; aspiratore elettrico; centrale di monitoraggio per terapia intensiva; ecotomografo portatile; elettrocardiografo; tomografo computerizzato; mascherine chirurgiche; mascherine Ffp2 e Ffp3; articoli di abbigliamento protettivo per finalita' sanitarie quali guanti in lattice, in vinile e in nitrile, visiere e occhiali protettivi, tute di protezione, calzari e soprascarpe, cuffie copricapo, camici impermeabili, camici chirurgici; termometri; detergenti disinfettanti per mani; dispenser a muro per disinfettanti; soluzione idroalcolica in litri; perossido al 3 per cento in litri; carrelli per emergenza; estrattori RNA; strumentazione per diagnostica per COVID-19; tamponi per analisi cliniche; provette sterili; attrezzature per la realizzazione di ospedali da campo; (207)
 
 1-quater) tartufi freschi o refrigerati.
 
@@ -418,7 +418,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 79) lieviti naturali, vivi o morti, lieviti artificiali preparati (v.d. 21.06);
 
-80) preparazioni alimentari non nominate ne' comprese altrove (v.d. ex 21.07), esclusi gli sciroppi di qualsiasi natura; ((207))
+80) preparazioni alimentari non nominate ne' comprese altrove (v.d. ex 21.07), esclusi gli sciroppi di qualsiasi natura; (207)
 
 81) acqua, acque minerali (v.d. ex 22.01);
 
@@ -486,7 +486,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 113) prodotti di origine minerale e chimico-industriale ed additivi per la nutrizione degli animali;
 
-114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114) (194) ((207))
+114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114) (194) (207)
+
+((114-bis) prodotti assorbenti e tamponi, destinati alla protezione dell'igiene femminile, non compresi nel numero 1-quinquies) della tabella A, parte II-bis));
 
 115) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
