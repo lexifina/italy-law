@@ -4,7 +4,7 @@ Art. 144-bis.
 
 1.
 
-Il Ministero dello sviluppo economico, salve le disposizioni in materia bancaria, finanziaria, assicurativa e di sistemi di pagamento e le competenze delle autorita' indipendenti di settore, che continuano a svolgere le funzioni di autorita' competente ai sensi dell'articolo 3, lettera c), del regolamento (CE) n. 2006/2004 del Parlamento europeo e del Consiglio, del 27 ottobre 2004, nonche´ le disposizioni vigenti nelle ulteriori materie per le quali e' prevista la competenza di altre autorita' nazionali, svolge le funzioni di autorita' competente, ai sensi del medesimo articolo 3, lettera c), del citato regolamento (CE) n. 2006/2004, in materia di:
+Il Ministero dello sviluppo economico, salve le disposizioni in materia bancaria, finanziaria, assicurativa e di sistemi di pagamento e le competenze delle autorita' indipendenti di settore, che continuano a svolgere le funzioni di autorita' competente ai sensi ((dell'articolo 3, numero 6), del regolamento (UE) 2017/2394 del Parlamento europeo e del Consiglio, del 12 dicembre 2017, nonche' le disposizioni vigenti nelle ulteriori materie per le quali e' prevista la competenza di altre autorita' nazionali, svolge le funzioni di autorita' competente, ai sensi del medesimo articolo 3, numero 6), del regolamento (UE) 2017/2394)), in materia di:
 
 a)
 
@@ -38,9 +38,7 @@ h)
 
 contratti di multiproprieta', contratti relativi ai prodotti per le vacanze di lungo termine, contratti di rivendita e di scambio, di cui alla parte III, titolo IV, capo I. (24)
 
-2.
-
-Il Ministero dello sviluppo economico esercita tutti i poteri di cui al citato regolamento (CE) n. 2006/2004, nelle materie di cui al comma 1, anche con riferimento alle infrazioni lesive degli interessi collettivi dei consumatori in ambito nazionale.
+((2. Il Ministero dello sviluppo economico e le altre autorita' competenti ai sensi dell'articolo 3, numero 6), del regolamento (UE) 2017/2394, che dispongono di tutti i poteri minimi di cui all'articolo 9 dello stesso regolamento e li esercitano conformemente all'articolo 10 del medesimo regolamento, conservano gli ulteriori e piu' ampi poteri loro attribuiti dalla normativa vigente. Con riferimento alle infrazioni lesive degli interessi collettivi dei consumatori in ambito nazionale, escluse dall'applicazione del citato regolamento (UE) 2017/2394, le autorita' di cui al primo periodo del presente comma, fermi restando gli ulteriori e piu' ampi poteri loro attribuiti dalla normativa vigente, esercitano i medesimi poteri di indagine e di esecuzione di cui all'articolo 9 del citato regolamento, in conformita' all'articolo 10 del medesimo regolamento, con facolta' di avvalersi anche di soggetti appositamente incaricati, che acquisiscono i dati, le notizie e le informazioni secondo le competenze e le modalita' stabilite dai rispettivi regolamenti))
 
 3.
 
@@ -48,7 +46,7 @@ Per lo svolgimento dei compiti di cui ai commi 1 e 2, il Ministero dello svilupp
 
 4.
 
-Ferme restando la disciplina sanzionatoria in materia di indicazione dei prezzi di cui all'articolo 17 del presente codice e le disposizioni di cui all'articolo 22, comma 3, del decreto legislativo 31 marzo 1998, n. 114, ai fini dell'applicazione del regolamento (CE) n. 2006/2004 il Ministero dello sviluppo economico, per lo svolgimento delle funzioni di cui al comma 1, puo' avvalersi, in particolare, dei comuni.
+Ferme restando la disciplina sanzionatoria in materia di indicazione dei prezzi di cui all'articolo 17 del presente codice e le disposizioni di cui all'articolo 22, comma 3, del decreto legislativo 31 marzo 1998, n. 114, ai fini dell'applicazione del ((regolamento (UE) 2017/2394)) il Ministero dello sviluppo economico, per lo svolgimento delle funzioni di cui al comma 1, puo' avvalersi, in particolare, dei comuni.
 
 5.
 
@@ -64,19 +62,19 @@ Nei casi di inottemperanza ad impegni assunti nei confronti del Ministero dello 
 
 8.
 
-Ai sensi degli articoli 3, lettera c), e 4, del citato regolamento (CE) n. 2006/2004, in materia di pratiche commerciali scorrette di cui alla parte II, titolo III, si applicano le disposizioni di cui all'articolo 27, commi 1 e 2, in relazione alle funzioni di autorita' competente attribuite all'Autorita' garante della concorrenza e del mercato. Per i profili sanzionatori, nell'ambito delle proprie competenze, l'Autorita' garante della concorrenza e del mercato provvede ai sensi dell'articolo 27.
+Ai sensi ((degli articoli 3, numero 6), 5, 9 e 10 del regolamento (UE) 2017/2394)), in materia di pratiche commerciali scorrette di cui alla parte II, titolo III, si applicano le disposizioni di cui all'articolo 27, commi 1 e 2, in relazione alle funzioni di autorita' competente attribuite all'Autorita' garante della concorrenza e del mercato. Per i profili sanzionatori, nell'ambito delle proprie competenze, l'Autorita' garante della concorrenza e del mercato provvede ai sensi dell'articolo 27.
 
 9.
 
-Il Ministero dello sviluppo economico designa l'ufficio unico di collegamento responsabile dell'applicazione del citato regolamento (CE) n. 2006/2004.
-
-((
+Il Ministero dello sviluppo economico designa l'ufficio unico di collegamento responsabile dell'applicazione del citato ((regolamento (UE) 2017/2394)).
 
 9-bis.
 
-L'Autorita' garante della concorrenza e del mercato e' designata quale organismo responsabile ai sensi dell'articolo 7, paragrafo 1, del regolamento (UE) 2018/302. In relazione al regolamento (UE) 2018/302, l'Autorita' garante della concorrenza e del mercato svolge le funzioni di autorita' competente ai sensi dell'articolo 3, lettera c), del regolamento (CE) n. 2006/2004 del Parlamento europeo e del Consiglio, del 27 ottobre 2004, sulla cooperazione tra le autorita' nazionali responsabili dell'esecuzione della normativa che tutela i consumatori. In materia di accertamento e sanzione delle violazioni del medesimo regolamento (UE) 2018/302, si applica l'articolo 27, commi da 2 a 15, del presente codice.
+L'Autorita' garante della concorrenza e del mercato e' designata quale organismo responsabile ai sensi dell'articolo 7, paragrafo 1, del regolamento (UE) 2018/302. In relazione al regolamento (UE) 2018/302, l'Autorita' garante della concorrenza e del mercato ((e' designata autorita' competente ai sensi dell'articolo 5, paragrafo 1, del regolamento (UE) 2017/2394)). In materia di accertamento e sanzione delle violazioni del medesimo regolamento (UE) 2018/302, si applica l'articolo 27, commi da 2 a 15, del presente codice.
 
-9-ter. Il Centro nazionale della rete europea per i consumatori (ECC-NET) e' designato quale organismo competente a fornire assistenza ai consumatori in caso di controversia tra un consumatore e un professionista ai sensi dell'articolo 8 del regolamento (UE) 2018/302. Per le finalita' di cui al primo periodo si applica la procedura di cui all'articolo 30, comma 1-bis, del decreto legislativo 26 marzo 2010, n. 59))
+9-ter.
+
+Il Centro nazionale della rete europea per i consumatori (ECC-NET) e' designato quale organismo competente a fornire assistenza ai consumatori in caso di controversia tra un consumatore e un professionista ai sensi dell'articolo 8 del regolamento (UE) 2018/302. Per le finalita' di cui al primo periodo si applica la procedura di cui all'articolo 30, comma 1-bis, del decreto legislativo 26 marzo 2010, n. 59.
 
 -------------
 

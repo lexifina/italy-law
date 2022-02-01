@@ -1,8 +1,6 @@
 Art. 217-ter.
 
-(( (Gestione centralizzata del rischio: procedura di autorizzazione) ))
-
-((
+(Gestione centralizzata del rischio: procedura di autorizzazione)
 
 1.
 
@@ -18,7 +16,7 @@ Se, nel termine di tre mesi di cui al comma 2, una qualunque delle autorita' di 
 
 4.
 
-La decisione di cui al comma 3, adottata dall'AEAP entro un mese, e' riconosciuta come determinante ed e' applicata dalle autorita' di vigilanza interessate. La questione non puo' essere rinviata all'AEAP dopo la scadenza del periodo di tre mesi o dopo che e' stata raggiunta una decisione congiunta. L'autorita' di vigilanza sul gruppo decide in via definitiva se, conformemente all'articolo 41, paragrafi 2 e 3, e all'articolo 44, paragrafi 1 e 3, del regolamento (UE) n. 1094/2010, la decisione proposta dal gruppo di esperti e' respinta. Tale decisione e' riconosciuta come determinante e applicata dalle autorita' di vigilanza interessate. Il periodo di tre mesi e' considerato la fase di conciliazione ai sensi dell'articolo 19, paragrafo 2, del predetto regolamento.
+La decisione di cui al comma 3, adottata dall'AEAP entro un mese, e' riconosciuta come determinante ed e' applicata dalle autorita' di vigilanza interessate. La questione non puo' essere rinviata all'AEAP dopo la scadenza del periodo di tre mesi o dopo che e' stata raggiunta una decisione congiunta. ((L'autorita' di vigilanza sul gruppo decide in via definitiva se l'AEAP non adotta la decisione di cui al comma 3 del presente articolo conformemente all'articolo 19, paragrafo 3, del regolamento (UE) n. 1094/2010)). Il periodo di tre mesi e' considerato la fase di conciliazione ai sensi dell'articolo 19, paragrafo 2, del predetto regolamento.
 
 5.
 
@@ -36,4 +34,6 @@ b)
 
 eventuali riserve delle altre autorita' di vigilanza nell'ambito del collegio.
 
-7. La decisione di cui al comma 6 contiene la motivazione di ogni eventuale scostamento significativo dalle riserve espresse dalle altre autorita' di vigilanza interessate. La decisione e' trasmessa all'impresa richiedente e alle altre autorita' di vigilanza interessate che la riconoscono come determinante e la applicano))
+7.
+
+La decisione di cui al comma 6 contiene la motivazione di ogni eventuale scostamento significativo dalle riserve espresse dalle altre autorita' di vigilanza interessate. La decisione e' trasmessa all'impresa richiedente e alle altre autorita' di vigilanza interessate che la riconoscono come determinante e la applicano.

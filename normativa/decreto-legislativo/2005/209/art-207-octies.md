@@ -1,8 +1,6 @@
 Art. 207-octies.
 
-(( (Cooperazione per l'autorizzazione del modello interno di gruppo) ))
-
-((
+(Cooperazione per l'autorizzazione del modello interno di gruppo)
 
 1.
 
@@ -10,7 +8,7 @@ Nel caso in cui un'impresa di assicurazione o di riassicurazione, in qualita' di
 
 2.
 
-La richiesta di autorizzazione all'utilizzo del modello interno, di cui al comma 1, e' presentata all'IVASS che informa gli altri membri del collegio delle autorita' di vigilanza e presenta loro immediatamente la domanda completa.
+La richiesta di autorizzazione all'utilizzo del modello interno, di cui al comma 1, e' presentata all'IVASS che informa gli altri membri del collegio delle autorita' di vigilanza ((, inclusa l'AEAP, e trasmette loro tempestivamente la domanda completa, comprensiva della documentazione presentata. L'IVASS puo' chiedere l'assistenza tecnica all'AEAP per la decisione sulla domanda, secondo quanto previsto all'articolo 8, paragrafo 1, lettera b), del regolamento (UE) n. 1094/2010)).
 
 3.
 
@@ -22,7 +20,9 @@ Se nel termine di sei mesi di cui al comma 3, una qualunque delle autorita' di v
 
 5.
 
-La decisione di cui al comma 4, adottata dall'AEAP entro un mese, e' riconosciuta come determinante ed e' applicata dalle autorita' di vigilanza interessate. La questione non puo' essere rinviata all'AEAP dopo la scadenza del termine di sei mesi o dopo che e' stata adottata una decisione congiunta. L'IVASS decide in via definitiva se, conformemente all'articolo 41, paragrafi 2 e 3, e all'articolo 44, paragrafi 1 e 3, del regolamento (UE) n. 1094/2010, la decisione proposta dal gruppo di esperti e' respinta. Tale decisione e' riconosciuta come determinante e applicata dalle autorita' di vigilanza interessate. Il periodo di sei mesi e' considerato la fase di conciliazione ai sensi dell'articolo 19, paragrafo 2, del predetto regolamento.
+La decisione di cui al comma 4, adottata dall'AEAP entro un mese, e' riconosciuta come determinante ed e' applicata dalle autorita' di vigilanza interessate. La questione non puo' essere rinviata all'AEAP dopo la scadenza del termine di sei mesi o dopo che e' stata adottata una decisione congiunta. ((L'IVASS decide in via definitiva se l'AEAP non adotta la decisione conformemente all'articolo 19, paragrafo 3, del regolamento (UE) n. 1094/2010)).
+
+Tale decisione e' riconosciuta come determinante e applicata dalle autorita' di vigilanza interessate. Il periodo di sei mesi e' considerato la fase di conciliazione ai sensi dell'articolo 19, paragrafo 2, del predetto regolamento.
 
 6.
 
@@ -51,5 +51,3 @@ Secondo quanto previsto dall'articolo 47-sexies, comma 1, lettere a) e c), l'aut
 10.
 
 L'IVASS, quando non e' Autorita' di vigilanza sul gruppo ai sensi del comma 1, collabora con l'Autorita' di vigilanza sul gruppo con sede in altro Stato membro al fine di procedere all'autorizzazione del modello interno di gruppo. In ogni caso l'IVASS puo' avvalersi del potere di imporre una maggiorazione di capitale quando ricorrono le condizioni di cui ai commi 8 e 9.
-
-))
