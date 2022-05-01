@@ -1,8 +1,6 @@
 Art. 198-bis.
 
-(( (Programma nazionale per la gestione dei rifiuti). ))
-
-((
+(Programma nazionale per la gestione dei rifiuti)
 
 1.
 
@@ -50,7 +48,7 @@ la definizione di un Piano nazionale di comunicazione e conoscenza ambientale in
 
 i)
 
-il piano di gestione delle macerie e dei materiali derivanti dal crollo e dalla demolizione di edifici ed infrastrutture a seguito di un evento sismico, definito d'intesa con la Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province autonome di Trento e Bolzano, sulla base dell'istruttoria presentata da ciascuna Regione e Provincia autonoma.
+((LETTERA ABROGATA DAL D.L. 30 APRILE 2022, N. 36)).
 
 4.
 
@@ -67,5 +65,3 @@ la definizione di meccanismi vincolanti di solidarieta' tra Regioni finalizzata 
 5.
 
 In sede di prima applicazione, il Programma nazionale per la gestione dei rifiuti e' approvato entro 18 mesi dalla entrata in vigore della presente disposizione. Il Ministero dell'ambiente della tutela del territorio e del mare aggiorna il Programma almeno ogni 6 anni, tenendo conto, tra l'altro, delle modifiche normative, organizzative e tecnologiche intervenute nello scenario nazionale e sovranazionale.
-
-))
