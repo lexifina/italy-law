@@ -488,7 +488,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114) (194) (207)
 
-((114-bis) prodotti assorbenti e tamponi, destinati alla protezione dell'igiene femminile, non compresi nel numero 1-quinquies) della tabella A, parte II-bis));
+114-bis) prodotti assorbenti e tamponi, destinati alla protezione dell'igiene femminile, non compresi nel numero 1-quinquies) della tabella A, parte II-bis;
 
 115) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -500,7 +500,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 119) contratti di scrittura connessi con gli spettacoli di cui al numero 123), nonche' le relative prestazioni, rese da intermediari;(141)
 
-120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217, e successive modificazioni nonche' prestazioni di maggiore comfort alberghiere rese a persone ricoverate in istituti sanitari;
+((120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217; prestazioni di ricovero e cura, comprese le prestazioni di maggiore comfort alberghiero, diverse da quelle esenti ai sensi dell'articolo 10, primo comma, numero 18) e numero 19); prestazioni di alloggio rese agli accompagnatori delle persone ricoverate dai soggetti di cui all'articolo 10, primo comma, numero 19), e da case di cura non convenzionate; prestazioni di maggiore comfort alberghiero rese a persone ricoverate presso i soggetti di cui all'articolo 10, primo comma, numero 19);))
 
 121) somministrazioni di alimenti e bevande, effettuate anche mediante distributori automatici; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande; (90)(164)(166)
 
