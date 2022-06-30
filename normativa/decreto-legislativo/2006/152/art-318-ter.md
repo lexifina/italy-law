@@ -1,8 +1,6 @@
 Art. 318-ter.
 
-(( (Prescrizioni).))
-
-((
+(Prescrizioni)
 
 1.
 
@@ -20,4 +18,4 @@ Con la prescrizione l'organo accertatore puo' imporre specifiche misure atte a f
 
 Resta fermo l'obbligo dell'organo accertatore di riferire al pubblico ministero la notizia di reato relativa alla contravvenzione, ai sensi dell'articolo 347 del codice di procedura penale.
 
-))
+((4-bis. Con decreto del Ministro della transizione ecologica, di concerto con il Ministro dell'economia e delle finanze, sono stabiliti gli importi da corrispondere a carico del contravventore per l'attivita' di asseverazione tecnica fornita dall'ente specializzato competente nella materia cui si riferisce la prescrizione di cui al comma 1, quando diverso dall'organo di vigilanza che l'ha rilasciata, ovvero, in alternativa, per la redazione della prescrizione rilasciata, previo sopralluogo e in assenza di asseverazione, dallo stesso organo accertatore, nell'esercizio delle funzioni di polizia giudiziaria ai sensi dell'articolo 55 del codice di procedura penale quando si tratti di ente diverso da un corpo od organo riconducibile a un'amministrazione statale))
