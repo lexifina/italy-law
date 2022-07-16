@@ -242,7 +242,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07);
 
-1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare. (182)
+1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare. (182) ((216))
 
 1-ter.1. Ventilatori polmonari per terapia intensiva e subintensiva; monitor multiparametrico anche da trasporto; pompe infusionali per farmaci e pompe peristaltiche per nutrizione enterale; tubi endotracheali; caschi per ventilazione a pressione positiva continua; maschere per la ventilazione non invasiva; sistemi di aspirazione; umidificatori; laringoscopi; strumentazione per accesso vascolare; aspiratore elettrico; centrale di monitoraggio per terapia intensiva; ecotomografo portatile; elettrocardiografo; tomografo computerizzato; mascherine chirurgiche; mascherine Ffp2 e Ffp3; articoli di abbigliamento protettivo per finalita' sanitarie quali guanti in lattice, in vinile e in nitrile, visiere e occhiali protettivi, tute di protezione, calzari e soprascarpe, cuffie copricapo, camici impermeabili, camici chirurgici; termometri; detergenti disinfettanti per mani; dispenser a muro per disinfettanti; soluzione idroalcolica in litri; perossido al 3 per cento in litri; carrelli per emergenza; estrattori RNA; strumentazione per diagnostica per COVID-19; tamponi per analisi cliniche; provette sterili; attrezzature per la realizzazione di ospedali da campo; (207)
 
@@ -500,7 +500,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 119) contratti di scrittura connessi con gli spettacoli di cui al numero 123), nonche' le relative prestazioni, rese da intermediari;(141)
 
-((120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217; prestazioni di ricovero e cura, comprese le prestazioni di maggiore comfort alberghiero, diverse da quelle esenti ai sensi dell'articolo 10, primo comma, numero 18) e numero 19); prestazioni di alloggio rese agli accompagnatori delle persone ricoverate dai soggetti di cui all'articolo 10, primo comma, numero 19), e da case di cura non convenzionate; prestazioni di maggiore comfort alberghiero rese a persone ricoverate presso i soggetti di cui all'articolo 10, primo comma, numero 19);))
+120) prestazioni rese ai clienti alloggiati nelle strutture ricettive di cui all'articolo 6 della legge 17 maggio 1983, n. 217; prestazioni di ricovero e cura, comprese le prestazioni di maggiore comfort alberghiero, diverse da quelle esenti ai sensi dell'articolo 10, primo comma, numero 18) e numero 19); prestazioni di alloggio rese agli accompagnatori delle persone ricoverate dai soggetti di cui all'articolo 10, primo comma, numero 19), e da case di cura non convenzionate; prestazioni di maggiore comfort alberghiero rese a persone ricoverate presso i soggetti di cui all'articolo 10, primo comma, numero 19);
 
 121) somministrazioni di alimenti e bevande, effettuate anche mediante distributori automatici; prestazioni di servizi dipendenti da contratti di appalto aventi ad oggetto forniture o somministrazioni di alimenti e bevande; (90)(164)(166)
 
@@ -536,7 +536,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-octies) NUMERO ABROGATO DALLA L. 15 DICEMBRE 2011, N. 217;
 
-127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle di cui alla tabella A, parte II-bis, numero 1-ter), e quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90)(182)
+127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle di cui alla tabella A, parte II-bis, numero 1-ter), e quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90) (182) ((216))
 
 127-decies) francobolli da collezione e collezioni di francobolli;
 
@@ -821,3 +821,9 @@ La L. 30 dicembre 2020, n. 178 ha disposto (con l'art. 1, comma 40) che "La nozi
 Ha inoltre disposto (con l'art. 1, comma 453) che "In deroga al numero 114) della tabella A, parte III, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, le cessioni di vaccini contro il COVID-19, autorizzati dalla Commissione europea o dagli Stati membri, e le prestazioni di servizi strettamente connesse a tali vaccini sono esenti dall'imposta sul valore aggiunto, con diritto alla detrazione dell'imposta ai sensi dell'articolo 19, comma 1, del decreto del Presidente della Repubblica n. 633 del 1972, dal 20 dicembre 2020 al 31 dicembre 2022".
 
 La L. 30 dicembre 2020, n. 178, nel modificare l'art. 124, comma 1 del D.L. 19 maggio 2020, n. 34, convertito con modificazioni dalla L. 17 luglio 2020, n. 77, ha conseguentemente disposto (con l'art. 1, comma 452) che "In deroga all'articolo 124, comma 1, del decreto-legge 19 maggio 2020, n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77, le cessioni della strumentazione per diagnostica per COVID-19 che presentano i requisiti applicabili di cui alla direttiva 98/79/CE del Parlamento europeo e del Consiglio, del 27 ottobre 1998, o al regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, e ad altra normativa dell'Unione europea applicabile e le prestazioni di servizi strettamente connesse a tale strumentazione sono esenti dall'imposta sul valore aggiunto, con diritto alla detrazione dell'imposta ai sensi dell'articolo 19, comma 1, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, fino al 31 dicembre 2022".
+
+---------------
+
+AGGIORNAMENTO (216)
+
+Il D.L. 17 maggio 2022, n. 50, convertito con modificazioni dalla L. 15 luglio 2022, n. 91, ha disposto (con l'art. 36-bis, comma 1) che "Le disposizioni dell'articolo 10, primo comma, numero 14), del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e della tabella A, parte II-bis, numero 1-ter), e parte III, numero 127-novies), allegata al medesimo decreto del Presidente della Repubblica n. 633 del 1972, si interpretano nel senso che esse si applicano anche quando le prestazioni ivi richiamate siano effettuate per finalita' turistico-ricreative, indipendentemente dalla tipologia del soggetto che le rende, sempre che le stesse abbiano ad oggetto esclusivamente il servizio di trasporto di persone e non comprendano la fornitura di ulteriori servizi, diversi da quelli accessori ai sensi dell'articolo 12 del citato decreto del Presidente della Repubblica n. 633 del 1972. L'interpretazione di cui al primo periodo non si riferisce alle mere prestazioni di noleggio del mezzo di trasporto".
