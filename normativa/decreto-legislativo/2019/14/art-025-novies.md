@@ -1,8 +1,6 @@
 Art. 25-novies.
 
-(( (Segnalazioni dei creditori pubblici qualificati). ))
-
-((
+(Segnalazioni dei creditori pubblici qualificati)
 
 1.
 
@@ -20,10 +18,6 @@ b)
 
 per l'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, l'esistenza di un debito per premi assicurativi scaduto da oltre novanta giorni e non versato superiore all'importo di euro 5.000;
 
-c)
-
-per l'Agenzia delle entrate, l'esistenza di un debito scaduto e non versato relativo all'imposta sul valore aggiunto, risultante dalla comunicazione dei dati delle liquidazioni periodiche di cui all'articolo 21-bis del decreto-legge 31 maggio 2010, n. 78, convertito, con modificazioni, dalla legge 30 luglio 2010, n. 122, superiore all'importo di euro 5.000;
-
 d)
 
 per l'Agenzia delle entrate-Riscossione, l'esistenza di crediti affidati per la riscossione, autodichiarati o definitivamente accertati e scaduti da oltre novanta giorni, superiori, per le imprese individuali, all'importo di euro 100.000, per le societa' di persone, all'importo di euro 200.000 e, per le altre societa', all'importo di euro 500.000.
@@ -32,13 +26,9 @@ per l'Agenzia delle entrate-Riscossione, l'esistenza di crediti affidati per la 
 
 Le segnalazioni di cui al comma 1 sono inviate:
 
-a)
+((a) dall'Agenzia delle entrate, contestualmente alla comunicazione di irregolarita' di cui all'articolo 54-bis del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e, comunque, non oltre centocinquanta giorni dal termine di presentazione delle comunicazioni di cui all'articolo 21-bis del decreto-legge n. 78 del 2010));
 
-dall'Agenzia delle entrate, entro sessanta giorni dal termine di presentazione delle comunicazioni di cui all'articolo 21-bis del decreto-legge n. 78 del 2010;
-
-b)
-
-dall'Istituto nazionale della previdenza sociale, dall'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro e dall'Agenzia delle entrate-Riscossione, entro sessanta giorni decorrenti dal verificarsi delle condizioni o dal superamento degli importi indicati nel medesimo comma 1.
+b) dall'Istituto nazionale della previdenza sociale, dall'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro e dall'Agenzia delle entrate-Riscossione, entro sessanta giorni decorrenti dal verificarsi delle condizioni o dal superamento degli importi indicati nel medesimo comma 1.
 
 3.
 
@@ -52,12 +42,6 @@ a)
 
 con riferimento all'Istituto nazionale della previdenza sociale e all'Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, in relazione ai debiti accertati a decorrere dal 1° gennaio 2022, per il primo, e ai debiti accertati a decorrere dall'entrata in vigore del presente decreto per il secondo;
 
-b)
-
-con riferimento all'Agenzia delle entrate, in relazione ai debiti risultanti dalle comunicazioni periodiche relative al primo trimestre dell'anno 2022;
-
 c)
 
 con riferimento all'Agenzia delle entrate-Riscossione, in relazione ai carichi affidati all'agente della riscossione a decorrere dal 1° luglio 2022.
-
-))

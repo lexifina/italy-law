@@ -11,12 +11,10 @@
 - (( Titolo II (Composizione negoziata della crisi, piattaforma unica nazionale, concordato semplificato e segnalazioni per la anticipata emersione della crisi) Capo I (Composizione negoziata della crisi) )) (Art. 12.)
 
 - (( Capo II (Concordato semplificato per la liquidazione del patrimonio
-all'esito della composizione negoziata) )) (Art. 16.)
+all'esito della composizione negoziata) )) (Art. 25-sexies.)
 
 - (( Capo III (Segnalazioni per la anticipata emersione della crisi e programma informatico di verifica della sostenibilita' del debito e
-di elaborazione di piani di rateizzazione) )) (Art. 19.)
-
-- Capo IV Misure premiali (Art. 24.)
+di elaborazione di piani di rateizzazione) )) (Art. 25-octies.)
 
 - Titolo III ((Strumenti di regolazione della crisi e dell'insolvenza)) Capo I Giurisdizione (Art. 26.)
 
