@@ -1,10 +1,6 @@
 Art. 25-bis.
 
-(( (Potere di certificazione di conformita') ))
-
-((
-
-.
+(Potere di certificazione di conformita')
 
 1.
 
@@ -12,7 +8,7 @@ Al fine del deposito e della notifica con modalita' telematiche della copia info
 
 2.
 
-Analogo potere di attestazione di conformita' e' esteso, anche per l'estrazione di copia analogica, agli atti e ai provvedimenti presenti nel fascicolo informatico, formato dalla segreteria della Commissione tributaria ai sensi dell'articolo 14 del decreto del Ministro dell'economia e delle finanze 23 dicembre 2013, n. 163, o trasmessi in allegato alle comunicazioni telematiche dell'ufficio di segreteria. Detti atti e provvedimenti, presenti nel fascicolo informatico o trasmessi in allegato alle comunicazioni telematiche dell'ufficio di segreteria, equivalgono all'originale anche se privi dell'attestazione di conformita' all'originale da parte dell'ufficio di segreteria.
+Analogo potere di attestazione di conformita' e' esteso, anche per l'estrazione di copia analogica, agli atti e ai provvedimenti presenti nel fascicolo informatico, formato dalla segreteria della ((corte di giustizia tributaria di primo e secondo grado)) ai sensi dell'articolo 14 del decreto del Ministro dell'economia e delle finanze 23 dicembre 2013, n. 163, o trasmessi in allegato alle comunicazioni telematiche dell'ufficio di segreteria. Detti atti e provvedimenti, presenti nel fascicolo informatico o trasmessi in allegato alle comunicazioni telematiche dell'ufficio di segreteria, equivalgono all'originale anche se privi dell'attestazione di conformita' all'originale da parte dell'ufficio di segreteria.
 
 3.
 
@@ -25,5 +21,3 @@ L'estrazione di copie autentiche ai sensi del presente articolo, esonera dal pag
 5.
 
 Nel compimento dell'attestazione di conformita' i soggetti di cui al presente articolo assumono ad ogni effetto la veste di pubblici ufficiali.
-
-))

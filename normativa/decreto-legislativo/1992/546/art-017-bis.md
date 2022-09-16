@@ -12,7 +12,7 @@ Sono esclusi dalla mediazione i tributi costituenti risorse proprie tradizionali
 
 2.
 
-Il ricorso non e' procedibile fino alla scadenza del termine di novanta giorni dalla data di notifica, entro il quale deve essere conclusa la procedura di cui al presente articolo. Si applica la sospensione dei termini processuali nel periodo feriale. ((47))
+Il ricorso non e' procedibile fino alla scadenza del termine di novanta giorni dalla data di notifica, entro il quale deve essere conclusa la procedura di cui al presente articolo. Si applica la sospensione dei termini processuali nel periodo feriale. (47)
 
 3.
 
@@ -43,6 +43,8 @@ La riscossione e il pagamento delle somme dovute in base all'atto oggetto di rec
 9.
 
 Le disposizioni di cui al presente articolo si applicano, in quanto compatibili, anche agli agenti della riscossione ed ai soggetti iscritti nell'albo di cui all'articolo 53 del decreto legislativo 15 dicembre 1997, n. 446.
+
+((9-bis. In caso di rigetto del reclamo o di mancato accoglimento della proposta di mediazione formulata ai sensi del comma 5, la soccombenza di una delle parti, in accoglimento delle ragioni gia' espresse in sede di reclamo o mediazione, comporta, per la parte soccombente, la condanna al pagamento delle relative spese di giudizio. Tale condanna puo' rilevare ai fini dell'eventuale responsabilita' amministrativa del funzionario che ha immotivatamente rigettato il reclamo o non accolto la proposta di mediazione))
 
 10.
 

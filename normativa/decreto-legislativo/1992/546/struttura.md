@@ -2,7 +2,7 @@
 
 - Capo II DELLE PARTI E DELLA LORO RAPPRESENTANZA E ASSISTENZA IN GIUDIZIO (Art. 10.)
 
-- TITOLO II IL PROCESSO Capo I IL PROCEDIMENTO DINANZI ALLA COMMISSIONE TRIBUTARIA PROVINCIALE Sezione I Introduzione del giudizio (Art. 18.)
+- TITOLO II IL PROCESSO Capo I IL PROCEDIMENTO DINANZI ALLA ((CORTE DI GIUSTIZIA TRIBUTARIA DI PRIMO GRADO)) Sezione I Introduzione del giudizio (Art. 18.)
 
 - Sezione II L'esame preliminare del ricorso (Art. 27.)
 
@@ -16,12 +16,13 @@
 
 - Capo III LE IMPUGNAZIONI Sezione I Le impugnazioni in generale (Art. 49.)
 
-- Sezione II Il giudizio di appello davanti alla commissione tributaria regionale (Art. 52.)
+- Sezione II Il giudizio di appello davanti alla ((corte
+di giustizia tributaria di secondo grado)) (Art. 52.)
 
 - Sezione III Il ricorso per cassazione (Art. 62.)
 
 - Sezione IV La revocazione (Art. 64.)
 
-- Capo IV L'ESECUZIONE DELLE SENTENZE DELLE COMMISSIONI TRIBUTARIE (Art. 68.)
+- Capo IV L'ESECUZIONE DELLE SENTENZE DELLE ((CORTI DI GIUSTIZIA TRIBUTARIA DI PRIMO E SECONDO GRADO)) (Art. 68.)
 
 - TITOLO III DISPOSIZIONI FINALI E TRANSITORIE (Art. 71.)

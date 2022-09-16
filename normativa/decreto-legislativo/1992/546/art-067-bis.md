@@ -1,11 +1,7 @@
 Art. 67-bis.
 
-(( (Esecuzione provvisoria).))
-
-((
+(Esecuzione provvisoria)
 
 1.
 
-Le sentenze emesse dalle commissioni tributarie sono esecutive secondo quanto previsto dal presente capo.
-
-))
+Le sentenze emesse dalle ((corti di giustizia tributaria di primo e secondo grado)) sono esecutive secondo quanto previsto dal presente capo.

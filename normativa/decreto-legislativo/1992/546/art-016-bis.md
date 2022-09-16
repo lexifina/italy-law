@@ -1,26 +1,22 @@
 Art. 16-bis.
 
-((Comunicazioni, notificazioni e depositi telematici))
+Comunicazioni, notificazioni e depositi telematici
 
 1.
 
-Le comunicazioni sono effettuate anche mediante l'utilizzo della posta elettronica certificata, ai sensi del decreto legislativo 7 marzo 2005, n. 82, e successive modificazioni. Tra le pubbliche amministrazioni di cui all'articolo 2, comma 2, del decreto legislativo 7 marzo 2005, n. 82, le comunicazioni possono essere effettuate ai sensi dell'articolo 76 del decreto legislativo n. 82 del 2005. L'indirizzo di posta elettronica certificata del difensore o delle parti e' indicato nel ricorso o nel primo atto difensivo. ((La comunicazione si intende perfezionata con la ricezione avvenuta nei confronti di almeno uno dei difensori della parte.))
-
-((
+Le comunicazioni sono effettuate anche mediante l'utilizzo della posta elettronica certificata, ai sensi del decreto legislativo 7 marzo 2005, n. 82, e successive modificazioni. Tra le pubbliche amministrazioni di cui all'articolo 2, comma 2, del decreto legislativo 7 marzo 2005, n. 82, le comunicazioni possono essere effettuate ai sensi dell'articolo 76 del decreto legislativo n. 82 del 2005. L'indirizzo di posta elettronica certificata del difensore o delle parti e' indicato nel ricorso o nel primo atto difensivo. La comunicazione si intende perfezionata con la ricezione avvenuta nei confronti di almeno uno dei difensori della parte.
 
 2.
 
-Nelle ipotesi di mancata indicazione dell'indirizzo di posta elettronica certificata del difensore o della parte ed ove lo stesso non sia reperibile da pubblici elenchi, ovvero nelle ipotesi di mancata consegna del messaggio di posta elettronica certificata per cause imputabili al destinatario, le comunicazioni sono eseguite esclusivamente mediante deposito in segreteria della Commissione tributaria. Nei casi di cui al periodo precedente le notificazioni sono eseguite ai sensi dell'articolo 16.
+Nelle ipotesi di mancata indicazione dell'indirizzo di posta elettronica certificata del difensore o della parte ed ove lo stesso non sia reperibile da pubblici elenchi, ovvero nelle ipotesi di mancata consegna del messaggio di posta elettronica certificata per cause imputabili al destinatario, le comunicazioni sono eseguite esclusivamente mediante deposito in segreteria della ((corte di giustizia tributaria di primo e secondo grado)). Nei casi di cui al periodo precedente le notificazioni sono eseguite ai sensi dell'articolo 16.
 
-))
+3.
 
-((3. Le parti, i consulenti e gli organi tecnici indicati nell'articolo 7, comma 2, notificano e depositano gli atti processuali i documenti e i provvedimenti giurisdizionali esclusivamente con modalita' telematiche, secondo le disposizioni contenute nel decreto del Ministro dell'economia e delle finanze 23 dicembre 2013, n. 163, e nei successivi decreti di attuazione. In casi eccezionali, il Presidente della Commissione tributaria o il Presidente di sezione, se il ricorso e' gia' iscritto a ruolo, ovvero il collegio se la questione sorge in udienza, con provvedimento motivato possono autorizzare il deposito con modalita' diverse da quelle telematiche.))
+Le parti, i consulenti e gli organi tecnici indicati nell'articolo 7, comma 2, notificano e depositano gli atti processuali i documenti e i provvedimenti giurisdizionali esclusivamente con modalita' telematiche, secondo le disposizioni contenute nel decreto del Ministro dell'economia e delle finanze 23 dicembre 2013, n. 163, e nei successivi decreti di attuazione. In casi eccezionali, il Presidente della ((corte di giustizia tributaria di primo e secondo grado)) o il Presidente di sezione, se il ricorso e' gia' iscritto a ruolo, ovvero il collegio se la questione sorge in udienza, con provvedimento motivato possono autorizzare il deposito con modalita' diverse da quelle telematiche. (46)
 
-((46))
+3-bis.
 
-((3-bis. I soggetti che stanno in giudizio senza assistenza tecnica ai sensi dell'articolo 12, comma 2, hanno facolta' di utilizzare, per le notifiche e i depositi, le modalita' telematiche indicate nel comma 3, previa indicazione nel ricorso o nel primo atto difensivo dell'indirizzo di posta elettronica certificata al quale ricevere le comunicazioni e le notificazioni.))
-
-((46))
+I soggetti che stanno in giudizio senza assistenza tecnica ai sensi dell'articolo 12, comma 2, hanno facolta' di utilizzare, per le notifiche e i depositi, le modalita' telematiche indicate nel comma 3, previa indicazione nel ricorso o nel primo atto difensivo dell'indirizzo di posta elettronica certificata al quale ricevere le comunicazioni e le notificazioni. (46)
 
 4.
 
