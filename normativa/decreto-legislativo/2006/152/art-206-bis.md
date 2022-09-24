@@ -66,12 +66,18 @@ COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221.
 
 Per l'espletamento delle funzioni di vigilanza e controllo in materia di rifiuti, il Ministero dell'ambiente e della tutela del territorio e del mare si avvale dell'ISPRA, a tal fine utilizzando le risorse di cui al comma 6.
 
+((
+
+4-bis.
+
+Al fine di rafforzare le attivita' di vigilanza e di controllo del funzionamento e dell'efficacia dei sistemi consortili e autonomi di gestione dei rifiuti, degli imballaggi e dei rifiuti di imballaggio di cui al presente articolo, e' istituito presso il Ministero della transizione ecologica l'Organismo di vigilanza dei consorzi e dei sistemi autonomi per la gestione dei rifiuti, degli imballaggi e dei rifiuti di imballaggi. L'Organismo di vigilanza e' composto da due rappresentanti del Ministero della transizione ecologica, di cui uno con funzioni di Presidente, due rappresentanti del Ministero dello sviluppo economico, un rappresentante dell'Autorita' garante della concorrenza e del mercato, un rappresentante dell'Autorita' di regolazione per energia reti e ambiente, un rappresentante dell'Associazione nazionale dei comuni italiani. Entro trenta giorni dalla data di entrata in vigore della presente disposizione, con decreto del Ministero della transizione ecologica, di concerto con il Ministero dello sviluppo economico, sono stabilite le modalita' di funzionamento dell'Organismo di vigilanza e i suoi obiettivi specifici. Le risultanze delle attivita' dell'Organismo di vigilanza sono rese pubbliche sul sito istituzionale del Ministero della transizione ecologica entro il 30 aprile di ogni anno. Per il funzionamento dell'Organismo di vigilanza sono stanziati 50.000 euro per l'anno 2022 e 100.000 euro a decorrere dall'anno 2023. Ai componenti dell'Organismo di vigilanza non spettano compensi, gettoni di presenza, rimborsi di spese o altri emolumenti comunque denominati.
+
+))
+
 5.
 
 COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 221.
 
 6.
 
-All'onere derivante dall'esercizio delle funzioni di vigilanza e controllo di cui al comma 4 dell'articolo 178-ter e al presente articolo, pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234 ((e)) 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228, e i sistemi di cui agli articoli 178-bis e 178-ter. Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti.
-
-Dette somme sono versate dal Consorzio Nazionale Imballaggi e dagli altri soggetti e Consorzi all'entrata del bilancio dello Stato per essere riassegnate, con decreto del Ministro dell'economia e della finanze, ad apposito capitolo dello stato di previsione del Ministero dell'ambiente e della tutela del territorio e del mare.
+All'onere derivante dall'esercizio delle funzioni di vigilanza e controllo di cui al comma 4 dell'articolo 178-ter e al presente articolo, pari a due milioni di euro, aggiornato annualmente al tasso di inflazione, provvedono, tramite contributi di pari importo complessivo, il Consorzio Nazionale Imballaggi di cui all'articolo 224, i soggetti di cui all'articolo 221, comma 3, lettere a) e c) e i Consorzi di cui agli articoli 233, 234 e 236 nonche' quelli istituiti ai sensi degli articoli 227 e 228, e i sistemi di cui agli articoli 178-bis e 178-ter. Il Ministro dell'ambiente e della tutela del territorio e del mare con decreto da emanarsi entro novanta giorni dall'entrata in vigore del presente provvedimento e successivamente entro il 31 gennaio di ogni anno, determina l'entita' del predetto onere da porre in capo ai Consorzi e soggetti predetti. Dette somme sono versate dal Consorzio Nazionale Imballaggi e dagli altri soggetti e Consorzi all'entrata del bilancio dello Stato per essere riassegnate, con decreto del Ministro dell'economia e della finanze, ad apposito capitolo dello stato di previsione del Ministero dell'ambiente e della tutela del territorio e del mare.
