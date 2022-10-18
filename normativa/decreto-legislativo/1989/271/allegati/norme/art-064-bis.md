@@ -1,5 +1,23 @@
 Art. 64-bis
 
-(Trasmissione obbligatoria di provvedimenti al giudice civile).
+(( Comunicazioni e trasmissione di atti al giudice civile ))
 
-1. Ai fini della decisione dei procedimenti di separazione personale dei coniugi o delle cause relative ai figli minori di eta' o all'esercizio della potesta' genitoriale, copia delle ordinanze che applicano misure cautelari personali o ne dispongono la sostituzione o la revoca, dell'avviso di conclusione delle indagini preliminari, del provvedimento con il quale e' disposta l'archiviazione e della sentenza emessi nei confronti di una delle parti ((in relazione al delitto previsto dall'articolo 575 del codice penale, nella forma tentata, o a uno dei delitti, consumati o tentati,)) previsti dagli articoli 572, 609-bis, 609-ter, 609-quater, 609-quinquies, 609-octies, 612-bis e 612-ter del codice penale, nonche' dagli articoli 582 e 583-quinquies del codice penale nelle ipotesi aggravate ai sensi degli articoli 576, primo comma, numeri 2, 5 e 5.1, e 577, primo comma, numero 1, e secondo comma, del codice penale e' trasmessa senza ritardo al giudice civile procedente.
+((99))
+
+((1. Quando procede per reati commessi in danno del coniuge, del convivente o di persona legata da una relazione affettiva, anche ove cessata, e risulta la pendenza di procedimenti relativi alla separazione personale dei coniugi, allo scioglimento o cessazione degli effetti civili del matrimonio, allo scioglimento dell'unione civile o alla responsabilita' genitoriale, il pubblico ministero ne da' notizia senza ritardo al giudice che procede, salvo che gli atti siano coperti dal segreto di cui all'articolo 329 del codice di procedura penale. Allo stesso modo provvede quando procede per reati commessi in danno di minori dai genitori, da altri familiari o da persone comunque con loro conviventi, nonche' dalla persona legata al genitore da una relazione affettiva, anche ove cessata, ed e' pendente procedimento relativo alla responsabilita' genitoriale, al suo esercizio e al mantenimento del minore.))
+
+((99))
+
+((1-bis. Nei casi di cui al comma 1, il pubblico ministero trasmette al giudice civile o al tribunale per i minorenni che procede copia delle ordinanze che applicano misure cautelari personali o ne dispongono la sostituzione o la revoca, nonche' copia dell'avviso di conclusione delle indagini preliminari e degli atti di indagine non coperti dal segreto di cui all'articolo 329 del codice.
+
+Allo stesso giudice e' altresi' trasmessa copia della sentenza che definisce il processo o del decreto di archiviazione, a cura della
+
+cancelleria.))
+
+((99))
+
+--------------
+
+AGGIORNAMENTO (99)
+
+Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 36, comma 2) che "Le disposizioni di cui all'articolo 6 si applicano ai procedimenti iscritti successivamente al 30 giugno 2023".
