@@ -2,11 +2,11 @@ Art. 45-bis
 
 (Partecipazione al procedimento in camera di consiglio a distanza).
 
-1. la partecipazione dell'imputato o del condannato all'udienza procedimento in camera di consiglio avviene a distanza nei casi e secondo quanto previsto dall'articolo 146-bis, commi 1, 1-bis, 1-ter e 1-quater. (76) ((83))
+1. la partecipazione dell'imputato o del condannato all'udienza procedimento in camera di consiglio avviene a distanza nei casi e secondo quanto previsto dall'articolo 146-bis, commi 1, 1-bis, 1-ter e 1-quater. (76) (83)
 
-2. La partecipazione a distanza e' comunicata o notificata dal giudice o dal presidente del collegio unitamente all'avviso di cui all'articolo 127, comma 1, del codice. (76) ((83))
+2. ((COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 150)).
 
-3. Si applicano, in quanto compatibili, le disposizioni previste dall'articolo 146-bis, commi 2, 3, 4 , 4-bis e 6. (27) (33) (76) ((83))
+3. Si applicano, in quanto compatibili, le disposizioni previste dall'articolo 146-bis, ((comma 4-bis, e dall'articolo 133-ter del codice)). (27) (33) (76) (83)
 
 ---------------
 
