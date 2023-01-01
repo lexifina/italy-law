@@ -242,13 +242,15 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07);
 
-1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare. (182) ((216))
+1-ter) prestazioni di trasporto urbano di persone effettuate mediante mezzi di trasporto abilitati ad eseguire servizi di trasporto marittimo, lacuale, fluviale e lagunare. (182) (216)
 
 1-ter.1. Ventilatori polmonari per terapia intensiva e subintensiva; monitor multiparametrico anche da trasporto; pompe infusionali per farmaci e pompe peristaltiche per nutrizione enterale; tubi endotracheali; caschi per ventilazione a pressione positiva continua; maschere per la ventilazione non invasiva; sistemi di aspirazione; umidificatori; laringoscopi; strumentazione per accesso vascolare; aspiratore elettrico; centrale di monitoraggio per terapia intensiva; ecotomografo portatile; elettrocardiografo; tomografo computerizzato; mascherine chirurgiche; mascherine Ffp2 e Ffp3; articoli di abbigliamento protettivo per finalita' sanitarie quali guanti in lattice, in vinile e in nitrile, visiere e occhiali protettivi, tute di protezione, calzari e soprascarpe, cuffie copricapo, camici impermeabili, camici chirurgici; termometri; detergenti disinfettanti per mani; dispenser a muro per disinfettanti; soluzione idroalcolica in litri; perossido al 3 per cento in litri; carrelli per emergenza; estrattori RNA; strumentazione per diagnostica per COVID-19; tamponi per analisi cliniche; provette sterili; attrezzature per la realizzazione di ospedali da campo; (207)
 
 1-quater) tartufi freschi o refrigerati.
 
-1-quinquies) prodotti per la protezione dell'igiene femminile compostabili secondo la norma UNI EN 13432:2002 o lavabili; coppette mestruali. (199)
+1-quinquies) prodotti ((assorbenti e tamponi)) per la protezione dell'igiene femminile ((...)); coppette mestruali. (199)
+
+((1-sexies) latte in polvere o liquido per l'alimentazione dei lattanti o dei bambini nella prima infanzia, condizionato per la vendita al minuto; preparazioni alimentari di farine, semole, semolini, amidi, fecole o estratti di malto per l'alimentazione dei lattanti o dei bambini, condizionate per la vendita al minuto (codice NC1901 10 00); pannolini per bambini; seggiolini per bambini da installare negli autoveicoli)).
 
 PARTE III (194)
 
@@ -388,7 +390,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 64) cioccolato ed altre preparazioni alimentari contenenti cacao in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 18.06);
 
-65) estratti di malto; preparazioni per l'alimentazione dei fanciulli, per usi dietetici o di cucina, a base di farine, semolini, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento in peso (v.d. 19.02);
+65) estratti di malto; preparazioni per l'alimentazione dei fanciulli ((, diversi dai prodotti per l'alimentazione dei lattanti e dei bambini nella prima infanzia indicati al numero 1-sexies) della parte II-bis della presente tabella)), per usi dietetici o di cucina, a base di farine, semolini, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento in peso (v.d. 19.02);
 
 66) tapioca, compresa quella di fecola di patate (v.d. 19.04);
 
@@ -454,7 +456,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 97) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura, esclusi i pellet (v.d. 44.01);
+98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura, esclusi i pellet (v.d. 44.01); ((221))
 
 99) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
@@ -488,7 +490,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114) (194) (207)
 
-114-bis) prodotti assorbenti e tamponi, destinati alla protezione dell'igiene femminile, non compresi nel numero 1-quinquies) della tabella A, parte II-bis;
+114-bis) ((NUMERO ABROGATO DALLA L. 29 DICEMBRE 2022, N. 197));
 
 115) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
@@ -536,7 +538,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-octies) NUMERO ABROGATO DALLA L. 15 DICEMBRE 2011, N. 217;
 
-127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle di cui alla tabella A, parte II-bis, numero 1-ter), e quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90) (182) ((216))
+127-novies) prestazioni di trasporto di persone e dei rispettivi bagagli al seguito, escluse quelle di cui alla tabella A, parte II-bis, numero 1-ter), e quelle esenti a norma dell'articolo 10, numero 14), del presente decreto; (90) (182) (216)
 
 127-decies) francobolli da collezione e collezioni di francobolli;
 
@@ -827,3 +829,9 @@ La L. 30 dicembre 2020, n. 178, nel modificare l'art. 124, comma 1 del D.L. 19 m
 AGGIORNAMENTO (216)
 
 Il D.L. 17 maggio 2022, n. 50, convertito con modificazioni dalla L. 15 luglio 2022, n. 91, ha disposto (con l'art. 36-bis, comma 1) che "Le disposizioni dell'articolo 10, primo comma, numero 14), del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e della tabella A, parte II-bis, numero 1-ter), e parte III, numero 127-novies), allegata al medesimo decreto del Presidente della Repubblica n. 633 del 1972, si interpretano nel senso che esse si applicano anche quando le prestazioni ivi richiamate siano effettuate per finalita' turistico-ricreative, indipendentemente dalla tipologia del soggetto che le rende, sempre che le stesse abbiano ad oggetto esclusivamente il servizio di trasporto di persone e non comprendano la fornitura di ulteriori servizi, diversi da quelli accessori ai sensi dell'articolo 12 del citato decreto del Presidente della Repubblica n. 633 del 1972. L'interpretazione di cui al primo periodo non si riferisce alle mere prestazioni di noleggio del mezzo di trasporto".
+
+---------------
+
+AGGIORNAMENTO (221)
+
+La L. 29 dicembre 2022, n. 197 ha disposto (con l'art. 1, comma 73) che "In deroga al numero 98) della tabella A, parte III, allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, per l'anno 2023 i pellet di cui al medesimo numero 98) sono soggetti all'imposta sul valore aggiunto con l'aliquota del 10 per cento".
