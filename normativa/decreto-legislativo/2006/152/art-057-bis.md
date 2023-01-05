@@ -6,17 +6,15 @@ Art. 57-bis.
 
 E' istituito, presso la Presidenza del Consiglio dei ministri, il Comitato interministeriale per la transizione ecologica (CITE) con il compito di assicurare il coordinamento delle politiche nazionali per la transizione ecologica e la relativa programmazione, ferme restando le competenze del Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile.
 
-((
-
 2.
 
-Il CITE e' presieduto dal Presidente del Consiglio dei ministri, che puo' delegare il Ministro dell'ambiente e della sicurezza energetica ovvero, qualora si tratti di materia concernente la politica industriale, il Ministro delle imprese e del made in Italy. Il Comitato e' composto dai Ministri dell'ambiente e della sicurezza energetica, delle imprese e del made in Italy, dell'economia e delle finanze, delle infrastrutture e dei trasporti, del lavoro e delle politiche sociali e dell'agricoltura, della sovranita' alimentare e delle foreste. Ad esso partecipano, altresi', gli altri Ministri o loro delegati aventi competenza nelle materie oggetto dei provvedimenti e delle tematiche poste all'ordine del giorno.
+Il CITE e' presieduto dal Presidente del Consiglio dei ministri, che puo' delegare il Ministro dell'ambiente e della sicurezza energetica ovvero, qualora si tratti di materia concernente la politica industriale, il Ministro delle imprese e del made in Italy.
 
-))
+Il Comitato e' composto dai Ministri dell'ambiente e della sicurezza energetica, delle imprese e del made in Italy, dell'economia e delle finanze, delle infrastrutture e dei trasporti, del lavoro e delle politiche sociali e dell'agricoltura, della sovranita' alimentare e delle foreste. ((Alle riunioni del Comitato)) partecipano, altresi', gli altri Ministri ((, o loro delegati,)) aventi competenza nelle materie oggetto dei provvedimenti e delle tematiche poste all'ordine del giorno.
 
 3.
 
-Il CITE approva il Piano per la transizione ecologica ((e per la sicurezza energetica)), al fine di coordinare le politiche ((e le misure di incentivazione nazionale ed europea)) in materia di:
+Il CITE approva il Piano per la transizione ecologica e per la sicurezza energetica, al fine di coordinare le politiche e le misure di incentivazione ((nazionali ed europee)) in materia di:
 
 a)
 
@@ -64,7 +62,7 @@ sicurezza energetica.
 
 4.
 
-Il Piano individua le azioni, le misure ((...)), il relativo cronoprogramma, nonche' le amministrazioni competenti all'attuazione delle singole misure ((e indica altresi' le relative fonti di finanziamento gia' previste dalla normativa e dagli atti vigenti)).
+Il Piano individua le azioni, le misure, il relativo cronoprogramma, nonche' le amministrazioni competenti all'attuazione delle singole misure e indica altresi' le relative fonti di finanziamento gia' previste dalla normativa e dagli atti vigenti.
 
 Sulla proposta di Piano predisposta dal CITE e' acquisito il parere della Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281, che e' reso nel termine di venti giorni dalla data di trasmissione. La proposta di Piano e' contestualmente trasmessa alle Camere per l'espressione dei pareri delle Commissioni parlamentari competenti per materia, che si pronunciano nel termine di trenta giorni dalla data di trasmissione.
 
@@ -94,13 +92,9 @@ Il CITE monitora l'attuazione del Piano, lo aggiorna in funzione degli obiettivi
 
 Con decreto del Presidente del Consiglio dei ministri e' istituito un Comitato tecnico di supporto del CITE, composto da due rappresentanti della Presidenza del Consiglio dei ministri, di cui uno nominato dal Ministro per gli affari regionali e le autonomie, e da un rappresentante per ciascuno dei Ministeri di cui al comma 2, designati dai rispettivi Ministri, con il compito di istruire le questioni all'ordine del giorno del CITE. Ai componenti del Comitato tecnico di supporto del CITE non spettano compensi, gettoni di presenza, rimborsi di spese o altri emolumenti comunque denominati.
 
-((
-
 8.
 
-Con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro dell'ambiente e della sicurezza energetica e del Ministro delle imprese e del made in Italy, e' adottato il regolamento interno del CITE, che ne disciplina il funzionamento.
-
-))
+Con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro dell'ambiente e della sicurezza energetica e del Ministro delle imprese e del made in Italy, e' adottato il regolamento interno del CITE, che ne disciplina il funzionamento. ((Le deliberazioni del CITE sono pubblicate nel sito internet istituzionale del Ministero dell'ambiente e della sicurezza energetica)).
 
 9.
 
@@ -116,4 +110,4 @@ Le attivita' di cui al presente articolo sono svolte nell'ambito delle risorse u
 
 AGGIORNAMENTO (175)
 
-Il D.L. 11 novembre 2022, n. 173 ha disposto (con l'art. 11, comma 2) che "Fino all'adozione del decreto del Presidente del Consiglio dei ministri di cui all'articolo 57-bis del decreto legislativo 3 aprile 2006, n. 152, come modificato dal presente articolo, continua ad applicarsi il regolamento interno del CITE vigente alla data di entrata in vigore del presente decreto".
+Il D.L. 11 novembre 2022, n. 173, convertito con modificazioni dalla L. 16 dicembre 2022, n. 204, ha disposto (con l'art. 11, comma 2) che "Fino all'adozione del decreto del Presidente del Consiglio dei ministri di cui all'articolo 57-bis, comma 8, del decreto legislativo 3 aprile 2006, n. 152, come modificato dal presente articolo, continua ad applicarsi il regolamento interno del CITE vigente alla data di entrata in vigore del presente decreto".
