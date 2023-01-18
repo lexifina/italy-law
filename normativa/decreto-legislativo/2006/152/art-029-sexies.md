@@ -4,13 +4,11 @@ Autorizzazione integrata ambientale
 
 1.
 
-L'autorizzazione integrata ambientale rilasciata ai sensi del presente ((decreto, deve includere tutte le misure necessarie a soddisfare i requisiti di cui ai seguenti commi del presente articolo nonche' di cui agli articoli 6, comma 16, e 29-septies)), al fine di conseguire un livello elevato di protezione dell'ambiente nel suo complesso. L'autorizzazione integrata ambientale di attivita' regolamentate dal decreto legislativo 4 aprile 2006, n. 216, contiene valori limite per le emissioni dirette di gas serra, di cui all'allegato B del medesimo decreto, solo quando cio' risulti indispensabile per evitare un rilevante inquinamento locale.
+L'autorizzazione integrata ambientale rilasciata ai sensi del presente decreto, deve includere tutte le misure necessarie a soddisfare i requisiti di cui ai seguenti commi del presente articolo nonche' di cui agli articoli 6, comma 16, e 29-septies, al fine di conseguire un livello elevato di protezione dell'ambiente nel suo complesso. L'autorizzazione integrata ambientale di attivita' regolamentate dal decreto legislativo 4 aprile 2006, n. 216, contiene valori limite per le emissioni dirette di gas serra, di cui all'allegato B del medesimo decreto, solo quando cio' risulti indispensabile per evitare un rilevante inquinamento locale.
 
 2.
 
-((COMMA SOPPRESSO DAL D.LGS. 4 MARZO 2014, N. 46)). ((76))
-
-((
+COMMA SOPPRESSO DAL D.LGS. 4 MARZO 2014, N. 46. (76)
 
 3.
 
@@ -20,13 +18,9 @@ L'autorizzazione integrata ambientale deve includere valori limite di emissione 
 
 L'autorizzazione integrata ambientale contiene le ulteriori disposizioni che garantiscono la protezione del suolo e delle acque sotterranee, le opportune disposizioni per la gestione dei rifiuti prodotti dall'impianto e per la riduzione dell'impatto acustico, nonche' disposizioni adeguate per la manutenzione e la verifica periodiche delle misure adottate per prevenire le emissioni nel suolo e nelle acque sotterranee e disposizioni adeguate relative al controllo periodico del suolo e delle acque sotterranee in relazione alle sostanze pericolose che possono essere presenti nel sito e tenuto conto della possibilita' di contaminazione del suolo e delle acque sotterranee presso il sito dell'installazione.
 
-))
-
 4.
 
 Fatto salvo l'articolo 29-septies, i valori limite di emissione, i parametri e le misure tecniche equivalenti di cui ai commi precedenti fanno riferimento all'applicazione delle migliori tecniche disponibili, senza l'obbligo di utilizzare una tecnica o una tecnologia specifica, tenendo conto delle caratteristiche tecniche dell'impianto in questione, della sua ubicazione geografica e delle condizioni locali dell'ambiente. In tutti i casi, le condizioni di autorizzazione prevedono disposizioni per ridurre al minimo l'inquinamento a grande distanza o attraverso le frontiere e garantiscono un elevato livello di protezione dell'ambiente nel suo complesso.
-
-((
 
 4-bis.
 
@@ -55,10 +49,6 @@ quando lo richiede il rispetto della normativa vigente nel territorio in cui e' 
 4-quater.
 
 I valori limite di emissione delle sostanze inquinanti si applicano nel punto di fuoriuscita delle emissioni dall'installazione e la determinazione di tali valori e' effettuata al netto di ogni eventuale diluizione che avvenga prima di quel punto, tenendo se del caso esplicitamente conto dell'eventuale presenza di fondo della sostanza nell'ambiente per motivi non antropici. Per quanto concerne gli scarichi indiretti di sostanze inquinanti nell'acqua, l'effetto di una stazione di depurazione puo' essere preso in considerazione nella determinazione dei valori limite di emissione dell'installazione interessata, a condizione di garantire un livello equivalente di protezione dell'ambiente nel suo insieme e di non portare a carichi inquinanti maggiori nell'ambiente.
-
-))
-
-((
 
 5.
 
@@ -104,17 +94,17 @@ Fermo restando quanto prescritto agli articoli 237-sexies, comma 1, lettera e), 
 
 Per le installazioni assoggettate al decreto legislativo del 17 agosto 1999, n. 334, l'autorita' competente ai sensi di tale decreto trasmette all'autorita' competente per il rilascio dell'autorizzazione integrata ambientale le piu' recenti valutazioni assunte e i provvedimenti adottati, alle cui prescrizioni ai fini della sicurezza e della prevenzione dei rischi di incidenti rilevanti, citate nella autorizzazione, sono armonizzate le condizioni dell'autorizzazione integrata ambientale.
 
-))
-
 ((
+
+8-bis.
+
+Per le pratiche assoggettate al decreto legislativo del 31 luglio 2020, n. 101, il Prefetto trasmette i provvedimenti adottati all'autorita' competente per il rilascio dell'autorizzazione integrata ambientale. Le relative prescrizioni sono espressamente riportate nell'autorizzazione e ad esse sono armonizzate le condizioni ivi previste.
+
+))
 
 9.
 
 L'autorizzazione integrata ambientale puo' contenere ulteriori condizioni specifiche ai fini del presente decreto, giudicate opportune dell'autorita' competente. Ad esempio, fermo restando l'obbligo di immediato rispetto dei precedenti commi e in particolare del comma 4-bis, l'autorizzazione puo' disporre la redazione di progetti migliorativi, da presentare ai sensi del successivo articolo 29-nonies, ovvero il raggiungimento di determinate ulteriori prestazioni ambientali in tempi fissati, impegnando il gestore ad individuare le tecniche da implementare a tal fine. In tale ultimo caso, fermo restando l'obbligo di comunicare i miglioramenti progettati, le disposizioni di cui all'articolo 29-nonies non si applicano alle modifiche strettamente necessarie ad adeguare la funzionalita' degli impianti alle prescrizioni dell'autorizzazione integrata ambientale.
-
-))
-
-((
 
 9-bis.
 
@@ -156,7 +146,9 @@ se non e' tenuto ad elaborare la relazione di riferimento di cui alla lettera a)
 
 Con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare sono stabilite le modalita' per la redazione della relazione di riferimento di cui all'articolo 5, comma 1, lettera v-bis), con particolare riguardo alle metodiche di indagine ed alle sostanze pericolose da ricercare con riferimento alle attivita' di cui all'Allegato VIII alla Parte Seconda.
 
-9-septies. A garanzia degli obblighi di cui alla lettera c del comma 9-quinquies, l'autorizzazione integrata ambientale prevede adeguate garanzie finanziarie, da prestare entro 12 mesi dal rilascio in favore della regione o della provincia autonoma territorialmente competente. Con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare sono stabiliti criteri che l'autorita' competente dovra' tenere in conto nel determinare l'importo di tali garanzie finanziarie.))
+9-septies.
+
+A garanzia degli obblighi di cui alla lettera c del comma 9-quinquies, l'autorizzazione integrata ambientale prevede adeguate garanzie finanziarie, da prestare entro 12 mesi dal rilascio in favore della regione o della provincia autonoma territorialmente competente. Con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare sono stabiliti criteri che l'autorita' competente dovra' tenere in conto nel determinare l'importo di tali garanzie finanziarie.
 
 ------------
 
