@@ -1,8 +1,6 @@
 Art. 25-bis.
 
-(( (Misure premiali). ))
-
-((
+(Misure premiali)
 
 1.
 
@@ -18,7 +16,7 @@ Le sanzioni e gli interessi sui debiti tributari sorti prima del deposito dell'i
 
 4.
 
-In caso di pubblicazione nel registro delle imprese del contratto di cui all'articolo 23, comma 1, lettera a), e dell'accordo di cui all'articolo 23, comma 1, lettera c), l'Agenzia delle entrate concede all'imprenditore che lo richiede, con istanza sottoscritta anche dall'esperto, un piano di rateazione fino ad un massimo di settantadue rate mensili delle somme dovute e non versate a titolo di imposte sul reddito, ritenute alla fonte operate in qualita' di sostituto d'imposta, imposta sul valore aggiunto e imposta regionale sulle attivita' produttive non ancora iscritte a ruolo, e relativi accessori. Si applicano, in quanto compatibili, le disposizioni di cui all'articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. La sottoscrizione dell'esperto costituisce prova dell'esistenza della temporanea situazione di obiettiva difficolta'. L'imprenditore decade automaticamente dal beneficio della rateazione anche in caso di successivo deposito di ricorso ai sensi dell'articolo 40 o in caso di apertura della procedura di liquidazione giudiziale o della liquidazione controllata o di accertamento dello stato di insolvenza oppure in caso di mancato pagamento anche di una sola rata alla sua scadenza.
+In caso di pubblicazione nel registro delle imprese del contratto di cui all'articolo 23, comma 1, lettera a), e dell'accordo di cui all'articolo 23, comma 1, lettera c), l'Agenzia delle entrate concede all'imprenditore che lo richiede, con istanza sottoscritta anche dall'esperto, un piano di rateazione fino ad un massimo di settantadue rate mensili delle somme dovute e non versate a titolo di imposte sul reddito, ritenute alla fonte operate in qualita' di sostituto d'imposta, imposta sul valore aggiunto e imposta regionale sulle attivita' produttive non ancora iscritte a ruolo, e relativi accessori. Si applicano, in quanto compatibili, le disposizioni di cui all'articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. La sottoscrizione dell'esperto costituisce prova dell'esistenza della temporanea situazione di obiettiva difficolta'. L'imprenditore decade automaticamente dal beneficio della rateazione anche in caso di successivo deposito di ricorso ai sensi dell'articolo 40 o in caso di apertura della procedura di liquidazione giudiziale o della liquidazione controllata o di accertamento dello stato di insolvenza oppure in caso di mancato pagamento anche di una sola rata alla sua scadenza.((17))
 
 5.
 
@@ -28,4 +26,8 @@ Dalla pubblicazione nel registro delle imprese del contratto e dell'accordo di c
 
 Nel caso di successiva apertura della procedura di liquidazione giudiziale o di liquidazione controllata o nel caso di accertamento dello stato di insolvenza, gli interessi e le sanzioni sono dovuti senza le riduzioni di cui ai commi 1 e 2.
 
-))
+-------------
+
+AGGIORNAMENTO (17)
+
+Il D.L. 24 febbraio 2023, n. 13 ha disposto (con l'art. 38, comma 1) che, nell'ipotesi disciplinata dal comma 4 del presente articolo, l'Agenzia delle entrate puo' concedere un piano di rateazione fino a centoventi rate in caso di comprovata e grave situazione di difficolta' dell'impresa rappresentata nell'istanza depositata ai sensi del medesimo comma 4 del presente articolo, e sottoscritta dall'esperto.
