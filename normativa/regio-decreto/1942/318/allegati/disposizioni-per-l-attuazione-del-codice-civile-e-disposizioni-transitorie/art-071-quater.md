@@ -2,17 +2,15 @@ Art. 71-quater.
 
 Per controversie in materia di condominio, ai sensi dell'articolo 5, comma 1, del decreto legislativo 4 marzo 2010, n. 28, si intendono quelle derivanti dalla violazione o dall'errata applicazione delle disposizioni del libro III, titolo VII, capo II, del codice e degli articoli da 61 a 72 delle presenti disposizioni per l'attuazione del codice.
 
-La domanda di mediazione deve essere presentata, a pena di inammissibilita', presso un organismo di mediazione ubicato nella circoscrizione del tribunale nella quale il condominio e' situato.
+((COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197)). ((52))
 
-Al procedimento e' legittimato a partecipare l'amministratore secondo quanto previsto dall'articolo 5-ter del decreto legislativo 4 marzo 2010, n. 28. (50)(51) ((52))
+Al procedimento e' legittimato a partecipare l'amministratore secondo quanto previsto dall'articolo 5-ter del decreto legislativo 4 marzo 2010, n. 28. (50)(51)(52)
 
-Se i termini di comparizione davanti al mediatore non consentono di assumere la delibera di cui al terzo comma, il mediatore dispone, su istanza del condominio, idonea proroga della prima comparizione.
+((COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197)). ((52))
 
-La proposta di mediazione deve essere approvata dall'assemblea con la maggioranza di cui all'articolo 1136, secondo comma, del codice.
+((COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197)). ((52))
 
-Se non si raggiunge la predetta maggioranza, la proposta si deve intendere non accettata.
-
-Il mediatore fissa il termine per la proposta di conciliazione di cui all'articolo 11 del decreto legislativo 4 marzo 2010, n. 28, tenendo conto della necessita' per l'amministratore di munirsi della delibera assembleare.
+((COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197)). ((52))
 
 ------------
 
@@ -32,4 +30,4 @@ Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n.
 
 AGGIORNAMENTO (52)
 
-Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dal D.L. 24 febbraio 2023, n. 13, ha disposto (con l'art. 41, comma 1) che le disposizioni dell'art. 2, comma 3 si applicano a decorrere dal 30 giugno 2023.
+Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dal D.L. 24 febbraio 2023, n. 13, ha disposto (con l'art. 41, comma 1) che le disposizioni dell'art. 2, comma 3 del medesimo D.Lgs. si applicano a decorrere dal 30 giugno 2023 e che l' efficacia dell'abrogazione dei commi 2, 4, 5 e 6 del presente articolo e' prorogata dal 28 febbraio 2023 al 30 giugno 2023.
