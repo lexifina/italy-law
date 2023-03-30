@@ -724,93 +724,95 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€((86,86))
+€ ((100,41))
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€((173,73))
+€ ((200,83))
 
 C
 
 Come al punto A per gare fuori programma
 
-€((173,73))
+€ ((200,83))
 
 D
 
 Come al punto B per gare fuori programma
 
-€((347,45))
+€ ((401,65))
 
 E
 
 Approvazione dispositivi segnaletici
 
-€((434,32))
+€ ((502,07))
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€((217,15))
+€ ((251,03))
 
 G
 
 Omologazione dispositivi segnaletici
 
-€((868,64))
+€((1.004,15))
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€((434,32))
+€ ((502,07))
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((1.302,95))
+€((1.506,21))
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((1.302,95))
+€((1.506,21))
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€((868,64))
+€((1.004,15))
 
 N
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto L
 
-€((434,32))
+€ ((502,07))
 
 O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€((1.302,95))
+€((1.506,21))
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€((434,32))
+€ ((502,07))
 
-(3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) (53) (58) ((65))
+(3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) (53) (58) (65) ((68))
 
 --------------
 
 AGGIORNAMENTO (3)
 
-Il Decreto 27 dicembre 1994 (in G.U. 30/12/1994, n. 304) ha disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 1995".
+Il Decreto 27 dicembre 1994 (in G.U. 30/12/1994, n. 304) ha
+
+disposto (con l'art. 1, comma 2) che "Gli importi aggiornati di cui al comma 1 si applicano per le operazioni tecnico-amministrative di competenza del Ministero dei lavori pubblici per le quali la domanda sia presentata a decorrere dal 1 gennaio 1995".
 
 -------------
 
@@ -822,7 +824,9 @@ Il D.P.R. 16 settembre 1996, n. 610 ha disposto:
 
 "1. Al titolo II gli allegati sono modificati come segue:
 
-"I) Lo schema della "Tabella II.12" e' sostituito dal seguente:
+"I) Lo schema della "Tabella II.12" e' sostituito dal
+
+seguente:
 
 "
 
@@ -1219,3 +1223,9 @@ Il D.P.R. 28 marzo 2019, n. 54 ha disposto (con l'art. 2, comma 3) che "Le dispo
 AGGIORNAMENTO (65)
 
 Il Decreto 4 gennaio 2021 (in G.U. 05/02/2021, n. 30) ha disposto (con l'art. 2, comma 1) che "I nuovi importi aggiornati dal presente decreto hanno effetto a decorrere dal 1° gennaio 2021 e si applicano alle operazioni tecnico-amministrative per le quali la domanda sia presentata da parte degli interessati successivamente al 31 dicembre 2020".
+
+-------------
+
+AGGIORNAMENTO (68)
+
+Il Decreto 16 febbraio 2023 (in G.U. 15/03/2023, n. 63) ha disposto (con l'art. 2, comma 1) che "I nuovi importi aggiornati dal presente decreto hanno effetto a decorrere dalla data di pubblicazione nella Gazzetta Ufficiale, e si applicano alle operazioni tecnico-amministrative per le quali la domanda sia presentata da parte degli interessati successivamente a tale data".
