@@ -1,0 +1,5 @@
+Il presente decreto, munito del sigillo dello Stato, sara' inserito nella Raccolta ufficiale degli atti normativi della Repubblica italiana. E' fatto obbligo a chiunque spetti di osservarlo e di farlo osservare.
+
+Dato a Roma, addi' 31 marzo 2023
+
+MATTARELLA Meloni, Presidente del Consiglio dei ministri Salvini, Ministro delle infrastrutture e dei trasporti Fitto, Ministro per gli affari europei, il Sud, le politiche di coesione e il PNRR Alberti Casellati, Ministro per le riforme istituzionali e la semplificazione normativa Locatelli, Ministro per le disabilita' Tajani, Ministro degli affari esteri e della cooperazione internazionale Piantedosi, Ministro dell'interno Nordio, Ministro della giustizia Crosetto, Ministro della difesa Giorgetti, Ministro dell'economia e delle finanze Urso, Ministro delle imprese e del made in Italy Pichetto Fratin, Ministro dell'ambiente e della sicurezza energetica Calderone, Ministro del lavoro e delle politiche sociali Sangiuliano, Ministro della cultura Visto, il Guardasigilli: Nordio
