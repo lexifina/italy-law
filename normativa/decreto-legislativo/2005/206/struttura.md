@@ -6,7 +6,7 @@
 
 - Capo II Indicazione dei prodotti (Art. 6.)
 
-- Capo III Particolari modalita' di informazione Sezione I Indicazione dei prezzi per unita' di misura (Art. 13.)
+- Capo III Particolari modalita' di informazione Sezione I ((Indicazione dei prezzi)) (Art. 13.)
 
 - Titolo III ((PRATICHE COMMERCIALI,)) PUBBLICITA' E ALTRE COMUNICAZIONI COMMERCIALI Capo I Disposizioni generali (Art. 18.)
 
