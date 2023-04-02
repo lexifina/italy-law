@@ -4,7 +4,7 @@ Art. 37-bis.
 
 1.
 
-L'Autorita' garante della concorrenza e del mercato ((e' designata, ai sensi dell'articolo 5, paragrafo 1, del regolamento (UE) 2017/2394, quale autorita' competente responsabile dell'applicazione della direttiva 93/13/CEE del Consiglio, del 5 aprile 1993, concernente le clausole abusive nei contratti stipulati con i consumatori. In materia di accertamento e di sanzione delle violazioni della citata direttiva 93/13/CEE, si applica l'articolo 27 del presente codice. L'Autorita')), sentite le associazioni di categoria rappresentative a livello nazionale d'ufficio o su denuncia, ai soli fini di cui ai commi successivi, dichiara la vessatorieta' delle clausole inserite nei contratti tra professionisti e consumatori che si concludono mediante adesione a condizioni generali di contratto o con la sottoscrizione di moduli, modelli o formulari. Si applicano le disposizioni previste dall'articolo 14, commi 2, 3 e 4, della legge 10 ottobre 1990, n. 287, secondo le modalita' previste dal regolamento di cui al comma 5.
+L'Autorita' garante della concorrenza e del mercato e' designata, ai sensi dell'articolo 5, paragrafo 1, del regolamento (UE) 2017/2394, quale autorita' competente responsabile dell'applicazione della direttiva 93/13/CEE del Consiglio, del 5 aprile 1993, concernente le clausole abusive nei contratti stipulati con i consumatori. In materia di accertamento e di sanzione delle violazioni della citata direttiva 93/13/CEE, si applica l'articolo 27 del presente codice. L'Autorita', sentite le associazioni di categoria rappresentative a livello nazionale d'ufficio o su denuncia, ai soli fini di cui ai commi successivi, dichiara la vessatorieta' delle clausole inserite nei contratti tra professionisti e consumatori che si concludono mediante adesione a condizioni generali di contratto o con la sottoscrizione di moduli, modelli o formulari. Si applicano le disposizioni previste dall'articolo 14, commi 2, 3 e 4, della legge 10 ottobre 1990, n. 287, secondo le modalita' previste dal regolamento di cui al comma 5.
 
 In caso di inottemperanza, a quanto disposto dall'Autorita' ai sensi dell'articolo 14, comma 2, della legge 10 ottobre 1990, n. 287, l'Autorita' applica una sanzione amministrativa pecuniaria da 2.000 euro a 20.000 euro. Qualora le informazioni o la documentazione fornite non siano veritiere, l'Autorita' applica una sanzione amministrativa pecuniaria da 4.000 euro a 40.000 euro.
 
@@ -13,6 +13,46 @@ In caso di inottemperanza, a quanto disposto dall'Autorita' ai sensi dell'artico
 Il provvedimento che accerta la vessatorieta' della clausola e' diffuso anche per estratto mediante pubblicazione su apposita sezione del sito internet istituzionale dell'Autorita', sul sito dell'operatore che adotta la clausola ritenuta vessatoria e mediante ogni altro mezzo ritenuto opportuno in relazione all'esigenza di informare compiutamente i consumatori a cura e spese dell'operatore.
 
 In caso di inottemperanza alle disposizioni di cui al presente comma, l'Autorita' applica una sanzione amministrativa pecuniaria da 5.000 euro a 50.000 euro.
+
+((
+
+2-bis.
+
+Qualora l'Autorita' accerti, in alcuno dei contratti di cui al comma 1, l'utilizzo di clausole vessatorie come definite all'articolo 33, comma 1, applica una sanzione amministrativa pecuniaria nella misura prevista dall'articolo 27, comma 9, primo periodo. In caso di sanzioni inflitte a norma dell'articolo 21 del regolamento (UE) 2017/2394 del Parlamento europeo e del Consiglio, del 12 dicembre 2017, l'importo massimo della sanzione irrogata dall'Autorita' e' pari al 4 per cento del fatturato annuo del professionista realizzato in Italia ovvero negli Stati membri dell'Unione europea interessati dalla relativa violazione.
+
+2-ter.
+
+Ai fini dell'irrogazione delle sanzioni di cui al comma 2-bis, l'Autorita' tiene conto, ove appropriato, dei seguenti criteri non esaustivi:
+
+a)
+
+la natura, gravita', entita' e durata della violazione;
+
+b)
+
+le eventuali azioni intraprese dal professionista per attenuare il danno subito dai consumatori o per porvi rimedio;
+
+c)
+
+eventuali violazioni commesse in precedenza dal professionista;
+
+d)
+
+i benefici finanziari conseguiti o le perdite evitate dal professionista in conseguenza della violazione, se i relativi dati sono disponibili;
+
+e)
+
+le sanzioni inflitte al professionista per la medesima violazione in altri Stati membri in casi transfrontalieri, in cui informazioni relative a tali sanzioni sono disponibili attraverso il meccanismo istituito dal citato regolamento (UE) 2017/2394;
+
+f)
+
+eventuali altri fattori aggravanti o attenuanti applicabili alle circostanze del caso.
+
+2-quater.
+
+Per le sanzioni amministrative pecuniarie inflitte ai sensi del presente articolo si osservano, in quanto applicabili, le disposizioni contenute nel capo I, sezione I e negli articoli 26, 27, 28 e 29 della legge 24 novembre 1981, n. 689. Il pagamento delle sanzioni amministrative di cui al presente articolo e' effettuato entro trenta giorni dalla notifica del provvedimento dell'Autorita'.
+
+))
 
 3.
 

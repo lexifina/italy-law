@@ -1,6 +1,6 @@
 ALLEGATO I
 
-((Informazioni relative all'esercizio del diritto di recesso
+Informazioni relative all'esercizio del diritto di recesso
 
 A. Istruzioni tipo sul recesso
 
@@ -12,7 +12,7 @@ Lei ha il diritto di recedere dal contratto, senza indicarne le ragioni, entro 1
 
 Il periodo di recesso scade dopo 14 giorni dal giorno ⌈1⌋.
 
-Per esercitare il diritto di recesso, Lei e' tenuto a informarci (⌈2⌋) della sua decisione di recedere dal presente contratto tramite una dichiarazione esplicita (ad esempio lettera inviata per posta, fax o posta elettronica). A tal fine puo' utilizzare il modulo tipo di recesso allegato, ma non e' obbligatorio ⌈3⌋.
+Per esercitare il diritto di recesso, Lei e' tenuto a informarci (⌈2⌋) della sua decisione di recedere dal presente contratto tramite una dichiarazione esplicita (ad esempio lettera inviata ((per posta o posta elettronica)) ). A tal fine puo' utilizzare il modulo tipo di recesso allegato, ma non e' obbligatorio ⌈3⌋.
 
 Per rispettare il termine di recesso, e' sufficiente che Lei invii la comunicazione relativa all'esercizio del diritto di recesso prima della scadenza del periodo di recesso.
 
@@ -54,7 +54,7 @@ durante un determinato periodo di tempo: «in cui Lei o un terzo,
 
 diverso dal vettore e da Lei designato, acquisisce il possesso fisico del primo bene.»
 
-⌈2.⌋ Inserire il nome, l'indirizzo geografico e, qualora disponibili, il numero di telefono e di fax e l'indirizzo di posta elettronica.
+⌈2.⌋ Inserire il nome, l'indirizzo geografico e, qualora disponibili, il numero di telefono ((...)) e l'indirizzo di posta elettronica.
 
 ⌈3.⌋ Se Lei da' al consumatore la possibilita' di compilare e inviare elettronicamente le informazioni relative al recesso dal contratto sul Suo sito web, inserire quanto segue: «Puo' anche compilare e inviare elettronicamente il modulo tipo di recesso o qualsiasi altra esplicita dichiarazione sul nostro sito web [inserire l'indirizzo].
 
@@ -120,7 +120,7 @@ B. Modulo di recesso tipo
 
 (compilare e restituire il presente modulo solo se si desidera recedere dal contratto)
 
-- Destinatario [il nome, l'indirizzo geografico e, qualora disponibili, il numero di telefono, di fax e gli indirizzi di posta elettronica devono essere inseriti dal professionista]:
+- Destinatario [il nome, ((l'indirizzo geografico e l'indirizzo di posta elettronica)) devono essere inseriti dal professionista]:
 
 - Con la presente io/noi (*) notifichiamo il recesso dal mio/nostro (*) contratto di vendita dei seguenti beni/servizi (*)
 
@@ -134,11 +134,11 @@ B. Modulo di recesso tipo
 
 - Data
 
-(*) Cancellare la dicitura inutile. "))
+(*) Cancellare la dicitura inutile. "
 
-((Parte di provvedimento in formato grafico))
+Parte di provvedimento in formato grafico
 
-((24))
+(24)
 
 -------------
 
