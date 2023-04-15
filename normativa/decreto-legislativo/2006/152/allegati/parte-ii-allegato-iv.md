@@ -18,11 +18,9 @@ f) progetti di ricomposizione fondiaria che interessano una superficie superiore
 
 2. Industria energetica ed estrattiva:
 
-a) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'articolo 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni, incluse le relative attivita' minerarie ((, fatta salva la disciplina delle acque minerali e termali di cui alla lettera b) dell'allegato III alla parte seconda));
+a) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'articolo 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni, incluse le relative attivita' minerarie, fatta salva la disciplina delle acque minerali e termali di cui alla lettera b) dell'allegato III alla parte seconda;
 
-b) impianti industriali non termici per la produzione di energia, vapore ed acqua calda con potenza complessiva superiore a 1 MW;((144))
-
-c) impianti industriali per il trasporto del vapore e dell'acqua calda, che alimentano condotte con una lunghezza complessiva superiore ai 20 km;
+b) impianti industriali non termici per la produzione di energia, vapore ed acqua calda con potenza complessiva superiore a 1 MW;(144) c) impianti industriali per il trasporto del vapore e dell'acqua calda, che alimentano condotte con una lunghezza complessiva superiore ai 20 km;
 
 d) impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 1 MW;
 
@@ -160,7 +158,7 @@ z) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104.
 
 z.a) Impianti di smaltimento e recupero di rifiuti pericolosi, mediante operazioni di cui all'allegato B, lettere D2, D8 e da D13 a D15, ed all'allegato C, lettere da R2 a R9, della parte quarta del decreto legislativo 3 aprile 2006, n. 152.
 
-z.b) Impianti di smaltimento e recupero di rifiuti non pericolosi, con capacita' complessiva superiore a 10 t/giorno, mediante operazioni di cui all'allegato C, lettere da R1 a R9, della parte quarta del decreto legislativo 3 aprile 2006, n. 152 ((, ad esclusione degli impianti mobili volti al recupero di rifiuti non pericolosi provenienti dalle operazioni di costruzione e demolizione, qualora la campagna di attivita' abbia una durata inferiore a novanta giorni, e degli altri impianti mobili di trattamento dei rifiuti non pericolosi, qualora la campagna di attivita' abbia una durata inferiore a trenta giorni. Le eventuali successive campagne di attivita' sul medesimo sito sono sottoposte alla procedura di verifica di assoggettabilita' a VIA qualora le quantita' siano superiori a 1.000 metri cubi al giorno)).
+z.b) Impianti di smaltimento e recupero di rifiuti non pericolosi, con capacita' complessiva superiore a 10 t/giorno, mediante operazioni di cui all'allegato C, lettere da R1 a R9, della parte quarta del decreto legislativo 3 aprile 2006, n. 152, ad esclusione degli impianti mobili volti al recupero di rifiuti non pericolosi provenienti dalle operazioni di costruzione e demolizione, qualora la campagna di attivita' abbia una durata inferiore a novanta giorni, e degli altri impianti mobili di trattamento dei rifiuti non pericolosi, qualora la campagna di attivita' abbia una durata inferiore a trenta giorni. Le eventuali successive campagne di attivita' sul medesimo sito sono sottoposte alla procedura di verifica di assoggettabilita' a VIA qualora le quantita' siano superiori a 1.000 metri cubi al giorno.
 
 8. Altri progetti
 
@@ -197,6 +195,8 @@ q) terreni da campeggio e caravaning a carattere permanente con capacita' superi
 r) parchi tematici di superficie superiore a 5 ettari;
 
 s) progetti di cui all'allegato III, che servono esclusivamente o essenzialmente per lo sviluppo ed il collaudo di nuovi metodi o prodotti e che non sono utilizzati per piu' di due anni.
+
+((s-bis) Impianti di desalinizzazione con capacita' pari o superiore a 200 l/s;))
 
 t) modifiche o estensioni di progetti di cui all'allegato III o all'allegato IV gia' autorizzati, realizzati o in fase di realizzazione, che possono avere notevoli ripercussioni negative sull'ambiente (modifica o estensione non inclusa nell'allegato III). (112)
 

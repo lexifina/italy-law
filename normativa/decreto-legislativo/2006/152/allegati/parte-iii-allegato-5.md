@@ -8,13 +8,9 @@ LIMITI DI EMISSIONE DEGLI SCARICHI IDRICI
 
 Gli scarichi provenienti da impianti di trattamento delle acque reflue urbane devono conformarsi, secondo le cadenze temporali indicate, ai valori limiti definiti dalle Regioni in funzione degli obiettivi di qualita' e, nelle more della suddetta disciplina, alle leggi regionali vigenti alla data di entrata in vigore del presente decreto.
 
-Gli scarichi provenienti da impianti di trattamento delle acque
+Gli scarichi provenienti da impianti di trattamento delle acque reflue urbane:
 
-reflue urbane:
-
-- se esistenti devono conformarsi secondo le cadenze temporali indicate al medesimo articolo alle norme di emissione riportate nella
-
-tabella 1,
+- se esistenti devono conformarsi secondo le cadenze temporali indicate al medesimo articolo alle norme di emissione riportate nella tabella 1,
 
 - se nuovi devono essere conformi alle medesime disposizioni dalla loro entrata in esercizio.
 
@@ -145,6 +141,14 @@ b) l'adozione di un sistema di autocontrolli basato, per quanto concerne la freq
 1. le acque di raffreddamento di impianti pre-esistenti possono essere convogliate verso il corpo idrico recettore tramite un unico scarico comune ad altre acque di scarico, a condizione sia posto in essere un sistema di sorveglianza dello scarico che consenta la sistematica rilevazione e verifica dei limiti a monte il punto di miscelazione.
 
 2. I punti 4 e 5 non si applicano agli scarichi che provengono da attivita' commerciali caratterizzate da modesta significativita' con riferimento ai quantitativi annui di acque reflue complessivamente scaricate e che recapitano in pubblica fognatura.
+
+((1.2.3-bis SPECIFICHE PRESCRIZIONI PER GLI SCARICHI DI ACQUE REFLUE DERIVANTI DA PROCEDIMENTI DI DISSALAZIONE
+
+(1) Con riferimento agli scarichi degli impianti di desalinizzazione di cui all'articolo 12 della legge 17 maggio 2022, n. 60, a integrazione delle prescrizioni e dei criteri di cui ai punti precedenti del presente Allegato, l'incremento percentuale massimo di salinita' del corpo recipiente entro un raggio di 50 metri dallo scarico (zona di mescolamento), rispetto alla concentrazione salina media dell'acqua marina nell'area di interesse, e' pari a ΔSalmax<5%.
+
+(2) Si applicano i valori limite di emissione di cui alla tabella 3, a esclusione di cloruri e solfati, nonche' i valori limite di emissione (VLE) di cui all'articolo 101 per le altre sostanze eventualmente presenti nello scarico, fermo restando il raggiungimento degli obiettivi di qualita' ambientale di cui all'articolo 76.
+
+(3) Per le acque reflue derivanti dai procedimenti di dissalazione e' permesso il solo scarico nei corpi idrici marini e nelle acque costiere.))
 
 2 SCARICHI SUL SUOLO
 
@@ -324,7 +328,7 @@ Tali trattamenti si prestano, per gli agglomerati di maggiori dimensioni con pop
 
 Fatto salvo quanto diversamente specificato nelle tabelle 1, 2, 3, 4 circa i metodi analitici di riferimento, rimangono valide le procedure di controllo, campionamento e misura definite dalle normative in essere prima dell'entrata in vigore del presente decreto. Le metodiche di campionamento ed analisi saranno aggiornate con apposito decreto ministeriale su proposta dell'APAT.
 
-((115))
+(115)
 
 Tabella 3. Valori limiti di emissione in acque superficiali e in
 

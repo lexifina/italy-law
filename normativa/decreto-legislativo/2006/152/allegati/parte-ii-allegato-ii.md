@@ -112,7 +112,7 @@ l) basi, quali idrossido d'ammonio, idrossido di potassio, idrossido di sodio
 
 - per la fabbricazione di fertilizzanti a base di fosforo, azoto, potassio (fertilizzanti semplici o composti) con capacita' produttiva complessiva annua superiore a 300 milioni di chilogrammi (intesa come somma delle capacita' produttive relative ai singoli composti elencati nella presente classe di prodotto).
 
-((6-bis) Impianti chimici integrati per la produzione di idrogeno verde ovvero rinnovabile, ossia impianti per la produzione su scala industriale, mediante processi di trasformazione chimica, di idrogeno verde ovvero rinnovabile, in cui si trovano affiancate varie unita' produttive funzionalmente connesse tra loro.))
+6-bis) Impianti chimici integrati per la produzione di idrogeno verde ovvero rinnovabile, ossia impianti per la produzione su scala industriale, mediante processi di trasformazione chimica, di idrogeno verde ovvero rinnovabile, in cui si trovano affiancate varie unita' produttive funzionalmente connesse tra loro.
 
 7) perforazione di pozzi finalizzati alla ricerca e coltivazione di idrocarburi liquidi e gassosi sulla terraferma e in mare; (112)
 
@@ -184,9 +184,11 @@ esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezz
 
 17) Stoccaggio di gas combustibile in serbatoi sotterranei naturali in unita' geologiche profonde e giacimenti esauriti di idrocarburi, nonche' siti per lo stoccaggio geologico del biossido di carbonio di cui all'articolo 3, comma 1, lettera c), del decreto legislativo 14 settembre 2011, n. 162, di recepimento della direttiva 2009/31/CE relativa allo stoccaggio geologico del biossido di carbonio.
 
-17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato e nell'allegato III al presente decreto o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio; (112)
+17-bis) Impianti per la cattura di flussi di CO2 provenienti da impianti che rientrano nel presente allegato e nell'allegato III al presente decreto o impianti di cattura nei quali il quantitativo complessivo annuo di CO2 catturato e' pari ad almeno 1,5 milioni di
 
-17-ter) Impianti di desalinizzazione;
+tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio; (112)
+
+17-ter) ((PUNTO SOPPRESSO DAL D.L. 14 APRILE 2023, N. 39));
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 
