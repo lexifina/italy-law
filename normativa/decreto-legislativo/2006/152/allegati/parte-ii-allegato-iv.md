@@ -30,7 +30,7 @@ f) agglomerazione industriale di carbon fossile e lignite;
 
 g) impianti di superficie dell'industria di estrazione di carbon fossile e di minerali metallici nonche' di scisti bituminose;
 
-h) impianti per la produzione di energia idroelettrica con potenza nominale di concessione superiore a 100 kW e, per i soli impianti idroelettrici che rientrano nella casistica di cui all'articolo 166 del presente decreto ed all'articolo 4, punto 3.b, lettera i), del decreto del Ministro dello sviluppo economico del 6 luglio 2012, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale n. 159 del 10 luglio 2012, con potenza nominale di concessione superiore a 250 kW;
+h) impianti per la produzione di energia idroelettrica con potenza nominale di concessione superiore a 100 kW e, per i soli impianti idroelettrici che rientrano nella casistica di cui all'articolo 166 del presente decreto ed all'articolo 4, punto 3.b, lettera i), del decreto del Ministro dello sviluppo economico del 6 luglio 2012, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale n. 159 del 10 luglio 2012, con potenza nominale di concessione superiore a 250 kW ((, ovvero 1.000 kW per i soli impianti idroelettrici realizzati su condotte esistenti senza incremento ne' della portata esistente ne' del periodo in cui ha luogo il prelievo e realizzati su edifici esistenti, sempre che non alterino i volumi e le superfici, non comportino modifiche alle destinazioni d'uso, non riguardino parti strutturali dell'edificio, non comportino aumento delle unita' immobiliari e non implichino incremento dei parametri urbanistici));
 
 i) impianti di gassificazione e liquefazione del carbone;(112)
 
@@ -196,7 +196,7 @@ r) parchi tematici di superficie superiore a 5 ettari;
 
 s) progetti di cui all'allegato III, che servono esclusivamente o essenzialmente per lo sviluppo ed il collaudo di nuovi metodi o prodotti e che non sono utilizzati per piu' di due anni.
 
-((s-bis) Impianti di desalinizzazione con capacita' pari o superiore a 200 l/s;))
+s-bis) Impianti di desalinizzazione con capacita' pari o superiore a 200 l/s;
 
 t) modifiche o estensioni di progetti di cui all'allegato III o all'allegato IV gia' autorizzati, realizzati o in fase di realizzazione, che possono avere notevoli ripercussioni negative sull'ambiente (modifica o estensione non inclusa nell'allegato III). (112)
 
