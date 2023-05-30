@@ -36,7 +36,7 @@ ALLEGATO I-bis
 
 a. Ricarica elettrica;
 
-b. Rifornimento Idrogeno (per utilizzo ((con Fuel)) cell, motori endotermici e vettori derivati, quali ammoniaca);
+b. Rifornimento Idrogeno (per utilizzo con Fuel cell, motori endotermici e vettori derivati, quali ammoniaca);
 
 c. Rifornimento Gas Naturale Compresso / Gas Naturale Compresso di origine Biologica;
 
@@ -83,6 +83,8 @@ c. Telecontrollo e Metering.
 3.2 Settore gas
 
 3.2.1 Miglioramento della flessibilita' della rete nazionale e regionale di trasporto, , e ammodernamento delle stesse reti finalizzato all' aumento degli standard di sicurezza e controllo;
+
+((3.2.1-bis. Opere e infrastrutture finalizzate all'incremento della capacita' di rigassificazione nazionale mediante unita' galleggianti di stoccaggio e rigassificazione;))
 
 3.2.2 Impianti per l'integrazione delle fonti di gas rinnovabili attraverso l'utilizzo delle infrastrutture esistenti del sistema gas per il relativo trasporto, stoccaggio e distribuzione;
 
