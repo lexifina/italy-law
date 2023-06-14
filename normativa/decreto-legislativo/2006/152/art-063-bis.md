@@ -1,8 +1,6 @@
 Art. 63-bis.
 
-(( (Osservatorio distrettuale permanente sugli utilizzi idrici).))
-
-((
+(Osservatorio distrettuale permanente sugli utilizzi idrici)
 
 1.
 
@@ -24,4 +22,4 @@ L'osservatorio permanente e' composto dai rappresentanti delle amministrazioni p
 
 L'osservatorio delibera a maggioranza dei tre quinti dei componenti con diritto di voto presenti alla seduta. Le modalita' di organizzazione e di funzionamento dell'osservatorio sono disciplinate con apposito regolamento, approvato dalla Conferenza istituzionale permanente che prevede, altresi', le modalita' di cessazione dell'efficacia degli eventuali protocolli di intesa istitutivi degli osservatori permanenti sugli utilizzi idrici presso l'Autorita' di bacino distrettuale.
 
-))
+((5-bis. Per le province autonome di Trento e di Bolzano resta fermo quanto previsto dall'articolo 176))
