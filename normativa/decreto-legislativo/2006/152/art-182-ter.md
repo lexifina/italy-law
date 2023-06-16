@@ -1,8 +1,6 @@
 Articolo 182-ter
 
-(( (Rifiuti organici). ))
-
-((
+(Rifiuti organici)
 
 1.
 
@@ -30,7 +28,7 @@ I rifiuti anche di imballaggi, aventi analoghe proprieta' di biodegradabilita' e
 
 a)
 
-siano certificati conformi, da organismi accreditati, allo standard europeo EN 13432 per gli imballaggi recuperabili mediante compostaggio e biodegradazione, o allo standard europeo EN14995 per gli altri manufatti diversi dagli imballaggi;
+siano certificati conformi, da organismi accreditati, allo standard europeo EN 13432 per gli imballaggi ((...)), o allo standard europeo EN14995 per ((i)) manufatti diversi dagli imballaggi ((se in materiale plastico, recuperabili mediante compostaggio e biodegradazione));
 
 b)
 
@@ -38,10 +36,8 @@ siano opportunamente etichettati e riportino, oltre alla menzione della conformi
 
 c)
 
-entro il 31 dicembre 2023 siano tracciati in maniera tale da poter essere distinti e separati dalle plastiche convenzionali nei comuni impianti di selezione dei rifiuti e negli impianti di riciclo organico.
+((LETTERA SOPPRESSA DAL D.LGS. 23 DICEMBRE 2022, N. 213)).
 
 7.
 
 Entro un anno dall'entrata in vigore della presente disposizione, il Ministero dell'ambiente e della tutela del territorio e del mare stabilisce livelli di qualita' per la raccolta differenziata dei rifiuti organici e individua precisi criteri da applicare ai controlli di qualita' delle raccolte nonche' degli impianti di riciclaggio di predetti rifiuti.
-
-))

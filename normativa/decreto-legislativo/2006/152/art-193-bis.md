@@ -1,8 +1,6 @@
 Articolo 193-bis
 
-(( (Trasporto intermodale). ))
-
-((
+(Trasporto intermodale)
 
 1.
 
@@ -10,7 +8,7 @@ Fermi restando gli obblighi in materia di tracciabilita' e le eventuali responsa
 
 2.
 
-Nell'ipotesi in cui i rifiuti non siano presi in carico entro sei giorni dall'inizio dell'attivita' di trasporto, il soggetto al quale i rifiuti sono affidati deve darne comunicazione formale, non oltre le successive 24 ore, all'autorita' competente ed al produttore nonche', se esistente, all'intermediario o al soggetto ad esso equiparato che ha organizzato il trasporto. Il produttore, entro i ventiquattro giorni successivi alla ricezione della comunicazione e' tenuto a provvedere alla presa in carico dei rifiuti per il successivo trasporto ed alla corretta gestione dei rifiuti stessi.
+Nell'ipotesi in cui i rifiuti non siano presi in carico entro sei giorni dall'inizio dell'attivita' ((di deposito)), il soggetto al quale i rifiuti sono affidati deve darne comunicazione formale, non oltre le successive 24 ore, all'autorita' competente ed al produttore nonche', se esistente, all'intermediario o al soggetto ad esso equiparato che ha organizzato il trasporto. Il produttore, entro i ventiquattro giorni successivi alla ricezione della comunicazione e' tenuto a provvedere alla presa in carico dei rifiuti per il successivo trasporto ed alla corretta gestione dei rifiuti stessi.
 
 3.
 
@@ -19,5 +17,3 @@ L'invio della comunicazione e la presa in carico dei rifiuti nel rispetto dei te
 4.
 
 Gli oneri sostenuti dal soggetto al quale i rifiuti sono affidati in attesa della presa in carico degli stessi da parte di un'impresa navale o ferroviaria o altra impresa per il successivo trasporto, sono posti a carico dei precedenti detentori e del produttore dei rifiuti, in solido tra loro.
-
-))

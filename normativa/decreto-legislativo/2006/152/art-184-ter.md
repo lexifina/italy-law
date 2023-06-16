@@ -28,7 +28,7 @@ L'operazione di recupero puo' consistere semplicemente nel controllare i rifiuti
 
 3.
 
-In mancanza di criteri specifici adottati ai sensi del comma 2, le autorizzazioni di cui agli articoli 208, 209 e 211 e di cui al titolo III-bis della parte seconda del presente decreto, per lo svolgimento di operazioni di recupero ai sensi del presente articolo, sono rilasciate o rinnovate nel rispetto delle condizioni di cui all'articolo 6, paragrafo 1, della direttiva 2008/98/CE del Parlamento europeo e del Consiglio, del 19 novembre 2008, e sulla base di criteri dettagliati, definiti nell'ambito dei medesimi procedimenti autorizzatori ((previo parere obbligatorio e vincolante dell'ISPRA o dell'Agenzia regionale per la protezione ambientale territorialmente competente)), che includono:
+In mancanza di criteri specifici adottati ai sensi del comma 2, le autorizzazioni di cui agli articoli 208, 209 e 211 e di cui al titolo III-bis della parte seconda del presente decreto, per lo svolgimento di operazioni di recupero ai sensi del presente articolo, sono rilasciate o rinnovate nel rispetto delle condizioni di cui all'articolo 6, paragrafo 1, della direttiva 2008/98/CE del Parlamento europeo e del Consiglio, del 19 novembre 2008, e sulla base di criteri dettagliati, definiti nell'ambito dei medesimi procedimenti autorizzatori previo parere obbligatorio e vincolante dell'ISPRA o dell'Agenzia regionale per la protezione ambientale territorialmente competente, che includono:
 
 a)
 
@@ -58,23 +58,27 @@ Le autorita' competenti al rilascio delle autorizzazioni di cui al comma 3 comun
 
 3-ter.
 
-L'ISPRA, o l'Agenzia regionale per la protezione dell'ambiente territorialmente competente delegata dal predetto Istituto, controlla a campione, sentita l'autorita' competente di cui al comma 3-bis, in contraddittorio con il soggetto interessato, la conformita' delle modalita' operative e gestionali degli impianti, ivi compresi i rifiuti in ingresso, i processi di recupero e le sostanze o oggetti in uscita, agli atti autorizzatori rilasciati nonche' alle condizioni di cui al comma 1, redigendo, in caso di non conformita', apposita relazione. ((PERIODO SOPPRESSO DAL D.L. 31 MAGGIO 2021, N. 77)). ((PERIODO SOPPRESSO DAL D.L. 31 MAGGIO 2021, N. 77)). Al fine di assicurare l'armonizzazione, l'efficacia e l'omogeneita' dei controlli di cui al presente comma sul territorio nazionale, si applicano gli articoli 4, comma 4, e 6 della legge 28 giugno 2016, n. 132.
+L'ISPRA, o l'Agenzia regionale per la protezione dell'ambiente territorialmente competente delegata dal predetto Istituto, controlla a campione, sentita l'autorita' competente di cui al comma 3-bis, in contraddittorio con il soggetto interessato, la conformita' delle modalita' operative e gestionali degli impianti, ivi compresi i rifiuti in ingresso, i processi di recupero e le sostanze o oggetti in uscita, agli atti autorizzatori rilasciati nonche' alle condizioni di cui al comma 1, redigendo, in caso di non conformita', apposita relazione. PERIODO SOPPRESSO DAL D.L. 31 MAGGIO 2021, N. 77. PERIODO SOPPRESSO DAL D.L. 31 MAGGIO 2021, N. 77. Al fine di assicurare l'armonizzazione, l'efficacia e l'omogeneita' dei controlli di cui al presente comma sul territorio nazionale, si applicano gli articoli 4, comma 4, e 6 della legge 28 giugno 2016, n. 132.
 
 3-quater.
 
-((COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77)).
+COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77.
 
 3-quinquies.
 
-((COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77)).
+COMMA ABROGATO DAL D.L. 31 MAGGIO 2021, N. 77.
 
 3-sexies.
 
-Con cadenza annuale, l'ISPRA redige una relazione sulle verifiche e i controlli effettuati nel corso dell'anno ai sensi del comma 3-ter e la comunica al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 dicembre.
+Con cadenza annuale, l'ISPRA redige una relazione sulle verifiche e i controlli effettuati nel corso dell'anno ai sensi del comma 3-ter e la comunica al Ministero dell'ambiente e della tutela del territorio e del mare entro il ((31 gennaio)).
 
 3-septies.
 
-Al fine del rispetto dei principi di trasparenza e di pubblicita', e' istituito presso il Ministero dell'ambiente e della tutela del territorio e del mare il registro nazionale per la raccolta delle autorizzazioni rilasciate e delle procedure semplificate concluse ai sensi del presente articolo. Le autorita' competenti, al momento del rilascio, comunicano al Ministero dell'ambiente e della tutela del territorio e del mare i nuovi provvedimenti autorizzatori emessi, riesaminati e rinnovati nonche' gli esiti delle procedure semplificate avviate per l'inizio di operazioni di recupero di rifiuti ai fini del presente articolo. Con decreto non avente natura regolamentare del Ministro dell'ambiente e della tutela del territorio e del mare, sono definite le modalita' di funzionamento e di organizzazione del registro di cui al presente comma. A far data dall'effettiva operativita' del registro di cui al presente comma, la comunicazione di cui al comma 3-bis si intende assolta con la sola comunicazione al registro. Alle attivita' di cui al presente comma le amministrazioni provvedono con le risorse umane, strumentali e finanziarie disponibili a legislazione vigente.
+Al fine del rispetto dei principi di trasparenza e di pubblicita', e' istituito presso il Ministero dell'ambiente e della tutela del territorio e del mare il registro nazionale per la raccolta delle autorizzazioni rilasciate e delle procedure semplificate (( (RECER) )) concluse ai sensi del presente articolo.
+
+Le autorita' competenti, al momento del rilascio, comunicano al Ministero dell'ambiente e della tutela del territorio e del mare i nuovi provvedimenti autorizzatori emessi, riesaminati e rinnovati nonche' gli esiti delle procedure semplificate avviate per l'inizio di operazioni di recupero di rifiuti ai fini del presente articolo.
+
+Con decreto non avente natura regolamentare del Ministro dell'ambiente e della tutela del territorio e del mare, sono definite le modalita' di funzionamento e di organizzazione del registro di cui al presente comma. A far data dall'effettiva operativita' del registro di cui al presente comma, la comunicazione di cui al comma 3-bis si intende assolta con la sola comunicazione al registro. Alle attivita' di cui al presente comma le amministrazioni provvedono con le risorse umane, strumentali e finanziarie disponibili a legislazione vigente.
 
 4.
 

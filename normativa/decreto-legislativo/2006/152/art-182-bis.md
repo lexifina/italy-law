@@ -1,8 +1,6 @@
 Articolo 182-bis
 
-(( (Principi di autosufficienza e prossimita') ))
-
-((
+(Principi di autosufficienza e prossimita')
 
 1.
 
@@ -10,7 +8,7 @@ Lo smaltimento dei rifiuti ed il recupero dei rifiuti urbani non differenziati s
 
 a)
 
-realizzare l'autosufficienza nello smaltimento dei rifiuti urbani non pericolosi e dei rifiuti del loro trattamento in ambiti territoriali ottimali;
+realizzare l'autosufficienza nello smaltimento dei rifiuti urbani non pericolosi e dei rifiuti ((derivanti dal)) loro trattamento in ambiti territoriali ottimali;
 
 b)
 
@@ -27,5 +25,3 @@ Sulla base di una motivata richiesta delle regioni e delle province autonome di 
 3.
 
 I provvedimenti di cui al comma 2 sono notificati alla Commissione europea.
-
-))

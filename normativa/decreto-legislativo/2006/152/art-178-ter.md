@@ -1,8 +1,6 @@
 Articolo 178-ter
 
-(( (Requisiti generali minimi in materia di responsabilita' estesa del produttore). ))
-
-((
+(Requisiti generali minimi in materia di responsabilita' estesa del produttore)
 
 1.
 
@@ -142,6 +140,4 @@ Al fine dello svolgimento della funzione di vigilanza e controllo di cui al comm
 
 9.
 
-I soggetti di cui al comma 8 trasmettono al Registro, secondo le modalita' stabilite con il decreto di cui al comma 7: i dati relativi all'immesso sul mercato nazionale dei propri prodotti e le modalita' con cui intendono adempiere ai propri obblighi; i sistemi attraverso i quali i produttori adempiono ai propri obblighi, in forma individuale e associata, con statuto e annessa documentazione relativa al proprio progetto; entro il 31 ottobre di ogni anno il bilancio in caso di sistemi collettivi, il rendiconto dell'attivita' di gestione in caso di sistemi individuali; entro il 31 ottobre di ogni anno una relazione sulla gestione relativa all'anno precedente contenente gli obiettivi raggiunti ovvero le ragioni che, eventualmente, impediscono il raggiungimento degli obiettivi di recupero e riciclo previsti e le relative soluzioni, le modalita' di raccolta e di trattamento implementate, le voci di costo relative alle diverse operazioni di gestione, inclusa la prevenzione, i ricavi dalla commercializzazione dei materiali e dal riutilizzo e le entrate da contributo ambientale; entro il 31 ottobre di ogni anno un piano specifico di prevenzione e gestione relativo all'anno successivo; entro il 31 ottobre di ogni anno l'entita' del contributo ambientale per l'anno successivo dettagliando le voci di costo che lo compongono.
-
-))
+I soggetti di cui al comma 8 trasmettono al Registro, secondo le modalita' stabilite con il decreto di cui al comma 7: i dati relativi all'immesso sul mercato nazionale dei propri prodotti e le modalita' con cui intendono adempiere ai propri obblighi; i sistemi attraverso i quali i produttori adempiono ai propri obblighi, in forma individuale e associata, con statuto e annessa documentazione relativa al proprio progetto; ((entro il 31 maggio di ogni anno il bilancio)) in caso di sistemi collettivi, il rendiconto dell'attivita' di gestione in caso di sistemi individuali; ((entro il 31 maggio di ogni anno una relazione)) sulla gestione relativa all'anno precedente contenente gli obiettivi raggiunti ovvero le ragioni che, eventualmente, impediscono il raggiungimento degli obiettivi di recupero e riciclo previsti e le relative soluzioni, le modalita' di raccolta e di trattamento implementate, le voci di costo relative alle diverse operazioni di gestione, inclusa la prevenzione, i ricavi dalla commercializzazione dei materiali e dal riutilizzo e le entrate da contributo ambientale; ((entro il 30 settembre di ogni anno un piano)) specifico di prevenzione e gestione relativo all'anno successivo; ((entro il 31 maggio di ogni anno l'entita')) del contributo ambientale per l'anno successivo dettagliando le voci di costo che lo compongono.
