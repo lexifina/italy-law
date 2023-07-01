@@ -1,19 +1,11 @@
 Allegato XI
 
-Requisiti relativi agli strumenti e ai dispositivi di ricezione elettronica delle offerte, delle domande di partecipazione, delle domande di qualificazione, nonche' dei piani e progetti nei concorsi (Allegato IV - dir. 24; Allegato V dir. 25)
+((PROVVEDIMENTO ABROGATO DAL D.LGS. 31 MARZO 2023, N. 36))
 
-Gli strumenti e i dispositivi di ricezione elettronica delle offerte e delle domande di partecipazione, nonche' dei piani e progetti nei concorsi di progettazione devono garantire, mediante procedure e mezzi tecnici appropriati, almeno che:
+((48))
 
-a) l'ora e la data esatte della ricezione delle offerte, delle domande di partecipazione e dei piani e progetti possano essere stabilite con precisione;
+-----------
 
-b) si possa ragionevolmente garantire che nessuno possa avere accesso ai dati trasmessi in base ai presenti requisiti prima della scadenza dei termini specificati;
+AGGIORNAMENTO (48)
 
-c) solo le persone autorizzate possano fissare o modificare le date di apertura dei dati ricevuti;
-
-d) solo le persone autorizzate possano avere accesso alla totalita' o a una parte dei dati trasmessi nelle diverse fasi della procedura di aggiudicazione dell'appalto o del concorso di progettazione;
-
-e) solo le persone autorizzate possano dare accesso ai dati trasmessi, e solo dopo la data specificata;
-
-f) i dati ricevuti e aperti in applicazione dei presenti requisiti restino accessibili solo alle persone autorizzate a prenderne conoscenza;
-
-g) in caso di violazione o di tentativo di violazione dei divieti di accesso o dei requisiti di cui alle lettere b), c), d), e) e f), si possa ragionevolmente garantire che le violazioni o i tentativi siano chiaramente rilevabili.
+Il D.Lgs. 31 marzo 2023, n. 36 ha disposto (con l'art. 226, comma 2) che "A decorrere dalla data in cui il codice acquista efficacia ai sensi dell'articolo 229, comma 2, le disposizioni di cui al decreto legislativo n. 50 del 2016 continuano ad applicarsi esclusivamente ai procedimenti in corso. A tal fine, per procedimenti in corso si intendono: a) le procedure e i contratti per i quali i bandi o avvisi con cui si indice la procedura di scelta del contraente siano stati pubblicati prima della data in cui il codice acquista efficacia; b) in caso di contratti senza pubblicazione di bandi o avvisi, le procedure e i contratti in relazione ai quali, alla data in cui il codice acquista efficacia, siano stati gia' inviati gli avvisi a presentare le offerte; c) per le opere di urbanizzazione a scomputo del contributo di costruzione, oggetto di convenzioni urbanistiche o atti assimilati comunque denominati, i procedimenti in cui le predette convenzioni o atti siano stati stipulati prima della data in cui il codice acquista efficacia; d) per le procedure di accordo bonario di cui agli articoli 210 e 211, di transazione e di arbitrato, le procedure relative a controversie aventi a oggetto contratti pubblici, per i quali i bandi o gli avvisi siano stati pubblicati prima della data in cui il codice acquista efficacia, ovvero, in caso di mancanza di pubblicazione di bandi o avvisi, gli avvisi a presentare le offerte siano stati inviati prima della suddetta data".

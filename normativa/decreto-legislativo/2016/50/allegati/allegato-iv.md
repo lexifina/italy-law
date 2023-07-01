@@ -1,51 +1,11 @@
 Allegato IV
 
-Elenco degli organismi e delle categorie di organismi di diritto pubblico nei settori ordinari
+((PROVVEDIMENTO ABROGATO DAL D.LGS. 31 MARZO 2023, N. 36))
 
-(Allegato III - D.LGS. N. 163/2006)
+((48))
 
-Organismi
+-----------
 
-Mostra d'oltremare S.p.A.
+AGGIORNAMENTO (48)
 
-Ente nazionale per l'aviazione civile - ENAC
-
-Societa' nazionale per l'assistenza al volo S.p.A. - ENAV
-
-ANAS S.p.A.
-
-Consip S.p.A.
-
-Categorie
-
-- Consorzi per le opere idrauliche
-
-- Universita' statali, gli istituti universitari statali, i consorzi per i lavori interessanti le universita'
-
-- Istituzioni pubbliche di assistenza e di beneficenza
-
-- Istituti superiori scientifici e culturali, osservatori astronomici, astrofisici, geofisici o vulcanologici
-
-- Enti di ricerca e sperimentazione
-
-- Enti che gestiscono forme obbligatorie di previdenza e di assistenza
-
-Consorzi di bonifica
-
-Enti di sviluppo e di irrigazione
-
-- Consorzi per le aree industriali
-
-- Comunita' montane
-
-- Enti preposti a servizi di pubblico interesse
-
-- Enti pubblici preposti ad attivita' di spettacolo, sportive, turistiche e del tempo libero
-
-- Enti culturali e di promozione artistica.
-
-----------
-
-1 Quando Consip agisce in qualita' di centrale di committenza per
-
-la autorita' sub-centrali
+Il D.Lgs. 31 marzo 2023, n. 36 ha disposto (con l'art. 226, comma 2) che "A decorrere dalla data in cui il codice acquista efficacia ai sensi dell'articolo 229, comma 2, le disposizioni di cui al decreto legislativo n. 50 del 2016 continuano ad applicarsi esclusivamente ai procedimenti in corso. A tal fine, per procedimenti in corso si intendono: a) le procedure e i contratti per i quali i bandi o avvisi con cui si indice la procedura di scelta del contraente siano stati pubblicati prima della data in cui il codice acquista efficacia; b) in caso di contratti senza pubblicazione di bandi o avvisi, le procedure e i contratti in relazione ai quali, alla data in cui il codice acquista efficacia, siano stati gia' inviati gli avvisi a presentare le offerte; c) per le opere di urbanizzazione a scomputo del contributo di costruzione, oggetto di convenzioni urbanistiche o atti assimilati comunque denominati, i procedimenti in cui le predette convenzioni o atti siano stati stipulati prima della data in cui il codice acquista efficacia; d) per le procedure di accordo bonario di cui agli articoli 210 e 211, di transazione e di arbitrato, le procedure relative a controversie aventi a oggetto contratti pubblici, per i quali i bandi o gli avvisi siano stati pubblicati prima della data in cui il codice acquista efficacia, ovvero, in caso di mancanza di pubblicazione di bandi o avvisi, gli avvisi a presentare le offerte siano stati inviati prima della suddetta data".

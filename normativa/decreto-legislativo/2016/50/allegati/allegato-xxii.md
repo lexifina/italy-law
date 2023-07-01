@@ -1,25 +1,11 @@
 Allegato XXII
 
-Informazioni da inserire negli avvisi di preinformazione concernenti le concessioni di servizi sociali e di altri servizi specifici
+((PROVVEDIMENTO ABROGATO DAL D.LGS. 31 MARZO 2023, N. 36))
 
-(allegato VI dir. 23)
+((48))
 
-1. Nome, numero di identificazione (ove previsto dalla legislazione nazionale), indirizzo comprensivo di codice NUTS, numero di telefono e di fax, indirizzo di posta elettronica e sito Internet dell'amministrazione aggiudicatrice o dell'ente aggiudicatore e, se diverso, del servizio che puo' fornire ulteriori informazioni.
+-----------
 
-2. Se del caso, indirizzo di posta elettronica o sito Internet ove le specifiche e qualsiasi altro documento giustificativo siano reperibili.
+AGGIORNAMENTO (48)
 
-3. Tipo di amministrazione aggiudicatrice o ente aggiudicatore e principale attivita' svolta.
-
-4. Codici CPV. Se l'appalto e' suddiviso in lotti, e' necessario fornire tali informazioni per ogni lotto.
-
-5. Codice NUTS per il luogo principale di prestazione o esecuzione delle concessioni di servizi.
-
-6. Descrizione dei servivi, ordine di grandezza o valore indicativi.
-
-7. Condizioni di partecipazione.
-
-8. Se opportuno, termini per contattare l'amministrazione aggiudicatrice o l'ente aggiudicatore in vista della partecipazione.
-
-9. Se del caso, breve descrizione delle principali caratteristiche della procedura di aggiudicazione da applicare.
-
-10. Altre eventuali informazioni rilevanti.
+Il D.Lgs. 31 marzo 2023, n. 36 ha disposto (con l'art. 226, comma 2) che "A decorrere dalla data in cui il codice acquista efficacia ai sensi dell'articolo 229, comma 2, le disposizioni di cui al decreto legislativo n. 50 del 2016 continuano ad applicarsi esclusivamente ai procedimenti in corso. A tal fine, per procedimenti in corso si intendono: a) le procedure e i contratti per i quali i bandi o avvisi con cui si indice la procedura di scelta del contraente siano stati pubblicati prima della data in cui il codice acquista efficacia; b) in caso di contratti senza pubblicazione di bandi o avvisi, le procedure e i contratti in relazione ai quali, alla data in cui il codice acquista efficacia, siano stati gia' inviati gli avvisi a presentare le offerte; c) per le opere di urbanizzazione a scomputo del contributo di costruzione, oggetto di convenzioni urbanistiche o atti assimilati comunque denominati, i procedimenti in cui le predette convenzioni o atti siano stati stipulati prima della data in cui il codice acquista efficacia; d) per le procedure di accordo bonario di cui agli articoli 210 e 211, di transazione e di arbitrato, le procedure relative a controversie aventi a oggetto contratti pubblici, per i quali i bandi o gli avvisi siano stati pubblicati prima della data in cui il codice acquista efficacia, ovvero, in caso di mancanza di pubblicazione di bandi o avvisi, gli avvisi a presentare le offerte siano stati inviati prima della suddetta data".

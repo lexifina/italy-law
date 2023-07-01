@@ -1,29 +1,11 @@
 Allegato X
 
-Elenco delle convenzioni internazionali in materia sociale e ambientale
+((PROVVEDIMENTO ABROGATO DAL D.LGS. 31 MARZO 2023, N. 36))
 
-(Allegato X dir. 24; Allegato XIV dir. 25; Allegato X dir. 23)
+((48))
 
-- Convenzione OIL 87 sulla liberta' d'associazione e la tutela del diritto di organizzazione;
+-----------
 
-- Convenzione OIL 98 sul diritto di organizzazione e di negoziato collettivo;
+AGGIORNAMENTO (48)
 
-- Convenzione OIL 29 sul lavoro forzato;
-
-- Convenzione OIL 105 sull'abolizione del lavoro forzato;
-
-- Convenzione OIL 138 sull'eta' minima;
-
-- Convenzione OIL 111 sulla discriminazione nell'ambito del lavoro e dell'occupazione;
-
-- Convenzione OIL 100 sulla parita' di retribuzione;
-
-- Convenzione OIL 182 sulle peggiori forme di lavoro infantile;
-
-- Convenzione di Vienna per la protezione dello strato di ozono e protocollo di Montreal relativo a sostanze che riducono lo strato di ozono;
-
-- Convenzione di Basilea sul controllo dei movimenti transfrontalieri di rifiuti pericolosi e del loro smaltimento (Convenzione di Basilea);
-
-- Convenzione di Stoccolma sugli inquinanti organici persistenti;
-
-- Convenzione di Rotterdam sulla procedura di previo assenso informato per taluni prodotti chimici e pesticidi pericolosi nel commercio internazionale (UNEP/FAO, lettera convenzione PIC) Rotterdam, 10 settembre 1998, e relativi tre protocolli regionali.
+Il D.Lgs. 31 marzo 2023, n. 36 ha disposto (con l'art. 226, comma 2) che "A decorrere dalla data in cui il codice acquista efficacia ai sensi dell'articolo 229, comma 2, le disposizioni di cui al decreto legislativo n. 50 del 2016 continuano ad applicarsi esclusivamente ai procedimenti in corso. A tal fine, per procedimenti in corso si intendono: a) le procedure e i contratti per i quali i bandi o avvisi con cui si indice la procedura di scelta del contraente siano stati pubblicati prima della data in cui il codice acquista efficacia; b) in caso di contratti senza pubblicazione di bandi o avvisi, le procedure e i contratti in relazione ai quali, alla data in cui il codice acquista efficacia, siano stati gia' inviati gli avvisi a presentare le offerte; c) per le opere di urbanizzazione a scomputo del contributo di costruzione, oggetto di convenzioni urbanistiche o atti assimilati comunque denominati, i procedimenti in cui le predette convenzioni o atti siano stati stipulati prima della data in cui il codice acquista efficacia; d) per le procedure di accordo bonario di cui agli articoli 210 e 211, di transazione e di arbitrato, le procedure relative a controversie aventi a oggetto contratti pubblici, per i quali i bandi o gli avvisi siano stati pubblicati prima della data in cui il codice acquista efficacia, ovvero, in caso di mancanza di pubblicazione di bandi o avvisi, gli avvisi a presentare le offerte siano stati inviati prima della suddetta data".

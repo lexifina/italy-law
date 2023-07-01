@@ -1,55 +1,11 @@
 Allegato XXIII
 
-Informazioni da inserire negli avvisi di aggiudicazione di concessioni
+((PROVVEDIMENTO ABROGATO DAL D.LGS. 31 MARZO 2023, N. 36))
 
-(Allegato VII dir. 23)
+((48))
 
-1. Nome, numero di identificazione (ove previsto dalla legislazione nazionale), indirizzo comprensivo di codice NUTS e, se del caso, numero di telefono e di fax, indirizzo di posta elettronica e sito Internet dell'amministrazione aggiudicatrice o dell'ente aggiudicatore e, se diverso, del servizio che puo' fornire ulteriori informazioni.
+-----------
 
-2. Tipo di amministrazione aggiudicatrice o ente aggiudicatore e principale attivita' svolta.
+AGGIORNAMENTO (48)
 
-3. Codici CPV.
-
-4. Codice NUTS per il luogo principale di esecuzione dei lavori nel caso di concessioni di lavori o codice NUTS per il luogo principale di esecuzione delle concessioni di servizi.
-
-5. Descrizione della concessione: natura e quantita' dei lavori, natura e quantita' dei servizi, durata del contratto. Se la concessione e' suddivisa in lotti, e' necessario fornire tali informazioni per ogni lotto. Se del caso, descrivere le eventuali opzioni.
-
-6. Descrizione della procedura di aggiudicazione utilizzata, nel caso di aggiudicazione senza previa pubblicazione, motivazione.
-
-7. Criteri di cui all'articolo 172 utilizzati per aggiudicare la concessione o le concessioni.
-
-8. Data della decisione (o delle decisioni) di aggiudicazione della concessione.
-
-9. Numero di offerte ricevute per ogni aggiudicazione, tra cui:
-
-a) numero di offerte ricevute da operatori economici che sono piccole e medie imprese;
-
-b) numero di offerte ricevute dall'estero;
-
-c) numero di offerte ricevute con mezzi elettronici.
-
-10. Per ciascuna aggiudicazione: nome, indirizzo comprensivo di codice NUTS, ed eventualmente, telefono, fax, posta elettronica e indirizzo Internet dell'aggiudicatario o degli aggiudicatari, comprese:
-
-a) le informazioni necessarie ad accertare se l'aggiudicatario sia una piccola o media impresa;
-
-b) le informazioni necessarie ad accertare se la concessione sia stata aggiudicata a un consorzio.
-
-11. Valore e principali condizioni finanziarie della concessione aggiudicata, inclusi:
-
-a) tariffe prezzi e tasse eventuali;
-
-b) premi e pagamenti eventuali;
-
-c) eventuali altri elementi utili con riguardo al valore della concessione ai sensi dell'articolo 168, comma 4.
-
-12. Informazioni necessarie ad accertare se la concessione e' associata a un progetto e/o programma finanziato con fondi dell'Unione.
-
-13. Nome e indirizzo dell'organo competente per le procedure di ricorso e, se del caso, di mediazione. Informazioni precise sul termine per la presentazione dei ricorsi o, se necessario, nome, indirizzo, numero di telefono e di fax e indirizzo di posta elettronica del servizio competente a fornire tali informazioni.
-
-14. Data (date) e riferimento (riferimenti) a precedenti pubblicazioni nella Gazzetta ufficiale dell'Unione europea rilevanti per la concessione (le concessioni) pubblicizzate nel presente bando.
-
-15. Data di spedizione del bando.
-
-16. Metodo per il calcolo del valore stimato della concessione, se non indicato in altri documenti di gara ai sensi dell'articolo 168.
-
-17. Altre eventuali informazioni rilevanti.
+Il D.Lgs. 31 marzo 2023, n. 36 ha disposto (con l'art. 226, comma 2) che "A decorrere dalla data in cui il codice acquista efficacia ai sensi dell'articolo 229, comma 2, le disposizioni di cui al decreto legislativo n. 50 del 2016 continuano ad applicarsi esclusivamente ai procedimenti in corso. A tal fine, per procedimenti in corso si intendono: a) le procedure e i contratti per i quali i bandi o avvisi con cui si indice la procedura di scelta del contraente siano stati pubblicati prima della data in cui il codice acquista efficacia; b) in caso di contratti senza pubblicazione di bandi o avvisi, le procedure e i contratti in relazione ai quali, alla data in cui il codice acquista efficacia, siano stati gia' inviati gli avvisi a presentare le offerte; c) per le opere di urbanizzazione a scomputo del contributo di costruzione, oggetto di convenzioni urbanistiche o atti assimilati comunque denominati, i procedimenti in cui le predette convenzioni o atti siano stati stipulati prima della data in cui il codice acquista efficacia; d) per le procedure di accordo bonario di cui agli articoli 210 e 211, di transazione e di arbitrato, le procedure relative a controversie aventi a oggetto contratti pubblici, per i quali i bandi o gli avvisi siano stati pubblicati prima della data in cui il codice acquista efficacia, ovvero, in caso di mancanza di pubblicazione di bandi o avvisi, gli avvisi a presentare le offerte siano stati inviati prima della suddetta data".

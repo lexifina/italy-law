@@ -1,11 +1,11 @@
 Art. 17-bis.
 
-(( (Altri appalti esclusi).))
+((PROVVEDIMENTO ABROGATO DAL D.LGS. 31 MARZO 2023, N. 36))
 
-((
+((48))
 
-1.
+-----------
 
-Le disposizioni del presente codice non si applicano agli appalti aventi ad oggetto l'acquisto di prodotti agricoli e alimentari per un valore non superiore a 10.000 euro annui per ciascuna impresa, da imprese agricole singole o associate situati in comuni classificati totalmente montani di cui all'elenco dei comuni italiani predisposto dall'Istituto nazionale di statistica (ISTAT), ovvero ricompresi nella circolare del Ministero delle finanze n. 9 del 14 giugno 1993, pubblicata nel supplemento ordinario n. 53 alla Gazzetta ufficiale della Repubblica italiana n. 141 del 18 giugno 1993, nonche' nei comuni delle isole minori di cui all'allegato A annesso alla legge 28 dicembre 2001, n. 448.
+AGGIORNAMENTO (48)
 
-))
+Il D.Lgs. 31 marzo 2023, n. 36 ha disposto (con l'art. 226, comma 2) che "A decorrere dalla data in cui il codice acquista efficacia ai sensi dell'articolo 229, comma 2, le disposizioni di cui al decreto legislativo n. 50 del 2016 continuano ad applicarsi esclusivamente ai procedimenti in corso. A tal fine, per procedimenti in corso si intendono: a) le procedure e i contratti per i quali i bandi o avvisi con cui si indice la procedura di scelta del contraente siano stati pubblicati prima della data in cui il codice acquista efficacia; b) in caso di contratti senza pubblicazione di bandi o avvisi, le procedure e i contratti in relazione ai quali, alla data in cui il codice acquista efficacia, siano stati gia' inviati gli avvisi a presentare le offerte; c) per le opere di urbanizzazione a scomputo del contributo di costruzione, oggetto di convenzioni urbanistiche o atti assimilati comunque denominati, i procedimenti in cui le predette convenzioni o atti siano stati stipulati prima della data in cui il codice acquista efficacia; d) per le procedure di accordo bonario di cui agli articoli 210 e 211, di transazione e di arbitrato, le procedure relative a controversie aventi a oggetto contratti pubblici, per i quali i bandi o gli avvisi siano stati pubblicati prima della data in cui il codice acquista efficacia, ovvero, in caso di mancanza di pubblicazione di bandi o avvisi, gli avvisi a presentare le offerte siano stati inviati prima della suddetta data".

@@ -1,55 +1,11 @@
 Allegato VI
 
-Elenco degli atti giuridici dell'Unione
+((PROVVEDIMENTO ABROGATO DAL D.LGS. 31 MARZO 2023, N. 36))
 
-(Allegato III dir. 25)
+((48))
 
-A. Trasporto o distribuzione di gas o di energia termica
+-----------
 
-Direttiva 2009/73/CE
+AGGIORNAMENTO (48)
 
-B. Produzione, trasporto o distribuzione di elettricita'
-
-Direttiva 2009/72/CE
-
-C. Produzione, trasporto o distribuzione di acqua potabile
-
-[Nessun atto giuridico]
-
-D. Enti aggiudicatori nel campo dei servizi ferroviari
-
-Trasporto ferroviario di merci
-
-Direttiva 2012/34/UE
-
-Trasporto ferroviario internazionale di passeggeri
-
-Direttiva 2012/34/UE
-
-Trasporto ferroviario nazionale di passeggeri
-
-[Nessun atto giuridico]
-
-E. Enti aggiudicatori nel campo dei servizi ferroviari urbani, dei servizi tramviari, filoviari e di autobus
-
-[Nessun atto giuridico]
-
-F. Enti aggiudicatori nel settore dei servizi postali
-
-Direttiva 97/67/CE
-
-G. Estrazione di petrolio o di gas
-
-Direttiva 94/22/CE
-
-H. Prospezione ed estrazione di carbone o di altri combustibili solidi
-
-[Nessun atto giuridico]
-
-I. Enti aggiudicatori nel campo degli impianti portuali marittimi o interni o altri terminali
-
-[Nessun atto giuridico]
-
-L. Enti aggiudicatori nel campo degli impianti aeroportuali
-
-[Nessun atto giuridico]
+Il D.Lgs. 31 marzo 2023, n. 36 ha disposto (con l'art. 226, comma 2) che "A decorrere dalla data in cui il codice acquista efficacia ai sensi dell'articolo 229, comma 2, le disposizioni di cui al decreto legislativo n. 50 del 2016 continuano ad applicarsi esclusivamente ai procedimenti in corso. A tal fine, per procedimenti in corso si intendono: a) le procedure e i contratti per i quali i bandi o avvisi con cui si indice la procedura di scelta del contraente siano stati pubblicati prima della data in cui il codice acquista efficacia; b) in caso di contratti senza pubblicazione di bandi o avvisi, le procedure e i contratti in relazione ai quali, alla data in cui il codice acquista efficacia, siano stati gia' inviati gli avvisi a presentare le offerte; c) per le opere di urbanizzazione a scomputo del contributo di costruzione, oggetto di convenzioni urbanistiche o atti assimilati comunque denominati, i procedimenti in cui le predette convenzioni o atti siano stati stipulati prima della data in cui il codice acquista efficacia; d) per le procedure di accordo bonario di cui agli articoli 210 e 211, di transazione e di arbitrato, le procedure relative a controversie aventi a oggetto contratti pubblici, per i quali i bandi o gli avvisi siano stati pubblicati prima della data in cui il codice acquista efficacia, ovvero, in caso di mancanza di pubblicazione di bandi o avvisi, gli avvisi a presentare le offerte siano stati inviati prima della suddetta data".

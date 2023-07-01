@@ -1,27 +1,11 @@
 Allegato XX
 
-Informazioni che devono figurare negli avvisi sui risultati dei concorsi di progettazione di cui agli articoli 141 e 152
+((PROVVEDIMENTO ABROGATO DAL D.LGS. 31 MARZO 2023, N. 36))
 
-(Allegato XX dir. 25)
+((48))
 
-1. Nome, numero di identificazione, ove previsto, indirizzo comprensivo di codice NUTS, telefono, fax, posta elettronica e indirizzo Internet dell'ente aggiudicatore e, se diverso, del servizio al quale rivolgersi per informazioni complementari.
+-----------
 
-2. Principale attivita' esercitata.
+AGGIORNAMENTO (48)
 
-3. Descrizione del progetto (codici CPV).
-
-4. Numero totale dei partecipanti.
-
-5. Numero dei partecipanti esteri.
-
-6. Vincitore/i del concorso.
-
-7. Eventualmente, premio o premi.
-
-8. Altre informazioni.
-
-9. Riferimento all'avviso di concorso.
-
-10. Denominazione ed indirizzo dell'organo competente per le procedure di ricorso e, se del caso, di mediazione. Precisazioni quanto al termine per l'introduzione di ricorsi o, se necessario, denominazione, indirizzo, numero di telefono, di fax e indirizzo elettronico del servizio presso il quale l'informazione in questione puo' essere richiesta.
-
-11. Data d'invio del presente avviso.
+Il D.Lgs. 31 marzo 2023, n. 36 ha disposto (con l'art. 226, comma 2) che "A decorrere dalla data in cui il codice acquista efficacia ai sensi dell'articolo 229, comma 2, le disposizioni di cui al decreto legislativo n. 50 del 2016 continuano ad applicarsi esclusivamente ai procedimenti in corso. A tal fine, per procedimenti in corso si intendono: a) le procedure e i contratti per i quali i bandi o avvisi con cui si indice la procedura di scelta del contraente siano stati pubblicati prima della data in cui il codice acquista efficacia; b) in caso di contratti senza pubblicazione di bandi o avvisi, le procedure e i contratti in relazione ai quali, alla data in cui il codice acquista efficacia, siano stati gia' inviati gli avvisi a presentare le offerte; c) per le opere di urbanizzazione a scomputo del contributo di costruzione, oggetto di convenzioni urbanistiche o atti assimilati comunque denominati, i procedimenti in cui le predette convenzioni o atti siano stati stipulati prima della data in cui il codice acquista efficacia; d) per le procedure di accordo bonario di cui agli articoli 210 e 211, di transazione e di arbitrato, le procedure relative a controversie aventi a oggetto contratti pubblici, per i quali i bandi o gli avvisi siano stati pubblicati prima della data in cui il codice acquista efficacia, ovvero, in caso di mancanza di pubblicazione di bandi o avvisi, gli avvisi a presentare le offerte siano stati inviati prima della suddetta data".

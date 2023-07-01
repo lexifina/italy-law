@@ -1,19 +1,11 @@
 Allegato XII
 
-Informazioni che devono figurare nei documenti di gara in relazione alle aste elettroniche relative agli appalti nei settori ordinari e speciali
+((PROVVEDIMENTO ABROGATO DAL D.LGS. 31 MARZO 2023, N. 36))
 
-(Allegato VI dir. 24; Allegato VII dir. 25)
+((48))
 
-Nel caso in cui le stazioni appaltanti abbiano deciso di organizzare un'asta elettronica, i documenti di gara contengono almeno i seguenti elementi:
+-----------
 
-a) gli elementi i cui valori saranno oggetto dell'asta elettronica, purche' tali elementi siano quantificabili in modo da essere espressi in cifre o in percentuali;
+AGGIORNAMENTO (48)
 
-b) i limiti eventuali dei valori che potranno essere presentati, quali risultano dal capitolato d'oneri relativo all'oggetto dell'appalto;
-
-c) le informazioni che saranno messe a disposizione degli offerenti nel corso dell'asta elettronica e, se del caso, il momento in cui saranno messe a loro disposizione;
-
-d) le informazioni pertinenti sullo svolgimento dell'asta elettronica;
-
-e) le condizioni alle quali gli offerenti potranno rilanciare, in particolare gli scarti minimi eventualmente richiesti per il rilancio;
-
-f) le informazioni pertinenti sul dispositivo elettronico utilizzato e sulle modalita' e specifiche tecniche di collegamento.
+Il D.Lgs. 31 marzo 2023, n. 36 ha disposto (con l'art. 226, comma 2) che "A decorrere dalla data in cui il codice acquista efficacia ai sensi dell'articolo 229, comma 2, le disposizioni di cui al decreto legislativo n. 50 del 2016 continuano ad applicarsi esclusivamente ai procedimenti in corso. A tal fine, per procedimenti in corso si intendono: a) le procedure e i contratti per i quali i bandi o avvisi con cui si indice la procedura di scelta del contraente siano stati pubblicati prima della data in cui il codice acquista efficacia; b) in caso di contratti senza pubblicazione di bandi o avvisi, le procedure e i contratti in relazione ai quali, alla data in cui il codice acquista efficacia, siano stati gia' inviati gli avvisi a presentare le offerte; c) per le opere di urbanizzazione a scomputo del contributo di costruzione, oggetto di convenzioni urbanistiche o atti assimilati comunque denominati, i procedimenti in cui le predette convenzioni o atti siano stati stipulati prima della data in cui il codice acquista efficacia; d) per le procedure di accordo bonario di cui agli articoli 210 e 211, di transazione e di arbitrato, le procedure relative a controversie aventi a oggetto contratti pubblici, per i quali i bandi o gli avvisi siano stati pubblicati prima della data in cui il codice acquista efficacia, ovvero, in caso di mancanza di pubblicazione di bandi o avvisi, gli avvisi a presentare le offerte siano stati inviati prima della suddetta data".
