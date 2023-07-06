@@ -1,6 +1,8 @@
 Allegato I.10
 
-Attivita' tecniche a carico degli stanziamenti previsti per le singole procedure
+Attivita' tecniche a carico degli stanziamenti previsti
+
+per le singole procedure
 
 (Articolo 45, comma 1)
 
