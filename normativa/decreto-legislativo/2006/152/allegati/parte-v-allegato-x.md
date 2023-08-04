@@ -198,15 +198,13 @@ In tutti i casi e' possibile effettuare un prelievo istantaneo presso diversi pu
 
 2-bis.7. Con apposita ordinanza l'autorita' marittima e, ove istituita, l'autorita' portuale, prescrive nell'ambito territoriale di competenza:
 
-l'obbligo, per i fornitori di combustibili per uso marittimo, di comunicare a tale autorita', entro il mese di febbraio di ciascun anno, le notifiche e le lettere di protesta ricevute nell'anno precedente riguardo al tenore di zolfo dei combustibili consegnati; l'obbligo, per il comandante o l'armatore delle navi battenti bandiera italiana che utilizzano metodi alternativi di riduzione delle emissioni e che effettuano il primo scalo in territorio italiano durante l'anno civile, di trasmettere a tale autorita', entro le 24 ore successive all'accosto ed in ogni caso prima della partenza, qualora la sosta sia di durata inferiore, una descrizione del metodo utilizzato; in caso di utilizzo di metodi di riduzione delle emissioni di cui all'art. 295, comma 20, deve essere inclusa la descrizione del rispetto dei requisiti di cui alle lettere a) e b) di tale comma.
+l'obbligo, per i fornitori di combustibili per uso marittimo, di comunicare a tale autorita', entro il mese di febbraio di ciascun anno, le notifiche e le lettere di protesta ricevute nell'anno precedente riguardo al tenore di zolfo dei combustibili consegnati; l'obbligo, per il comandante o l'armatore delle navi ((...)) che utilizzano metodi alternativi di riduzione delle emissioni e che effettuano il primo scalo in territorio italiano durante l'anno civile, di trasmettere a tale autorita', entro le 24 ore successive all'accosto ed in ogni caso prima della partenza, qualora la sosta sia di durata inferiore, una descrizione del metodo utilizzato; in caso di utilizzo di metodi di riduzione delle emissioni di cui all'art. 295, comma 20, deve essere inclusa la descrizione del rispetto dei requisiti di cui alle lettere a) e b) di tale comma.
 
 3. Trasmissione di dati.
 
-3.1. Al fine di consentire l'elaborazione della relazione di cui all'articolo 298, comma 3, i soggetti competenti l'accertamento delle infrazioni ai sensi dell'articolo 296, comma 2 e comma 9, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 marzo di ogni anno, utilizzando il formato indicato nella tabella I, i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente sui combustibili di cui all'art. 292, comma 2, lettere a) e b). Per i combustibili per uso marittimo devono essere trasmessi i dati e le informazioni indicati nell'elenco previsto dal punto 3.6.
+3.1. Al fine di consentire l'elaborazione della relazione di cui all'articolo 298, comma 3, i soggetti competenti l'accertamento delle infrazioni ai sensi dell'articolo 296, comma 2 e comma 9, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 marzo di ogni anno, utilizzando il formato indicato nella tabella I, i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente sui combustibili di cui all'art. 292, comma 2, lettere a) e b) (( e, limitatamente a quelli prodotti o importati e destinati alla commercializzazione sul mercato nazionale, sui combustibili di cui all'art. 292, comma 2, lettera d) )). ((PERIODO SOPPRESSO DAL DECRETO 24 APRILE 2023)). In occasione di ciascun controllo, devono essere registrati gli elementi necessari a fornire i dati e le informazioni previsti. Entro la stessa data i laboratori chimici delle dogane o, ove istituiti, gli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente, ai sensi della vigente normativa, sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d), prodotti o importati e destinati alla commercializzazione sul mercato nazionale. Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenza adeguata e secondo modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato ((...)). (79)
 
-In occasione di ciascun controllo, devono essere registrati gli elementi necessari a fornire i dati e le informazioni previsti. Entro la stessa data i laboratori chimici delle dogane o, ove istituiti, gli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente, ai sensi della vigente normativa, sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d), prodotti o importati e destinati alla commercializzazione sul mercato nazionale.
-
-Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenza adeguata e secondo modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato e, nel caso di combustibili per uso marittimo, la rappresentativita' dei campioni stessi rispetto al complesso dei combustibili utilizzati nelle zone di mare e nei porti in cui si applica il limite. (79)
+((3.1-bis. I soggetti competenti all'accertamento delle infrazioni ai sensi dell'art. 296, comma 9, provvedono a inserire nel Sistema di informazione dell'Unione europea, operante come piattaforma per la registrazione e lo scambio delle informazioni sui controlli di conformita', denominato Thetis EU, i dati inerenti ai rilevamenti del tenore di zolfo negli accertamenti sui combustibili ad uso marittimo utilizzati. I dati sono inseriti in modo tempestivo rispetto alla data dell'accertamento. Il Ministero dell'ambiente e della sicurezza energetica assicura le funzioni di soggetto amministratore per l'Italia del Sistema Thetis EU. Il soggetto amministratore puo' altresi' formulare indirizzi operativi per i soggetti tenuti all'inserimento dei dati, al fine di assicurare l'omogeneita' dei riscontri e segnalare le eventuali criticita'. Il Ministero puo' avvalersi dell'ISPRA ai fini della formulazione di tali indirizzi ed in relazione alla gestione del sistema Thetis EU. Gli esiti inseriti si riferiscono ad accertamenti effettuati con una frequenza adeguata e con modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato e rispetto al complesso dei combustibili utilizzati nelle zone di mare e nei porti in cui si applica il limite.))
 
 3.2. Entro il 31 marzo di ogni anno, i gestori dei depositi fiscali che importano i combustibili di cui al punto 3.1 da Paesi terzi o che li ricevono da Paesi membri dell'Unione europea e i gestori degli impianti di produzione dei medesimi combustibili inviano all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nelle tabelle II e III, i dati concernenti i quantitativi di tali combustibili prodotti o importati nel corso dell'anno precedente, con esclusione di quelli destinati all'esportazione. Entro il 31 marzo di ogni anno, i gestori dei grandi impianti di combustione che importano olio combustibile pesante da Paesi terzi o che lo ricevono da Paesi membri dell'Unione europea inviano all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nella tabella IV, i dati concernenti i quantitativi di olio combustibile pesante importati nell'anno precedente. (79)
 
@@ -214,209 +212,9 @@ Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenz
 
 3.4. I dati previsti ai punti 3.1 e 3.2 sono trasmessi all'ISPRA su supporto digitale, unitamente alla lettera di accompagnamento e, per posta elettronica all'indirizzo dati.combustibili@isprambiente.it e al Ministero dell'ambiente e della tutela del territorio e del mare, per posta elettronica all'indirizzo dati.combustibili@minambiente.it (79)
 
-3.5. La relazione elaborata dall'ISPRA sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato. Per i combustibili per uso marittimo la relazione deve riportare tutti i dati e le informazioni indicati nell'elenco previsto al punto 3.6. (79)
+3.5. La relazione elaborata dall'ISPRA sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato. ((PERIODO SOPPRESSO DAL DECRETO 24 APRILE 2023)). (79)
 
-3.6. Per la trasmissione dei dati previsti al punto 3.1, in relazione ai combustibili per uso marittimo, e' utilizzato il seguente elenco:
-
-Elenco per la trasmissione dei dati relativi ai combustibili marittimi
-
-Parte di provvedimento in formato grafico
-
-Tabella I*
-
-=====================================================================
-
-| | | | Tenore | |
-
-| | | |massimo | |
-
-| | | Metodo |di zolfo| |
-
-| | |utilizzato per|previsto| |
-
-| |Tenore di| la | dalla | |
-
-| | zolfo |determinazione| legge |Modalita' di|
-
-| |accertato|del tenore di | (1) (% |accertamento|
-
-| Combustibile | (%m/m) | zolfo | m/m) | |
-
-+====================+=========+==============+========+============+
-
-|Olio combustibile | | | | |
-
-|pesante | | | | |
-
-+--------------------+---------+--------------+--------+------------+
-
-|Gasolio | | | | |
-
-+--------------------+---------+--------------+--------+------------+
-
-| | |
-
-| | RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017 |
-
-|Com- | |
-
-|bu- |--------------+---------+--------------+--------+------------|
-
-|sti- | |
-
-|bili | RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017 |
-
-| | |
-
-|per |--------------+---------+--------------+--------+------------|
-
-| | |
-
-|uso | |
-
-| | RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017 |
-
-|ma- | |
-
-|rit- |--------------+---------+--------------+--------+------------|
-
-|timo | |
-
-| | RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017 |
-
-| | |
-
-| |--------------+---------+--------------+--------+------------|
-
-| | RIGA SOPPRESSA DAL DECRETO 22 MARZO 2017 |
-
-+--------------------+---------+--------------+--------+------------+
-
-(1) L'indicazione del tenore massimo deve essere accompagnata da quella della disposizione che lo prevede.
-
-(2) NOTA SOPPRESSA DAL DECRETO 22 MARZO 2017.
-
-(3) NOTA SOPPRESSA DAL DECRETO 22 MARZO 2017.
-
-(4) NOTA SOPPRESSA DAL DECRETO 22 MARZO 2017.
-
-* Ciascuna riga si riferisce ad un singolo accertamento
-
-Tabella II
-
-+-------------------------------------------------------------------+
-
-|Dati identificativi |
-
-|dell'impianto: |
-
-+-------------------------------------------------------------------+
-
-| | |Tenore massimo |
-
-| | | di zolfo |
-
-| | Quantitativi totali |previsto dalla |
-
-|Combustibili | (kt/anno) (2) | legge (%m/m) |
-
-+---------------------------+-----------------------+---------------+
-
-|Gasolio (come tale o in | | 0,20 |
-
-|emulsione) (1) |-----------------------+---------------+
-
-| | | 0,10 |
-
-+---------------------------+-----------------------+---------------+
-
-| | | 0,3 |
-
-| |-----------------------+---------------+
-
-|Olio combustibile pesante | | 1 |
-
-|(come tale o in emulsione) |-----------------------+---------------+
-
-|(1) | | 3 |
-
-| |-----------------------+---------------+
-
-| | | 4 |
-
-+---------------------------+-----------------------+---------------+
-
-(1) Per le emulsioni e' escluso il quantitativo di acqua.
-
-(2) Nei quantitativi totali sono inclusi i quantitativi di combustibile, prodotti o importati, ed utilizzati all'interno dell'impianto (consumi interni).
-
-40
-
-Tabella III
-
-Combustibili per uso marittimo
-
-Quantitativi totali (kt/anno)
-
-Tenore massimo di zolfo previsto dalla legge (% m/m)
-
-Gasolio marino qualita' DMA, DMX, DMZ (1)
-
-0,10 Altro
-
-Olio diesel marino qualita' DMB (1)
-
-0,10 1,50 Altro
-
-Altri combustibili per uso marittimo (2)
-
-3,50 0,10 1,50
-
-(1) la distinzione del dato in funzione di ciascuna qualita' di combustibile e' richiesta ove tale informazione sia disponibile. (2) Combustibili per uso marittimo diversi da gasolio marino e olio diesel marino.
-
-Tabella IV
-
-+-------------------------------------------------------------------+
-
-|Dati identificativi |
-
-|dell'impianto: |
-
-+-------------------------------------------------------------------+
-
-| | |Tenore massimo |
-
-| | | di zolfo |
-
-| | Quantitativi totali |previsto dalla |
-
-|Combustibili | (kt/anno) | legge (%m/m) |
-
-+---------------------------+-----------------------+---------------+
-
-| | | 0,3 |
-
-| |-----------------------+---------------|
-
-|Olio combustibile pesante | | |
-
-|(come tale o in emulsione) | | |
-
-|(1) | | 1 |
-
-| |-----------------------+---------------|
-
-| | | 3 |
-
-| |-----------------------+---------------|
-
-| | | 4 |
-
-+---------------------------+-----------------------+---------------+
-
-(1) Per le emulsioni e' escluso il quantitativo di acqua.
-
-(40)
+3.6. ((PUNTO SOPPRESSO DAL DECRETO 24 APRILE 2023)).
 
 Sezione 4
 
@@ -1342,7 +1140,7 @@ h-bis) Farina di vinaccioli disoleata, avente le caratteristiche riportate nella
 
 +-------------------------------------------------------------------+
 
-((h-ter) residui di legno derivanti da lavorazioni di tavole di legno incollato, pannelli di tavole incollate a strati incrociati, legno per falegnameria come definito dalla norma UNI EN 942, nel caso in cui siano rispettate tutte le seguenti condizioni:
+h-ter) residui di legno derivanti da lavorazioni di tavole di legno incollato, pannelli di tavole incollate a strati incrociati, legno per falegnameria come definito dalla norma UNI EN 942, nel caso in cui siano rispettate tutte le seguenti condizioni:
 
 1) il legno vergine e i residui di legno non hanno subito, oltre all'incollatura, trattamenti diversi da quelli meccanici, lavaggio con acqua ed essiccazione;
 
@@ -1350,67 +1148,91 @@ h-bis) Farina di vinaccioli disoleata, avente le caratteristiche riportate nella
 
 3) i residui, a seguito del trattamento, sono conformi alle caratteristiche indicate nella seguente tabella:
 
-=====================================================================
+Proprieta
 
-| | | Valori |
+Unita' di misura
 
-| Proprieta | Unita' di misura | limite |
+Valori limite
 
-+====================+================================+=============+
+Umidita'
 
-|Umidita' | (% m/m) | ≤ 15 |
+(% m/m)
 
-+--------------------+--------------------------------+-------------+
+≤ 15
 
-|Additivi (collanti) | (% m/m) | ≤ 2 |
+Additivi (collanti)
 
-+--------------------+--------------------------------+-------------+
+(% m/m)
 
-|Azoto | (% m/m) | ≤ 1 |
+≤ 2
 
-+--------------------+--------------------------------+-------------+
+Azoto
 
-|Zolfo | (% m/m) | ≤ 0,05 |
+(% m/m)
 
-+--------------------+--------------------------------+-------------+
+≤ 1
 
-|Cloro | (% m/m) | ≤ 0,03 |
+Zolfo
 
-+--------------------+--------------------------------+-------------+
+(% m/m)
 
-|Arsenico | (mg/kg) | ≤ 1 |
+≤ 0,05
 
-+--------------------+--------------------------------+-------------+
+Cloro
 
-|Cadmio | (mg/kg) | ≤ 0,5 |
+(% m/m)
 
-+--------------------+--------------------------------+-------------+
+≤ 0,03
 
-|Cromo | (mg/kg) | ≤ 10 |
+Arsenico
 
-+--------------------+--------------------------------+-------------+
+(mg/kg)
 
-|Rame | (mg/kg) | ≤ 10 |
+≤ 1
 
-+--------------------+--------------------------------+-------------+
+Cadmio
 
-|Piombo | (mg/kg) | ≤ 10 |
+(mg/kg)
 
-+--------------------+--------------------------------+-------------+
+≤ 0,5
 
-|Mercurio | (mg/kg) | ≤ 0,1 |
+Cromo
 
-+--------------------+--------------------------------+-------------+
+(mg/kg)
 
-|Nichel | (mg/kg) | ≤ 10 |
+≤ 10
 
-+--------------------+--------------------------------+-------------+
+Rame
 
-|Zinco | (mg/kg) | ≤ 100 |
+(mg/kg)
 
-+--------------------+--------------------------------+-------------+
+≤ 10
 
-4) la combustione e' effettuata nel rispetto delle condizioni previste dal paragrafo 4.))
+Piombo
+
+(mg/kg)
+
+≤ 10
+
+Mercurio
+
+(mg/kg)
+
+≤ 0,1
+
+Nichel
+
+(mg/kg)
+
+≤ 10
+
+Zinco
+
+(mg/kg)
+
+≤ 100
+
+4) la combustione e' effettuata nel rispetto delle condizioni previste dal paragrafo 4.
 
 1-bis. Salvo il caso in cui i materiali elencati nel paragrafo 1 derivino da processi direttamente destinati alla loro produzione o ricadano nelle esclusioni dal campo di applicazione della parte quarta del presente decreto, la possibilita' di utilizzare tali biomasse secondo le disposizioni della presente parte quinta e' subordinata alla sussistenza dei requisiti previsti per i sottoprodotti dalla precedente parte quarta.
 
@@ -1448,7 +1270,7 @@ Un esemplare dei documenti di accompagnamento, contenente le informazioni prescr
 
 3.3. In caso di prodotto imballato, l'imballaggio deve essere chiuso con un dispositivo o con un sistema tale che, all'atto dell'apertura, il dispositivo o il sigillo di chiusura o l'imballaggio stesso risultino irreparabilmente danneggiati.
 
-((3-bis. Condizioni di utilizzo delle biomasse di cui al paragrafo 1, lettera h-ter).
+3-bis. Condizioni di utilizzo delle biomasse di cui al paragrafo 1, lettera h-ter).
 
 3-bis.1. L'utilizzo come combustibile e' ammesso esclusivamente nello stabilimento in cui i residui di legno sono stati prodotti.
 
@@ -1458,7 +1280,7 @@ Un esemplare dei documenti di accompagnamento, contenente le informazioni prescr
 
 3-bis.4. La tecnologia di combustione deve prevedere la regolazione automatica dell'alimentazione del combustibile e del ventilatore per il tiraggio forzato dell'aria secondaria.
 
-3-bis.5. Restano ferme, per quanto non previsto dal presente paragrafo, le prescrizioni del paragrafo 2.2.))
+3-bis.5. Restano ferme, per quanto non previsto dal presente paragrafo, le prescrizioni del paragrafo 2.2.
 
 Sezione 5
 
