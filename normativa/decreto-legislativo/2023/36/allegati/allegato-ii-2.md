@@ -1,8 +1,6 @@
 Allegato II.2
 
-Metodi di calcolo della soglia di anomalia
-
-per l'esclusione automatica delle offerte
+Metodi di calcolo della soglia di anomalia per l'esclusione automatica delle offerte
 
 (Articolo 54, comma 2)
 
@@ -62,7 +60,9 @@ Descrizione del metodo del "secondo prezzo": una volta pervenute le offerte, esp
 
 pari a s1 e lo sconto di aggiudicazione del contratto e' pari a s2 .
 
-Nel caso di un pareggio tra due (o piu') sconti piu' alti (ovvero se s1 = s2 ), allora l'impresa vincitrice e' sorteggiata tra tutte quelle che abbiano offerto lo sconto piu' alto e lo sconto di aggiudicazione e' pari allo sconto offerto da questa stessa impresa.
+Nel caso di un pareggio tra due (o piu') sconti piu' alti (ovvero se s1 = s2 ), allora l'impresa vincitrice e' sorteggiata tra tutte
+
+quelle che abbiano offerto lo sconto piu' alto e lo sconto di aggiudicazione e' pari allo sconto offerto da questa stessa impresa.
 
 METODO C
 
