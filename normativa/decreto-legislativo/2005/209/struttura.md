@@ -170,6 +170,8 @@
 
 - Capo VI Effetti delle misure di risanamento e di liquidazione dell'impresa di assicurazione adottate da altri Stati membri (Art. 267.)
 
+- ((Capo VIbis Fondo fi garanzia assicurativo dei rami vita)) (Art. 274-bis.)
+
 - Capo VII Disposizioni sul risanamento e sulla liquidazione nel gruppo assicurativo (Art. 275.)
 
 - Titolo XVII SISTEMI DI INDENNIZZO Capo I Disposizioni generali sul sistema di indennizzo dei danni derivanti dalla circolazione dei veicoli a motore e dei natanti (Art. 283.)
