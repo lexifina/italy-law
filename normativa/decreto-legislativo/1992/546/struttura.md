@@ -2,6 +2,8 @@
 
 - Capo II DELLE PARTI E DELLA LORO RAPPRESENTANZA E ASSISTENZA IN GIUDIZIO (Art. 10.)
 
+- ((Capo III)) ((FORMA DEGLI ATTI)) (Art. 17-ter.)
+
 - TITOLO II IL PROCESSO Capo I IL PROCEDIMENTO DINANZI ALLA ((CORTE DI GIUSTIZIA TRIBUTARIA DI PRIMO GRADO)) Sezione I Introduzione del giudizio (Art. 18.)
 
 - Sezione II L'esame preliminare del ricorso (Art. 27.)
