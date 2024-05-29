@@ -28,7 +28,7 @@ d) relativi alla realizzazione di autorimesse o posti auto pertinenziali anche a
 
 e)
 
-finalizzati alla eliminazione delle barriere architettoniche, aventi ad oggetto ascensori e montacarichi, alla realizzazione di ogni strumento che, attraverso la comunicazione, la robotica e ogni altro mezzo di tecnologia piu' avanzata, sia adatto a favorire la mobilita' interna ed esterna all'abitazione per le persone portatrici di handicap in situazione di gravita', ai sensi dell'articolo 3, comma 3, della legge 5 febbraio 1992, n. 104; ((209))
+finalizzati alla eliminazione delle barriere architettoniche, aventi ad oggetto ascensori e montacarichi, alla realizzazione di ogni strumento che, attraverso la comunicazione, la robotica e ogni altro mezzo di tecnologia piu' avanzata, sia adatto a favorire la mobilita' interna ed esterna all'abitazione per le persone portatrici di handicap in situazione di gravita', ai sensi dell'articolo 3, comma 3, della legge 5 febbraio 1992, n. 104; (209)
 
 f)
 
@@ -61,6 +61,8 @@ La detrazione di cui al comma 1 spetta anche nel caso di interventi di restauro 
 3-bis.
 
 La detrazione di cui al comma 1 spetta, nella misura del 50 per cento, anche per interventi di sostituzione del gruppo elettrogeno di emergenza esistente con generatori di emergenza a gas di ultima generazione.
+
+((3-ter. Per le spese agevolate ai sensi del presente articolo sostenute dal 1° gennaio 2028 al 31 dicembre 2033, escluse quelle di cui al comma 3-bis, l'aliquota di detrazione e' ridotta al 30 per cento))
 
 4.
 
