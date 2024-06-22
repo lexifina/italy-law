@@ -198,13 +198,13 @@ In tutti i casi e' possibile effettuare un prelievo istantaneo presso diversi pu
 
 2-bis.7. Con apposita ordinanza l'autorita' marittima e, ove istituita, l'autorita' portuale, prescrive nell'ambito territoriale di competenza:
 
-l'obbligo, per i fornitori di combustibili per uso marittimo, di comunicare a tale autorita', entro il mese di febbraio di ciascun anno, le notifiche e le lettere di protesta ricevute nell'anno precedente riguardo al tenore di zolfo dei combustibili consegnati; l'obbligo, per il comandante o l'armatore delle navi ((...)) che utilizzano metodi alternativi di riduzione delle emissioni e che effettuano il primo scalo in territorio italiano durante l'anno civile, di trasmettere a tale autorita', entro le 24 ore successive all'accosto ed in ogni caso prima della partenza, qualora la sosta sia di durata inferiore, una descrizione del metodo utilizzato; in caso di utilizzo di metodi di riduzione delle emissioni di cui all'art. 295, comma 20, deve essere inclusa la descrizione del rispetto dei requisiti di cui alle lettere a) e b) di tale comma.
+l'obbligo, per i fornitori di combustibili per uso marittimo, di comunicare a tale autorita', entro il mese di febbraio di ciascun anno, le notifiche e le lettere di protesta ricevute nell'anno precedente riguardo al tenore di zolfo dei combustibili consegnati; l'obbligo, per il comandante o l'armatore delle navi che utilizzano metodi alternativi di riduzione delle emissioni e che effettuano il primo scalo in territorio italiano durante l'anno civile, di trasmettere a tale autorita', entro le 24 ore successive all'accosto ed in ogni caso prima della partenza, qualora la sosta sia di durata inferiore, una descrizione del metodo utilizzato; in caso di utilizzo di metodi di riduzione delle emissioni di cui all'art. 295, comma 20, deve essere inclusa la descrizione del rispetto dei requisiti di cui alle lettere a) e b) di tale comma.
 
 3. Trasmissione di dati.
 
-3.1. Al fine di consentire l'elaborazione della relazione di cui all'articolo 298, comma 3, i soggetti competenti l'accertamento delle infrazioni ai sensi dell'articolo 296, comma 2 e comma 9, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 marzo di ogni anno, utilizzando il formato indicato nella tabella I, i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente sui combustibili di cui all'art. 292, comma 2, lettere a) e b) (( e, limitatamente a quelli prodotti o importati e destinati alla commercializzazione sul mercato nazionale, sui combustibili di cui all'art. 292, comma 2, lettera d) )). ((PERIODO SOPPRESSO DAL DECRETO 24 APRILE 2023)). In occasione di ciascun controllo, devono essere registrati gli elementi necessari a fornire i dati e le informazioni previsti. Entro la stessa data i laboratori chimici delle dogane o, ove istituiti, gli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente, ai sensi della vigente normativa, sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d), prodotti o importati e destinati alla commercializzazione sul mercato nazionale. Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenza adeguata e secondo modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato ((...)). (79)
+3.1. Al fine di consentire l'elaborazione della relazione di cui all'articolo 298, comma 3, i soggetti competenti l'accertamento delle infrazioni ai sensi dell'articolo 296, comma 2 e comma 9, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare entro il 31 marzo di ogni anno, utilizzando il formato indicato nella tabella I, i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente sui combustibili di cui all'art. 292, comma 2, lettere a) e b) e, limitatamente a quelli prodotti o importati e destinati alla commercializzazione sul mercato nazionale, sui combustibili di cui all'art. 292, comma 2, lettera d). PERIODO SOPPRESSO DAL DECRETO 24 APRILE 2023. In occasione di ciascun controllo, devono essere registrati gli elementi necessari a fornire i dati e le informazioni previsti. Entro la stessa data i laboratori chimici delle dogane o, ove istituiti, gli uffici delle dogane nel cui ambito operano i laboratori chimici delle dogane, trasmettono all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare i dati inerenti ai rilevamenti di tenore di zolfo effettuati nel corso degli accertamenti dell'anno civile precedente, ai sensi della vigente normativa, sui combustibili di cui all'articolo 292, comma 2, lettere a), b) e d), prodotti o importati e destinati alla commercializzazione sul mercato nazionale. Gli esiti trasmessi devono riferirsi ad accertamenti effettuati con una frequenza adeguata e secondo modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato. (79)
 
-((3.1-bis. I soggetti competenti all'accertamento delle infrazioni ai sensi dell'art. 296, comma 9, provvedono a inserire nel Sistema di informazione dell'Unione europea, operante come piattaforma per la registrazione e lo scambio delle informazioni sui controlli di conformita', denominato Thetis EU, i dati inerenti ai rilevamenti del tenore di zolfo negli accertamenti sui combustibili ad uso marittimo utilizzati. I dati sono inseriti in modo tempestivo rispetto alla data dell'accertamento. Il Ministero dell'ambiente e della sicurezza energetica assicura le funzioni di soggetto amministratore per l'Italia del Sistema Thetis EU. Il soggetto amministratore puo' altresi' formulare indirizzi operativi per i soggetti tenuti all'inserimento dei dati, al fine di assicurare l'omogeneita' dei riscontri e segnalare le eventuali criticita'. Il Ministero puo' avvalersi dell'ISPRA ai fini della formulazione di tali indirizzi ed in relazione alla gestione del sistema Thetis EU. Gli esiti inseriti si riferiscono ad accertamenti effettuati con una frequenza adeguata e con modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato e rispetto al complesso dei combustibili utilizzati nelle zone di mare e nei porti in cui si applica il limite.))
+3.1-bis. I soggetti competenti all'accertamento delle infrazioni ai sensi dell'art. 296, comma 9, provvedono a inserire nel Sistema di informazione dell'Unione europea, operante come piattaforma per la registrazione e lo scambio delle informazioni sui controlli di conformita', denominato Thetis EU, i dati inerenti ai rilevamenti del tenore di zolfo negli accertamenti sui combustibili ad uso marittimo utilizzati. I dati sono inseriti in modo tempestivo rispetto alla data dell'accertamento. Il Ministero dell'ambiente e della sicurezza energetica assicura le funzioni di soggetto amministratore per l'Italia del Sistema Thetis EU. Il soggetto amministratore puo' altresi' formulare indirizzi operativi per i soggetti tenuti all'inserimento dei dati, al fine di assicurare l'omogeneita' dei riscontri e segnalare le eventuali criticita'. Il Ministero puo' avvalersi dell'ISPRA ai fini della formulazione di tali indirizzi ed in relazione alla gestione del sistema Thetis EU. Gli esiti inseriti si riferiscono ad accertamenti effettuati con una frequenza adeguata e con modalita' che assicurino la rappresentativita' dei campioni rispetto al combustibile controllato e rispetto al complesso dei combustibili utilizzati nelle zone di mare e nei porti in cui si applica il limite.
 
 3.2. Entro il 31 marzo di ogni anno, i gestori dei depositi fiscali che importano i combustibili di cui al punto 3.1 da Paesi terzi o che li ricevono da Paesi membri dell'Unione europea e i gestori degli impianti di produzione dei medesimi combustibili inviano all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nelle tabelle II e III, i dati concernenti i quantitativi di tali combustibili prodotti o importati nel corso dell'anno precedente, con esclusione di quelli destinati all'esportazione. Entro il 31 marzo di ogni anno, i gestori dei grandi impianti di combustione che importano olio combustibile pesante da Paesi terzi o che lo ricevono da Paesi membri dell'Unione europea inviano all'ISPRA e al Ministero dell'ambiente e della tutela del territorio e del mare, tramite le rispettive associazioni di categoria, utilizzando il formato indicato nella tabella IV, i dati concernenti i quantitativi di olio combustibile pesante importati nell'anno precedente. (79)
 
@@ -212,9 +212,9 @@ l'obbligo, per i fornitori di combustibili per uso marittimo, di comunicare a ta
 
 3.4. I dati previsti ai punti 3.1 e 3.2 sono trasmessi all'ISPRA su supporto digitale, unitamente alla lettera di accompagnamento e, per posta elettronica all'indirizzo dati.combustibili@isprambiente.it e al Ministero dell'ambiente e della tutela del territorio e del mare, per posta elettronica all'indirizzo dati.combustibili@minambiente.it (79)
 
-3.5. La relazione elaborata dall'ISPRA sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato. ((PERIODO SOPPRESSO DAL DECRETO 24 APRILE 2023)). (79)
+3.5. La relazione elaborata dall'ISPRA sulla base dei dati e delle informazioni di cui ai punti 3.1 e 3.2 deve indicare, per ciascun combustibile, il numero totale di accertamenti effettuati, il tenore medio di zolfo relativo a tali accertamenti ed il quantitativo complessivamente prodotto e importato. PERIODO SOPPRESSO DAL DECRETO 24 APRILE 2023. (79)
 
-3.6. ((PUNTO SOPPRESSO DAL DECRETO 24 APRILE 2023)).
+3.6. PUNTO SOPPRESSO DAL DECRETO 24 APRILE 2023.
 
 Sezione 4
 
@@ -1032,13 +1032,13 @@ Min. 120
 
 ISO 15267
 
-Stabilita' all'ossidazione 110°C
+((+--------------------------+----------------+-----------+-----------+
 
-(h)
+| Stabilita' | | | |
 
-Min. 4
+|all'ossidazione 110 °C | (h) | Min. 2 | ISO 6886 |
 
-ISO 6886
++--------------------------+----------------+-----------+-----------+))
 
 Residuo carbonioso
 
@@ -1234,6 +1234,82 @@ Zinco
 
 4) la combustione e' effettuata nel rispetto delle condizioni previste dal paragrafo 4.
 
+((h-quater) prodotti greggi o raffinati costituiti prevalentemente da gliceridi di origine vegetale, aventi le caratteristiche previste dalla seguente tabella, ottenuti attraverso processi di estrazione con n-esano, eventuali trattamenti di raffinazione ed eventuali trattamenti meccanici, lavaggio con acqua o essiccazione:
+
+=====================================================================
+
+| | Unita' di | Valori | |
+
+| Proprieta' | misura | limite |Metodo di prova |
+
++=======================+==============+===========+================+
+
+|Densita' a 15 °C | (kg/m³) | 850-970 | ISO 6883 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Densita' a 60 °C | (kg/m³) | 820-940 |UNI EN ISO 3675 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Viscosita' a 50 °C | (cST) | Max. 100 |UNI EN ISO 3104 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Contenuto di acqua | (%m/m) | Max. 1 |UNI EN ISO 12937|
+
++-----------------------+--------------+-----------+----------------+
+
+|Ceneri | (%m/m) | Max. 0.05 | ISO 6884 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Sedimenti totali | (mg/kg) |Max. 1.500 | ISO 10307-1 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Potere Calorifico | | | |
+
+|Inferiore | (MJ/kg) | Min. 33 | ASTDM D 240 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Punto di | | | |
+
+|infiammabilita' | °C | Min. 120 | ISO 15267 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Stabilita' | | | |
+
+|all'ossidazione 110°C | (h) | Min. 2 | ISO 6886 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Residuo carbonioso | (%m/m) | Max. 1,5 |UNI EN ISO 10370|
+
++-----------------------+--------------+-----------+----------------+
+
+|Acidita' forte (SAN) | (mgKOH/g) | LR | ASTDM-D-664 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Zolfo | mg/kg | Max. 200 |UNI EN ISO 20884|
+
++-----------------------+--------------+-----------+----------------+
+
+|Solventi organici | | | |
+
+|clorurati | mg/kg | LR | EN ISO 16035 |
+
++-----------------------+--------------+-----------+----------------+
+
+|Solventi idrocarburici | | | |
+
+|(Esano) | mg/kg | Max. 300 |UNI EN ISO 9832 |
+
++-----------------------+--------------+-----------+----------------+))
+
 1-bis. Salvo il caso in cui i materiali elencati nel paragrafo 1 derivino da processi direttamente destinati alla loro produzione o ricadano nelle esclusioni dal campo di applicazione della parte quarta del presente decreto, la possibilita' di utilizzare tali biomasse secondo le disposizioni della presente parte quinta e' subordinata alla sussistenza dei requisiti previsti per i sottoprodotti dalla precedente parte quarta.
 
 2. Condizioni di utilizzo
@@ -1256,9 +1332,9 @@ e) la misurazione e la registrazione in continuo, nell'effluente gassoso, delle 
 
 f) la misurazione con frequenza almeno annuale della concentrazione negli effluenti gassosi delle sostanze per cui sono fissati specifici valori limite di emissione, ove non sia prevista la misurazione in continuo.
 
-3. Norme per l'identificazione delle biomasse di cui al paragrafo 1, lettera f) e lettera h-bis)
+3. Norme per l'identificazione delle biomasse di cui al paragrafo 1, lettera f) ((, lettera h-bis) e lettera h-quater) ))
 
-3.1. La denominazione "sansa di oliva disolcata" o la denominazione "farina di vinaccioli disoleata", la denominazione e l'ubicazione dell'impianto di produzione, l'anno di produzione, nonche' il possesso delle caratteristiche di cui alla tabella riportata al paragrafo 1 devono figurare:
+3.1. La denominazione "sansa di oliva disolcata" o la denominazione "farina di vinaccioli disoleata" ((o la denominazione "oli e grassi vegetali")), la denominazione e l'ubicazione dell'impianto di produzione, l'anno di produzione, nonche' il possesso delle caratteristiche di cui alla tabella riportata al paragrafo 1 devono figurare:
 
 a) in caso di imballaggio, su apposite etichette o direttamente sugli imballaggi;
 
