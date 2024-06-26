@@ -4,17 +4,25 @@ Art. 57-bis.
 
 1.
 
-E' istituito, presso la Presidenza del Consiglio dei ministri, il Comitato interministeriale per la transizione ecologica (CITE) con il compito di assicurare il coordinamento delle politiche nazionali per la transizione ecologica e la relativa programmazione, ferme restando le competenze del Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile.
+E' istituito, presso la Presidenza del Consiglio dei ministri, il Comitato interministeriale per la transizione ecologica (CITE) con il compito di assicurare il coordinamento delle politiche nazionali per la transizione ecologica e la relativa programmazione ((e con compiti volti a rafforzare l'approvvigionamento di materie prime critiche e strategiche)), ferme restando le competenze del Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile.
 
 2.
 
 Il CITE e' presieduto dal Presidente del Consiglio dei ministri, che puo' delegare il Ministro dell'ambiente e della sicurezza energetica ovvero, qualora si tratti di materia concernente la politica industriale, il Ministro delle imprese e del made in Italy.
 
-Il Comitato e' composto dai Ministri dell'ambiente e della sicurezza energetica, delle imprese e del made in Italy, dell'economia e delle finanze, delle infrastrutture e dei trasporti, del lavoro e delle politiche sociali e dell'agricoltura, della sovranita' alimentare e delle foreste. ((Alle riunioni del Comitato)) partecipano, altresi', gli altri Ministri ((, o loro delegati,)) aventi competenza nelle materie oggetto dei provvedimenti e delle tematiche poste all'ordine del giorno.
+Il Comitato e' composto dai Ministri dell'ambiente e della sicurezza energetica, delle imprese e del made in Italy, dell'economia e delle finanze, delle infrastrutture e dei trasporti, del lavoro e delle politiche sociali e dell'agricoltura, della sovranita' alimentare e delle foreste. Alle riunioni del Comitato partecipano, altresi', gli altri Ministri, o loro delegati, aventi competenza nelle materie oggetto dei provvedimenti e delle tematiche poste all'ordine del giorno.
+
+((
+
+2-bis.
+
+Il CITE approva il Programma nazionale di esplorazione delle materie prime critiche e ha il compito di pronunciarsi sulla richiesta di valutazione, presentata dalla Commissione europea ai sensi del regolamento (UE) 1252/2024 del Parlamento europeo e del Consiglio, dell'11 aprile 2024, dello status di progetto strategico relativo alla estrazione, trasformazione o riciclo delle materie prime critiche strategiche da attuarsi sul territorio nazionale.
+
+))
 
 3.
 
-Il CITE approva il Piano per la transizione ecologica e per la sicurezza energetica, al fine di coordinare le politiche e le misure di incentivazione ((nazionali ed europee)) in materia di:
+Il CITE approva il Piano per la transizione ecologica e per la sicurezza energetica, al fine di coordinare le politiche e le misure di incentivazione nazionali ed europee in materia di:
 
 a)
 
@@ -94,7 +102,7 @@ Con decreto del Presidente del Consiglio dei ministri e' istituito un Comitato t
 
 8.
 
-Con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro dell'ambiente e della sicurezza energetica e del Ministro delle imprese e del made in Italy, e' adottato il regolamento interno del CITE, che ne disciplina il funzionamento. ((Le deliberazioni del CITE sono pubblicate nel sito internet istituzionale del Ministero dell'ambiente e della sicurezza energetica)).
+Con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro dell'ambiente e della sicurezza energetica e del Ministro delle imprese e del made in Italy, e' adottato il regolamento interno del CITE, che ne disciplina il funzionamento. Le deliberazioni del CITE sono pubblicate nel sito internet istituzionale del Ministero dell'ambiente e della sicurezza energetica.
 
 9.
 
@@ -104,7 +112,7 @@ La Presidenza del Consiglio dei ministri assicura il supporto tecnico e organizz
 
 Le attivita' di cui al presente articolo sono svolte nell'ambito delle risorse umane, strumentali e finanziarie disponibili a legislazione vigente, senza nuovi o maggiori oneri per la finanza pubblica.
 
-((175))
+(175)
 
 ---------------
 
