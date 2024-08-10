@@ -248,9 +248,15 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-quater) tartufi freschi o refrigerati;
 
-1-quinquies) ((NUMERO ABROGATO DALLA L. 30 DICEMBRE 2023, N. 213));
+1-quinquies) NUMERO ABROGATO DALLA L. 30 DICEMBRE 2023, N. 213;
 
-1-sexies) ((NUMERO ABROGATO DALLA L. 30 DICEMBRE 2023, N. 213)).
+1-sexies) NUMERO ABROGATO DALLA L. 30 DICEMBRE 2023, N. 213.
+
+((1-septies) erogazione di corsi di attivita' sportiva invernale, come individuata dalle Federazioni di sport invernali riconosciute dal Comitato Olimpico Nazionale Italiano, impartiti, anche in forma organizzata, da iscritti in appositi albi regionali o nazionali, nella misura in cui tali corsi non siano esenti dall'imposta sul valore aggiunto.))
+
+((232))
+
+((1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro diciotto mesi dalla nascita.))
 
 PARTE III (194)
 
@@ -390,7 +396,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 64) cioccolato ed altre preparazioni alimentari contenenti cacao in confezioni non di pregio, quali carta, cartone, plastica, banda stagnata, alluminio o vetro comune (v.d. 18.06);
 
-(( 65) latte in polvere o liquido per l'alimentazione dei lattanti o dei bambini nella prima infanzia, condizionato per la vendita al minuto; estratti di malto; preparazioni per l'alimentazione dei fanciulli, per usi dietetici o di cucina, a base di farine, semolini, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento in peso (v.d. ex 19.02) ));
+65) latte in polvere o liquido per l'alimentazione dei lattanti o dei bambini nella prima infanzia, condizionato per la vendita al minuto; estratti di malto; preparazioni per l'alimentazione dei fanciulli, per usi dietetici o di cucina, a base di farine, semolini, amidi, fecole o estratti di malto, anche addizionate di cacao in misura inferiore al 50 per cento in peso (v.d. ex 19.02);
 
 66) tapioca, compresa quella di fecola di patate (v.d. 19.04);
 
@@ -456,7 +462,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 97) NUMERO SOPPRESSO DAL D.L. 30 AGOSTO 1993, N. 331, CONVERTITO CON MODIFICAZIONI DALLA L. 29 OTTOBRE 1993, N. 427;
 
-98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura, esclusi i pellet (v.d. 44.01); (221) ((227))
+98) legna da ardere in tondelli, ceppi, ramaglie o fascine; cascami di legno, compresa la segatura, esclusi i pellet (v.d. 44.01); (221) (227)
 
 99) NUMERO SOPPRESSO DAL D.L. 13 MAGGIO 1991, N. 151, CONVERTITO CON MODIFICAZIONI DALLA L. 12 LUGLIO 1991, N. 202;
 
@@ -490,9 +496,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 114) medicinali pronti per l'uso umano o veterinario, compresi i prodotti omeopatici; sostanze farmaceutiche ed articoli di medicazione di cui le farmacie devono obbligatoriamente essere dotate secondo la farmacopea ufficiale; (114) (194) (207)
 
-((114.1) prodotti assorbenti e tamponi destinati alla protezione dell'igiene femminile; coppette mestruali;
+114.1) prodotti assorbenti e tamponi destinati alla protezione dell'igiene femminile; coppette mestruali;
 
-114.2) pannolini per bambini));
+114.2) pannolini per bambini;
 
 114-bis) (NUMERO ABROGATO DALLA L. 29 DICEMBRE 2022, N. 197);
 
@@ -839,3 +845,9 @@ La L. 29 dicembre 2022, n. 197 ha disposto (con l'art. 1, comma 73) che "In dero
 AGGIORNAMENTO (227)
 
 La L. 30 dicembre 2023, n. 213, nel modificare l'art. 1, comma 73 della L. 29 dicembre 2022, n. 197, ha conseguentemente disposto (con l'art. 1, comma 46) che "Le disposizioni di cui all'articolo 1, comma 73, della legge 29 dicembre 2022, n. 197, si applicano anche per i mesi di gennaio e febbraio 2024".
+
+---------------
+
+AGGIORNAMENTO (232)
+
+Il D.L. 9 agosto 2024, n. 113 ha disposto (con l'art. 5, comma 2) che "Fino alla data di entrata in vigore dell'articolo 5, comma 15-quater, del decreto-legge 21 ottobre 2021, n. 146, convertito, con modificazioni, dalla legge 17 dicembre 2021, n. 215, la disposizione di cui al comma 1 si applica sempreche' le prestazioni non rientrino tra quelle di cui all'articolo 4, quarto comma, del decreto del Presidente della Repubblica n. 633 del 1972, tenendo conto anche di quanto previsto dall'articolo 90, comma 1, della legge 27 dicembre 2002, n. 289".
