@@ -4,7 +4,7 @@ Art. 57-bis.
 
 1.
 
-E' istituito, presso la Presidenza del Consiglio dei ministri, il Comitato interministeriale per la transizione ecologica (CITE) con il compito di assicurare il coordinamento delle politiche nazionali per la transizione ecologica e la relativa programmazione ((e con compiti volti a rafforzare l'approvvigionamento di materie prime critiche e strategiche)), ferme restando le competenze del Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile.
+E' istituito, presso la Presidenza del Consiglio dei ministri, il Comitato interministeriale per la transizione ecologica (CITE) con il compito di assicurare il coordinamento delle politiche nazionali per la transizione ecologica e la relativa programmazione e con compiti volti a rafforzare l'approvvigionamento di materie prime critiche e strategiche, ferme restando le competenze del Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile.
 
 2.
 
@@ -12,13 +12,9 @@ Il CITE e' presieduto dal Presidente del Consiglio dei ministri, che puo' delega
 
 Il Comitato e' composto dai Ministri dell'ambiente e della sicurezza energetica, delle imprese e del made in Italy, dell'economia e delle finanze, delle infrastrutture e dei trasporti, del lavoro e delle politiche sociali e dell'agricoltura, della sovranita' alimentare e delle foreste. Alle riunioni del Comitato partecipano, altresi', gli altri Ministri, o loro delegati, aventi competenza nelle materie oggetto dei provvedimenti e delle tematiche poste all'ordine del giorno.
 
-((
-
 2-bis.
 
-Il CITE approva il Programma nazionale di esplorazione delle materie prime critiche e ha il compito di pronunciarsi sulla richiesta di valutazione, presentata dalla Commissione europea ai sensi del regolamento (UE) 1252/2024 del Parlamento europeo e del Consiglio, dell'11 aprile 2024, dello status di progetto strategico relativo alla estrazione, trasformazione o riciclo delle materie prime critiche strategiche da attuarsi sul territorio nazionale.
-
-))
+Il CITE ((, sentite le regioni e le province autonome di Trento e di Bolzano interessate,)) approva il Programma nazionale di esplorazione delle materie prime critiche e ha il compito di pronunciarsi sulla richiesta di valutazione, presentata dalla Commissione europea ai sensi del ((regolamento (UE) 2024/1252)) del Parlamento europeo e del Consiglio, dell'11 aprile 2024, dello status di progetto strategico relativo alla estrazione, trasformazione o riciclo delle materie prime critiche strategiche da attuarsi sul territorio nazionale.
 
 3.
 
