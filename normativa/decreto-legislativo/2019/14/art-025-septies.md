@@ -1,12 +1,10 @@
 Art. 25-septies.
 
-(( (Disciplina della liquidazione del patrimonio). ))
-
-((
+(Disciplina della liquidazione del patrimonio)
 
 1.
 
-Il tribunale nomina, con il decreto di omologazione, un liquidatore. Si applicano, in quanto compatibili, le disposizioni di cui all'articolo 114.
+Il tribunale nomina, con il decreto di omologazione, un liquidatore. Si applicano, in quanto compatibili, ((le disposizioni di cui agli articoli 114 e 115)).
 
 2.
 
@@ -15,5 +13,3 @@ Quando il piano di liquidazione di cui all'articolo 25-sexies comprende un'offer
 3.
 
 Quando il piano di liquidazione prevede che il trasferimento debba essere eseguito prima della omologazione, all'offerta da' esecuzione l'ausiliario, verificata l'assenza di soluzioni migliori sul mercato, con le modalita' di cui al comma 2, previa autorizzazione del tribunale.
-
-))

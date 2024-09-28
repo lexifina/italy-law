@@ -1,18 +1,18 @@
 Art. 120-bis.
 
-(( (Accesso). ))
+(Accesso)
 
 ((
 
 1.
 
-L'accesso a uno strumento di regolazione della crisi e dell'insolvenza e' deciso, in via esclusiva, dagli amministratori unitamente al contenuto della proposta e alle condizioni del piano.
+L'accesso a uno strumento di regolazione della crisi e dell'insolvenza, anche con riserva di deposito della proposta, del piano e degli accordi, e' deciso, in via esclusiva, dagli amministratori o dai liquidatori, i quali determinano anche il contenuto della proposta e le condizioni del piano. Le decisioni risultano da verbale redatto da notaio e sono depositate e iscritte nel registro delle imprese. La domanda di accesso e' sottoscritta da coloro che hanno la rappresentanza della societa'.
 
-La decisione deve risultare da verbale redatto da notaio ed e' depositata e iscritta nel registro delle imprese. La domanda di accesso e' sottoscritta da coloro che hanno la rappresentanza della societa'.
+))
 
 2.
 
-Ai fini del buon esito della ristrutturazione il piano puo' prevedere qualsiasi modificazione dello statuto della societa' debitrice, ivi inclusi aumenti e riduzioni di capitale anche con limitazione o esclusione del diritto di opzione e altre modificazioni che incidono direttamente sui diritti di partecipazione dei soci, nonche' fusioni, scissioni e trasformazioni.
+Ai fini del buon esito della ristrutturazione il piano (( , anche modificato prima dell'omologazione,)) puo' prevedere qualsiasi modificazione dello statuto della societa' debitrice, ivi inclusi aumenti e riduzioni di capitale anche con limitazione o esclusione del diritto di opzione e altre modificazioni che incidono direttamente sui diritti di partecipazione dei soci, nonche' fusioni, scissioni e trasformazioni.
 
 3.
 
@@ -29,5 +29,3 @@ I soci che rappresentano almeno il dieci per cento del capitale sono legittimati
 6.
 
 Le disposizioni di questo articolo si applicano, in quanto compatibili, agli strumenti di regolazione della crisi e dell'insolvenza presentati dagli imprenditori collettivi diversi dalle societa'.
-
-))

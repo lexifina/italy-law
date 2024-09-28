@@ -28,7 +28,7 @@ di elaborazione di piani di rateizzazione) )) (Art. 25-octies.)
 
 - Sezione III Misure cautelari e protettive (Art. 54.)
 
-- Titolo IV STRUMENTI DI REGOLAZIONE DELLA CRISI Capo I Accordi Sezione I ((Piano attestato di risanamento)) (Art. 56.)
+- Titolo IV ((Strumenti di regolazione della crisi e dell'insolvenza)) Capo I Accordi Sezione I Piano attestato di risanamento (Art. 56.)
 
 - Sezione II ((Accordi di ristrutturazione, convenzione di moratoria e
 accordi su crediti tributari e contributivi)) (Art. 57.)
@@ -45,7 +45,7 @@ accordi su crediti tributari e contributivi)) (Art. 57.)
 
 - Sezione II Organi e amministrazione (Art. 92.)
 
-- Sezione III Effetti della presentazione della domanda di concordato preventivo (Art. 94.)
+- Sezione III ((Effetti del concordato preventivo)) (Art. 94.)
 
 - Sezione IV Provvedimenti immediati (Art. 103.)
 
@@ -53,10 +53,9 @@ accordi su crediti tributari e contributivi)) (Art. 57.)
 
 - Sezione VI Omologazione del concordato preventivo (Art. 112.)
 
-- (( Sezione VIbis (Degli strumenti di regolazione della crisi e
-dell'insolvenza delle societa') )) (Art. 120-bis.)
+- ((Capo IIIbis Strumenti di regolazione della crisi e dell'insolvenza delle società)) (Art. 120-bis.)
 
-- Titolo V LIQUIDAZIONE GIUDIZIALE Capo I Imprenditori individuali e societa' Sezione I Presupposti della liquidazione giudiziale e organi preposti (Art. 121.)
+- Titolo V ((Liquidazione giudiziale e liquidazione controllata)) Capo I Imprenditori individuali e societa' Sezione I Presupposti della liquidazione giudiziale e organi preposti (Art. 121.)
 
 - Sezione II Effetti dell'apertura della liquidazione giudiziale per il debitore (Art. 142.)
 
@@ -84,9 +83,11 @@ dell'insolvenza delle societa') )) (Art. 120-bis.)
 
 - Capo IX Liquidazione controllata del sovraindebitato (Art. 268.)
 
-- Capo X Esdebitazione Sezione I Condizioni e procedimento della esdebitazione nella liquidazione giudiziale e nella liquidazione controllata (Art. 278.)
+- Capo X Esdebitazione Sezione I ((Disposizioni generali in materia di esdebitazione)) (Art. 278.)
 
-- Sezione II ((Disposizioni in materia di esdebitazione del soggetto sovraindebitato)) (Art. 282.)
+- ((Sezione Ibis Disposizioni in materia di esdebitazione nella liquidazione giudiziale)) (Art. 280.)
+
+- Sezione II ((Disposizioni in materia di esdebitazione nella liquidazione controllata)) (Art. 282.)
 
 - Titolo VI DISPOSIZIONI RELATIVE AI GRUPPI DI IMPRESE Capo I Regolazione della crisi o insolvenza del gruppo (Art. 284.)
 

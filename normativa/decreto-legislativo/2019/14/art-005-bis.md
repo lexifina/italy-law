@@ -1,8 +1,6 @@
 Art. 5-bis.
 
-(( (Pubblicazione delle informazioni e lista di controllo). ))
-
-((
+((Pubblicazione delle informazioni, del test pratico e della lista di controllo))
 
 1.
 
@@ -10,6 +8,4 @@ Nei siti istituzionali del Ministero della giustizia e del Ministero dello svilu
 
 2.
 
-Nei siti istituzionali di cui al comma 1 e' altresi' disponibile una lista di controllo particolareggiata, adeguata anche alle esigenze delle micro, piccole e medie imprese, che contiene indicazioni operative per la redazione dei piani di risanamento. Il contenuto della lista di controllo e' definito con il decreto dirigenziale di cui all'articolo 13.
-
-))
+((Nei siti istituzionali di cui al comma 1 sono altresi' disponibili un test pratico per la verifica della ragionevole perseguibilita' del risanamento e una lista di controllo particolareggiata, adeguata anche alle esigenze delle micro, piccole e medie imprese, che contiene indicazioni operative per la redazione dei piani di risanamento, nell'ambito della composizione negoziata e degli strumenti di regolazione della crisi e dell'insolvenza.)) Il contenuto della lista di controllo e' definito con il decreto dirigenziale di cui all'articolo 13.

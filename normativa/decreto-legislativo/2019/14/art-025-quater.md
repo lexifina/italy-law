@@ -1,8 +1,6 @@
 Art. 25-quater.
 
-(( (Imprese sotto soglia). ))
-
-((
+(Imprese sotto soglia)
 
 1.
 
@@ -16,21 +14,15 @@ L'istanza e' presentata al segretario generale della camera di commercio nel cui
 
 Se all'esito delle trattative e' individuata una soluzione idonea al superamento della situazione di cui al comma 1, le parti possono, alternativamente:
 
-a)
+((a) concludere un contratto con uno o piu' creditori oppure con una o piu' parti interessate all'operazione di risanamento, idoneo ad assicurare la continuita' aziendale;))
 
-concludere un contratto privo di effetti nei confronti dei terzi e idoneo ad assicurare la continuita' aziendale;
+b) concludere un accordo avente il contenuto dell'articolo 62;
 
-b)
-
-concludere un accordo avente il contenuto dell'articolo 62;
-
-c)
-
-concludere un accordo sottoscritto dall'imprenditore, dai creditori e dall'esperto, idoneo a produrre gli effetti di cui all'articolo 25-bis, comma 5. Con la sottoscrizione dell'accordo l'esperto da' atto che il piano di risanamento appare coerente con la regolazione della crisi o dell'insolvenza.
+c) ((concludere un accordo sottoscritto dall'imprenditore, dai creditori aderenti e dalle altre parti interessate all'operazione di risanamento che vi hanno aderito nonche' dall'esperto)), idoneo a produrre gli effetti di cui all'articolo 25-bis, comma 5. Con la sottoscrizione dell'accordo l'esperto da' atto che il piano di risanamento appare coerente con la regolazione della crisi o dell'insolvenza.
 
 4.
 
-Se all'esito delle trattative non e' possibile raggiungere l'accordo, l'imprenditore puo':
+((Oltre ai contratti o agli accordi di cui al comma 3, l'imprenditore puo' anche, alternativamente)):
 
 a)
 
@@ -46,18 +38,16 @@ proporre la domanda di concordato semplificato per la liquidazione del patrimoni
 
 d)
 
-per la sola impresa agricola, domandare l'omologazione di un accordo di ristrutturazione dei debiti ai sensi degli articoli 57, 60 e 61.
+per la sola impresa agricola, ((chiedere)) l'omologazione di un accordo di ristrutturazione dei debiti ai sensi degli articoli 57, 60 e 61.
 
 5.
 
-Si applicano, per quanto non specificamente previsto dalle disposizioni del presente articolo, gli articoli 12, 13, commi 1,2, 3, 4, 5 e 9, 14, 15, 16, 17, commi 1, 2, 4, 5, 6, 7, 8, 9 e 10, 18, 19, 20, 21, 22, 24, commi 3 e 4, 25, 25-bis, 25-ter, 25-quinquies, 25-sexies, 25-septies e 25-octies, in quanto compatibili.
+Si applicano, per quanto non specificamente previsto dalle disposizioni del presente articolo, gli articoli 12, 13, commi 1,2, 3, 4, 5 e 9, 14, 15, 16, 17, commi 1, 2, 4, 5, 6, 7, 8, 9 e 10, 18, 19, 20, 21, 22, ((23, comma 2-bis,)) 24, commi 3 e 4, 25, 25-bis, 25-ter, 25-quinquies, 25-sexies, 25-septies e 25-octies, in quanto compatibili.
 
 6.
 
-Gli atti autorizzati dal tribunale ai sensi dell'articolo 22 conservano i propri effetti se successivamente intervengono un accordo di ristrutturazione dei debiti omologato, un concordato minore omologato, l'apertura della liquidazione controllata o il concordato semplificato per la liquidazione del patrimonio di cui all'articolo 25-sexies omologato.
+Gli atti autorizzati dal tribunale ai sensi dell'articolo 22 conservano i propri effetti ((anche)) se successivamente intervengono un accordo di ristrutturazione dei debiti omologato, un concordato minore omologato, l'apertura della liquidazione controllata o il concordato semplificato per la liquidazione del patrimonio di cui all'articolo 25-sexies omologato.
 
 7.
 
-Il compenso dell'esperto e' liquidato, ai sensi dell'articolo 25-ter, dal responsabile dell'organismo di composizione della crisi o dal segretario generale della camera di commercio che lo ha nominato.
-
-))
+Il compenso dell'esperto e' liquidato, ai sensi dell'articolo 25-ter, ((...)) dal segretario generale della camera di commercio che lo ha nominato.
