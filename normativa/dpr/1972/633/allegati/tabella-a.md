@@ -252,11 +252,11 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-sexies) NUMERO ABROGATO DALLA L. 30 DICEMBRE 2023, N. 213.
 
-((1-septies) erogazione di corsi di attivita' sportiva invernale, come individuata dalle Federazioni di sport invernali riconosciute dal Comitato Olimpico Nazionale Italiano, impartiti, anche in forma organizzata, da iscritti in appositi albi regionali o nazionali, nella misura in cui tali corsi non siano esenti dall'imposta sul valore aggiunto.))
+1-septies) erogazione di corsi di attivita' sportiva invernale, come individuata dalle Federazioni di sport invernali riconosciute dal Comitato Olimpico Nazionale Italiano, impartiti, anche in forma organizzata, da iscritti in appositi albi regionali o nazionali, nella misura in cui tali corsi non siano esenti dall'imposta sul valore aggiunto.
 
 ((232))
 
-((1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro diciotto mesi dalla nascita.))
+1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro ((il 31 dicembre dell'anno successivo a quello della nascita)).
 
 PARTE III (194)
 
@@ -850,4 +850,4 @@ La L. 30 dicembre 2023, n. 213, nel modificare l'art. 1, comma 73 della L. 29 di
 
 AGGIORNAMENTO (232)
 
-Il D.L. 9 agosto 2024, n. 113 ha disposto (con l'art. 5, comma 2) che "Fino alla data di entrata in vigore dell'articolo 5, comma 15-quater, del decreto-legge 21 ottobre 2021, n. 146, convertito, con modificazioni, dalla legge 17 dicembre 2021, n. 215, la disposizione di cui al comma 1 si applica sempreche' le prestazioni non rientrino tra quelle di cui all'articolo 4, quarto comma, del decreto del Presidente della Repubblica n. 633 del 1972, tenendo conto anche di quanto previsto dall'articolo 90, comma 1, della legge 27 dicembre 2002, n. 289".
+Il D.L. 9 agosto 2024, n. 113, convertito con modificazioni dalla L. 7 ottobre 2024, n. 143, ha disposto (con l'art. 5, comma 2) che "Fino alla data di applicazione dell'articolo 5, comma 15-quater, del decreto-legge 21 ottobre 2021, n. 146, convertito, con modificazioni, dalla legge 17 dicembre 2021, n. 215, la disposizione di cui al comma 1 si applica sempreche' le prestazioni non rientrino tra quelle di cui all'articolo 4, quarto comma, del decreto del Presidente della Repubblica n. 633 del 1972, nel testo vigente anteriormente alla data di entrata in vigore del citato comma 15-quater dell'articolo 5 del decreto-legge n. 146 del 2021, tenendo conto anche di quanto previsto dall'articolo 90, comma 1, della legge 27 dicembre 2002, n. 289".
