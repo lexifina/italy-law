@@ -1,8 +1,6 @@
 Art. 78-quater.
 
-((Inquinamento transfrontaliero ))
-
-((
+Inquinamento transfrontaliero
 
 1.
 
@@ -18,10 +16,8 @@ a causa di tale inquinamento transfrontaliero si e' verificata l'impossibilita' 
 
 c)
 
-sia stato applicato, per i corpi idrici colpiti da inquinamento transfrontaliero, il meccanismo di coordinamento ai sensi dei commi 7 e 8 dell'articolo 75 e, se del caso, sia stato fatto ricorso alle disposizioni di cui ai commi 6, 7 e 10 dell'articolo 77.
+sia stato applicato, per i corpi idrici colpiti da inquinamento transfrontaliero, il meccanismo di coordinamento ai sensi dei commi 7 e 8 dell'articolo 75 e, se del caso, sia stato fatto ricorso alle disposizioni di cui ai ((commi 6, 7, 10, 10-bis e 10-ter)) dell'articolo 77.
 
 2.
 
 Qualora si verifichino le circostanze di cui al comma 1, le regioni, le province autonome di Trento e di Bolzano e le autorita' di distretto competenti forniscono le informazioni necessarie al Ministero dell'ambiente e della tutela del territorio e del mare per il successivo inoltro alla Commissione europea e predispongono una relazione sintetica delle misure adottate riguardo all'inquinamento transfrontaliero da inserire rispettivamente nel piano di tutela e nel piano di gestione.
-
-))

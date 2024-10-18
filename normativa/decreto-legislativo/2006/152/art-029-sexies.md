@@ -52,7 +52,7 @@ I valori limite di emissione delle sostanze inquinanti si applicano nel punto di
 
 5.
 
-L'autorita' competente rilascia l'autorizzazione integrata ambientale osservando quanto specificato nell'articolo 29-bis, commi 1, 2 e 3. In mancanza delle conclusioni sulle BAT l'autorita' competente rilascia comunque l'autorizzazione integrata ambientale secondo quanto indicato al comma 5-ter, tenendo conto di quanto previsto nell'Allegato XI alla Parte Seconda.
+((Il competente direttore generale del Ministero dell'ambiente e della sicurezza energetica)) rilascia l'autorizzazione integrata ambientale osservando quanto specificato nell'articolo 29-bis, commi 1, 2 e 3. In mancanza delle conclusioni sulle BAT ((il competente direttore generale del Ministero dell'ambiente e della sicurezza energetica)) rilascia comunque l'autorizzazione integrata ambientale secondo quanto indicato al comma 5-ter, tenendo conto di quanto previsto nell'Allegato XI alla Parte Seconda. ((209))
 
 5-bis.
 
@@ -94,13 +94,9 @@ Fermo restando quanto prescritto agli articoli 237-sexies, comma 1, lettera e), 
 
 Per le installazioni assoggettate al decreto legislativo del 17 agosto 1999, n. 334, l'autorita' competente ai sensi di tale decreto trasmette all'autorita' competente per il rilascio dell'autorizzazione integrata ambientale le piu' recenti valutazioni assunte e i provvedimenti adottati, alle cui prescrizioni ai fini della sicurezza e della prevenzione dei rischi di incidenti rilevanti, citate nella autorizzazione, sono armonizzate le condizioni dell'autorizzazione integrata ambientale.
 
-((
-
 8-bis.
 
 Per le pratiche assoggettate al decreto legislativo del 31 luglio 2020, n. 101, il Prefetto trasmette i provvedimenti adottati all'autorita' competente per il rilascio dell'autorizzazione integrata ambientale. Le relative prescrizioni sono espressamente riportate nell'autorizzazione e ad esse sono armonizzate le condizioni ivi previste.
-
-))
 
 9.
 
@@ -155,3 +151,9 @@ A garanzia degli obblighi di cui alla lettera c del comma 9-quinquies, l'autoriz
 AGGIORNAMENTO (76)
 
 Il D.Lgs. 4 marzo 2014, n. 46, ha disposto (con l'art. 34, comma 1, lettera a)) l'abrogazione del comma 2 del presente articolo.
+
+------------
+
+AGGIORNAMENTO (209)
+
+La modifica dell'art. 29-sexies, comma 5 ha perso efficacia per effetto della soppressione della lettera g) del comma 1 dell'art. 1 del D.L. 17 ottobre 2024, n. 153 ad opera della L. 13 dicembre 2024, n. 191, di conversione del medesimo.

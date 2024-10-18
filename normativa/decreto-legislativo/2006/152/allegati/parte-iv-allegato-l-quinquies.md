@@ -1,4 +1,4 @@
-((Allegato L-quinquies - Elenco attivita' che producono rifiuti di cui all'articolo 183, comma 1, lettera b-ter), punto 2)
+Allegato L-quinquies - Elenco attivita' che producono rifiuti di cui all'articolo 183, comma 1, lettera b-ter), punto 2)
 
 1. Musei, biblioteche, scuole, associazioni, luoghi di culto.
 
@@ -40,6 +40,8 @@
 
 20. Attivita' artigianali di produzione beni specifici.
 
+((20-bis. Attivita' di cura e manutenzione del paesaggio e del verde pubblico e privato.))
+
 21. Ristoranti, trattorie, osterie, pizzerie, pub.
 
 22. Mense, birrerie, hamburgerie.
@@ -60,9 +62,9 @@
 
 Rimangono escluse le attivita' agricole e connesse di cui all'articolo 2135 del codice civile.
 
-Attivita' non elencate, ma ad esse simili per loro natura e per tipologia di rifiuti prodotti, si considerano comprese nel punto a cui sono analoghe.))
+Attivita' non elencate, ma ad esse simili per loro natura e per tipologia di rifiuti prodotti, si considerano comprese nel punto a cui sono analoghe.
 
-((137))
+(137)
 
 ---------------
 
