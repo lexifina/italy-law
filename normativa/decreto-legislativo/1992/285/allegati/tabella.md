@@ -138,13 +138,13 @@ Comma 8
 
 Art. 158
 
-Comma 2, (( lettere d) e h) ))
+Comma 2, lettere d) e h)
 
 2
 
-((Comma 2, lettera g)
+Comma 2, lettera g)
 
-4))
+4
 
 Art. 161
 
@@ -266,11 +266,19 @@ Commi 10 e 11
 
 5
 
-Art. 173
+((Art. 173))
 
-Commi 3 e 3-bis
+((comma 3))
 
-5
+((-8))
+
+((Comma 3-bis, primo periodo))
+
+((-5))
+
+((Comma 3-bis, secondo periodo))
+
+((-10))
 
 Art. 174
 
@@ -398,7 +406,7 @@ Commi 1 e 8
 
 10
 
-((Art. 188
+Art. 188
 
 Comma 4
 
@@ -406,7 +414,7 @@ Comma 4
 
 Comma 5
 
-3))
+3
 
 Art. 189
 

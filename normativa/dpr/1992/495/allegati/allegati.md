@@ -192,11 +192,11 @@ Segue
 
 | 1.2) di omologazione, di | | |
 
-| approvazione in unico |Diploma di | Lettere |
+| approvazione in unico |Diploma di |((Lettere)) |
 
-| esemplare o per serie, nonche' |Perito | d), e) |
+| esemplare o per serie, nonche' |Perito |((c), d),)) |
 
-| accertamenti singoli, periodici e |Industriale o | |
+| accertamenti singoli, periodici e |Industriale o |(( e) )) |
 
 | straordinari di imballaggi, grandi |di Perito | |
 
@@ -224,11 +224,11 @@ Segue
 
 | | | |
 
-| 1.3) per variazione delle merci |Diploma di | Lettere |
+| 1.3) per variazione delle merci |Diploma di | ((Lettere))|
 
-| pericolose ammesse al trasporto con|Perito | d), e) |
+| pericolose ammesse al trasporto con|Perito |((c), d),)) |
 
-| imballaggi, grandi imballaggi, |Industriale o | |
+| imballaggi, grandi imballaggi, |Industriale o |(( e) )) |
 
 | recipienti, cisterne, contenitori |di Perito | |
 
@@ -256,11 +256,11 @@ Segue
 
 | | | |
 
-| e) |Diploma di | Lettere |
+| e) |Diploma di | ((Lettere))|
 
-| Controlli di conformita' al tipo |Perito | d), e) |
+| Controlli di conformita' al tipo |Perito |((c), d),)) |
 
-| omologato o approvato per serie, |Industriale o | |
+| omologato o approvato per serie, |Industriale o |(( e) )) |
 
 | qualora non necessiti il possesso |di Perito | |
 
@@ -724,87 +724,87 @@ A
 
 Nulla osta per gare fra motoveicolo da includere nel programma annuale (per ciascuna gara)
 
-€ ((100,41))
+€ 100,41
 
 B
 
 Nulla osta per gare fra autoveicoli da includere nel programma annuale (per ciascuna gara)
 
-€ ((200,83))
+€ 200,83
 
 C
 
 Come al punto A per gare fuori programma
 
-€ ((200,83))
+€ 200,83
 
 D
 
 Come al punto B per gare fuori programma
 
-€ ((401,65))
+€ 401,65
 
 E
 
 Approvazione dispositivi segnaletici
 
-€ ((502,07))
+€ 502,07
 
 F
 
 Approvazioni parziali: approvazione di dispositivi e di unita' tecniche indipendenti
 
-€ ((251,03))
+€ 251,03
 
 G
 
 Omologazione dispositivi segnaletici
 
-€((1.004,15))
+€ 1.004,15
 
 H
 
 Omologazioni parziali: omologazioni di dispositivi e di unita' tecniche indipendenti
 
-€ ((502,07))
+€ 502,07
 
 I
 
 Omologazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((1.506,21))
+€1.506,21
 
 L
 
 Approvazione di mezzi tecnici di controllo, di regolazione del traffico e per l'accertamento delle violazioni
 
-€((1.506,21))
+€1.506,21
 
 M
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto I
 
-€((1.004,15))
+€1.004,15
 
 N
 
 Approvazioni parziali ovvero di componenti o accessori dei mezzi di cui al punto L
 
-€ ((502,07))
+€ 502,07
 
 O
 
 Autorizzazione alle imprese per la fabbricazione dei segnali stradali verticali
 
-€((1.506,21))
+€1.506,21
 
 P
 
 Verifica triennale del possesso dei requisiti per ciascuna autorizzazione di cui al punto O
 
-€ ((502,07))
+€ 502,07
 
-(3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) (53) (58) (65) ((68))
+(3) (7) (16) (22) (25) (30) (35) (39) (40) (45) (50) (53) (58) (65) (68)
 
 --------------
 
