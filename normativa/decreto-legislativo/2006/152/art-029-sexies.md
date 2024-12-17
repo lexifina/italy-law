@@ -52,7 +52,7 @@ I valori limite di emissione delle sostanze inquinanti si applicano nel punto di
 
 5.
 
-((Il competente direttore generale del Ministero dell'ambiente e della sicurezza energetica)) rilascia l'autorizzazione integrata ambientale osservando quanto specificato nell'articolo 29-bis, commi 1, 2 e 3. In mancanza delle conclusioni sulle BAT ((il competente direttore generale del Ministero dell'ambiente e della sicurezza energetica)) rilascia comunque l'autorizzazione integrata ambientale secondo quanto indicato al comma 5-ter, tenendo conto di quanto previsto nell'Allegato XI alla Parte Seconda. ((209))
+L'autorita' competente rilascia l'autorizzazione integrata ambientale osservando quanto specificato nell'articolo 29-bis, commi 1, 2 e 3. In mancanza delle conclusioni sulle BAT l'autorita' competente rilascia comunque l'autorizzazione integrata ambientale secondo quanto indicato al comma 5-ter, tenendo conto di quanto previsto nell'Allegato XI alla Parte Seconda. ((209))
 
 5-bis.
 
@@ -156,4 +156,4 @@ Il D.Lgs. 4 marzo 2014, n. 46, ha disposto (con l'art. 34, comma 1, lettera a)) 
 
 AGGIORNAMENTO (209)
 
-La modifica dell'art. 29-sexies, comma 5 ha perso efficacia per effetto della soppressione della lettera g) del comma 1 dell'art. 1 del D.L. 17 ottobre 2024, n. 153 ad opera della L. 13 dicembre 2024, n. 191, di conversione del medesimo.
+E' stato ripristinato il testo gia' in vigore dal 18-01-2023 a seguito della soppressione della lettera g) del comma 1 dell'art. 1 del D.L. 17 ottobre 2024, n. 153, che disponeva la modifica del comma 5 del presente articolo, ad opera della L. 13 dicembre 2024, n. 191, di conversione del D.L. medesimo.
