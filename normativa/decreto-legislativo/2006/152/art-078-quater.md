@@ -16,7 +16,7 @@ a causa di tale inquinamento transfrontaliero si e' verificata l'impossibilita' 
 
 c)
 
-sia stato applicato, per i corpi idrici colpiti da inquinamento transfrontaliero, il meccanismo di coordinamento ai sensi dei commi 7 e 8 dell'articolo 75 e, se del caso, sia stato fatto ricorso alle disposizioni di cui ai ((commi 6, 7, 10, 10-bis e 10-ter)) dell'articolo 77.
+sia stato applicato, per i corpi idrici colpiti da inquinamento transfrontaliero, il meccanismo di coordinamento ai sensi dei commi 7 e 8 dell'articolo 75 e, se del caso, sia stato fatto ricorso alle disposizioni di cui ai commi 6, 7, 10, 10-bis ((e 10-ter)) dell'articolo 77.
 
 2.
 
