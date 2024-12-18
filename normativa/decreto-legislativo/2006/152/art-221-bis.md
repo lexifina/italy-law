@@ -4,7 +4,7 @@ Art. 221-bis.
 
 1.
 
-I produttori che non intendono aderire ((al Consorzio nazionale imballaggi e)) ad uno dei consorzi di cui all'articolo 223, presentano al Ministero dell'ambiente e della tutela del territorio e del mare un'istanza di riconoscimento per la costituzione di un sistema autonomo in forma individuale ovvero collettiva, avente personalita' giuridica di diritto privato senza scopo di lucro, retto da uno statuto, conforme ai principi del presente decreto, nonche' allo "statuto tipo" ((di cui all'articolo 223, comma 2)).
+I produttori che non intendono aderire al Consorzio nazionale imballaggi e ad uno dei consorzi di cui all'articolo 223, presentano al Ministero dell'ambiente e della tutela del territorio e del mare un'istanza di riconoscimento per la costituzione di un sistema autonomo in forma individuale ovvero collettiva, avente personalita' giuridica di diritto privato senza scopo di lucro, retto da uno statuto, conforme ai principi del presente decreto, nonche' allo "statuto tipo" di cui all'articolo 223, comma 2.
 
 2.
 
@@ -12,15 +12,15 @@ L'istanza, corredata di un progetto, e' presentata entro novanta giorni dall'ass
 
 3.
 
-Il progetto e' redatto secondo criteri di efficienza, efficacia ed economicita' e contiene:
+Il progetto ((puo' riguardare imballaggi relativi a una o piu' filiere ed)) e' redatto secondo criteri di efficienza, efficacia ed economicita' e contiene:
 
 a)
 
-un piano di raccolta che prevede una rete articolata sull'intero territorio nazionale ((;))
+un piano di raccolta che prevede una rete articolata sull'intero territorio nazionale;
 
 b)
 
-un piano industriale ((comprensivo di progetto di fattibilita' tecnica ed economica,)) volto a garantire l'effettivo funzionamento in grado di conseguire gli obiettivi di recupero e di riciclaggio fissati dalle norme europee o dalle norme di settore nazionali. Lo statuto deve essere conforme ai principi di cui alle disposizioni del presente titolo. I proponenti determinano il contributo ambientale secondo le modalita' di cui all'articolo 237. Nel progetto sono altresi' individuate modalita' di gestione idonee a garantire che i commercianti, i distributori, gli utenti finali e i consumatori, siano informati sulle modalita' di funzionamento del sistema adottato e sui metodi di raccolta, nonche' sul contributo applicato e su ogni altro aspetto per loro rilevante.
+un piano industriale comprensivo di progetto di fattibilita' tecnica ed economica, volto a garantire l'effettivo funzionamento in grado di conseguire gli obiettivi di recupero e di riciclaggio fissati dalle norme europee o dalle norme di settore nazionali. Lo statuto deve essere conforme ai principi di cui alle disposizioni del presente titolo. I proponenti determinano il contributo ambientale secondo le modalita' di cui all'articolo 237. Nel progetto sono altresi' individuate modalita' di gestione idonee a garantire che i commercianti, i distributori, gli utenti finali e i consumatori, siano informati sulle modalita' di funzionamento del sistema adottato e sui metodi di raccolta, nonche' sul contributo applicato e su ogni altro aspetto per loro rilevante.
 
 4.
 
@@ -32,19 +32,15 @@ Sulla base della documentazione trasmessa dal proponente, il Ministero dell'ambi
 
 6.
 
-Acquisiti i necessari elementi di valutazione forniti dall'ISPRA e la fidejussione prevista al comma 11, entro centoventi giorni dall'avvio del procedimento, conclusa l'istruttoria amministrativa attestante l'idoneita' del progetto, con decreto del Ministro dell'ambiente e della tutela del territorio e del mare e' riconosciuto il sistema ((di gestione)).
+Acquisiti i necessari elementi di valutazione forniti dall'ISPRA e la fidejussione prevista al comma 11, entro centoventi giorni dall'avvio del procedimento, conclusa l'istruttoria amministrativa attestante l'idoneita' del progetto, con decreto del Ministro dell'ambiente e della tutela del territorio e del mare e' riconosciuto il sistema di gestione.
 
 7.
 
 A seguito del provvedimento di riconoscimento di idoneita' del progetto, viene effettuata apposita attivita' di monitoraggio a cura del Ministero con il supporto dell'Ispra, anche attraverso un congruo numero di controlli in loco, per la durata indicata nel provvedimento stesso, volta a verificare l'effettivo funzionamento del sistema, e la conformita' alle eventuali prescrizioni dettate. All'esito del monitoraggio effettuato, viene adottato provvedimento di conferma del riconoscimento, ovvero provvedimento motivato di diniego che attesta il mancato funzionamento del sistema.
 
-((
-
 7-bis.
 
 I produttori che hanno ottenuto il riconoscimento del sistema ai sensi del comma 6, sono tenuti a presentare annualmente al Ministero dell'ambiente e della sicurezza energetica e al CONAI la documentazione di cui all'articolo 237, comma 6. Il programma pluriennale di prevenzione della produzione di rifiuti di imballaggio e il piano specifico di prevenzione e gestione relativo all'anno solare successivo, sono inseriti nel programma generale di prevenzione e di gestione di cui all'articolo 225.
-
-))
 
 8.
 
@@ -68,7 +64,7 @@ il sistema adottato non adempia agli obblighi di gestione;
 
 d)
 
-siano stati violati gli obblighi previsti dall'articolo ((237, comma 6)).
+siano stati violati gli obblighi previsti dall'articolo 237, comma 6.
 
 10.
 
@@ -80,4 +76,4 @@ I proponenti, al fine di garantire la continuita' della raccolta, nelle more del
 
 12.
 
-Sono fatti salvi i riconoscimenti gia' operati ai sensi della previgente normativa. Tali sistemi si adeguano alle disposizioni di cui al presente Titolo entro il ((5 gennaio 2023)).
+Sono fatti salvi i riconoscimenti gia' operati ai sensi della previgente normativa. Tali sistemi si adeguano alle disposizioni di cui al presente Titolo entro il 5 gennaio 2023.
