@@ -10,6 +10,10 @@ c) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104;
 
 c-bis) Impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 1 MW, qualora disposto all'esito della verifica di assoggettabilita' di cui all'articolo 19;(112)
 
+((c-ter) Impianti solari fotovoltaici collocati in modalita' flottante sullo specchio d'acqua di invasi realizzati da dighe diverse da quelle di cui all'articolo 1 del decreto-legge 8 agosto 1994, n. 507, convertito, con modificazioni, dalla legge 21 ottobre 1994, n. 584;
+
+c-quater) Impianti fotovoltaici di potenza pari o superiore a 10 MW collocati in modalita' flottante sullo specchio d'acqua di invasi e di bacini idrici su aree pubbliche o demaniali, compresi gli invasi idrici nelle cave dismesse o in esercizio, o installati a copertura dei canali di irrigazione, diversi da quelli di cui all'allegato II, numero 2) e di cui alla lettera c-ter);))
+
 d) Impianti industriali destinati:
 
 - alla fabbricazione di pasta per carta a partire dal legno o da altre materie fibrose;
@@ -62,9 +66,11 @@ t) Dighe ed altri impianti destinati a trattenere, regolare o accumulare le acqu
 
 con esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezza dei siti inquinati.
 
-u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2 del R.D. 29 luglio 1927, n. 1443 (( , fatta salva la disciplina delle acque minerali e termali di cui alla precedente lettera b) )).
+u) Attivita' di coltivazione sulla terraferma delle sostanze minerali di miniera di cui all'art. 2, comma 2 del R.D. 29 luglio 1927, n. 1443, fatta salva la disciplina delle acque minerali e termali di cui alla precedente lettera b) .
 
 v) Attivita' di coltivazione sulla terraferma delle risorse geotermiche, con esclusione degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, e successive modificazioni.
+
+((v-bis) sonde geotermiche a circuito chiuso con potenza termica complessiva pari o superiore a 100 kW e con profondita' superiore a 3 metri dal piano di campagna, se orizzontali, e superiore a 170 metri dal piano di campagna, se verticali;))
 
 z) LETTERA ABROGATA DAL D.LGS. 16 GIUGNO 2017, N. 104.
 

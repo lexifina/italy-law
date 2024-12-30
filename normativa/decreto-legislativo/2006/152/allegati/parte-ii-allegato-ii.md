@@ -20,6 +20,8 @@ Progetti di competenza statale
 
 - impianti fotovoltaici per la produzione di energia elettrica con potenza complessiva superiore a 10 MW, calcolata sulla base del solo progetto sottoposto a valutazione ed escludendo eventuali impianti o progetti localizzati in aree contigue o che abbiano il medesimo centro di interesse ovvero il medesimo punto di connessione e per i quali sia gia' in corso una valutazione di impatto ambientale o sia gia' stato rilasciato un provvedimento di compatibilita' ambientale. (145)
 
+((2-bis) impianti solari fotovoltaici collocati in modalita' flottante sullo specchio d'acqua di invasi realizzati da dighe di cui all'articolo 1 del decreto-legge 8 agosto 1994, n. 507, convertito, con modificazioni, dalla legge 21 ottobre 1994, n. 584.))
+
 3) Impianti destinati:
 
 - al ritrattamento di combustibili nucleari irradiati;
@@ -188,7 +190,7 @@ esclusione delle opere di confinamento fisico finalizzate alla messa in sicurezz
 
 tonnellate, ai fini dello stoccaggio geologico a norma del decreto legislativo di recepimento della direttiva 2009/31/CE in materia di stoccaggio geologico di biossido di carbonio; (112)
 
-17-ter) ((PUNTO SOPPRESSO DAL D.L. 14 APRILE 2023, N. 39));
+17-ter) PUNTO SOPPRESSO DAL D.L. 14 APRILE 2023, N. 39;
 
 18) Ogni modifica o estensione dei progetti elencati nel presente allegato, ove la modifica o l'estensione di per se' sono conformi agli eventuali limiti stabiliti nel presente allegato.
 

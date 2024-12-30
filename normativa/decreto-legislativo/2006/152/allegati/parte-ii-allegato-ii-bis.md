@@ -1,4 +1,4 @@
-((ALLEGATO II-BIS
+ALLEGATO II-BIS
 
 Progetti sottoposti alla verifica di assoggettabilita' di competenza statale
 
@@ -6,11 +6,13 @@ Progetti sottoposti alla verifica di assoggettabilita' di competenza statale
 
 a) impianti termici per la produzione di energia elettrica, vapore e acqua calda con potenza termica complessiva superiore a 50 MW;
 
-b) installazioni di oleodotti e gasdotti e condutture per il trasporto di flussi di CO2 ai fini dello stoccaggio geologico
+((a-bis) impianti fotovoltaici di potenza superiore a 25 MW nelle aree classificate idonee ai sensi dell'articolo 20 del decreto legislativo 8 novembre 2021, n. 199;
 
-superiori a 20 km;
+a-ter) impianti fotovoltaici di potenza superiore a 30 MW installati a terra ubicati nelle zone e nelle aree a destinazione industriale, artigianale e commerciale, nonche' in discariche o lotti di discarica chiusi e ripristinati ovvero in cave o lotti o porzioni di cave non suscettibili di ulteriore sfruttamento;))
 
-c) impianti per la cattura di flussi di CO2 provenienti da impianti che non rientrano negli allegati II e III al presente decreto ai fini dello stoccaggio geologico a norma del decreto legislativo 14 settembre 2011, n. 162, e successive modificazioni;
+b) installazioni di oleodotti e gasdotti e condutture per il trasporto di flussi di CO2 ai fini dello stoccaggio geologico superiori a 20 km;
+
+c) impianti per la cattura di flussi di CO2 provenienti da impianti che non rientrano negli allegati II e III al presente decreto ai fini dello stoccaggio geologico a norma del decreto legislativo 14 settembre 2011, n. 162, e successive modificazioni
 
 d) elettrodotti aerei esterni per il trasporto di energia elettrica con tensione nominale superiore a 100 kV e con tracciato di lunghezza superiore a 3 Km.
 
@@ -30,9 +32,9 @@ f) porti con funzione turistica e da diporto, quando lo specchio d'acqua e' infe
 
 g) coltivazione di idrocarburi liquidi e gassosi, sulla terraferma e in mare, per un quantitativo estratto fino a 500 tonnellate al giorno per il petrolio e a 500.000 m³ al giorno per il gas naturale;
 
-h) modifiche o estensioni di progetti di cui all'allegato II, o al presente allegato gia' autorizzati, realizzati o in fase di realizzazione, che possono avere notevoli impatti ambientali significativi e negativi (modifica o estensione non inclusa nell'allegato II).))
+h) modifiche o estensioni di progetti di cui all'allegato II, o al presente allegato gia' autorizzati, realizzati o in fase di realizzazione, che possono avere notevoli impatti ambientali significativi e negativi (modifica o estensione non inclusa nell'allegato II).
 
-((112))
+(112)
 
 --------------
 
