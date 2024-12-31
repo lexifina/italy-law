@@ -43,3 +43,5 @@ Attivita' di:
 - verifica di conformita';
 
 - collaudo statico (ove necessario).
+
+((- coordinamento dei flussi informativi.))

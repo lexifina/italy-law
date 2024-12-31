@@ -1,6 +1,6 @@
 TABELLA A
 
-+===========+============================================+==========+
++===================================================================+
 
 | | Descrizione singole prestazione | Aliquote |
 
@@ -340,4 +340,4 @@ Nell'eventualita' che il PFTE venga redatto per l'espletamento dell'appalto inte
 
 4) Introduzione di una nuova aliquota al PFTE: QbI.21 - Prime indicazioni piano di manutenzione - con Q=0,010, come per le prime indicazioni e prescrizioni per la stesura dei Piani di sicurezza. Si tratta di un elaborato non precedentemente previsto dalle norme, introdotto dal nuovo Codice, la cui elaborazione e' di complessita' non banale e che dovra' essere equamente compensato.
 
-5) Introduzione, relativamente agli appalti per cui e' obbligatoria la metodologia BIM, di un incremento percentuale del 10 per cento da applicare al complessivo di calcolo degli onorari prima del calcolo delle spese e degli oneri accessori (i quali vanno calcolati anche sull'incremento percentuale BIM).
+5) Introduzione, relativamente agli appalti per cui ((si adottano i metodi e strumenti di gestione informativa digitale delle costruzioni)), di un incremento percentuale del 10 per cento da applicare al complessivo di calcolo degli onorari prima del calcolo delle spese e degli oneri accessori (i quali vanno calcolati anche sull'incremento ((percentuale relativo all'adozione dei metodi e strumenti di gestione informativa digitale) )).

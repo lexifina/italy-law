@@ -30,7 +30,7 @@ d) se il rapporto di cui alla lettera c) e' pari o inferiore a zero virgola quin
 
 e) se il rapporto di cui alla lettera c) e' superiore a zero virgola quindici, la soglia di anomalia e' calcolata come somma della media aritmetica di cui alla lettera a) e dello scarto medio aritmetico di cui alla lettera b).
 
-3) Tutti gli sconti superiori alla soglia di anomalia sono automaticamente esclusi. Tra le offerte non escluse, la stazione appaltante individua come vincitrice quella con lo sconto maggiore.
+3) Tutti gli ((sconti pari o superiori)) alla soglia di anomalia sono automaticamente esclusi. Tra le offerte non escluse, la stazione appaltante individua come vincitrice quella con lo sconto maggiore.
 
 Lo sconto di aggiudicazione corrisposto all'impresa aggiudicataria e' quello che questa stessa impresa ha presentato. In caso di pareggio tra le offerte di maggior ribasso, il vincitore e' deciso con un sorteggio.
 
