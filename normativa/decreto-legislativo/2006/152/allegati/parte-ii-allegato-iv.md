@@ -18,23 +18,23 @@ f) progetti di ricomposizione fondiaria che interessano una superficie superiore
 
 2. Industria energetica ed estrattiva:
 
-((a) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'articolo 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche, con esclusione:
+a) attivita' di ricerca sulla terraferma delle sostanze minerali di miniera di cui all'articolo 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, ivi comprese le risorse geotermiche, con esclusione:
 
 1) degli impianti geotermici pilota di cui all'articolo 1, comma 3-bis, del decreto legislativo 11 febbraio 2010, n. 22, incluse le relative attivita' minerarie, fatta salva la disciplina delle acque minerali e termali di cui alla lettera b) dell'allegato III alla parte seconda;
 
-2) delle sonde geotermiche di cui all'allegato III, lettera v-bis);))
+2) delle sonde geotermiche di cui all'allegato III, lettera v-bis);
 
 b) impianti industriali non termici per la produzione di energia, vapore ed acqua calda con potenza complessiva superiore a 1 MW;(144) c) impianti industriali per il trasporto del vapore e dell'acqua calda, che alimentano condotte con una lunghezza complessiva superiore ai 20 km;
 
 d) impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 1 MW;
 
-((d-bis) impianti fotovoltaici, di potenza pari o superiore a 15 MW, installati su strutture o edifici esistenti, sulle relative pertinenze o posti su strutture o manufatti fuori terra diversi dagli edifici;
+d-bis) impianti fotovoltaici, di potenza pari o superiore a 15 MW, installati su strutture o edifici esistenti, sulle relative pertinenze o posti su strutture o manufatti fuori terra diversi dagli edifici;
 
 d-ter) impianti fotovoltaici o agrivoltaici di potenza pari o superiore a 12 MW in zone classificate agricole che consentano l'effettiva compatibilita' e integrazione con le attivita' agricole;
 
 d-quater) impianti fotovoltaici di potenza superiore a 12 MW nelle aree classificate idonee ai sensi dell'articolo 20 del decreto legislativo 8 novembre 2021, n. 199;
 
-d-quinquies) impianti fotovoltaici di potenza pari o superiore a 15 MW installati a terra ubicati nelle zone e nelle aree a destinazione industriale, artigianale e commerciale, nonche' in discariche o lotti di discarica chiusi e ripristinati ovvero in cave o lotti o porzioni di cave non suscettibili di ulteriore sfruttamento;))
+d-quinquies) impianti fotovoltaici di potenza pari o superiore a 15 MW installati a terra ubicati nelle zone e nelle aree a destinazione industriale, artigianale e commerciale, nonche' in discariche o lotti di discarica chiusi e ripristinati ovvero in cave o lotti o porzioni di cave non suscettibili di ulteriore sfruttamento;
 
 e) estrazione di sostanze minerali di miniera di cui all'articolo 2, comma 2, del regio decreto 29 luglio 1927, n. 1443, mediante dragaggio marino e fluviale;
 
@@ -48,7 +48,9 @@ i) impianti di gassificazione e liquefazione del carbone;(112)
 
 3. Lavorazione dei metalli e dei prodotti minerali
 
-a) impianti di arrostimento o sinterizzazione di minerali metalliferi che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
+a) impianti di arrostimento o sinterizzazione di minerali metalliferi che superino 5.000 m2 di superficie impegnata o 50.000 m3
+
+di volume;
 
 b) impianti di produzione di ghisa o acciaio (fusione primaria o secondaria) compresa la relativa colata continua di capacita' superiore a 2,5 tonnellate all'ora;
 
@@ -70,7 +72,9 @@ g) impianti di costruzione e montaggio di auto e motoveicoli e costruzione dei r
 
 h) cantieri navali di superficie complessiva superiore a 2 ettari;
 
-i) imbutitura di fondo con esplosivi che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
+i) imbutitura di fondo con esplosivi che superino 5.000 m2 di
+
+superficie impegnata o 50.000 m3 di volume;
 
 l) cokerie (distillazione a secco di carbone);
 
@@ -98,7 +102,9 @@ f) macelli aventi una capacita' di produzione di carcasse superiori a 50 tonnell
 
 g) impianti per la produzione di farina di pesce o di olio di pesce con capacita' di lavorazione superiore a 50.000 q/anno di prodotto lavorato;
 
-h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2 di superficie impegnata o 50.000 m3 di volume;
+h) molitura dei cereali, industria dei prodotti amidacei, industria dei prodotti alimentari per zootecnia che superino 5.000 m2
+
+di superficie impegnata o 50.000 m3 di volume;
 
 i) zuccherifici, impianti per la produzione di lieviti con capacita' di produzione o raffinazione superiore a 10.000 t/giorno di barbabietole.
 
@@ -152,7 +158,9 @@ r) impianti di smaltimento di rifiuti urbani non pericolosi, mediante operazioni
 
 s) impianti di smaltimento di rifiuti speciali non pericolosi, con capacita' complessiva superiore a 10 t/giorno, mediante operazioni di incenerimento o di trattamento (operazioni di cui all'allegato B, lettere D2 e da D8 a D11, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
-t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno (operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
+t) impianti di smaltimento di rifiuti speciali non pericolosi mediante operazioni di deposito preliminare con capacita' massima superiore a 30.000 m3 oppure con capacita' superiore a 40 t/giorno
+
+(operazioni di cui all'allegato B, lettera D15, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
 u) discariche di rifiuti urbani non pericolosi con capacita' complessiva inferiore ai 100.000 m3 (operazioni di cui all'allegato B, lettere D1 e D5, della parte quarta del decreto legislativo 3 aprile 2006, n. 152);
 
@@ -166,7 +174,7 @@ z.b) Impianti di smaltimento e recupero di rifiuti non pericolosi, con capacita'
 
 8. Altri progetti
 
-a) villaggi turistici di superficie superiore a 5 ettari, centri residenziali turistici ed esercizi alberghieri con oltre 300 posti-letto o volume edificato superiore a 25.000 m3 o che occupano una superficie superiore ai 20 ettari, esclusi quelli ricadenti all'interno di centri abitati;
+a) villaggi turistici di superficie superiore a 5 ettari, centri residenziali turistici ed esercizi alberghieri con oltre 300 posti-letto o volume edificato superiore a 25.000 m3 o che occupano una superficie superiore ai 20 ettari, esclusi quelli ricadenti all'interno di centri abitati ((o inseriti in lotti interclusi, dotati delle opere di urbanizzazione previste dagli strumenti urbanistici));
 
 b) piste permanenti per corse e prove di automobili, motociclette ed altri veicoli a motore;
 
