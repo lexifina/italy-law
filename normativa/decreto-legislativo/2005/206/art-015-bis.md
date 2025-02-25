@@ -1,8 +1,6 @@
 Art. 15-bis.
 
-(( (Disposizioni in materia di riporzionamento dei prodotti preconfezionati).))
-
-((
+(Disposizioni in materia di riporzionamento dei prodotti preconfezionati)
 
 1.
 
@@ -12,4 +10,12 @@ I produttori che immettono in commercio, anche per il tramite dei distributori o
 
 L'obbligo di informazione di cui al comma 1 si applica per un periodo di sei mesi a decorrere dalla data di immissione in commercio del prodotto interessato.
 
-3. Le disposizioni del presente articolo si applicano a decorrere dal 1° aprile 2025))
+3.
+
+Le disposizioni del presente articolo si applicano a decorrere dal 1° aprile 2025. ((52))
+
+--------------
+
+AGGIORNAMENTO (52)
+
+Il D.L. 27 dicembre 2024, n. 202, convertito con modificazioni dalla L. 21 febbraio 2025, n. 15, nel modificare la L. 16 dicembre 2024, n. 193, ha conseguentemente disposto (con l'art. 13, comma 1-sexies) che "All'articolo 23, comma 3, della legge 16 dicembre 2024, n. 193, le parole: "a decorrere dal 1° aprile 2025" sono sostituite dalle seguenti: "a decorrere dal 1° ottobre 2025"."
