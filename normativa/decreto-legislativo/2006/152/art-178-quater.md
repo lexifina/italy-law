@@ -1,8 +1,6 @@
 Articolo 178-quater
 
-(( (Modalita' per adempiere agli obblighi della responsabilita' estesa del produttore nel settore del commercio elettronico).))
-
-((
+(Modalita' per adempiere agli obblighi della responsabilita' estesa del produttore nel settore del commercio elettronico).
 
 1.
 
@@ -42,7 +40,7 @@ Gli accordi di cui al comma 3 fissano un termine non inferiore a dodici mesi ent
 
 6.
 
-Gli accordi di cui al comma 3 sono sottoscritti entro novanta giorni dalla data di entrata in vigore della presente disposizione oppure entro novanta giorni dalla data di entrata in vigore dei decreti adottati ai sensi dell'articolo 178-bis o dalla data di avvio dell'attivita' di gestione della piattaforma di commercio elettronico, se successive alla data di entrata in vigore della presente disposizione.
+Gli accordi di cui al comma 3 sono sottoscritti ((entro centoventi giorni)) dalla data di entrata in vigore della presente disposizione oppure ((entro centoventi giorni)) dalla data di entrata in vigore dei decreti adottati ai sensi dell'articolo 178-bis o dalla data di avvio dell'attivita' di gestione della piattaforma di commercio elettronico, se successive alla data di entrata in vigore della presente disposizione.
 
 7.
 
@@ -64,4 +62,4 @@ Per i prodotti di cui al titolo II della parte quarta, gli accordi di cui al com
 
 11.
 
-Il presente articolo non si applica agli imballaggi immessi sul mercato dalle microimprese, come definite dall'articolo 2, paragrafo 1, dell'allegato alla raccomandazione 2003/361/CE della Commissione, del 6 maggio 2003, se non e' tecnicamente possibile prescindere dall'uso di imballaggi ovvero ottenere l'accesso all'infrastruttura necessaria per il funzionamento di un sistema di riutilizzo)).
+Il presente articolo non si applica agli imballaggi immessi sul mercato dalle microimprese, come definite dall'articolo 2, paragrafo 1, dell'allegato alla raccomandazione 2003/361/CE della Commissione, del 6 maggio 2003, se non e' tecnicamente possibile prescindere dall'uso di imballaggi ovvero ottenere l'accesso all'infrastruttura necessaria per il funzionamento di un sistema di riutilizzo.
