@@ -32,6 +32,4 @@ Acquisiti i pareri delle competenti commissioni della Camera dei deputati e del 
 
 Vista la deliberazione del Consiglio dei ministri, adottata nella riunione del 28 marzo 2023;
 
-Sulla proposta del Presidente del Consiglio dei ministri e del Ministro delle infrastrutture e dei trasporti, di concerto con i Ministri per gli affari europei, il Sud, le politiche di coesione e il PNRR, per le riforme istituzionali e la semplificazione normativa, per le disabilita', degli affari esteri e della cooperazione internazionale, dell'interno, della giustizia, della difesa, dell'economia e delle finanze, delle imprese e del made in Italy, dell'ambiente e della sicurezza energetica, del lavoro e delle politiche sociali, e della cultura;
-
-EMANA il seguente decreto legislativo:
+Sulla proposta del Presidente del Consiglio dei ministri e del Ministro delle infrastrutture e dei trasporti, di concerto con i Ministri per gli affari europei, il Sud, le politiche di coesione e il PNRR, per le riforme istituzionali e la semplificazione normativa, per le disabilita', degli affari esteri e della cooperazione internazionale, dell'interno, della giustizia, della difesa, dell'economia e delle finanze, delle imprese e del made in Italy, dell'ambiente e della sicurezza energetica, del lavoro e delle politiche sociali, e della cultura; EMANA il seguente decreto legislativo:
