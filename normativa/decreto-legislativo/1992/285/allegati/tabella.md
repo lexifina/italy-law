@@ -266,19 +266,19 @@ Commi 10 e 11
 
 5
 
-((Art. 173))
+Art. 173
 
-((comma 3))
+comma 3
 
-((-8))
+-8
 
-((Comma 3-bis, primo periodo))
+Comma 3-bis, primo periodo
 
-((-5))
+-5
 
-((Comma 3-bis, secondo periodo))
+Comma 3-bis, secondo periodo
 
-((-10))
+-10
 
 Art. 174
 
@@ -448,15 +448,23 @@ Comma 3
 
 8
 
-Art. 192
+((Art. 192))
 
-Comma 6
+((Comma 6 ))
 
-3
+((3))
 
-Comma 7
+((Comma 6-bis, primo periodo))
 
-10
+((5))
+
+((Comma 6-bis, secondo periodo))
+
+((10))
+
+((Comma 7))
+
+((10))
 
 Art. 193
 
