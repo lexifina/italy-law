@@ -28,6 +28,8 @@ b) impianti industriali non termici per la produzione di energia, vapore ed acqu
 
 d) impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 1 MW;
 
+d.1) ((progetti di rifacimento ovvero di ripotenziamento di impianti eolici esistenti, abilitati o autorizzati, da realizzare nello stesso sito dell'impianto esistente, abilitato o autorizzato, e che comportano un incremento di potenza superiore a 30 MW));
+
 d-bis) impianti fotovoltaici, di potenza pari o superiore a 15 MW, installati su strutture o edifici esistenti, sulle relative pertinenze o posti su strutture o manufatti fuori terra diversi dagli edifici;
 
 d-ter) impianti fotovoltaici o agrivoltaici di potenza pari o superiore a 12 MW in zone classificate agricole che consentano l'effettiva compatibilita' e integrazione con le attivita' agricole;
@@ -174,7 +176,7 @@ z.b) Impianti di smaltimento e recupero di rifiuti non pericolosi, con capacita'
 
 8. Altri progetti
 
-a) villaggi turistici di superficie superiore a 5 ettari, centri residenziali turistici ed esercizi alberghieri con oltre 300 posti-letto o volume edificato superiore a 25.000 m3 o che occupano una superficie superiore ai 20 ettari, esclusi quelli ricadenti all'interno di centri abitati ((o inseriti in lotti interclusi, dotati delle opere di urbanizzazione previste dagli strumenti urbanistici));
+a) villaggi turistici di superficie superiore a 5 ettari, centri residenziali turistici ed esercizi alberghieri con oltre 300 posti-letto o volume edificato superiore a 25.000 m3 o che occupano una superficie superiore ai 20 ettari, esclusi quelli ricadenti all'interno di centri abitati o inseriti in lotti interclusi, dotati delle opere di urbanizzazione previste dagli strumenti urbanistici;
 
 b) piste permanenti per corse e prove di automobili, motociclette ed altri veicoli a motore;
 
