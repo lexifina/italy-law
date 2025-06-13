@@ -22,9 +22,9 @@ L'estrazione di copie autentiche ai sensi del presente articolo, esonera dal pag
 
 Nel compimento dell'attestazione di conformita' i soggetti di cui al presente articolo assumono ad ogni effetto la veste di pubblici ufficiali.
 
-((5-bis. Gli atti e i documenti del fascicolo telematico non devono essere nuovamente depositati nelle fasi successive del giudizio o nei suoi ulteriori gradi. Il giudice non tiene conto degli atti e dei documenti su supporto cartaceo dei quali non e' depositata nel fascicolo telematico la copia informatica, anche per immagine, munita di attestazione di conformita' all'originale.))
+5-bis.
 
-((52))
+Gli atti e i documenti del fascicolo telematico non devono essere nuovamente depositati nelle fasi successive del giudizio o nei suoi ulteriori gradi. Il giudice non tiene conto degli atti e dei documenti su supporto cartaceo dei quali non e' depositata nel fascicolo telematico la copia informatica, anche per immagine, munita di attestazione di conformita' ((al documento analogico detenuto dal difensore)). (52)
 
 ---------------
 
