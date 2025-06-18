@@ -1,8 +1,6 @@
 Art. 54-ter.
 
-(( (Rimborsi e riaddebiti).))
-
-((
+(Rimborsi e riaddebiti)
 
 1.
 
@@ -72,12 +70,26 @@ in caso di ristrutturazione dei debiti del consumatore di cui all'articolo 67 e 
 
 Le disposizioni di cui al comma 3 valgono per gli istituti di diritto estero equivalenti previsti in Stati o territori con i quali esiste un adeguato scambio di informazioni.
 
-5. Le spese di cui all'articolo 54, comma 2, lettera b), di importo, comprensivo del compenso a esse relative, non superiore a 2.500 euro che non sono rimborsate dal committente entro un anno dalla loro fatturazione sono in ogni caso deducibili a partire dal periodo di imposta nel corso del quale scade il detto periodo annuale.))
+5.
 
-((235))
+Le spese di cui all'articolo 54, comma 2, lettera b), di importo, comprensivo del compenso a esse relative, non superiore a 2.500 euro che non sono rimborsate dal committente entro un anno dalla loro fatturazione sono in ogni caso deducibili a partire dal periodo di imposta nel corso del quale scade il detto periodo annuale.
+
+5-bis.
+
+((Nei casi disciplinati dai commi 2 e 5 le spese, sostenute nel territorio dello Stato, relative a vitto, alloggio, viaggio e trasporto mediante autoservizi pubblici non di linea di cui all'articolo 1 della legge 15 gennaio 1992, n. 21, sono deducibili a condizione che i pagamenti siano stati eseguiti con versamento bancario o postale ovvero mediante altri sistemi di pagamento previsti dall'articolo 23 del decreto legislativo 9 luglio 1997, n. 241.))
+
+((238))
+
+(235)
 
 ---------------
 
 AGGIORNAMENTO (235)
 
 Il D.Lgs. 13 dicembre 2024, n. 192, ha disposto (con l'art. 6, comma 1) che "Le disposizioni dell'articolo 5 si applicano per la determinazione dei redditi di lavoro autonomo prodotti a partire dal periodo di imposta in corso alla data di entrata in vigore del presente decreto".
+
+---------------
+
+AGGIORNAMENTO (238)
+
+Il D.L. 17 giugno 2025, n. 84 ha disposto (con l'art. 1, comma 5) che "Le disposizioni del comma 1, lettera c), numero 1), lettera d), e lettera e), numero 2), limitatamente alla parte che regola la deducibilita' delle spese rimborsate analiticamente ai dipendenti per le trasferte ovvero ad altri lavoratori autonomi per l'esecuzione di incarichi, nonche' la disposizione del comma 2, si applicano alle spese relative a vitto, alloggio, viaggio e trasporto mediante autoservizi pubblici non di linea di cui all'articolo 1 della legge 15 gennaio 1992, n. 21, sostenute a partire dal periodo di imposta in corso alla data di entrata in vigore del presente decreto".
