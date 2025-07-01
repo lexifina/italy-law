@@ -252,11 +252,13 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-sexies) NUMERO ABROGATO DALLA L. 30 DICEMBRE 2023, N. 213.
 
-1-septies) erogazione di corsi di attivita' sportiva invernale ((e alpinistica)), come ((individuate, rispettivamente,)) dalle Federazioni di sport invernali riconosciute dal Comitato Olimpico Nazionale Italiano ((e dall'articolo 2, comma 1, lettera c), della legge 2 gennaio 1989, n. 6, relativa all'ordinamento della professione di guida alpina)), impartiti, anche in forma organizzata, da iscritti in appositi albi regionali o nazionali, nella misura in cui tali corsi non siano esenti dall'imposta sul valore aggiunto.
+1-septies) erogazione di corsi di attivita' sportiva invernale e alpinistica, come individuate, rispettivamente, dalle Federazioni di sport invernali riconosciute dal Comitato Olimpico Nazionale Italiano e dall'articolo 2, comma 1, lettera c), della legge 2 gennaio 1989, n. 6, relativa all'ordinamento della professione di guida alpina, impartiti, anche in forma organizzata, da iscritti in appositi albi regionali o nazionali, nella misura in cui tali corsi non siano esenti dall'imposta sul valore aggiunto.
 
 (232)
 
 1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro il 31 dicembre dell'anno successivo a quello della nascita.
+
+1-novies) ((oggetti d'arte, di antiquariato, da collezione di cui alle lettere a), b) e c) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, a condizione che non si applichi il regime speciale per i rivenditori di beni usati, di oggetti d'arte, di antiquariato o da collezione di cui al citato decreto-legge n. 41 del 1995.))
 
 PARTE III (194)
 
@@ -560,9 +562,9 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 9% (78)
 
 127-quinquiesdecies) fabbricati o porzioni di fabbricati sui quali sono stati eseguiti interventi di recupero di cui all'articolo 31 della legge 5 agosto 1978, n. 457, esclusi quelli di cui alle lettere a) e b) del primo comma dello stesso articolo, ceduti dalle imprese che hanno effettuato gli interventi;(69)
 
-127-sexiesdecies) ((prestazioni di gestione, stoccaggio e deposito temporaneo, esclusi il conferimento in discarica e l'incenerimento senza recupero efficiente di energia, come definite dall'articolo 183, comma 1, lettere n), aa), bb), del decreto legislativo 3 aprile 2006, n. 152, di rifiuti urbani e di rifiuti speciali di cui all'articolo 184, commi 2 e 3, lettera g), del medesimo decreto legislativo, nonche' prestazioni di gestione di impianti di fognatura e depurazione)); (90)
+127-sexiesdecies) prestazioni di gestione, stoccaggio e deposito temporaneo, esclusi il conferimento in discarica e l'incenerimento senza recupero efficiente di energia, come definite dall'articolo 183, comma 1, lettere n), aa), bb), del decreto legislativo 3 aprile 2006, n. 152, di rifiuti urbani e di rifiuti speciali di cui all'articolo 184, commi 2 e 3, lettera g), del medesimo decreto legislativo, nonche' prestazioni di gestione di impianti di fognatura e depurazione; (90)
 
-127-septiesdecies) oggetti d'arte, di antiquariato, da collezione, importati; oggetti d'arte di cui alla lettera a) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, ceduti dagli autori, dai loro eredi o legatari. (90)
+127-septiesdecies) NUMERO ABROGATO DAL D.L. 30 GIUGNO 2025, N. 95.
 
 127-duodevicies) locazioni di fabbricati abitativi effettuate dalle imprese costruttrici degli stessi o dalle imprese che vi hanno eseguito gli interventi di cui all'articolo 3, comma 1, lettere c), d) ed f), del Testo Unico dell'edilizia di cui al decreto del Presidente della Repubblica 6 giugno 2001, n. 380, e locazioni di fabbricati abitativi destinati ad alloggi sociali come definiti dal decreto del Ministro delle infrastrutture 22 aprile 2008, pubblicato nella Gazzetta Ufficiale n. 146 del 24 giugno 2008;
 
