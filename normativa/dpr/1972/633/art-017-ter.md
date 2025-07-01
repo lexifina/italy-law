@@ -28,7 +28,7 @@ societa' partecipate, per una percentuale complessiva del capitale non inferiore
 
 d)
 
-societa' quotate inserite nell'indice FTSE MIB della Borsa italiana identificate agli effetti dell'imposta sul valore aggiunto; con il decreto del Ministro dell'economia e delle finanze di cui al comma 1 puo' essere individuato un indice alternativo di riferimento per il mercato azionario. (182)
+((LETTERA ABROGATA DAL D.L. 17 GIUGNO 2025, N. 84, CONVERTITO CON MODIFICAZIONI DALLA L. 30 LUGLIO 2025, N. 108)). (182) ((247))
 
 1-ter.
 
@@ -42,9 +42,9 @@ A richiesta dei cedenti o prestatori, i cessionari o i committenti di cui ai com
 
 Le disposizioni di cui al presente articolo non si applicano agli enti pubblici gestori di demanio collettivo, limitatamente alle cessioni di beni e alle prestazioni di servizi afferenti alla gestione dei diritti collettivi di uso civico.
 
-((1-sexies. Le disposizioni del presente articolo non si applicano alle prestazioni di servizi rese ai soggetti di cui ai commi 1, 1-bis e 1-quinquies, i cui compensi sono assoggettati a ritenute alla fonte a titolo di imposta sul reddito ovvero a ritenuta a titolo di acconto di cui all'articolo 25 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600.))
+1-sexies.
 
-((187))
+Le disposizioni del presente articolo non si applicano alle prestazioni di servizi rese ai soggetti di cui ai commi 1, 1-bis e 1-quinquies, i cui compensi sono assoggettati a ritenute alla fonte a titolo di imposta sul reddito ovvero a ritenuta a titolo di acconto di cui all'articolo 25 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600. (187)
 
 2.
 
@@ -75,3 +75,9 @@ Il D.L. 16 ottobre 2017, n. 148, convertito con modificazioni dalla L. 4 dicembr
 AGGIORNAMENTO (187)
 
 Il D.L. 12 luglio 2018, n. 87, convertito con modificazioni dalla L. 9 agosto 2018, n. 96, ha disposto (con l'art. 12, comma 2) che "Le disposizioni del comma 1 si applicano alle operazioni per le quali e' emessa fattura successivamente alla data di entrata in vigore del presente decreto".
+
+--------------
+
+AGGIORNAMENTO (247)
+
+Il D.L. 17 giugno 2025, n. 84, convertito con modificazioni dalla L. 30 luglio 2025, n. 108, ha disposto (con l'art. 10, comma 2) che "La disposizione di cui al comma 1 ha effetto a decorrere dal 1° luglio 2025 e si applica alle operazioni per le quali e' emessa fattura a partire dalla medesima data. Sono fatti salvi i comportamenti adottati dai contribuenti anteriormente alla data di entrata in vigore della legge di conversione del presente decreto.".
