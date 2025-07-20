@@ -44,4 +44,12 @@ Attivita' di:
 
 - collaudo statico (ove necessario).
 
-((- coordinamento dei flussi informativi.))
+- coordinamento dei flussi informativi.
+
+((14))
+
+---------------
+
+AGGIORNAMENTO (14)
+
+Il D.L. 21 maggio 2025, n. 73, convertito con modificazioni dalla L. 18 luglio 2025, n. 105, ha disposto (con l'art. 2, comma 1-bis) che "Le disposizioni dell'articolo 45 e dell'allegato I.10 del codice dei contratti pubblici, di cui al decreto legislativo 31 marzo 2023, n. 36, come modificati dagli articoli 16 e 81 del decreto legislativo 31 dicembre 2024, n. 209, e dal comma 1 del presente articolo, si applicano alle funzioni tecniche svolte a decorrere dal 31 dicembre 2024, riferite a procedure affidate ai sensi del predetto codice dei contratti pubblici, anche nei procedimenti in corso alla medesima data e avviati prima dell'entrata in vigore della disposizione".
