@@ -28,7 +28,7 @@ societa' partecipate, per una percentuale complessiva del capitale non inferiore
 
 d)
 
-((LETTERA ABROGATA DAL D.L. 17 GIUGNO 2025, N. 84, CONVERTITO CON MODIFICAZIONI DALLA L. 30 LUGLIO 2025, N. 108)). (182) ((247))
+((LETTERA SOPPRESSA DAL D.L. 17 GIUGNO 2025, N. 84)). (182) ((247))
 
 1-ter.
 
@@ -80,4 +80,4 @@ Il D.L. 12 luglio 2018, n. 87, convertito con modificazioni dalla L. 9 agosto 20
 
 AGGIORNAMENTO (247)
 
-Il D.L. 17 giugno 2025, n. 84, convertito con modificazioni dalla L. 30 luglio 2025, n. 108, ha disposto (con l'art. 10, comma 2) che "La disposizione di cui al comma 1 ha effetto a decorrere dal 1° luglio 2025 e si applica alle operazioni per le quali e' emessa fattura a partire dalla medesima data. Sono fatti salvi i comportamenti adottati dai contribuenti anteriormente alla data di entrata in vigore della legge di conversione del presente decreto.".
+Il D.L. 17 giugno 2025, n. 84, ha disposto (con l'art. 10, comma 2) che "La disposizione di cui al comma 1 ha effetto a decorrere dal 1° luglio 2025 e si applica alle operazioni per le quali e' emessa fattura a partire dalla medesima data".
