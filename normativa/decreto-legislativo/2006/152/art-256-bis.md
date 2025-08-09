@@ -8,15 +8,33 @@ Salvo che il fatto costituisca piu' grave reato, chiunque appicca il fuoco a rif
 
 2.
 
-Le stesse pene si applicano a colui che tiene le condotte di cui all'articolo 255, comma 1, e le condotte di reato di cui agli articoli 256 e 259 in funzione della successiva combustione illecita di rifiuti.
+((Le stesse pene si applicano a colui che tiene le condotte di cui all'articolo 255, commi 1 e 1.1 in funzione della successiva combustione illecita di rifiuti. Se i fatti di cui agli articoli 255-bis, 255-ter, 256 e 259 sono commessi in funzione della successiva combustione illecita di rifiuti, le pene per i predetti reati non possono essere inferiori a quelle stabilite dal comma 1.))
 
 3.
 
-La pena e' aumentata di un terzo se il delitto di cui al comma 1 e' commesso nell'ambito dell'attivita' di un'impresa o comunque di un'attivita' organizzata. Il titolare dell'impresa o il responsabile dell'attivita' comunque organizzata e' responsabile anche sotto l'autonomo profilo dell'omessa vigilanza sull'operato degli autori materiali del delitto comunque riconducibili all'impresa o all'attivita' stessa; ai predetti titolari d'impresa o responsabili dell'attivita' si applicano altresi' le sanzioni previste dall'articolo 9, comma 2, del decreto legislativo 8 giugno 2001, n. 231.
+((COMMA ABROGATO DAL D.L. 8 AGOSTO 2025, N. 116)).
+
+3-bis.
+
+((La combustione di rifiuti non pericolosi e' punita con la reclusione da tre a sei anni, quando:
+
+a) dal fatto deriva pericolo per la vita o per la incolumita' delle persone ovvero pericolo di compromissione o deterioramento:
+
+1) delle acque o dell'aria, o di porzioni estese o significative del suolo o del sottosuolo;
+
+2) di un ecosistema, della biodiversita', anche agraria, della flora o della fauna;
+
+b) il fatto e' commesso in siti contaminati o potenzialmente contaminati ai sensi dell'articolo 240 o comunque sulle strade di accesso ai predetti siti e relative pertinenze.
+
+La combustione di rifiuti pericolosi, quando ricorre taluno dei casi di cui al periodo che precede, e' punita con la reclusione da tre anni e sei mesi a sette anni.))
+
+3-ter.
+
+((Se ai fatti di cui al comma 3-bis segue l'incendio, le pene ivi previste sono aumentate sino alla meta'.))
 
 4.
 
-La pena e' aumentata di un terzo se il fatto di cui al comma 1 e' commesso in territori che, al momento della condotta e comunque nei cinque anni precedenti, siano o siano stati interessati da dichiarazioni di stato di emergenza nel settore dei rifiuti ai sensi della legge 24 febbraio 1992, n. 225.
+La pena e' aumentata di un terzo se ((i fatti di cui ai commi 1 e 3-bis sono commessi)) in territori che, al momento della condotta e comunque nei cinque anni precedenti, siano o siano stati interessati da dichiarazioni di stato di emergenza nel settore dei rifiuti ai sensi della legge 24 febbraio 1992, n. 225.
 
 5.
 
@@ -24,4 +42,4 @@ I mezzi utilizzati per il trasporto di rifiuti oggetto del reato di cui al comma
 
 6.
 
-Si applicano le sanzioni di cui all'articolo 255 se le condotte di cui al comma 1 hanno a oggetto i rifiuti di cui all'articolo 184, comma 2, lettera e). ((Fermo restando quanto previsto dall'articolo 182, comma 6-bis, le disposizioni del presente articolo non si applicano all'abbruciamento di materiale agricolo o forestale naturale, anche derivato da verde pubblico o privato)).
+((PERIODO SOPPRESSO DAL D.L. 8 AGOSTO 2025, N. 116)). Fermo restando quanto previsto dall'articolo 182, comma 6-bis, le disposizioni del presente articolo non si applicano all'abbruciamento di materiale agricolo o forestale naturale, anche derivato da verde pubblico o privato.
