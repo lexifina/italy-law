@@ -258,7 +258,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro il 31 dicembre dell'anno successivo a quello della nascita.
 
-1-novies) ((oggetti d'arte, di antiquariato, da collezione di cui alle lettere a), b) e c) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, a condizione che non si applichi il regime speciale per i rivenditori di beni usati, di oggetti d'arte, di antiquariato o da collezione di cui al citato decreto-legge n. 41 del 1995.))
+1-novies) oggetti d'arte, di antiquariato, da collezione di cui alle lettere a), b) e c) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, a condizione che non si applichi il regime speciale per i rivenditori di beni usati, di oggetti d'arte, di antiquariato o da collezione ((di cui all'articolo 36 del citato)) decreto-legge n. 41 del 1995.
 
 PARTE III (194)
 
