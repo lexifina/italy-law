@@ -28,13 +28,13 @@ b) impianti industriali non termici per la produzione di energia, vapore ed acqu
 
 d) impianti eolici per la produzione di energia elettrica sulla terraferma con potenza complessiva superiore a 1 MW;
 
-d.1) ((progetti di rifacimento ovvero di ripotenziamento di impianti eolici esistenti, abilitati o autorizzati, da realizzare nello stesso sito dell'impianto esistente, abilitato o autorizzato, e che comportano un incremento di potenza superiore a 30 MW));
+d.1) progetti di rifacimento ovvero di ripotenziamento di impianti eolici esistenti, abilitati o autorizzati, da realizzare nello stesso sito dell'impianto esistente, abilitato o autorizzato, e che comportano un incremento di potenza superiore a 30 MW;
 
 d-bis) impianti fotovoltaici, di potenza pari o superiore a 15 MW, installati su strutture o edifici esistenti, sulle relative pertinenze o posti su strutture o manufatti fuori terra diversi dagli edifici;
 
 d-ter) impianti fotovoltaici o agrivoltaici di potenza pari o superiore a 12 MW in zone classificate agricole che consentano l'effettiva compatibilita' e integrazione con le attivita' agricole;
 
-d-quater) impianti fotovoltaici di potenza superiore a 12 MW nelle aree classificate idonee ai sensi dell'articolo 20 del decreto legislativo 8 novembre 2021, n. 199;
+d-quater) impianti fotovoltaici di potenza superiore a 12 MW nelle aree classificate idonee ((...));
 
 d-quinquies) impianti fotovoltaici di potenza pari o superiore a 15 MW installati a terra ubicati nelle zone e nelle aree a destinazione industriale, artigianale e commerciale, nonche' in discariche o lotti di discarica chiusi e ripristinati ovvero in cave o lotti o porzioni di cave non suscettibili di ulteriore sfruttamento;
 
