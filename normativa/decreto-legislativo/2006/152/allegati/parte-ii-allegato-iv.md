@@ -34,7 +34,7 @@ d-bis) impianti fotovoltaici, di potenza pari o superiore a 15 MW, installati su
 
 d-ter) impianti fotovoltaici o agrivoltaici di potenza pari o superiore a 12 MW in zone classificate agricole che consentano l'effettiva compatibilita' e integrazione con le attivita' agricole;
 
-d-quater) impianti fotovoltaici di potenza superiore a 12 MW nelle aree classificate idonee ((...));
+d-quater) impianti fotovoltaici di potenza superiore a 12 MW nelle aree classificate idonee ((o nelle zone di accelerazione));
 
 d-quinquies) impianti fotovoltaici di potenza pari o superiore a 15 MW installati a terra ubicati nelle zone e nelle aree a destinazione industriale, artigianale e commerciale, nonche' in discariche o lotti di discarica chiusi e ripristinati ovvero in cave o lotti o porzioni di cave non suscettibili di ulteriore sfruttamento;
 
