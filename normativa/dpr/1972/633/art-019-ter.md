@@ -1,25 +1,23 @@
 Art. 19-ter.
 
-Detrazione per gli enti non commerciali.
+(( (Detrazione per gli enti non commerciali).))
 
-Per gli enti indicati nel quarto comma dell'art. 4 e' ammessa in detrazione, a norma degli articoli precedenti e con le limitazioni, riduzioni e rettifiche ivi previste, soltanto l'imposta relativa agli acquisti e alle importazioni fatti nell'esercizio di attivita' commerciali o agricole.
+1.
 
-La detrazione spetta a condizione che l'attivita' commerciale o agricola sia gestita con contabilita' separata da quella relativa all'attivita' principale e conforme alle disposizioni di cui agli articoli 20 e 20-bis del decreto del Presidente della Repubblica 29 settembre 1973, n. 600. L'imposta relativa ai beni e ai servizi utilizzati promiscuamente nell'esercizio dell'attivita' commerciale o agricola e dell'attivita' principale e' ammessa in detrazione per la parte imputabile all'esercizio dell'attivita' commerciale o agricola.
+((Per i soggetti che svolgono attivita' economica in via non esclusiva, l'imposta relativa agli acquisti, anche intracomunitari, e alle importazioni di beni e servizi in parte utilizzati per fini estranei all'esercizio dell'attivita' economica, e' ammessa in detrazione soltanto per la quota imputabile a tale attivita' economica e l'ammontare detraibile e' determinato secondo criteri oggettivi, coerenti con la natura dei beni e servizi acquistati.))
 
-La detrazione non e' ammessa in caso di omessa tenuta, anche in relazione all'attivita' principale, della contabilita' obbligatoria a norma di legge o di statuto, ne' quando la contabilita' stessa presenti irregolarita' tali da renderla inattendibile. Per le regioni, province, comuni e loro consorzi, universita' ed enti di ricerca, la contabilita' separata di cui al comma precedente e' realizzata nell'ambito e con l'osservanza delle modalita' previste per la contabilita' pubblica obbligatoria a norma di legge o di statuto. (20) ((96))
+2.
 
-Le disposizioni del precedente comma si applicano anche agli enti pubblici di assistenza e beneficenza ed a quelli di previdenza nonche' all'Automobile club d'Italia e agli automobile clubs.
+((Gli enti pubblici e privati e le societa' rientranti tra i soggetti di cui al comma 1, ai fini del diritto alla detrazione dell'imposta relativa agli acquisti, anche intracomunitari, e alle importazioni di beni e servizi utilizzati, anche in parte, per l'attivita' economica, gestiscono con contabilita' separata:))
 
------------------
+a)
 
-AGGIORNAMENTO (20)
+((le attivita' per cui sono soggetti passivi;))
 
-Il D.P.R. 29 gennaio 1979, n. 24 ha disposto (con l'art. 3) che
+b)
 
-le modifiche al presente articolo hanno effetto dal 1 aprile 1979.
+((le attivita' per cui non sono soggetti passivi.))
 
----------------
+3.
 
-AGGIORNAMENTO (96)
-
-La L. 21 novembre 2000, n.342 ha disposto (con l'art. 47, comma 1) che "Tra gli enti indicati all'articolo 19-ter, terzo comma, secondo periodo, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, in materia di detrazione per gli enti non commerciali, devono intendersi ricomprese le amministrazioni dello Stato".
+((Per le regioni, province, comuni e loro consorzi, universita' ed enti di ricerca, la contabilita' separata di cui al comma 2 e' realizzata nell'ambito e con l'osservanza delle modalita' previste per la contabilita' pubblica obbligatoria a norma di legge o di statuto. Le disposizioni del comma 2 si applicano anche agli enti pubblici di assistenza e beneficenza e a quelli di previdenza nonche' all'Automobile Club d'Italia e agli automobile clubs.))

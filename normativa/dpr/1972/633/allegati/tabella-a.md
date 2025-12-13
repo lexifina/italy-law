@@ -228,8 +228,6 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 2%(53)
 
 (*) NOTA SOPPRESSA DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243.
 
-(*) NOTA SOPPRESSA DAL D.L. 22 MAGGIO 1993, N. 155, CONVERTITO CON MODIFICAZIONI DALLA L. 19 LUGLIO 1993, N. 243.
-
 (**) L'imposta con l'aliquota ridotta si applica esclusivamente per i canoni di abbonamento alle radiodiffusioni circolari e sulla base imponibile costituita dalla quota spettante, ai sensi delle vigenti disposizioni, all'ente concessionario del servizio; si applicano le disposizioni di cui agli articoli 22 e 24.
 
 I canoni di abbonamento sono riscossi dall'ente concessionario, o per suo conto, ferme restando, per quanto concerne le sanzioni e la riscossione coattiva, le disposizioni degli articoli 19 e seguenti del regio decreto-legge 21 febbraio 1938, n. 246, convertito nella legge 4 giugno 1938, n. 880, e successive modi Reazioni.
@@ -238,7 +236,7 @@ Parte II-bis
 
 BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
-1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi;(177)
+1) Le prestazioni di cui ai numeri 18), 19), 20), 21) e 27-ter) dell'articolo 10, primo comma, rese in favore dei soggetti indicati nello stesso numero 27-ter) da cooperative sociali e loro consorzi ((e dalle imprese sociali costituite nelle forme di cui al libro V, titolo V, del codice civile));(177)
 
 1-bis) basilico, rosmarino e salvia, freschi, origano a rametti o sgranato, destinati all'alimentazione; piante allo stato vegetativo di basilico, rosmarino e salvia (v. d. ex 12.07);
 
@@ -258,7 +256,7 @@ BENI E SERVIZI SOGGETTI ALL'ALIQUOTA DEL 5 PER CENTO
 
 1-octies) cavalli vivi destinati a finalita' diverse da quelle alimentari per cessioni che avvengono entro il 31 dicembre dell'anno successivo a quello della nascita.
 
-1-novies) oggetti d'arte, di antiquariato, da collezione di cui alle lettere a), b) e c) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, a condizione che non si applichi il regime speciale per i rivenditori di beni usati, di oggetti d'arte, di antiquariato o da collezione ((di cui all'articolo 36 del citato)) decreto-legge n. 41 del 1995.
+1-novies) oggetti d'arte, di antiquariato, da collezione di cui alle lettere a), b) e c) della tabella allegata al decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85, a condizione che non si applichi il regime speciale per i rivenditori di beni usati, di oggetti d'arte, di antiquariato o da collezione di cui all'articolo 36 del citato decreto-legge n. 41 del 1995.
 
 PARTE III (194)
 

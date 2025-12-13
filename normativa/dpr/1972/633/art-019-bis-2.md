@@ -1,8 +1,6 @@
 Art. 19-bis.2.
 
-(( (Rettifica della detrazione). ))
-
-((
+(Rettifica della detrazione).
 
 1.
 
@@ -14,7 +12,7 @@ Per i beni ammortizzabili, la rettifica di cui al comma 1 e' eseguita in rapport
 
 3.
 
-Se mutamenti nel regime fiscale delle operazioni attive, nel re- gime di detrazione dell'imposta sugli acquisti o nell'attivita' comportano la detrazione dell'imposta in misura diversa da quella gia' operata, la rettifica e' eseguita limitatamente ai beni ed ai servizi non ancora ceduti o non ancora utilizzati e, per i beni ammortizzabili, e' eseguita se non sono trascorsi quattro anni da quello della loro entrata in funzione.
+((COMMA ABROGATO DAL D.LGS. 4 DICEMBRE 2025, N. 186)).
 
 4.
 
@@ -39,5 +37,3 @@ Le disposizioni del presente articolo relative ai beni ammortizzabili devono int
 9.
 
 Le rettifiche delle detrazioni di cui ai commi precedenti sono effettuate nella dichiarazione relativa all'anno in cui si verificano gli eventi che le determinano, sulla base delle risultanze delle scritture contabili obbligatorie.
-
-))
