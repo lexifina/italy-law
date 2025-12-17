@@ -1,17 +1,9 @@
 Art. 64-bis
 
-Comunicazioni e trasmissione di atti al giudice civile (99) ((101)) 1. Quando procede per reati commessi in danno del coniuge, del convivente o di persona legata da una relazione affettiva, anche ove cessata, e risulta la pendenza di procedimenti relativi alla separazione personale dei coniugi, allo scioglimento o cessazione degli effetti civili del matrimonio, allo scioglimento dell'unione civile o alla responsabilita' genitoriale, il pubblico ministero ne da' notizia senza ritardo al giudice che procede, salvo che gli atti siano coperti dal segreto di cui all'articolo 329 del codice di procedura penale. Allo stesso modo provvede quando procede per reati commessi in danno di minori dai genitori, da altri familiari o da persone comunque con loro conviventi, nonche' dalla persona legata al genitore da una relazione affettiva, anche ove cessata, ed e' pendente procedimento relativo alla responsabilita' genitoriale, al suo esercizio e al mantenimento del minore. (99) ((101))
+(( (Comunicazioni e trasmissione di atti ad altre autorita' giudiziarie). ))
 
-1-bis. Nei casi di cui al comma 1, il pubblico ministero trasmette al giudice civile o al tribunale per i minorenni che procede copia delle ordinanze che applicano misure cautelari personali o ne dispongono la sostituzione o la revoca, nonche' copia dell'avviso di conclusione delle indagini preliminari e degli atti di indagine non coperti dal segreto di cui all'articolo 329 del codice. Allo stesso giudice e' altresi' trasmessa copia della sentenza che definisce il processo o del decreto di archiviazione, a cura della cancelleria. (99) ((101))
+1. ((Quando procede per reati commessi in danno del coniuge, del convivente o di persona legata da una relazione affettiva, anche ove cessata, il pubblico ministero accerta la pendenza di procedimenti relativi alla separazione personale dei coniugi, allo scioglimento o alla cessazione degli effetti civili del matrimonio, alla regolamentazione dell'esercizio della responsabilita' genitoriale nei confronti dei figli nati fuori dal matrimonio, alla modifica delle condizioni dei provvedimenti concernenti l'affidamento dei figli nonche' alla responsabilita' genitoriale e trasmette senza ritardo al giudice che procede copia degli atti di cui al comma 2, salvo che gli atti stessi siano coperti dal segreto di cui all'articolo 329 del codice. Allo stesso modo provvede quando procede per reati commessi in danno di minori dai genitori, da altri familiari o da persone comunque con loro conviventi, nonche' dalla persona legata al genitore da una relazione affettiva, anche ove cessata, ed e' pendente procedimento relativo alla responsabilita' genitoriale, al suo esercizio e al mantenimento del minore.))
 
---------------
+2. ((Nei casi di cui al comma 1, il pubblico ministero trasmette al giudice civile o al tribunale per le persone, per i minorenni e per le famiglie che procede copia dei verbali di fermo, arresto, perquisizione e sequestro, delle ordinanze che applicano misure cautelari personali o ne dispongono la sostituzione o la revoca, nonche' degli atti di indagine non coperti dal segreto di cui all'articolo 329 del codice nonche' dell'avviso di conclusione delle indagini preliminari e degli atti di esercizio dell'azione penale.
 
-AGGIORNAMENTO (99)
-
-Il D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 36, comma 2) che "Le disposizioni di cui all'articolo 6 si applicano ai procedimenti iscritti successivamente al 30 giugno 2023".
-
---------------
-
-AGGIORNAMENTO (101)
-
-Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 36, comma 2) che "Le disposizioni di cui all'articolo 6 si applicano ai procedimenti iscritti successivamente al 28 febbraio 2023".
+Alle stesse autorita' giudiziarie e' altresi' trasmessa, a cura della cancelleria, copia del decreto di archiviazione, della sentenza di primo e secondo grado, della sentenza emessa dalla Corte di cassazione nonche' delle ordinanze rese ai sensi dell'articolo 591, comma 2, del codice)).
