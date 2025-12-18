@@ -1,8 +1,6 @@
 Articolo 185-bis
 
-(( (Deposito temporaneo prima della raccolta). ))
-
-((
+(Deposito temporaneo prima della raccolta)
 
 1.
 
@@ -14,7 +12,7 @@ nel luogo in cui i rifiuti sono prodotti, da intendersi quale l'intera area in c
 
 b)
 
-esclusivamente per i rifiuti soggetti a responsabilita' estesa del produttore, anche di tipo volontario, il deposito preliminare alla raccolta puo' essere effettuato dai distributori presso i locali del proprio punto vendita;
+esclusivamente per i rifiuti soggetti a responsabilita' estesa del produttore, anche di tipo volontario, il deposito preliminare alla raccolta puo' essere effettuato dai distributori presso i locali del proprio punto vendita ((, nelle aree di pertinenza o in altri luoghi di raggruppamento nella diretta disponibilita' dei distributori stessi o messi loro a disposizione dai sistemi di gestione dei produttori));
 
 c)
 
@@ -43,5 +41,3 @@ nel rispetto delle norme che disciplinano l'imballaggio e l'etichettatura delle 
 3.
 
 Il deposito temporaneo prima della raccolta e' effettuato alle condizioni di cui ai commi 1 e 2 e non necessita di autorizzazione da parte dell'autorita' competente.
-
-))
