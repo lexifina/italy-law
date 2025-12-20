@@ -1,10 +1,6 @@
 Art. 47-bis.
 
-(( (Disposizioni in materia di regimi fiscali privilegiati) ))
-
-((
-
-.
+(Disposizioni in materia di regimi fiscali privilegiati)
 
 1.
 
@@ -30,9 +26,9 @@ b)
 
 dalle partecipazioni non consegua l'effetto di localizzare i redditi in Stati o territori a regime fiscale privilegiato di cui al comma 1.
 
-3. Ai fini del comma 2, il contribuente puo' interpellare l'amministrazione ai sensi dell'articolo 11, comma 1, lettera b), della legge 27 luglio 2000, n. 212. ))
+3.
 
-((192))
+Ai fini del comma 2, il contribuente puo' interpellare l'amministrazione ai sensi ((dell'articolo 11, comma 1, lettera e) )), della legge 27 luglio 2000, n. 212. (192)
 
 ------------
 

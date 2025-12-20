@@ -14,13 +14,9 @@ b)
 
 detti soggetti sono controllati, direttamente o indirettamente, dal medesimo soggetto, purche' residente nel territorio dello Stato ovvero in uno Stato con il quale l'Italia ha stipulato un accordo che assicura un effettivo scambio di informazioni.
 
-((
-
 1-bis.
 
 Il vincolo finanziario si considera altresi' sussistente tra i soggetti passivi, stabiliti nel territorio dello Stato, partecipanti ad un Gruppo Bancario di cui all'articolo 37-bis del testo unico di cui al decreto legislativo 1° settembre 1993, n. 385.
-
-))
 
 2.
 
@@ -48,7 +44,7 @@ Salvo quanto disposto dal comma 5, se tra i soggetti passivi intercorre il vinco
 
 5.
 
-Per dimostrare l'insussistenza del vincolo economico o di quello organizzativo, e' presentata all'Agenzia delle entrate istanza di interpello ai sensi dell'articolo 11, comma 1, lettera b), della legge 27 luglio 2000, n. 212.
+Per dimostrare l'insussistenza del vincolo economico o di quello organizzativo, e' presentata all'Agenzia delle entrate istanza di interpello ai sensi ((dell'articolo 11, comma 1, lettera e) )), della legge 27 luglio 2000, n. 212.
 
 6.
 
