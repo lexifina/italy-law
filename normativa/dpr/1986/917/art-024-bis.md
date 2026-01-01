@@ -8,11 +8,11 @@ Le persone fisiche che trasferiscono la propria residenza in Italia ai sensi del
 
 2.
 
-Per effetto dell'esercizio dell'opzione di cui al comma 1, relativamente ai redditi prodotti all'estero di cui al comma 1 e' dovuta un'imposta sostitutiva dell'imposta sui redditi delle persone fisiche calcolata in via forfetaria, a prescindere dall'importo dei redditi percepiti, nella misura di euro 200.000 per ciascun periodo d'imposta in cui e' valida la predetta opzione. Tale importo e' ridotto a euro 25.000 per ciascun periodo d'imposta per ciascuno dei familiari di cui al comma 6. L'imposta e' versata in un'unica soluzione entro la data prevista per il versamento del saldo delle imposte sui redditi. Per l'accertamento, la riscossione, il contenzioso e le sanzioni si applicano, in quanto compatibili, le disposizioni previste per l'imposta sul reddito delle persone fisiche. L'imposta non e' deducibile da nessun'altra imposta o contributo. (233)
+Per effetto dell'esercizio dell'opzione di cui al comma 1, relativamente ai redditi prodotti all'estero di cui al comma 1 e' dovuta un'imposta sostitutiva dell'imposta sui redditi delle persone fisiche calcolata in via forfetaria, a prescindere dall'importo dei redditi percepiti, nella misura di ((euro 300.000)) per ciascun periodo d'imposta in cui e' valida la predetta opzione. Tale importo e' ridotto a ((euro 50.000)) per ciascun periodo d'imposta per ciascuno dei familiari di cui al comma 6. L'imposta e' versata in un'unica soluzione entro la data prevista per il versamento del saldo delle imposte sui redditi. Per l'accertamento, la riscossione, il contenzioso e le sanzioni si applicano, in quanto compatibili, le disposizioni previste per l'imposta sul reddito delle persone fisiche. L'imposta non e' deducibile da nessun'altra imposta o contributo. (233) ((242))
 
 3.
 
-L'opzione di cui al comma 1 deve essere esercitata dopo aver ottenuto risposta favorevole a specifica istanza di interpello presentata all'Agenzia delle entrate, ai sensi ((dell'articolo 11, comma 1, lettera f) )), della legge 27 luglio 2000, n. 212, entro il termine per la presentazione della dichiarazione relativa al periodo d'imposta in cui viene trasferita la residenza in Italia ai sensi del comma 1 del presente articolo ed e' efficace a decorrere da tale periodo d'imposta. Le persone fisiche di cui al comma 1 indicano nell'opzione la giurisdizione o le giurisdizioni in cui hanno avuto l'ultima residenza fiscale prima dell'esercizio di validita' dell'opzione. L'Agenzia delle entrate trasmette tali informazioni, attraverso gli idonei strumenti di cooperazione amministrativa, alle autorita' fiscali delle giurisdizioni indicate come luogo di ultima residenza fiscale prima dell'esercizio di validita' dell'opzione.
+L'opzione di cui al comma 1 deve essere esercitata dopo aver ottenuto risposta favorevole a specifica istanza di interpello presentata all'Agenzia delle entrate, ai sensi dell'articolo 11, comma 1, lettera f), della legge 27 luglio 2000, n. 212, entro il termine per la presentazione della dichiarazione relativa al periodo d'imposta in cui viene trasferita la residenza in Italia ai sensi del comma 1 del presente articolo ed e' efficace a decorrere da tale periodo d'imposta. Le persone fisiche di cui al comma 1 indicano nell'opzione la giurisdizione o le giurisdizioni in cui hanno avuto l'ultima residenza fiscale prima dell'esercizio di validita' dell'opzione. L'Agenzia delle entrate trasmette tali informazioni, attraverso gli idonei strumenti di cooperazione amministrativa, alle autorita' fiscali delle giurisdizioni indicate come luogo di ultima residenza fiscale prima dell'esercizio di validita' dell'opzione.
 
 4.
 
@@ -47,3 +47,9 @@ Ha inoltre disposto (con l'art. 1, comma 154) che "Gli effetti dell'opzione di c
 AGGIORNAMENTO (233)
 
 Il D.L. 9 agosto 2024, n. 113 ha disposto (con l'art. 2, comma 2) che la presente modifica "si applica ai soggetti che hanno trasferito nel territorio dello Stato la residenza ai fini dell'articolo 43 del codice civile successivamente alla data di entrata in vigore del presente decreto".
+
+------------
+
+AGGIORNAMENTO (242)
+
+La L. 30 dicembre 2025, n. 199 ha disposto (con l'art. 1, comma 26) che le presenti modifiche si applicano ai soggetti che trasferiscono nel territorio dello Stato la residenza ai fini dell'articolo 43 del codice civile a decorrere dalla data di entrata in vigore della presente legge.

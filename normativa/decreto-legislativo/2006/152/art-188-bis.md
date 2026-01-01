@@ -4,7 +4,9 @@ Articolo 188-bis
 
 1.
 
-Il sistema di tracciabilita' dei rifiuti si compone delle procedure e degli strumenti di tracciabilita' dei rifiuti integrati nel Registro elettronico nazionale per la tracciabilita' dei rifiuti ((...)). ((Il Registro elettronico nazionale per la tracciabilita' dei rifiuti e' gestito direttamente dal Ministero dell'ambiente e della sicurezza energetica, con il supporto tecnico operativo dell'Albo nazionale dei gestori di cui all'articolo 212.)) Per consentire la lettura integrata dei dati, gli adempimenti relativi alle modalita' di compilazione e tenuta del registro di carico e scarico e del formulario identificativo di trasporto dei rifiuti, di cui agli articoli 190 e 193, sono effettuati secondo le modalita' dettate con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, adottati ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, di concerto con il Ministro dell'economia e delle finanze, sentiti il Ministro dello sviluppo economico, il Ministro della pubblica amministrazione, il Ministro delle infrastrutture e dei trasporti nonche', per gli aspetti di competenza, il Ministro delle politiche agricole alimentari e forestali ((, sentita la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano di cui al decreto legislativo 28 agosto 1997, n. 281. Con il decreto di cui al terzo periodo, sono determinati gli importi dovuti a titolo di diritti di segreteria e di contributo, da aggiornare ogni tre anni, nonche' le modalita' di versamento.)).
+Il sistema di tracciabilita' dei rifiuti si compone delle procedure e degli strumenti di tracciabilita' dei rifiuti integrati nel Registro elettronico nazionale per la tracciabilita' dei rifiuti.
+
+Il Registro elettronico nazionale per la tracciabilita' dei rifiuti e' gestito direttamente dal Ministero dell'ambiente e della sicurezza energetica, con il supporto tecnico operativo dell'Albo nazionale dei gestori di cui all'articolo 212. Per consentire la lettura integrata dei dati, gli adempimenti relativi alle modalita' di compilazione e tenuta del registro di carico e scarico e del formulario identificativo di trasporto dei rifiuti, di cui agli articoli 190 e 193, sono effettuati secondo le modalita' dettate con uno o piu' decreti del Ministro dell'ambiente e della tutela del territorio e del mare, adottati ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, di concerto con il Ministro dell'economia e delle finanze, sentiti il Ministro dello sviluppo economico, il Ministro della pubblica amministrazione, il Ministro delle infrastrutture e dei trasporti nonche', per gli aspetti di competenza, il Ministro delle politiche agricole alimentari e forestali , sentita la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano di cui al decreto legislativo 28 agosto 1997, n. 281. Con il decreto di cui al terzo periodo, sono determinati gli importi dovuti a titolo di diritti di segreteria e di contributo, da aggiornare ogni tre anni, nonche' le modalita' di versamento.
 
 2.
 
@@ -22,13 +24,17 @@ b)
 
 una sezione Tracciabilita', comprensiva dei dati ambientali relativi agli adempimenti di cui agli articoli 190 e 193 e dei dati afferenti ai percorsi dei mezzi di trasporto nei casi stabiliti dal decreto di cui al comma 1.
 
-((
-
 3-bis.
 
-Gli enti e le imprese che effettuano il trattamento dei rifiuti, i produttori di rifiuti pericolosi e gli enti e le imprese che raccolgono o trasportano rifiuti pericolosi a titolo professionale o che operano in qualita' di commercianti ed intermediari di rifiuti pericolosi, i Consorzi istituiti per il recupero e il riciclaggio di particolari tipologie di rifiuti, nonche', con riferimento ai rifiuti non pericolosi, i soggetti di cui all'articolo 189, comma 3, sono tenuti ad iscriversi al Registro elettronico nazionale di cui al comma 3 del presente articolo.
+((Gli enti e le imprese che effettuano il trattamento dei rifiuti, i produttori di rifiuti pericolosi e gli enti e le imprese che raccolgono o trasportano rifiuti pericolosi a titolo professionale o che operano in qualita' di commercianti ed intermediari di rifiuti pericolosi, nonche', con riferimento ai rifiuti non pericolosi, i soggetti di cui all'articolo 189, comma 3, sono tenuti ad iscriversi al Registro elettronico nazionale di cui al comma 3 del presente articolo. Sono esclusi dall'obbligo di iscrizione al suddetto Registro elettronico nazionale:))
 
-))
+a)
+
+((i Consorzi ovvero i sistemi di gestione in forma individuale o collettiva, di cui all'articolo 237, comma 1;))
+
+b)
+
+((i produttori di rifiuti a cui si applicano le disposizioni di cui all'articolo 190, commi 5 e 6)).
 
 4.
 
@@ -40,11 +46,11 @@ i modelli ed i formati relativi al registro di carico e scarico dei rifiuti ed a
 
 b)
 
-le modalita' di iscrizione al Registro elettronico nazionale, e relativi adempimenti, da parte dei soggetti obbligati ovvero di coloro che intendano volontariamente aderirvi, ai sensi del ((comma 3-bis)), con la previsione di criteri di gradualita' per la progressiva ((iscrizione)) degli operatori;
+le modalita' di iscrizione al Registro elettronico nazionale, e relativi adempimenti, da parte dei soggetti obbligati ovvero di coloro che intendano volontariamente aderirvi, ai sensi del comma 3-bis, con la previsione di criteri di gradualita' per la progressiva iscrizione degli operatori;
 
 c)
 
-il funzionamento del Registro elettronico nazionale, ivi incluse le modalita' di trasmissione dei dati relativi ai documenti di cui alla lettera a), ((comprensivi dei dati di cui all'articolo 193, comma 1, lettera d),)) relativi ai percorsi dei mezzi di trasporto;
+il funzionamento del Registro elettronico nazionale, ivi incluse le modalita' di trasmissione dei dati relativi ai documenti di cui alla lettera a), comprensivi dei dati di cui all'articolo 193, comma 1, lettera d), relativi ai percorsi dei mezzi di trasporto;
 
 d)
 
@@ -68,23 +74,19 @@ le modalita' per la verifica e l'invio della comunicazione dell'avvio a recupero
 
 5.
 
-Gli adempimenti relativi agli articoli 190 e 193 sono effettuati digitalmente da parte dei soggetti obbligati ovvero di coloro che intendano volontariamente aderirvi ai sensi del ((comma 3-bis del presente articolo)); negli altri casi i suddetti adempimenti possono essere assolti mediante il formato cartaceo. In entrambi i casi la modulistica e' scaricabile direttamente dal Registro elettronico nazionale.
+Gli adempimenti relativi agli articoli 190 e 193 sono effettuati digitalmente da parte dei soggetti obbligati ovvero di coloro che intendano volontariamente aderirvi ai sensi del comma 3-bis del presente articolo; negli altri casi i suddetti adempimenti possono essere assolti mediante il formato cartaceo. In entrambi i casi la modulistica e' scaricabile direttamente dal Registro elettronico nazionale.
 
 6.
 
-Al fine di garantire tempestivi adeguamenti dei modelli di cui alla lettera a) del ((comma 4)), in caso di intervenute novita' tecniche o operative, gli aggiornamenti sono adottati con decreto del Ministro dell'ambiente e della tutela del territorio e del mare, di natura non regolamentare, sentiti i Ministri indicati al comma 1 e sentita la Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province autonome di Trento e Bolzano.
-
-((
+Al fine di garantire tempestivi adeguamenti dei modelli di cui alla lettera a) del comma 4, in caso di intervenute novita' tecniche o operative, gli aggiornamenti sono adottati con decreto del Ministro dell'ambiente e della tutela del territorio e del mare, di natura non regolamentare, sentiti i Ministri indicati al comma 1 e sentita la Conferenza permanente per i rapporti tra lo Stato, le Regioni e le Province autonome di Trento e Bolzano.
 
 6-bis.
 
 L'iscrizione al Registro elettronico nazionale comporta il versamento di un diritto di segreteria e di un contributo annuale, al fine di assicurare l'integrale copertura dei costi di funzionamento del sistema. Con i decreti di cui ai commi 1 e 2, sono determinati gli importi dovuti a titolo di diritti di segreteria e di contributo, da aggiornare ogni tre anni, nonche' le modalita' di versamento. Agli oneri di funzionamento si provvede con i proventi derivanti dai diritti di segreteria e con il contributo annuale, che sono versati ad apposito capitolo dell'entrata del bilancio dello Stato per essere riassegnati, con decreto del Ministero dell'economia e delle finanze, ad apposito capitolo dello stato di previsione del Ministero dell'ambiente e della sicurezza energetica.
 
-))
-
 7.
 
-Fino all'entrata in vigore ((dei modelli contenuti nel decreto)) previsto al comma 1 continuano ad applicarsi i decreti del Ministro dell'ambiente 1° aprile 1998, n. 145 e 1° aprile 1998, n. 148, recanti i modelli di registro di carico e scarico e di formulario di identificazione del rifiuto.
+Fino all'entrata in vigore dei modelli contenuti nel decreto previsto al comma 1 continuano ad applicarsi i decreti del Ministro dell'ambiente 1° aprile 1998, n. 145 e 1° aprile 1998, n. 148, recanti i modelli di registro di carico e scarico e di formulario di identificazione del rifiuto.
 
 -------------
 
