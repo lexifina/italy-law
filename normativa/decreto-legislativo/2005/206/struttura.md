@@ -34,6 +34,9 @@
 
 - Sezione II ((Informazioni precontrattuali per il consumatore e diritto di recesso nei contratti a distanza e nei contratti negoziati fuori dei locali commerciali)) (Art. 49.)
 
+- ((Sezione II-bis)) ((COMMERCIALIZZAZIONE A DISTANZA 
+DI SERVIZI FINANZIARI AI CONSUMATORI)) (Art. 59-bis.)
+
 - Sezione III ((Altri diritti del consumatore)) (Art. 60.)
 
 - Sezione IV ((Disposizioni generali)) (Art. 66.)

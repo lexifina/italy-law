@@ -12,7 +12,7 @@ Lei ha il diritto di recedere dal contratto, senza indicarne le ragioni, entro 1
 
 Il periodo di recesso scade dopo 14 giorni dal giorno ⌈1⌋.
 
-Per esercitare il diritto di recesso, Lei e' tenuto a informarci (⌈2⌋) della sua decisione di recedere dal presente contratto tramite una dichiarazione esplicita (ad esempio lettera inviata ((per posta o posta elettronica)) ). A tal fine puo' utilizzare il modulo tipo di recesso allegato, ma non e' obbligatorio ⌈3⌋.
+Per esercitare il diritto di recesso, Lei e' tenuto a informarci (⌈2⌋) della sua decisione di recedere dal presente contratto tramite una dichiarazione esplicita (ad esempio lettera inviata per posta o posta elettronica). A tal fine puo' utilizzare il modulo tipo di recesso allegato, ma non e' obbligatorio ⌈3⌋.
 
 Per rispettare il termine di recesso, e' sufficiente che Lei invii la comunicazione relativa all'esercizio del diritto di recesso prima della scadenza del periodo di recesso.
 
@@ -54,11 +54,11 @@ durante un determinato periodo di tempo: «in cui Lei o un terzo,
 
 diverso dal vettore e da Lei designato, acquisisce il possesso fisico del primo bene.»
 
-⌈2.⌋ Inserire il nome, l'indirizzo geografico e, qualora disponibili, il numero di telefono ((...)) e l'indirizzo di posta elettronica.
+⌈2.⌋ Inserire il nome, l'indirizzo geografico e, qualora disponibili, il numero di telefono e l'indirizzo di posta elettronica.
 
-⌈3.⌋ Se Lei da' al consumatore la possibilita' di compilare e inviare elettronicamente le informazioni relative al recesso dal contratto sul Suo sito web, inserire quanto segue: «Puo' anche compilare e inviare elettronicamente il modulo tipo di recesso o qualsiasi altra esplicita dichiarazione sul nostro sito web [inserire l'indirizzo].
+((⌈3.⌋ Se si e' tenuti a fornire una funzione per consentire al consumatore di recedere dal contratto concluso online, inserire quanto segue: "E' inoltre possibile esercitare il diritto di recesso online su [inserire l'indirizzo Internet o un'altra spiegazione adeguata in merito a dove e' disponibile la funzione di recesso]. Se si utilizza questa funzione online, trasmetteremo senza indebito ritardo un avviso di ricevimento del recesso su un supporto durevole (ad esempio tramite posta elettronica), compresi il suo contenuto e la data e l'ora della sua trasmissione.". Se si da' al consumatore la possibilita' di compilare e inviare elettronicamente le informazioni relative al suo recesso dal contratto sul proprio sito web, inserire quanto segue: "Il modulo tipo di recesso o qualsiasi altra esplicita dichiarazione si possono anche compilare e inviare elettronicamente sul nostro sito web [inserire l'indirizzo]. Nel caso si scelga detta opzione, trasmetteremo senza ritardo una conferma di ricevimento del recesso su un supporto durevole (ad esempio tramite posta elettronica).".))
 
-Nel caso scegliesse detta opzione, Le trasmetteremo senza indugio una conferma di ricevimento del recesso su un supporto durevole (ad esempio per posta elettronica).»
+((55))
 
 ⌈4.⌋ Per i contratti di vendita nei quali Lei non ha offerto di ritirare i beni in caso di recesso, inserire quanto segue: «Il rimborso puo' essere sospeso fino al ricevimento dei beni oppure fino all'avvenuta dimostrazione da parte del consumatore di aver rispedito i beni, se precedente.»
 
@@ -120,7 +120,7 @@ B. Modulo di recesso tipo
 
 (compilare e restituire il presente modulo solo se si desidera recedere dal contratto)
 
-- Destinatario [il nome, ((l'indirizzo geografico e l'indirizzo di posta elettronica)) devono essere inseriti dal professionista]:
+- Destinatario [il nome, l'indirizzo geografico e l'indirizzo di posta elettronica devono essere inseriti dal professionista]:
 
 - Con la presente io/noi (*) notifichiamo il recesso dal mio/nostro (*) contratto di vendita dei seguenti beni/servizi (*)
 
@@ -136,8 +136,6 @@ B. Modulo di recesso tipo
 
 (*) Cancellare la dicitura inutile. "
 
-Parte di provvedimento in formato grafico
-
 (24)
 
 -------------
@@ -145,3 +143,9 @@ Parte di provvedimento in formato grafico
 AGGIORNAMENTO (24)
 
 Il D.Lgs. 21 febbraio 2014, n. 21 ha disposto (con l'art. 2, comma 1) che le modifiche apportate al presente articolo si applicano ai contratti conclusi dopo il 13 giugno 2014.
+
+-------------
+
+AGGIORNAMENTO (55)
+
+Il D.Lgs. 31 dicembre 2025, n. 209, ha disposto (con l'art. 4, comma 1) che "Le modifiche apportate dal presente decreto si applicano a decorrere dal 19 giugno 2026 e ai contratti conclusi successivamente a tale data".

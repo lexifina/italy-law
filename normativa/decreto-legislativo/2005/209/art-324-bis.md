@@ -1,10 +1,10 @@
 Art. 324-bis.
 
-(( (Sanzioni relative alle violazioni delle disposizioni in materia di realizzazione e di distribuzione dei prodotti assicurativi, inclusi i prodotti di investimento assicurativo, commesse dalle imprese).))
+(Sanzioni relative alle violazioni delle disposizioni in materia di realizzazione e di distribuzione dei prodotti assicurativi, inclusi i prodotti di investimento assicurativo, commesse dalle imprese)
 
 1.
 
-Le imprese di assicurazione o di riassicurazione che nell'ambito ((delle attivita' di realizzazione e di distribuzione)) di prodotti assicurativi o di investimento assicurativi, violano gli articoli 10-quater, 30-decies, 107, comma 5, ((109, comma 1-bis, e commi 4, ultimo periodo, nonche' 4-ter e 6)), 111, commi 1 e 2, 114-bis, 119, comma 2, ultimo periodo, 119-bis, 119-ter, 120, commi 2 e 3, 120-bis, commi 4 e 5, 120-quater, 120-quinquies, 121, 121-bis, 121-ter, 131, 170, 185, 185-bis, 185-ter, 186, 187, ((187.1, in caso di mancata adesione a detti sistemi,)) 191 o le relative norme di attuazione, sono puniti secondo i criteri di cui all'articolo 324-sexies con la sanzione amministrativa pecuniaria da cinquemila euro a cinque milioni di euro oppure, se superiore, pari al cinque per cento del fatturato complessivo annuo risultante dall'ultimo bilancio disponibile approvato dall'organo di amministrazione.
+Le imprese di assicurazione o di riassicurazione che nell'ambito delle attivita' di realizzazione e di distribuzione di prodotti assicurativi o di investimento assicurativi, violano gli articoli 10-quater, 30-decies, 107, comma 5, 109, comma 1-bis, e commi 4, ultimo periodo, nonche' 4-ter e 6, 111, commi 1 e 2, 114-bis, 119, comma 2, ultimo periodo, 119-bis, 119-ter, 120, commi 2 e 3, 120-bis, commi 4 e 5, 120-quater, 120-quinquies, 121, 121-bis, 121-ter, 131, 170, 185, 185-bis, 185-ter, 186, 187, 187.1, in caso di mancata adesione a detti sistemi, ((188 e)) 191 o le relative norme di attuazione, sono puniti secondo i criteri di cui all'articolo 324-sexies con la sanzione amministrativa pecuniaria da cinquemila euro a cinque milioni di euro oppure, se superiore, pari al cinque per cento del fatturato complessivo annuo risultante dall'ultimo bilancio disponibile approvato dall'organo di amministrazione. ((82))
 
 2.
 
@@ -31,3 +31,9 @@ AGGIORNAMENTO (45)
 Il D.Lgs. 21 maggio 2018, n. 68 ha disposto (con l'art. 4, comma 3) che "Le modifiche apportate al Titolo XVIII del decreto legislativo 7 settembre 2005, n. 209, si applicano alle violazioni commesse dopo l'entrata in vigore delle disposizioni adottate dall'IVASS ai sensi dell'art. 331-bis del medesimo decreto legislativo. Alle violazioni commesse prima della data di entrata in vigore delle disposizioni adottate dall'IVASS continuano ad applicarsi le norme del Titolo XVIII del decreto legislativo 7 settembre 2005, n. 209, vigenti prima della data di entrata in vigore del presente decreto".
 
 Ha inoltre disposto (con l'art. 4, comma 7) che "Le disposizioni di cui agli articoli 1 e 2 del presente decreto legislativo trovano applicazione dal 1° ottobre 2018, conformemente a quanto previsto dalla direttiva (UE) 2018/411 del Parlamento europeo e del Consiglio, che modifica la direttiva (UE) 2016/97 per quanto riguarda la data di applicazione delle misure di recepimento degli Stati membri".
+
+--------------
+
+AGGIORNAMENTO (82)
+
+Il D.Lgs. 31 dicembre 2025, n. 209, ha disposto (con l'art. 4, comma 1) che "Le modifiche apportate dal presente decreto si applicano a decorrere dal 19 giugno 2026 e ai contratti conclusi successivamente a tale data".

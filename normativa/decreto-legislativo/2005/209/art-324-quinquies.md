@@ -4,7 +4,7 @@ Art. 324-quinquies.
 
 1.
 
-Per l'inosservanza degli articoli, 119-bis, comma 1, 119-ter, 120, 120-bis, 120-quater, 121, 131, 170, 185, 185-bis e 185-ter, o delle relative norme di attuazione, da parte delle imprese di assicurazione e riassicurazione, I'IVASS provvede all'accertamento unitario delle violazioni della stessa indole, ((come definita dall'articolo 8-bis della legge 24 novembre 1981, n. 689)) effettuato con riferimento ad un determinato arco temporale, e alla contestazione degli addebiti con un unico atto da notificare entro il termine di cui all'articolo 311-septies. Nel caso di verifiche a distanza l'arco temporale di riferimento e il termine entro il quale si considera concluso l'accertamento delle violazioni rilevate non possono eccedere i dodici mesi. Con regolamento dell'IVASS e' stabilito il termine entro il quale si considera concluso l'accertamento delle violazioni rilevate in sede di verifiche ispettive.
+Per l'inosservanza degli articoli, 119-bis, comma 1, 119-ter, 120, 120-bis, 120-quater, 121, 131, 170, 185, 185-bis e 185-ter, o delle relative norme di attuazione, da parte delle imprese di assicurazione e riassicurazione, I'IVASS provvede all'accertamento unitario delle violazioni della stessa indole, come definita dall'articolo 8-bis della legge 24 novembre 1981, n. 689 effettuato con riferimento ad un determinato arco temporale, e alla contestazione degli addebiti con un unico atto da notificare entro il termine di cui all'articolo 311-septies. Nel caso di verifiche a distanza l'arco temporale di riferimento e il termine entro il quale si considera concluso l'accertamento delle violazioni rilevate non possono eccedere i dodici mesi. Con regolamento dell'IVASS e' stabilito il termine entro il quale si considera concluso l'accertamento delle violazioni rilevate in sede di verifiche ispettive.
 
 2.
 
@@ -38,7 +38,7 @@ nel caso in cui l'impresa ne abbia gia' usufruito per violazioni della stessa in
 
 6.
 
-Le disposizioni di cui ai commi 1, 2, 3, 4 e 5, si applicano anche nei confronti degli intermediari in caso di violazione degli articoli, 109, 117, 119-bis, comma 1, 119-ter, 120, 120-bis, 120-ter, 120-quater, 121, 131, 170, 185, 185-bis e 185-ter, ((soggetta all'applicazione di una delle sanzioni di cui all'articolo 324, comma 1)).
+((La disposizione di cui al comma 1 si applica)) anche nei confronti degli intermediari in caso di violazione degli articoli, 109, 117, 119-bis, comma 1, 119-ter, 120, 120-bis, 120-ter, 120-quater, 121, 131, 170, 185, 185-bis e 185-ter, soggetta all'applicazione di una delle sanzioni di cui all'articolo 324, comma 1. ((82))
 
 (45)
 
@@ -49,3 +49,9 @@ AGGIORNAMENTO (45)
 Il D.Lgs. 21 maggio 2018, n. 68 ha disposto (con l'art. 4, comma 3) che "Le modifiche apportate al Titolo XVIII del decreto legislativo 7 settembre 2005, n. 209, si applicano alle violazioni commesse dopo l'entrata in vigore delle disposizioni adottate dall'IVASS ai sensi dell'art. 331-bis del medesimo decreto legislativo. Alle violazioni commesse prima della data di entrata in vigore delle disposizioni adottate dall'IVASS continuano ad applicarsi le norme del Titolo XVIII del decreto legislativo 7 settembre 2005, n. 209, vigenti prima della data di entrata in vigore del presente decreto".
 
 Ha inoltre disposto (con l'art. 4, comma 7) che "Le disposizioni di cui agli articoli 1 e 2 del presente decreto legislativo trovano applicazione dal 1° ottobre 2018, conformemente a quanto previsto dalla direttiva (UE) 2018/411 del Parlamento europeo e del Consiglio, che modifica la direttiva (UE) 2016/97 per quanto riguarda la data di applicazione delle misure di recepimento degli Stati membri".
+
+--------------
+
+AGGIORNAMENTO (82)
+
+Il D.Lgs. 31 dicembre 2025, n. 209, ha disposto (con l'art. 4, comma 1) che "Le modifiche apportate dal presente decreto si applicano a decorrere dal 19 giugno 2026 e ai contratti conclusi successivamente a tale data".

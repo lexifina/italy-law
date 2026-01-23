@@ -1,4 +1,4 @@
-((Allegato II-septies
+Allegato II-septies
 
 1) Articoli da 114 a 127 del decreto legislativo 6 settembre 2005, n. 206, recante «Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229» in cui sono confluite le norme di cui al DPR 24 maggio 1988, n. 224, di recepimento della direttiva 85/374/CEE del Consiglio, del 25 luglio 1985, relativa al ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri in materia di responsabilita' per danno da prodotti difettosi.
 
@@ -20,7 +20,9 @@
 
 10) Decreto legislativo 30 giugno 2003, n. 196, recante «Codice in materia di protezione dei dati personali», in attuazione della direttiva 2002/58/CE del Parlamento europeo e del Consiglio, del 12 luglio 2002, relativa al trattamento dei dati personali e alla tutela della vita privata nel settore delle comunicazioni elettroniche («direttiva relativa alla vita privata e alle comunicazioni elettroniche»): articoli da 4 a 8 e 13.
 
-11) Articoli dal 67-bis al 67-vicies bis del decreto legislativo 6 settembre 2005, n. 206, recante «Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229», in attuazione della direttiva 2002/65/CE del Parlamento europeo e del Consiglio, del 23 settembre 2002, concernente la commercializzazione a distanza di servizi finanziari ai consumatori e che modifica la direttiva 90/619/CEE del Consiglio e le direttive 97/7/CE e 98/27/CE.
+11) ((Articoli dal 59-bis al 59-terdecies, del decreto legislativo 6 settembre 2005, n. 206, recante "Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229", in attuazione della direttiva (UE) 2023/2673 del Parlamento europeo e del Consiglio, del 22 novembre 2023, che modifica la direttiva 2011/83/UE per quanto riguarda i contratti di servizi finanziari conclusi a distanza e abroga la direttiva 2002/65/CE.))
+
+((55))
 
 12) Regolamento (CE) 2002/178 del Parlamento europeo e del Consiglio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali della legislazione alimentare, istituisce l'Autorita' europea per la sicurezza alimentare e fissa procedure nel campo della sicurezza alimentare.
 
@@ -134,12 +136,18 @@
 
 67) Regolamento (UE) 2022/1925 del Parlamento europeo e del Consiglio, del 14 settembre 2022, relativo a mercati equi e contendibili nel settore digitale e che modifica le direttive (UE) 2019/1937 e (UE) 2020/1828 (regolamento sui mercati digitali).
 
-68) Regolamento (UE) 2022/2065 del Parlamento europeo e del Consiglio, del 19 ottobre 2022, relativo a un mercato unico dei servizi digitali e che modifica la direttiva 2000/31/CE (regolamento sui servizi digitali).))
+68) Regolamento (UE) 2022/2065 del Parlamento europeo e del Consiglio, del 19 ottobre 2022, relativo a un mercato unico dei servizi digitali e che modifica la direttiva 2000/31/CE (regolamento sui servizi digitali).
 
-((47))
+(47)
 
 --------------
 
 AGGIORNAMENTO (47)
 
 Il D.Lgs. 10 marzo 2023, n. 28, ha disposto (con l'art. 4, comma 1) che "Le disposizioni del presente decreto si applicano a decorrere dal 25 giugno 2023".
+
+-------------
+
+AGGIORNAMENTO (55)
+
+Il D.Lgs. 31 dicembre 2025, n. 209, ha disposto (con l'art. 4, comma 1) che "Le modifiche apportate dal presente decreto si applicano a decorrere dal 19 giugno 2026 e ai contratti conclusi successivamente a tale data".
