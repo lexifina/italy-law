@@ -10,11 +10,11 @@ E' istituito, presso la Presidenza del Consiglio dei ministri, il Comitato inter
 
 Il CITE e' presieduto dal Presidente del Consiglio dei ministri, che puo' delegare il Ministro dell'ambiente e della sicurezza energetica ovvero, qualora si tratti di materia concernente la politica industriale, il Ministro delle imprese e del made in Italy.
 
-Il Comitato e' composto dai Ministri dell'ambiente e della sicurezza energetica, delle imprese e del made in Italy, dell'economia e delle finanze, delle infrastrutture e dei trasporti, del lavoro e delle politiche sociali e dell'agricoltura, della sovranita' alimentare e delle foreste. Alle riunioni del Comitato partecipano, altresi', gli altri Ministri, o loro delegati, aventi competenza nelle materie oggetto dei provvedimenti e delle tematiche poste all'ordine del giorno.
+Il Comitato e' composto dai Ministri dell'ambiente e della sicurezza energetica, delle imprese e del made in Italy, dell'economia e delle finanze, delle infrastrutture e dei trasporti, del lavoro e delle politiche sociali e dell'agricoltura, della sovranita' alimentare e delle foreste ((e dall'Autorita' politica delegata per le politiche del mare)). Alle riunioni del Comitato partecipano, altresi', gli altri Ministri, o loro delegati, aventi competenza nelle materie oggetto dei provvedimenti e delle tematiche poste all'ordine del giorno.
 
 2-bis.
 
-Il CITE ((, sentite le regioni e le province autonome di Trento e di Bolzano interessate,)) approva il Programma nazionale di esplorazione delle materie prime critiche e ha il compito di pronunciarsi sulla richiesta di valutazione, presentata dalla Commissione europea ai sensi del ((regolamento (UE) 2024/1252)) del Parlamento europeo e del Consiglio, dell'11 aprile 2024, dello status di progetto strategico relativo alla estrazione, trasformazione o riciclo delle materie prime critiche strategiche da attuarsi sul territorio nazionale.
+Il CITE, sentite le regioni e le province autonome di Trento e di Bolzano interessate, approva il Programma nazionale di esplorazione delle materie prime critiche e ha il compito di pronunciarsi sulla richiesta di valutazione, presentata dalla Commissione europea ai sensi del regolamento (UE) 2024/1252 del Parlamento europeo e del Consiglio, dell'11 aprile 2024, dello status di progetto strategico relativo alla estrazione, trasformazione o riciclo delle materie prime critiche strategiche da attuarsi sul territorio nazionale.
 
 3.
 
