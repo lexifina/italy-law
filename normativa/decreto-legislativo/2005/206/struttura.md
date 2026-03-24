@@ -39,7 +39,7 @@ DI SERVIZI FINANZIARI AI CONSUMATORI)) (Art. 59-bis.)
 
 - Sezione III ((Altri diritti del consumatore)) (Art. 60.)
 
-- Sezione IV ((Disposizioni generali)) (Art. 66.)
+- Sezione IV ((Disposizioni generali)) (Art. 65-ter.)
 
 - ((Sezione IVbis Commercializzazione a distanza di servizi finanziari ai consumatori)) (Art. 67-bis.)
 
