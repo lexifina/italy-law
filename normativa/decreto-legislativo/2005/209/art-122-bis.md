@@ -1,12 +1,18 @@
 Art. 122-bis.
 
-(( (Deroghe). ))
-
-((
+(Deroghe)
 
 1.
 
 In deroga a quanto disposto dall'articolo 122, comma 1, del presente codice e dall'articolo 193 del codice della strada di cui al decreto legislativo 30 aprile 1992, n. 285, i veicoli formalmente ritirati dalla circolazione nonche' quelli il cui uso e' vietato, in via temporanea o permanente, in forza di una misura adottata dall'autorita' competente conformemente alla normativa vigente, non sono soggetti all'obbligo di assicurazione.
+
+1-bis.
+
+((La deroga di cui al comma 1 trova altresi' applicazione per i veicoli di cui all'articolo 1, comma 1, lettera rrr), del presente codice rientranti nella tipologia dei carrelli di cui all'articolo 58, comma 2, lettera c), del codice della strada, di cui al decreto legislativo 30 aprile 1992, n. 285, non immatricolati, quando operano all'interno di aree aziendali, stabilimenti, magazzini o depositi, nonche' per i veicoli utilizzati esclusivamente in zone non accessibili al pubblico nelle aree ferroviarie, portuali e aeroportuali, coperti da polizza assicurativa per la responsabilita' civile verso terzi diversa dall'assicurazione obbligatoria. Nei casi di cui al presente comma non vi e' obbligo di indennizzo da parte del Fondo di garanzia di cui all'articolo 283 del presente codice, se la responsabilita' verso terzi, per i sinistri occorsi nelle aree indicate, e' comunque coperta da assicurazione volontaria o contratta in forza di disposizioni speciali.))
+
+1-ter.
+
+((La deroga di cui al comma 1 trova altresi' applicazione per le macchine agricole di cui all'articolo 57 del codice della strada, di cui al decreto legislativo 30 aprile 1992, n. 285, non immatricolate o prive del certificato di idoneita' tecnica alla circolazione, che operano esclusivamente all'interno di fondi agricoli, aziende agrarie o spazi a uso interno non accessibili al pubblico, a condizione che siano coperte da polizza assicurativa per la responsabilita' civile verso terzi diversa dall'assicurazione obbligatoria. Nei casi di cui al presente comma non vi e' obbligo di indennizzo da parte del Fondo di garanzia di cui all'articolo 283 del presente codice, se la responsabilita' verso terzi, per i sinistri occorsi nelle aree indicate, e' comunque coperta da assicurazione volontaria o contratta in forza di disposizioni speciali)).
 
 2.
 
@@ -22,9 +28,11 @@ L'impresa ne da' tempestiva comunicazione all'assicurato.
 
 In caso di sinistro provocato da un veicolo di cui ai commi 1 e 2, si applicano le disposizioni di cui all'articolo 283, comma 1, lettera b).
 
-5. Qualora il veicolo responsabile del sinistro stazioni abitualmente in un altro Stato membro, il Fondo di garanzia di cui all'articolo 283 puo' presentare una richiesta di indennizzo nei confronti del fondo di garanzia nello Stato membro in cui il veicolo staziona abitualmente.))
+5.
 
-((70))
+Qualora il veicolo responsabile del sinistro stazioni abitualmente in un altro Stato membro, il Fondo di garanzia di cui all'articolo 283 puo' presentare una richiesta di indennizzo nei confronti del fondo di garanzia nello Stato membro in cui il veicolo staziona abitualmente.
+
+(70)
 
 -------------
 
