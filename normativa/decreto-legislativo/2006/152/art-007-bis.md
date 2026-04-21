@@ -48,11 +48,11 @@ altre tipologie progettuali coinvolte;
 
 d)
 
-((LETTERA SOPPRESSA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108)).
+LETTERA SOPPRESSA DAL D.L. 31 MAGGIO 2021, N. 77, CONVERTITO CON MODIFICAZIONI DALLA L. 29 LUGLIO 2021, N. 108.
 
 4-ter.
 
-Entro ((...)) trenta giorni dal ricevimento della comunicazione, la Regione o la Provincia autonoma ((trasmette al Ministero le valutazioni di competenza, anche in merito all'individuazione dell'autorita' competente allo svolgimento della procedura di VIA o alla verifica di assoggettabilita' a VIA,)) dandone contestualmente comunicazione al proponente. Entro ((...)) i successivi trenta giorni, in base ai criteri di cui agli allegati II, II-bis, III e IV alla parte seconda del presente decreto, il competente ufficio del Ministero comunica al proponente e alla Regione o Provincia autonoma la determinazione in merito all'autorita' competente, alla quale il proponente stesso dovra' presentare l'istanza per l'avvio del procedimento. Decorso tale termine, si considera acquisito l'assenso del Ministero sulla posizione formulata dalla Regione o Provincia autonoma ((...)).
+Entro trenta giorni dal ricevimento della comunicazione, la Regione o la Provincia autonoma trasmette al Ministero le valutazioni di competenza, anche in merito all'individuazione dell'autorita' competente allo svolgimento della procedura di VIA o alla verifica di assoggettabilita' a VIA, dandone contestualmente comunicazione al proponente. Entro i successivi trenta giorni, in base ai criteri di cui agli allegati II, II-bis, III e IV alla parte seconda del presente decreto, il competente ufficio del Ministero comunica al proponente e alla Regione o Provincia autonoma la determinazione in merito all'autorita' competente, alla quale il proponente stesso dovra' presentare l'istanza per l'avvio del procedimento. Decorso tale termine, si considera acquisito l'assenso del Ministero sulla posizione formulata dalla Regione o Provincia autonoma.
 
 5.
 
@@ -68,7 +68,7 @@ Qualora un progetto sia sottoposto a verifica di assoggettabilita' a VIA o a VIA
 
 8.
 
-Le Regioni e le Province autonome di Trento e di Bolzano disciplinano con proprie leggi o regolamenti l'organizzazione e le modalita' di esercizio delle funzioni amministrative ad esse attribuite in materia di VIA, nonche' l'eventuale conferimento di tali funzioni o di compiti specifici agli altri enti territoriali sub-regionali. La potesta' normativa di cui al presente comma e' esercitata in conformita' alla legislazione europea e nel rispetto di quanto previsto nel presente decreto, fatto salvo il potere di stabilire regole particolari ed ulteriori per la semplificazione dei procedimenti, per le modalita' della consultazione del pubblico e di tutti i soggetti pubblici potenzialmente interessati, per il coordinamento dei provvedimenti e delle autorizzazioni di competenza regionale e locale, nonche' per la destinazione alle finalita' di cui all'articolo 29, comma 8, dei proventi derivanti dall'applicazione delle sanzioni amministrative pecuniarie. In ogni caso non sono derogabili i termini procedimentali massimi di cui agli articoli 19 e 27-bis.
+Le Regioni e le Province autonome di Trento e di Bolzano disciplinano con proprie leggi o regolamenti l'organizzazione e le modalita' di esercizio delle funzioni amministrative ad esse attribuite in materia di VIA ((e di provvedimento autorizzatorio unico regionale)), nonche' l'eventuale conferimento di tali funzioni o di compiti specifici agli altri enti territoriali sub-regionali. La potesta' normativa di cui al presente comma e' esercitata in conformita' alla legislazione europea e nel rispetto di quanto previsto nel presente decreto, fatto salvo il potere di stabilire regole particolari ed ulteriori per la semplificazione dei procedimenti, per le modalita' della consultazione del pubblico e di tutti i soggetti pubblici potenzialmente interessati, per il coordinamento dei provvedimenti e delle autorizzazioni di competenza regionale e locale, nonche' per la destinazione alle finalita' di cui all'articolo 29, comma 8, dei proventi derivanti dall'applicazione delle sanzioni amministrative pecuniarie. In ogni caso non sono derogabili i termini procedimentali massimi di cui agli ((articoli 19, 25 e 27-bis)).
 
 8-bis.
 
