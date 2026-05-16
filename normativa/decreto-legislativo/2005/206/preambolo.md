@@ -12,7 +12,9 @@ Vista la legge 29 luglio 2003, n. 229, recante interventi urgenti in materia di 
 
 Visto l'articolo 2 della legge 27 luglio 2004, n. 186, di conversione, con modificazioni, del decreto-legge 28 maggio 2004, n. 136, nonche' l'articolo 7 della legge 27 dicembre 2004, n. 306;
 
-Visto il decreto del Presidente della Repubblica 24 maggio 1988, n. 224, recante attuazione della direttiva 85/374/CEE relativa al ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri in materia di responsabilita' per danno da prodotti difettosi, ai sensi dell'articolo 15 della legge 16 aprile 1987, n. 183 ((, come modificato dal decreto legislativo 2 febbraio 2001, n. 25, di attuazione della direttiva 1999/34/CE));
+((Visto il regolamento (UE) 2023/988 del Parlamento europeo e del Consiglio, del 10 maggio 2023, relativo alla sicurezza generale dei prodotti che modifica il regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio e la direttiva (UE) 2020/1828 del Parlamento europeo e del Consiglio, e che abroga la direttiva 2001/95/CE del Parlamento europeo e del Consiglio e la direttiva 87/357/CEE del Consiglio;))
+
+Visto il decreto del Presidente della Repubblica 24 maggio 1988, n. 224, recante attuazione della direttiva 85/374/CEE relativa al ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri in materia di responsabilita' per danno da prodotti difettosi, ai sensi dell'articolo 15 della legge 16 aprile 1987, n. 183, come modificato dal decreto legislativo 2 febbraio 2001, n. 25, di attuazione della direttiva 1999/34/CE;
 
 Vista la legge 10 aprile 1991, n. 126, recante norme per l'informazione del consumatore, e successive modificazioni, nonche' il relativo regolamento di attuazione di cui al decreto del Ministro dell'industria, del commercio e dell'artigianato 8 febbraio 1997, n. 101;
 
