@@ -8,37 +8,23 @@ Per l'inosservanza degli articoli, 119-bis, comma 1, 119-ter, 120, 120-bis, 120-
 
 2.
 
-L'IVASS, qualora l'impresa in sede difensiva fornisca adeguata dimostrazione del fatto che le violazioni contestate ai sensi del comma 1 sono dipese dalla medesima disfunzione della propria organizzazione, comunica alla stessa il termine perentorio, non superiore a centottanta giorni, entro il quale effettuare gli interventi necessari per eliminare la disfunzione. L'IVASS, ricevuta la comunicazione relativa all'adozione delle misure correttive, verifica che siano state adottate le misure stesse e ne comunica gli esiti all'impresa.
+((COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 209)).
 
 3.
 
-Nel caso in cui le misure correttive adottate ai sensi del comma 2 siano risultate idonee ad eliminare la disfunzione, la misura della sanzione amministrativa pecuniaria prevista dall'articolo 324-bis, comma 1 applicabile secondo i criteri di cui all'articolo 324-sexies, e' ridotta da un terzo a due terzi, fatto salvo il minimo edittale.
-
-Eventuali rilievi formulati dall'IVASS sulle misure correttive adottate non precludono l'applicazione della riduzione, ma sono valutati in sede di determinazione della sanzione.
+((COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 209)).
 
 4.
 
-L'impresa puo' presentare osservazioni in ordine agli eventuali rilievi dell'IVASS sulle misure correttive adottate nel termine di sessanta giorni dal ricevimento della relativa comunicazione.
+((COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 209)).
 
 5.
 
-La riduzione di cui al comma 3 non e' applicata:
-
-a)
-
-nel caso in cui l'impresa non abbia adottato gli interventi correttivi;
-
-b)
-
-nel caso in cui gli interventi adottati siano risultati inidonei ad eliminare la disfunzione;
-
-c)
-
-nel caso in cui l'impresa ne abbia gia' usufruito per violazioni della stessa indole sulla base di provvedimento esecutivo emesso nei tre anni precedenti.
+((COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 209)).
 
 6.
 
-((La disposizione di cui al comma 1 si applica)) anche nei confronti degli intermediari in caso di violazione degli articoli, 109, 117, 119-bis, comma 1, 119-ter, 120, 120-bis, 120-ter, 120-quater, 121, 131, 170, 185, 185-bis e 185-ter, soggetta all'applicazione di una delle sanzioni di cui all'articolo 324, comma 1. ((82))
+La disposizione di cui al comma 1 si applica anche nei confronti degli intermediari in caso di violazione degli articoli, 109, 117, 119-bis, comma 1, 119-ter, 120, 120-bis, 120-ter, 120-quater, 121, 131, 170, 185, 185-bis e 185-ter, soggetta all'applicazione di una delle sanzioni di cui all'articolo 324, comma 1.
 
 (45)
 

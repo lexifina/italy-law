@@ -41,7 +41,7 @@ DI SERVIZI FINANZIARI AI CONSUMATORI)) (Art. 59-bis.)
 
 - Sezione IV ((Disposizioni generali)) (Art. 65-ter.)
 
-- ((Sezione IVbis Commercializzazione a distanza di servizi finanziari ai consumatori)) (Art. 67-bis.)
+- Sezione IVbis Commercializzazione a distanza di servizi finanziari ai consumatori ((SEZIONE ABROGATA DAL D.LGS. 31 DICEMBRE 2025, N. 209)) (Art. 67-bis.)
 
 - Capo II Commercio elettronico (Art. 68.)
 

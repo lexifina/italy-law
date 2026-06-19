@@ -1,8 +1,6 @@
 Art. 311-quater.
 
-(( (Accertamento unitario per violazioni della stessa indole).))
-
-((
+(Accertamento unitario per violazioni della stessa indole)
 
 1.
 
@@ -10,27 +8,21 @@ Per l'inosservanza degli articoli 125, comma 5-bis, 127, comma 3, limitatamente 
 
 2.
 
-L'IVASS, qualora l'impresa in sede difensiva fornisca adeguata dimostrazione del fatto che le violazioni contestate ai sensi del comma 1 sono dipese dalla medesima disfunzione della propria organizzazione, comunica alla stessa il termine perentorio, non superiore a centottanta giorni, entro il quale effettuare gli interventi necessari per eliminare la disfunzione. L'IVASS, ricevuta la comunicazione relativa all'adozione delle misure correttive, verifica che siano state adottate le misure stesse e ne comunica gli esiti all'impresa.
+((COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 209)).
 
 3.
 
-Nel caso in cui le misure correttive adottate ai sensi del comma 2 siano risultate idonee ad eliminare la disfunzione, la misura della sanzione amministrativa pecuniaria prevista dall'articolo 310, comma 1, determinata secondo i criteri di cui all'articolo 311-quinquies, e' ridotta da un terzo a due terzi, fatto salvo il minimo edittale.
-
-Eventuali rilievi formulati dall'IVASS sulle misure correttive adottate non precludono l'applicazione della riduzione, ma sono valutati in sede di determinazione della sanzione.
+((COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 209)).
 
 4.
 
-L'impresa puo' presentare osservazioni in ordine agli eventuali rilievi dell'IVASS sulle misure correttive adottate nel termine di sessanta giorni dal ricevimento della relativa comunicazione.
+((COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 209)).
 
-5. La riduzione di cui al comma 3 non e' applicata:
+5.
 
-a) nel caso in cui l'impresa non abbia adottato gli interventi correttivi;
+((COMMA ABROGATO DAL D.LGS. 31 DICEMBRE 2025, N. 209)).
 
-b) nel caso in cui gli interventi adottati siano risultati inidonei ad eliminare la disfunzione;
-
-c) nel caso in cui l'impresa ne abbia gia' usufruito per violazioni della stessa indole sulla base di provvedimento esecutivo emesso nei tre anni precedenti.))
-
-((45))
+(45)
 
 ------------
 
