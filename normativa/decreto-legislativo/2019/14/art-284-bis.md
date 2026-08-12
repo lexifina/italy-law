@@ -1,8 +1,6 @@
 Art. 284-bis.
 
-(( (Trattamento dei crediti tributari e contributivi). ))
-
-((
+(Trattamento dei crediti tributari e contributivi)
 
 1.
 
@@ -20,4 +18,6 @@ Alla proposta unitaria di cui al comma 1 devono essere allegati, oltre ai docume
 
 Resta in ogni caso ferma, anche ai fini del trattamento dei crediti tributari, l'autonomia delle masse attive e passive prevista dall'articolo 284.
 
-))
+4-bis.
+
+((Relativamente ai tributi delle regioni e degli enti locali, le proposte di cui al comma 1 sono in ogni caso presentate ai comuni, alle province, alle citta' metropolitane e alle regioni cui il pagamento di tali tributi e' dovuto indipendentemente dal domicilio fiscale del debitore.))
