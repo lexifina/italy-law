@@ -10,6 +10,10 @@ a)
 
 definizione dei ruoli e delle responsabilita' di tutti i pertinenti attori coinvolti nelle diverse filiere di riferimento, compresi i produttori che immettono prodotti sul mercato nazionale, le organizzazioni che attuano, per conto dei produttori di prodotti, gli obblighi derivanti dalla responsabilita' estesa di questi ultimi, i gestori pubblici o privati di rifiuti, le autorita' locali e, ove applicabile, gli operatori per il riutilizzo e la preparazione per il riutilizzo e le imprese dell'economia sociale;
 
+a-bis)
+
+((adozione, da parte delle organizzazioni di cui alla lettera a), di regole che assicurino la trasparenza e la correttezza procedurale e sostanziale delle decisioni di competenza degli organi di amministrazione, anche prevedendo obblighi di astensione in capo ai componenti gli organi medesimi che abbiano un interesse, per conto proprio o di terzi, in conflitto, attuale o potenziale, con quello dell'organizzazione;))
+
 b)
 
 definizione in linea con la gerarchia dei rifiuti degli obiettivi di gestione dei rifiuti, volti a conseguire almeno gli obiettivi quantitativi rilevanti per il regime di responsabilita' estesa del produttore e per il raggiungimento degli obiettivi di cui al presente decreto ed alle direttive 94/62/CE, 2000/53/CE, 2006/66/CE e 2012/19/CE del Parlamento europeo e del Consiglio, e definiscono, ove opportuno, altri obiettivi quantitativi e/o qualitativi considerati rilevanti per il regime di responsabilita' estesa del produttore;
@@ -128,7 +132,7 @@ controlla che vengano raggiunti gli obbiettivi previsti negli accordi di program
 
 e)
 
-verifica la corretta attuazione delle previsioni del presente articolo ((e degli ulteriori requisiti di legge stabiliti per le diverse filiere)) per ciascun sistema istituito e per tutti i soggetti responsabili.
+verifica la corretta attuazione delle previsioni del presente articolo e degli ulteriori requisiti di legge stabiliti per le diverse filiere per ciascun sistema istituito e per tutti i soggetti responsabili.
 
 7.
 
