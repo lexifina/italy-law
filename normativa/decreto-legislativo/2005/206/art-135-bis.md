@@ -1,8 +1,6 @@
 Art. 135-bis.
 
-(( (Rimedi). ))
-
-((
+(Rimedi)
 
 1.
 
@@ -23,6 +21,10 @@ l'entita' del difetto di conformita'; e
 c)
 
 la possibilita' di esperire il rimedio alternativo senza notevoli inconvenienti per il consumatore.
+
+2-bis.
+
+((Prima di fornire il rimedio per rendere conformi i beni, il venditore informa il consumatore del suo diritto di scegliere tra riparazione e sostituzione, nonche' in merito all'eventuale estensione del periodo di responsabilita' di cui all'articolo 133, comma 1-bis)). ((61))
 
 3.
 
@@ -52,12 +54,20 @@ il venditore ha dichiarato o risulta chiaramente dalle circostanze, che non proc
 
 Il consumatore non ha il diritto di risolvere il contratto se il difetto di conformita' e' solo di lieve entita'. L'onere della prova della lieve entita' del difetto e' a carico del venditore.
 
-6. Il consumatore puo' rifiutarsi di eseguire il pagamento di qualsiasi parte di prezzo fino a quando il venditore non abbia adempiuto agli obblighi previsti dal presente capo. Restano ferme le disposizioni del codice civile che disciplinano l'eccezione di inadempimento e il concorso del fatto del consumatore.))
+6.
 
-((42))
+Il consumatore puo' rifiutarsi di eseguire il pagamento di qualsiasi parte di prezzo fino a quando il venditore non abbia adempiuto agli obblighi previsti dal presente capo. Restano ferme le disposizioni del codice civile che disciplinano l'eccezione di inadempimento e il concorso del fatto del consumatore.
+
+(42)
 
 -------------
 
 AGGIORNAMENTO (42)
 
 Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data.
+
+-------------
+
+AGGIORNAMENTO (61)
+
+Il D.Lgs. 25 settembre 2026, n. 176 ha disposto (con l'art. 3, comma 1) che la presente modifica si applica ai contratti conclusi a decorrere dal 31 luglio 2026.

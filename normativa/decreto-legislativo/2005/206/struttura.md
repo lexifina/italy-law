@@ -55,6 +55,8 @@ DI SERVIZI FINANZIARI AI CONSUMATORI)) (Art. 59-bis.)
 
 - Titolo II RESPONSABILITA' PER DANNO DA PRODOTTI DIFETTOSI (Art. 114.)
 
+- ((Titolo IIbis DELLA RIPARAZIONE DEI BENI)) (Art. 127-bis.)
+
 - Titolo III GARANZIA LEGALE DI CONFORMITA' E GARANZIE COMMERCIALI PER I BENI DI CONSUMO Capo I ((Della vendita di beni)) (Art. 128.)
 
 - ((Capo Ibis Dei contratti di fornitura di contenuto digitale e di servizi digitali)) (Art. 135-octies.)

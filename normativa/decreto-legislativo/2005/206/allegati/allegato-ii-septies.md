@@ -14,7 +14,7 @@ Allegato II-septies
 
 7) Decreto legislativo 24 aprile 2006, n. 219, recante «Attuazione della direttiva 2001/83/CE relativa ad un codice comunitario concernente i medicinali per uso umano ( (...) )» e decreto legislativo 29 dicembre 2007, n. 274, recante «Disposizioni correttive al decreto legislativo 24 aprile 2006, n. 219, recante attuazione della direttiva 2001/83/CE relativa ad un codice comunitario concernente medicinali per uso umano», in attuazione della direttiva 2001/83/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali per uso umano: articoli da 86 a 90 e articoli 98 e 100.
 
-8) ((Articoli da 103 a 113 del decreto legislativo 6 settembre 2005, n. 206, recante «Codice del consumo» a norma dell'articolo 24 della legge 13 giugno 2025, n. 91, in attuazione del regolamento (UE) 2023/988 del Parlamento europeo e del Consiglio, del 10 maggio 2023, relativo alla sicurezza generale dei prodotti, che modifica il regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio e la direttiva (UE) 2020/1828 del Parlamento europeo e del Consiglio, e che abroga la direttiva 2001/95/CE del Parlamento europeo e del Consiglio e la direttiva 87/357/CEE del Consiglio.))
+8) Articoli da 103 a 113 del decreto legislativo 6 settembre 2005, n. 206, recante «Codice del consumo» a norma dell'articolo 24 della legge 13 giugno 2025, n. 91, in attuazione del regolamento (UE) 2023/988 del Parlamento europeo e del Consiglio, del 10 maggio 2023, relativo alla sicurezza generale dei prodotti, che modifica il regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio e la direttiva (UE) 2020/1828 del Parlamento europeo e del Consiglio, e che abroga la direttiva 2001/95/CE del Parlamento europeo e del Consiglio e la direttiva 87/357/CEE del Consiglio.
 
 9) Decreto legislativo 1° agosto 2003, n.259, recante «Codice delle comunicazioni elettroniche» - Recepimento delle direttive 2002/19/CE (direttiva accesso), 2002/20/CE (direttiva autorizzazioni), 2002/21/CE (direttiva quadro) e 2002/22/CE (direttiva servizio universale), in attuazione della direttiva 2002/22/CE del Parlamento europeo e del Consiglio, del 7 marzo 2002, relativa al servizio universale e ai diritti degli utenti in materia di reti e di servizi di comunicazione elettronica («direttiva servizio universale»): articolo 10 e capo IV.
 
@@ -135,6 +135,8 @@ Allegato II-septies
 67) Regolamento (UE) 2022/1925 del Parlamento europeo e del Consiglio, del 14 settembre 2022, relativo a mercati equi e contendibili nel settore digitale e che modifica le direttive (UE) 2019/1937 e (UE) 2020/1828 (regolamento sui mercati digitali).
 
 68) Regolamento (UE) 2022/2065 del Parlamento europeo e del Consiglio, del 19 ottobre 2022, relativo a un mercato unico dei servizi digitali e che modifica la direttiva 2000/31/CE (regolamento sui servizi digitali).
+
+((69) Articoli da 127-bis a 127-undecies, 129, 133, 135-bis, 135-ter e 135 vicies-quater del decreto legislativo 6 settembre 2005, n. 206, recante "Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229", in attuazione della direttiva (UE) 2024/1799 del Parlamento europeo e del Consiglio, del 13 giugno 2024, recante norme comuni che promuovono la riparazione dei beni e che modifica il regolamento (UE) 2017/2394 e le direttive (UE) 2019/771 e (UE) 2020/1828.))
 
 (47)
 
