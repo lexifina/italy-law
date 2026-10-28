@@ -1310,10 +1310,6 @@ Caltanissetta CL
 
 Campobasso CB
 
-((...))
-
-((55))
-
 Caserta CE
 
 Catania CT
@@ -1345,6 +1341,10 @@ Foggia FG
 Forli' Cesena FC
 
 Frosinone FR
+
+((Gallura Nord-Est Sardegna OT))
+
+((71))
 
 Genova GE
 
@@ -1380,9 +1380,9 @@ Massa Carrara MS
 
 Matera MT
 
-((...))
+((Medio Campidano VS))
 
-((55))
+((71))
 
 Messina ME
 
@@ -1398,13 +1398,9 @@ Novara NO
 
 Nuoro NU
 
-((...))
+((Ogliastra OG))
 
-((55))
-
-((...))
-
-((55))
+((71))
 
 Oristano OR
 
@@ -1462,7 +1458,11 @@ Siracusa SR
 
 Sondrio SO
 
-((Sud Sardegna SU))
+Sud Sardegna SU
+
+((Sulcis Iglesiente SU))
+
+((71))
 
 Taranto TA
 
@@ -2224,6 +2224,8 @@ c) essiccazione (120 µC) 20 min.
 
 All'uscita dell'impianto la vernice dovra' apparire completamente secca ed i pezzi, distaccati dai ganci ed impilati, non dovranno dar luogo ad adesione tra loro.
 
+(55)
+
 ---------------
 
 AGGIORNAMENTO (44)
@@ -2235,3 +2237,9 @@ Il D.P.R. 28 settembre 2012, n. 198, ha disposto (con l'art. 8, comma 1) che "Le
 AGGIORNAMENTO (55)
 
 Il D.P.R. 20 luglio 2017, n. 140 ha disposto (con l'art. 2, comma 2) che "I veicoli dotati di targhe di immatricolazione con le sigle delle province, di cui al comma 1, possono continuare a circolare fino a una nuova immatricolazione o fino alla cessazione dalla circolazione".
+
+------------
+
+AGGIORNAMENTO (71)
+
+Il D.P.R. 4 agosto 2026, n. 183, ha disposto (con l'art. 2, comma 1) che "I veicoli gia' circolanti, dotati di targhe di immatricolazione con la sigla «Sud Sardegna SU» alla data di entrata in vigore del presente regolamento, possono continuare a circolare fino a una nuova immatricolazione o fino alla cessazione dalla circolazione. Le disposizioni di cui al primo periodo si applicano anche ai veicoli dotati di targhe di immatricolazione aventi le sigle delle province preesistenti alla data di entrata in vigore della legge della Regione autonoma della Sardegna 12 aprile 2021, n. 7".
