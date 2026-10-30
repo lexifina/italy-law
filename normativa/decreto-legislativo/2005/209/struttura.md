@@ -144,6 +144,8 @@
 
 - ((Sezione III Comunicazioni alla Commissione europea e all'AEAP)) (Art. 208.)
 
+- (( Capo IVbis Punto di accesso unico europeo (ESAP) )) (Art. 209-bis.)
+
 - Titolo XV ((VIGILANZA SUL GRUPPO)) Capo I ((Vigilanza sul gruppo)) (Art. 210.)
 
 - Capo II ((Poteri dell'IVASS)) (Art. 212.)
