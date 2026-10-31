@@ -8,7 +8,7 @@ Chiunque, in violazione delle disposizioni degli articoli 192, commi 1 e 2, 226,
 
 a)
 
-dal fatto deriva pericolo per la vita o ((per)) l'incolumita' delle persone ovvero pericolo di compromissione o deterioramento:
+dal fatto deriva pericolo per la vita o per l'incolumita' delle persone ovvero pericolo di compromissione o deterioramento:
 
 1) delle acque o dell'aria, o di porzioni estese o significative del suolo o del sottosuolo;
 
@@ -25,3 +25,7 @@ I titolari di imprese e i responsabili di enti che, ricorrendo taluno dei casi d
 3.
 
 Quando l'abbandono o il deposito vengono effettuati mediante l'utilizzo di veicoli a motore, al conducente del veicolo si applica, altresi', la sanzione accessoria della sospensione della patente di guida da due a sei mesi. Si applicano le disposizioni di cui al Titolo VI, Capo II, Sezione II del decreto legislativo 30 aprile 1992, n. 285.
+
+4.
+
+((Alla sentenza di condanna o alla sentenza emessa ai sensi dell'articolo 444 del codice di procedura penale, per taluno dei fatti di cui ai commi 1 e 2, consegue la confisca delle cose che servirono o furono destinate a commettere il reato.))
