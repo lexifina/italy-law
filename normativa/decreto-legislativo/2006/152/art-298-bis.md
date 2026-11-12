@@ -22,13 +22,13 @@ d)
 
 i sali di filtrazione, i fanghi ed i rifiuti liquidi ottenuti dal trattamento (concentrazione o neutralizzazione) dei rifiuti di cui alle lettere b) e c) e contenenti vari metalli pesanti; sono esclusi i rifiuti neutralizzati e filtrati o decantati che contengono metalli pesanti solo in tracce e che, prima di qualsiasi diluizione, hanno un valore di pH superiore a 5,5.
 
-((
-
 1-bis.
 
 Il gestore delle installazioni e degli stabilimenti che producono biossido di titanio informa immediatamente l'autorita' competente in caso di violazione delle condizioni di autorizzazione, adottando nel contempo le misure necessarie a ripristinare la conformita' nel piu' breve tempo possibile.
 
-1-ter. In caso di violazione delle condizioni di autorizzazione, l'autorita' competente impone al gestore di adottare ogni misura complementare appropriata che ritiene necessaria per ripristinare la conformita', disponendo la sospensione dell'esercizio della parte interessata laddove la violazione determini un pericolo immediato per la salute umana o minacci di provocare ripercussioni serie e immediate sull'ambiente, finche' la conformita' non sia ripristinata con l'applicazione delle misure adottate ai sensi del presente comma e del comma 1-bis))
+1-ter.
+
+In caso di violazione delle condizioni di autorizzazione, l'autorita' competente impone al gestore di adottare ogni misura complementare appropriata che ritiene necessaria per ripristinare la conformita', disponendo la sospensione dell'esercizio della parte interessata laddove la violazione determini un pericolo immediato per la salute umana o minacci di provocare ripercussioni serie e immediate sull'ambiente, finche' la conformita' non sia ripristinata con l'applicazione delle misure adottate ai sensi del presente comma e del comma 1-bis.
 
 2.
 
@@ -36,9 +36,11 @@ Per le installazioni e gli stabilimenti che producono biossido di titanio, le em
 
 3.
 
-Le autorita' competenti per il controllo ((effettuano)) ispezioni e prelievi di campioni 3.relativamente alla emissioni nelle acque, alle emissioni nell'atmosfera, agli stoccaggi ed alle lavorazioni presso le installazioni e gli stabilimenti che producono biossido di titanio. Tale controllo comprende almeno il controllo delle emissioni di cui all'Allegato I, Parte 3.3, alla Parte Quinta-bis. Il controllo e' effettuato conformemente alle norme CEN oppure, se non sono disponibili norme CEN, conformemente a norme ISO, nazionali o internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.
+Le autorita' competenti per il controllo effettuano ispezioni e prelievi di campioni 3 relativamente alla emissioni nelle acque, alle emissioni nell'atmosfera, agli stoccaggi ed alle lavorazioni presso le installazioni e gli stabilimenti che producono biossido di titanio. Tale controllo comprende almeno il controllo delle emissioni di cui all'Allegato I, Parte 3.3, alla Parte Quinta-bis. Il controllo ((e il sistema di controllo di qualita' del laboratorio che effettua il controllo sono conformi)) alle norme CEN oppure, se non sono disponibili norme CEN, ((...)) a norme ISO, nazionali o internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.
 
-((3-bis. Alle installazioni e agli stabilimenti che producono biossido di titanio si applicano le disposizioni dell'articolo 29-undecies))
+3-bis.
+
+Alle installazioni e agli stabilimenti che producono biossido di titanio si applicano le disposizioni dell'articolo 29-undecies.
 
 4.
 
