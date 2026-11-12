@@ -386,7 +386,7 @@ ATMOSFERA
 
 1. Valutazione dei risultati delle misurazioni
 
-((Le misurazioni relative alla determinazione delle concentrazioni di inquinanti nell'atmosfera sono eseguite in modo rappresentativo.)) Per le misurazioni in continuo i valori limite di emissione si intendono rispettati se:
+Le misurazioni relative alla determinazione delle concentrazioni di inquinanti nell'atmosfera sono eseguite in modo rappresentativo. Per le misurazioni in continuo i valori limite di emissione si intendono rispettati se:
 
 a) nessuno dei valori medi giornalieri supera uno qualsiasi dei valori limite di emissione stabiliti al paragrafo A, punto 1;
 
@@ -400,9 +400,9 @@ c) nessuno dei valori medi su 30 minuti supera uno qualsiasi dei valori limite d
 
 d) nessuno dei valori medi rilevati per i metalli pesanti, le diossine e i furani, gli idrocarburi policiclici aromatici, e i policlorobifenili (PCB-DL), durante il periodo di campionamento supera i pertinenti valori limite di emissione stabiliti al paragrafo A, punti 3 e 4;
 
-I valori medi su 30 minuti e i valori medi su 10 minuti sono determinati durante il periodo di effettivo funzionamento (esclusi i periodi di avvio e di arresto se non vengono inceneriti rifiuti) in base ai valori misurati, previa sottrazione del rispettivo valore dell'intervallo di confidenza al 95% riscontrato sperimentalmente.((Il campionamento e l'analisi di tutte le sostanze inquinanti, ivi compresi le diossine e i furani, sono effettuati conformemente alle norme CEN. Se non sono disponibili norme CEN, si applicano norme ISO, norme nazionali o altre norme internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica.))
+I valori medi su 30 minuti e i valori medi su 10 minuti sono determinati durante il periodo di effettivo funzionamento (esclusi i periodi di avvio e di arresto se non vengono inceneriti rifiuti) in base ai valori misurati, previa sottrazione del rispettivo valore dell'intervallo di confidenza al 95% riscontrato sperimentalmente.((Il campionamento e l'analisi di tutte le sostanze inquinanti, ivi compresi le diossine e i furani, nonche' l'assicurazione di qualita' dei sistemi automatici di misurazione e la loro taratura in base ai metodi di misurazione di riferimento, sono effettuati conformemente alle norme CEN.)) Se non sono disponibili norme CEN, si applicano norme ISO, norme nazionali o altre norme internazionali che assicurino dati equivalenti sotto il profilo della qualita' scientifica. ((Cio' si applica anche al sistema di assicurazione della qualita' del laboratorio che esegue il campionamento e l'analisi.))
 
-L'assicurazione di qualita' dei sistemi automatici di misurazione e la loro taratura in base ai metodi di misurazione di riferimento devono essere eseguiti in conformita' alla norma UNI EN 14181 ((. I sistemi automatici sono sottoposti a controllo per mezzo di misurazioni parallele in base ai metodi di misurazione di riferimento almeno una volta all'anno.))
+L'assicurazione di qualita' dei sistemi automatici di misurazione e la loro taratura in base ai metodi di misurazione di riferimento devono essere eseguiti in conformita' alla norma UNI EN 14181. I sistemi automatici sono sottoposti a controllo per mezzo di misurazioni parallele in base ai metodi di misurazione di riferimento almeno una volta all'anno.
 
 I valori degli intervalli di confidenza di ciascun risultato delle misurazioni effettuate, non possono eccedere le seguenti percentuali dei valori limite di emissione riferiti alla media giornaliera:
 
@@ -440,7 +440,7 @@ Ammoniaca
 
 I valori medi giornalieri sono determinati in base ai valori medi convalidati.
 
-Per ottenere un valore medio giornaliero valido non possono essere scartati, a causa di disfunzioni o per ragioni di manutenzione del sistema di misurazione in continuo, piu' di 5 valori medi su 30 minuti in un giorno qualsiasi. Non piu' di 10 valori medi giornalieri all'anno possono essere scartati a causa di disfunzioni o per ragioni di manutenzione del sistema di misurazione in continuo.((I valori medi durante il periodo di campionamento e i valori medi in caso di misurazioni periodiche di HF, HC1 e SO2 sono determinati in fase di autorizzazione dall'autorita' competente, insieme con la localizzazione dei punti di campionamento e misurazione da utilizzare per il controllo delle emissioni, secondo quanto previsto nel presente paragrafo C.))
+Per ottenere un valore medio giornaliero valido non possono essere scartati, a causa di disfunzioni o per ragioni di manutenzione del sistema di misurazione in continuo, piu' di 5 valori medi su 30 minuti in un giorno qualsiasi. Non piu' di 10 valori medi giornalieri all'anno possono essere scartati a causa di disfunzioni o per ragioni di manutenzione del sistema di misurazione in continuo.I valori medi durante il periodo di campionamento e i valori medi in caso di misurazioni periodiche di HF, HC1 e SO2 sono determinati in fase di autorizzazione dall'autorita' competente, insieme con la localizzazione dei punti di campionamento e misurazione da utilizzare per il controllo delle emissioni, secondo quanto previsto nel presente paragrafo C.
 
 Per le misurazioni periodiche, la valutazione della rispondenza delle misurazioni ai valori limite di emissione si effettua sulla base di quanto previsto dalle norme tecniche di seguito riportate:
 
@@ -606,7 +606,7 @@ c) misurazioni almeno mensili, su di un campione rappresentativo proporzionale a
 
 d) misurazioni almeno semestrali di diossine e furani e degli idrocarburi policiclici aromatici; per i primi dodici mesi di funzionamento dell'impianto, tali sostanze devono essere misurate almeno ogni tre mesi.
 
-((d-bis) le misurazioni relative alla determinazione delle concentrazioni di inquinanti nell'acqua sono eseguite in modo rappresentativo)).
+d-bis) le misurazioni relative alla determinazione delle concentrazioni di inquinanti nell'acqua sono eseguite in modo rappresentativo.
 
 2. Valutazione dei risultati delle misurazioni
 

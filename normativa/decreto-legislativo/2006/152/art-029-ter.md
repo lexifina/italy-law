@@ -12,11 +12,15 @@ descrizione dell'installazione e delle sue attivita', specificandone tipo e port
 
 b)
 
-descrizione delle materie prime e ausiliarie, delle sostanze e dell'energia usate o prodotte dall'installazione;
+((descrizione delle materie prime e ausiliarie, delle sostanze, dell'energia e dell'acqua usate o prodotte, nonche' dell'acqua riutilizzata dall'installazione;))
+
+b-bis)
+
+((ove necessario, la dichiarazione di conformita' ai sensi dell'articolo 184-ter, comma 3;))
 
 c)
 
-descrizione delle fonti di emissione dell'installazione;
+descrizione delle fonti di emissione dell'installazione ((, compresi gli odori));
 
 d)
 
@@ -24,7 +28,7 @@ descrizione dello stato del sito di ubicazione dell'installazione;
 
 e)
 
-descrizione del tipo e dell'entita' delle prevedibili emissioni dell'installazione in ogni comparto ambientale nonche' un'identificazione degli effetti significativi delle emissioni sull'ambiente;
+descrizione del tipo e dell'entita' delle prevedibili emissioni dell'installazione ((, inclusi gli odori,)) in ogni comparto ambientale nonche' un'identificazione degli effetti significativi delle emissioni sull'ambiente ((e sulla salute umana));
 
 f)
 
@@ -48,11 +52,19 @@ descrizione delle altre misure previste per ottemperare ai principi di cui all'a
 
 m)
 
-se l'attivita' comporta l'utilizzo, la produzione o lo scarico di sostanze pericolose e, tenuto conto della possibilita' di contaminazione del suolo e delle acque sotterrane nel sito dell'installazione, una relazione di riferimento elaborata dal gestore prima della messa in esercizio dell'installazione o prima del primo aggiornamento dell'autorizzazione rilasciata, per la quale l'istanza costituisce richiesta di validazione. L'autorita' competente esamina la relazione disponendo nell'autorizzazione o nell'atto di aggiornamento, ove ritenuto necessario ai fini della sua validazione, ulteriori e specifici approfondimenti.
+se l'attivita' comporta l'utilizzo, la produzione o lo scarico di sostanze pericolose e, tenuto conto della possibilita' di contaminazione del suolo e delle acque sotterrane nel sito dell'installazione, una relazione di riferimento elaborata dal gestore prima della messa in esercizio dell'installazione o prima del primo aggiornamento dell'autorizzazione rilasciata((. L'autorita' competente dispone nell'autorizzazione o nell'atto di aggiornamento, ove ritenuto necessario,)), ulteriori e specifici approfondimenti.
+
+m-bis)
+
+((quietanza dell'avvenuto versamento della tariffa istruttoria di cui all'articolo 33, comma 3-ter.))
 
 2.
 
-e l'indicazione delle informazioni che ad avviso del gestore non devono essere diffuse per ragioni di riservatezza industriale, commerciale o personale, di tutela della proprieta' intellettuale e, tenendo conto delle indicazioni contenute nell'articolo 39 della legge 3 agosto 2007, n. 124, di pubblica sicurezza o di difesa nazionale. In tale caso il richiedente fornisce all'autorita' competente anche una versione della domanda priva delle informazioni riservate, ai fini dell'accessibilita' al pubblico.
+La domanda di autorizzazione integrata ambientale deve contenere anche una sintesi non tecnica dei dati di cui alle lettere da
+
+a)
+
+a m) del comma 1 e l'indicazione delle informazioni che ad avviso del gestore non devono essere diffuse per ragioni di riservatezza industriale, commerciale o personale, di tutela della proprieta' intellettuale e, tenendo conto delle indicazioni contenute nell'articolo 39 della legge 3 agosto 2007, n. 124, di pubblica sicurezza o di difesa nazionale. In tale caso il richiedente fornisce all'autorita' competente anche una versione della domanda priva delle informazioni riservate, ai fini dell'accessibilita' al pubblico.
 
 3.
 
@@ -60,7 +72,17 @@ Qualora le informazioni e le descrizioni fornite secondo un rapporto di sicurezz
 
 4.
 
-Entro trenta giorni dalla presentazione della domanda, l'autorita' competente verifica la completezza della stessa e della documentazione allegata. Qualora queste risultino incomplete, l'autorita' competente ovvero, nel caso di impianti di competenza statale, la Commissione di cui all'art. 8-bis potra' chiedere apposite integrazioni, indicando un termine non inferiore a trenta giorni per la presentazione della documentazione integrativa. In tal caso i termini del procedimento si intendono interrotti fino alla presentazione della documentazione integrativa. Qualora entro il termine indicato il proponente non depositi la documentazione completa degli elementi mancanti, l'istanza si intende ritirata. E' fatta salva la facolta' per il proponente di richiedere una proroga del termine per la presentazione della documentazione integrativa in ragione della complessita' della documentazione da presentare.
+((Entro dieci giorni dalla presentazione della istanza, l'autorita' competente, effettuate le verifiche ai sensi dell'articolo 2, comma 1, della legge 7 agosto 1990, n. 241, anche in relazione all'avvenuto pagamento della tariffa ai sensi dell'articolo 33, comma 3-ter, inoltra l'istanza alle amministrazioni e agli uffici competenti in materia ambientale che hanno la responsabilita' di garantire la conformita' alla legislazione ambientale dell'Unione europea, comprese le norme di qualita' ambientale, per aspetti connessi all'esercizio dell'installazione. L'istanza e' inoltrata, altresi', all'autorita' sanitaria individuata dalla regione, al sindaco del comune in cui e' ubicata l'installazione, nonche', per le installazioni soggette alle disposizioni di cui al decreto legislativo 26 giugno 2015, n. 105, e al decreto legislativo 31 luglio 2020, n. 101, alle relative autorita' competenti, e, nel caso di impianti di competenza statale, ai Ministeri dell'interno, della salute e delle imprese e del made in Italy.))
+
+4-bis.
+
+((Entro e non oltre venti giorni dall'inoltro dell'istanza, le amministrazioni e gli uffici di cui al comma 4 trasmettono all'autorita' competente eventuali osservazioni, ovvero richieste di integrazione.))
+
+4-ter.
+
+((Qualora, anche sulla base degli elementi acquisiti ai sensi del comma 4-bis e dell'articolo 29-quater, comma 4, le informazioni contenute nell'istanza risultino incomplete, l'autorita' competente, nel caso di impianti di competenza statale anche sulla base di una proposta della Commissione di cui all'articolo 8-bis, entro trenta giorni dall'avvio del procedimento chiede una sola volta integrazioni al gestore, assegnando un termine non inferiore a trenta giorni. In tal caso i termini del procedimento sono interrotti fino alla ricezione della documentazione integrativa. E' fatta salva la facolta' per il gestore di richiedere una proroga del termine in ragione della complessita' della documentazione da presentare.
+
+Qualora il gestore non depositi la documentazione completa degli elementi mancanti entro il termine assegnato, l'istanza si intende ritirata.))
 
 ------------
 

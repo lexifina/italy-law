@@ -1,6 +1,6 @@
-((ALLEGATO VIII ALLA PARTE SECONDA ))
+ALLEGATO VIII ALLA PARTE SECONDA
 
-((Inquadramento generale
+Inquadramento generale
 
 A- Le installazioni, gli impianti o le parti di impianti utilizzati per la ricerca, lo sviluppo e la sperimentazione di nuovi prodotti e processi non rientrano nel Titolo III-bis alla Parte Seconda.
 
@@ -26,7 +26,7 @@ Categorie di attivita' di cui all'articolo 6, comma 13.
 
 1.3. Produzione di coke
 
-1.4. Gassificazione o liquefazione di:
+1.4. Gassificazione o liquefazione ((o pirolisi)) di:
 
 a) carbone;
 
@@ -44,7 +44,11 @@ b) altri combustibili in installazioni con una potenza termica nominale totale p
 
 a) attivita' di laminazione a caldo con una capacita' superiore a 20 Mg di acciaio grezzo all'ora;
 
-b) attivita' di forgiatura con magli la cui energia di impatto supera 50 kJ per maglio e allorche' la potenza calorifica e' superiore a 20 MW;
+((a bis) attivita' di laminazione a freddo con una capacita' superiore a 10 Mg di acciaio grezzo all'ora;))
+
+b) attivita' di forgiatura con magli la cui energia di impatto supera 50 kJ per maglio ((...));
+
+((b bis) attivita' di forgiatura con presse per fucinare la cui forza e' superiore a 30 mega-newton (MN) per pressa;))
 
 c) applicazione di strati protettivi di metallo fuso con una capacita' di trattamento superiore a 2 Mg di acciaio grezzo all'ora.
 
@@ -56,7 +60,9 @@ a) produzione di metalli grezzi non ferrosi da minerali, nonche' concentrati o m
 
 b) fusione e lega di metalli non ferrosi, compresi i prodotti di recupero e funzionamento di fonderie di metalli non ferrosi, con una capacita' di fusione superiore a 4 Mg al giorno per il piombo e il cadmio o a 20 Mg al giorno per tutti gli altri metalli;
 
-2.6. Trattamento di superficie di metalli o materie plastiche mediante processi elettrolitici o chimici qualora le vasche destinate al trattamento utilizzate abbiano un volume superiore a 30 m³.
+2.6. Trattamento di superficie di metalli o materie plastiche mediante processi elettrolitici o chimici qualora le vasche destinate al trattamento utilizzate abbiano un volume superiore a 30 m³;
+
+((2.7. Fabbricazione di batterie, diversa dal solo assemblaggio, con una capacita' di produzione pari o superiore a 15 000 Mg di celle di batterie (catodo, anodo, elettrolita, separatore, capsula) all'anno.))
 
 3. Industria dei prodotti minerali
 
@@ -74,7 +80,9 @@ vetro, con capacita' di fusione di oltre 20 Mg al giorno
 
 3.4. Fusione di sostanze minerali compresa la produzione di fibre minerali, con una capacita' di fusione di oltre 20 Mg al giorno
 
-3.5. Fabbricazione di prodotti ceramici mediante cottura, in particolare tegole, mattoni, mattoni refrattari, piastrelle, gres o porcellane con una capacita' di produzione di oltre 75 Mg al giorno.
+3.5 . Fabbricazione di prodotti ceramici mediante cottura, in particolare tegole, mattoni, mattoni refrattari, piastrelle, gres o porcellane con una capacita' di produzione di oltre 75 Mg al giorno .
+
+((3.6 Estrazione, comprese operazioni di trattamento in loco quali la polverizzazione, il controllo delle dimensioni, l'arricchimento e il miglioramento (upgrading) dei seguenti minerali su scala industriale: bauxite, cromo, cobalto, rame, oro, ferro, piombo, litio, manganese, nichel, palladio, platino, stagno, tungsteno e zinco)).
 
 4. Industria chimica
 
@@ -104,7 +112,7 @@ m) tensioattivi e agenti di superficie.
 
 4.2. Fabbricazione di prodotti chimici inorganici, e in particolare:
 
-a) gas, quali ammoniaca, cloro o cloruro di idrogeno, fluoro e fluoruro di idrogeno, ossidi di carbonio, composti di zolfo, ossidi di azoto, idrogeno, biossido di zolfo, bicloruro di carbonile;
+a) gas, quali ammoniaca, cloro o cloruro di idrogeno, fluoro e fluoruro di idrogeno, ossidi di carbonio, composti di zolfo, ossidi di azoto, idrogeno, ((tranne quando prodotto per elettrolisi dell'acqua,)) biossido di zolfo, bicloruro di carbonile;
 
 b) acidi, quali acido cromico, acido fluoridrico, acido fosforico, acido nitrico, acido cloridrico, acido solforico, oleum e acidi solforati;
 
@@ -160,7 +168,7 @@ b) per i rifiuti pericolosi con una capacita' superiore a 10 Mg al giorno.
 
 a) Lo smaltimento dei rifiuti non pericolosi, con capacita' superiore a 50 Mg al giorno, che comporta il ricorso ad una o piu' delle seguenti attivita' ed escluse le attivita' di trattamento delle acque reflue urbane, disciplinate al paragrafo 1.1 dell'Allegato 5 alla Parte Terza:
 
-1) trattamento biologico;
+1) trattamento biologico (( (come la digestione anaerobica o la co-digestione) ));
 
 2) trattamento fisico-chimico;
 
@@ -172,7 +180,7 @@ a) Lo smaltimento dei rifiuti non pericolosi, con capacita' superiore a 50 Mg al
 
 b) Il recupero, o una combinazione di recupero e smaltimento, di rifiuti non pericolosi, con una capacita' superiore a 75 Mg al giorno, che comportano il ricorso ad una o piu' delle seguenti attivita' ed escluse le attivita' di trattamento delle acque reflue urbane, disciplinate al paragrafo 1.1 dell'Allegato 5 alla Parte Terza:
 
-1) trattamento biologico;
+1) trattamento biologico (( (come la digestione anaerobica) ));
 
 2) pretrattamento dei rifiuti destinati all'incenerimento o al coincenerimento;
 
@@ -198,7 +206,7 @@ b) carta o cartoni con capacita' di produzione superiore a 20 Mg al giorno;
 
 c) uno o piu' dei seguenti pannelli a base di legno: pannelli a fibre orientate (pannelli OSB), pannelli truciolari o pannelli di fibre, con una capacita' di produzione superiore a 600 m³ al giorno.
 
-6.2. Pretrattamento (operazioni di lavaggio, imbianchimento, mercerizzazione) o tintura di fibre tessili o di tessili la cui capacita' di trattamento supera le 10 Mg al giorno.
+6.2. Pretrattamento (operazioni di lavaggio, imbianchimento, mercerizzazione) ((tintura o finitura)) di fibre tessili o di tessili la cui capacita' di trattamento supera le 10 Mg al giorno.
 
 6.3. Concia delle pelli qualora la capacita' di trattamento superi le 12 Mg al giorno di prodotto finito.
 
@@ -222,13 +230,9 @@ L'imballaggio non e' compreso nel peso finale del prodotto.
 
 c) Trattamento e trasformazione esclusivamente del latte, con un quantitativo di latte ricevuto di oltre 200 Mg al giorno (valore medio su base annua).
 
-6.5. Lo smaltimento o il riciclaggio di carcasse o di residui di animali con una capacita' di trattamento di oltre 10 Mg al giorno.
+6.5. Lo smaltimento o il riciclaggio di carcasse o di ((sottoprodotti di origine animale)) con una capacita' di trattamento di oltre 10 Mg al giorno.
 
-6.6. Allevamento intensivo di pollame o di suini:
-
-a) con piu' di 40000 posti pollame;
-
-b) con piu' di 2000 posti suini da produzione (di oltre 30 kg); o c) con piu' di 750 posti scrofe.
+((6.6. Elettrolisi dell'acqua per la produzione di idrogeno quando la capacita' di produzione supera 50 Mg al giorno.))
 
 6.7. Trattamento di superficie di materie, oggetti o prodotti utilizzando solventi organici, in particolare per apprettare, stampare, spalmare, sgrassare, impermeabilizzare, incollare, verniciare, pulire o impregnare, con una capacita' di consumo di solventi organici superiore a 150 kg all'ora o a 200 Mg all'anno.
 
@@ -238,4 +242,4 @@ b) con piu' di 2000 posti suini da produzione (di oltre 30 kg); o c) con piu' di
 
 6.10. Conservazione del legno e dei prodotti in legno con prodotti chimici con una capacita' di produzione superiore a 75 m³ al giorno eccetto il trattamento esclusivamente contro l'azzurratura.
 
-6.11. Attivita' di trattamento a gestione indipendente di acque reflue non coperte dalle norme di recepimento della direttiva 91/271/CEE, ed evacuate da un'installazione in cui e' svolta una delle attivita' di cui al presente Allegato.))
+6.11. Attivita' di trattamento a gestione indipendente di acque reflue non coperte dalle norme di recepimento della direttiva 91/271/CEE, ed evacuate da un'installazione in cui e' svolta una delle attivita' di cui al presente Allegato.

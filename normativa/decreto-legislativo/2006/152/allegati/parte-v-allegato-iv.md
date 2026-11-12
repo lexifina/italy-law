@@ -160,7 +160,7 @@ kk-quater) Attivita' di stampa «3d» e stampa «ink jet»;
 
 kk-quinquies) Attivita' di taglio, incisione e marcatura laser su carta o tessuti.
 
-((kk-sexies) turbine a gas e motori a gas esclusivamente usati su piattaforme off-shore, inclusi gruppi elettrogeni e gruppi elettrogeni di cogenerazione, di potenza termica nominale inferiore a 3 MW se alimentati a metano o a GPL, inferiore o uguale a 3 MW se alimentati a biogas.))
+kk-sexies) turbine a gas e motori a gas esclusivamente usati su piattaforme off-shore, inclusi gruppi elettrogeni e gruppi elettrogeni di cogenerazione, di potenza termica nominale inferiore a 3 MW se alimentati a metano o a GPL, inferiore o uguale a 3 MW se alimentati a biogas.
 
 Parte II
 
@@ -230,11 +230,11 @@ hh) Saldatura di oggetti e superfici metalliche.
 
 ii) Trasformazioni lattiero-casearie con produzione giornaliera non superiore a 1000 kg.
 
-((ll) Impianti termici civili aventi potenza termica nominale non inferiore a 3 MW e inferiore a 10 MW.))
+ll) Impianti termici civili aventi potenza termica nominale non inferiore a 3 MW e inferiore a 10 MW.
 
 mm) impianti a ciclo chiuso per la pulizia a secco di tessuti e di pellami, escluse le pellicce, e delle pulitintolavanderie a ciclo chiuso.
 
-nn) Allevamenti effettuati in ambienti confinati in cui il numero di capi potenzialmente presenti e' compreso nell'intervallo indicato, per le diverse categorie di animali, nella seguente tabella. Per allevamento effettuato in ambiente confinato si intende l'allevamento il cui ciclo produttivo prevede il sistematico utilizzo di una struttura coperta per la stabulazione degli animali.
+nn) ((Escluse le installazioni soggette al titolo III-ter della parte seconda, gli allevamenti)) effettuati in ambienti confinati in cui il numero di capi potenzialmente presenti e' compreso nell'intervallo indicato, per le diverse categorie di animali, nella seguente tabella. Per allevamento effettuato in ambiente confinato si intende l'allevamento il cui ciclo produttivo prevede il sistematico utilizzo di una struttura coperta per la stabulazione degli animali.
 
 Categoria animale e tipologia di allevamento N° capi
 
