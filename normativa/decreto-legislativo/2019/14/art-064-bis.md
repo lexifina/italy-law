@@ -8,9 +8,9 @@ Con il piano di ristrutturazione soggetto a omologazione l'imprenditore commerci
 
 1-bis.
 
-Prima della presentazione della domanda di omologazione del piano il debitore puo' proporre il pagamento parziale o dilazionato dei tributi e dei relativi accessori amministrati dalle agenzie fiscali ((, dalle regioni e dagli enti locali)) nonche' dei contributi amministrati dagli enti gestori di forme di previdenza, assistenza e assicurazioni obbligatorie e dei relativi accessori.
+Prima della presentazione della domanda di omologazione del piano il debitore puo' proporre il pagamento parziale o dilazionato dei tributi e dei relativi accessori amministrati dalle agenzie fiscali, dalle regioni e dagli enti locali nonche' dei contributi amministrati dagli enti gestori di forme di previdenza, assistenza e assicurazioni obbligatorie e dei relativi accessori. Alla proposta e' allegata la relazione del professionista indipendente incaricato ai sensi del comma 3, che attesta, oltre alla veridicita' dei dati aziendali, la sussistenza di un trattamento non deteriore di tali crediti rispetto all'alternativa della liquidazione giudiziale. La proposta e' depositata presso gli uffici indicati dall'articolo 88, comma 5 e si applicano le disposizioni di cui all'articolo 88, commi 5, terzo e quarto periodo, 6 e 7. L'eventuale adesione dei creditori deve intervenire entro novanta giorni dal deposito della proposta.
 
-Alla proposta e' allegata la relazione del professionista indipendente incaricato ai sensi del comma 3, che attesta, oltre alla veridicita' dei dati aziendali, la sussistenza di un trattamento non deteriore di tali crediti rispetto all'alternativa della liquidazione giudiziale. La proposta e' depositata presso gli uffici indicati dall'articolo 88, comma 5 e si applicano le disposizioni di cui all'articolo 88, commi 5, terzo e quarto periodo, 6 e 7. L'eventuale adesione dei creditori deve intervenire entro novanta giorni dal deposito della proposta. Nel caso in cui la proposta venga modificata, il termine e' aumentato di sessanta giorni decorrenti dal deposito della modifica della proposta e se la modifica si sostanzia in una nuova proposta, il termine di cui al periodo precedente e' aumentato a novanta giorni.
+Nel caso in cui la proposta venga modificata, il termine e' aumentato di sessanta giorni decorrenti dal deposito della modifica della proposta e se la modifica si sostanzia in una nuova proposta, il termine di cui al periodo precedente e' aumentato a novanta giorni.
 
 2.
 
@@ -50,7 +50,7 @@ Il tribunale omologa con sentenza il piano di ristrutturazione nel caso di appro
 
 9.
 
-Anche ai fini di cui all'articolo 64-ter, al piano di ristrutturazione soggetto a omologazione si applicano, in quanto compatibili, gli articoli 48, commi 1, 2 e 3, 87, commi 1 e 2, 89, 91, 92, 93, 94-bis, 95, 97, 98, 99, 101 e 102, nonche' le disposizioni di cui alle sezioni IV e VI, del capo III del titolo IV, ad eccezione delle disposizioni di cui agli articoli 112 e 114-bis e di cui al capo I del titolo VI del presente codice. Ai giudizi di reclamo e di cassazione si applicano gli articoli 51, 52 e 53. Dalla presentazione della domanda unitamente alla proposta, al piano e alla documentazione prevista dall'articolo 39, comma 3, si applicano le disposizioni degli articoli 145 e da 154 a 162.
+Anche ai fini di cui all'articolo 64-ter, al piano di ristrutturazione soggetto a omologazione si applicano, in quanto compatibili, gli articoli 48, commi 1, 2 e 3, 87, commi 1 e 2, 89, 91, 92, 93, 94-bis, 95, 97, 98, 99, 101 e 102, nonche' le disposizioni di cui alle sezioni IV e VI, del capo III del titolo IV, ad eccezione delle disposizioni ((di cui agli articoli 112 e 114)) e di cui al capo I del titolo VI del presente codice. Ai giudizi di reclamo e di cassazione si applicano gli articoli 51, 52 e 53. Dalla presentazione della domanda unitamente alla proposta, al piano e alla documentazione prevista dall'articolo 39, comma 3, si applicano le disposizioni degli articoli 145 e da 154 a 162.
 
 9-bis.
 
