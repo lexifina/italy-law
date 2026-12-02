@@ -30,4 +30,4 @@ Il D.L. 24 giugno 2014, n. 91 convertito con modificazioni dalla L. 11 agosto 20
 
 AGGIORNAMENTO (249)
 
-Il D.L. 8 ottobre 2026, n. 177, ha disposto (con l'art. 5, comma 1, lettera c)) che "all'allegato 5 al titolo V, tabella 2, sezione METALLI, la decima e la sedicesima riga sono soppresse".
+Il D.L. 8 ottobre 2026, n. 177, convertito con modificazioni dalla L. 30 novembre 2026, n. 221, ha disposto (con l'art. 5, comma 1, lettera c)) che "all'allegato 5 al titolo V, tabella 2, sezione METALLI, i punti 10 e 16 sono soppressi".

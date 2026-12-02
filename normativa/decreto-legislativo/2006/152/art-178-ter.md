@@ -12,7 +12,7 @@ definizione dei ruoli e delle responsabilita' di tutti i pertinenti attori coinv
 
 a-bis)
 
-((adozione, da parte delle organizzazioni di cui alla lettera a), di regole che assicurino la trasparenza e la correttezza procedurale e sostanziale delle decisioni di competenza degli organi di amministrazione, anche prevedendo obblighi di astensione in capo ai componenti gli organi medesimi che abbiano un interesse, per conto proprio o di terzi, in conflitto, attuale o potenziale, con quello dell'organizzazione;))
+adozione, da parte delle organizzazioni di cui alla lettera a), di regole che assicurino la trasparenza e la correttezza procedurale e sostanziale delle decisioni di competenza degli organi di amministrazione, anche prevedendo obblighi di astensione ((a carico dei componenti degli)) organi medesimi che abbiano un interesse, per conto proprio o di terzi, in conflitto, attuale o potenziale, con quello dell'organizzazione;
 
 b)
 
@@ -100,7 +100,7 @@ nel caso di regimi di responsabilita' estesa del produttore istituiti dopo il 4 
 
 c)
 
-nel caso di regimi di responsabilita' estesa del produttore istituiti prima del 4 luglio 2018 per raggiungere gli obiettivi in materia di gestione dei rifiuti, i produttori sostengano almeno il 50 per cento dei costi necessari;
+((nel caso di regimi di responsabilita' estesa del produttore istituiti prima del 4 luglio 2018 per raggiungere i traguardi in materia di gestione dei rifiuti e gli obiettivi stabiliti esclusivamente dalla normativa nazionale, i produttori di prodotti sostengano almeno il 50 per cento dei costi necessari));
 
 d)
 
@@ -108,7 +108,7 @@ e a condizione che i rimanenti costi siano sostenuti da produttori originali di 
 
 5.
 
-La deroga non puo' essere utilizzata per ridurre la quota dei costi sostenuti dai produttori di prodotti nell'ambito dei regimi di responsabilita' estesa del produttore istituiti prima del 4 luglio 2018.
+((La deroga non puo' essere utilizzata per ridurre la quota dei costi sostenuti dai produttori di prodotti nell'ambito di regimi di responsabilita' estesa del produttore istituiti prima del 4 luglio 2018 per il conseguimento di traguardi e obiettivi diversi da quelli stabiliti esclusivamente dalla normativa nazionale)).
 
 6.
 
@@ -145,3 +145,11 @@ Al fine dello svolgimento della funzione di vigilanza e controllo di cui al comm
 9.
 
 I soggetti di cui al comma 8 trasmettono al Registro, secondo le modalita' stabilite con il decreto di cui al comma 7: i dati relativi all'immesso sul mercato nazionale dei propri prodotti e le modalita' con cui intendono adempiere ai propri obblighi; i sistemi attraverso i quali i produttori adempiono ai propri obblighi, in forma individuale e associata, con statuto e annessa documentazione relativa al proprio progetto; entro il 31 maggio di ogni anno il bilancio in caso di sistemi collettivi, il rendiconto dell'attivita' di gestione in caso di sistemi individuali; entro il 31 maggio di ogni anno una relazione sulla gestione relativa all'anno precedente contenente gli obiettivi raggiunti ovvero le ragioni che, eventualmente, impediscono il raggiungimento degli obiettivi di recupero e riciclo previsti e le relative soluzioni, le modalita' di raccolta e di trattamento implementate, le voci di costo relative alle diverse operazioni di gestione, inclusa la prevenzione, i ricavi dalla commercializzazione dei materiali e dal riutilizzo e le entrate da contributo ambientale; entro il 30 settembre di ogni anno un piano specifico di prevenzione e gestione relativo all'anno successivo; entro il 31 maggio di ogni anno l'entita' del contributo ambientale per l'anno successivo dettagliando le voci di costo che lo compongono.
+
+9-bis.
+
+((Le autorita' competenti ai sensi del presente articolo assicurano, anche mediante strumenti di consultazione e confronto tecnico, un dialogo regolare tra i pertinenti soggetti coinvolti nell'attuazione dei regimi di responsabilita' estesa del produttore, ivi compresi i produttori e i distributori, i gestori pubblici o privati di rifiuti, le autorita' locali, le organizzazioni della societa' civile e, se del caso, i soggetti dell'economia sociale, le reti di riutilizzo e riparazione e gli operatori della preparazione per il riutilizzo.))
+
+9-ter.
+
+((La comunicazione di informazioni al pubblico a norma del presente articolo non pregiudica il mantenimento della riservatezza delle informazioni commercialmente sensibili in conformita' alle pertinenti disposizioni nazionali e dell'Unione europea)).

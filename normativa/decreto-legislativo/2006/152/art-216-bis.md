@@ -4,9 +4,11 @@ Articolo 216-bis
 
 1.
 
-Fatti salvi gli obblighi riguardanti la gestione dei rifiuti pericolosi, gli oli usati sono gestiti in base alla classificazione attribuita ad essi ai sensi e per gli effetti dell´articolo 184, nel rispetto delle disposizioni della parte IV del presente decreto e, in particolare, secondo l´ordine di priorita' di cui all'articolo 179, comma 1.
+Fatti salvi gli obblighi riguardanti la gestione dei rifiuti pericolosi, gli oli usati ((sono raccolti in modo differenziato, ove tecnicamente possibile, e)) sono gestiti in base alla classificazione attribuita ad essi ai sensi e per gli effetti dell´articolo 184, nel rispetto delle disposizioni della parte IV del presente decreto e, in particolare, secondo l´ordine di priorita' di cui all'articolo 179, comma 1.
 
-((2. In deroga a quanto previsto dall'articolo 187, comma 1, fatti salvi i requisiti di cui al medesimo articolo 187, comma 2, lettere a), b) e c), il deposito temporaneo e le fasi successive della gestione degli oli usati sono realizzati, anche miscelando gli stessi, in modo da tenere costantemente separati, per quanto tecnicamente possibile, gli oli usati da destinare, secondo l'ordine di priorita' di cui all'articolo 179, comma 1, a processi di trattamento diversi fra loro. E' fatto comunque divieto di miscelare gli oli usati con altri tipi di rifiuti o di sostanze))
+2.
+
+In deroga a quanto previsto dall'articolo 187, comma 1, fatti salvi i requisiti di cui al medesimo articolo 187, comma 2, lettere a), b) e c), il deposito temporaneo e le fasi successive della gestione degli oli usati sono realizzati, anche miscelando gli stessi, in modo da tenere costantemente separati, per quanto tecnicamente possibile, gli oli usati da destinare, secondo l'ordine di priorita' di cui all'articolo 179, comma 1, a processi di trattamento diversi fra loro ((, a condizione che la miscelazione degli oli usati con caratteristiche differenti non impedisca la rigenerazione o, in alternativa, altre operazioni di riciclaggio che comportino un risultato ambientale complessivo equivalente o migliore rispetto alla rigenerazione)). E' fatto comunque divieto di miscelare gli oli usati con altri tipi di rifiuti o di sostanze.
 
 3.
 
@@ -14,11 +16,11 @@ Gli oli usati devono essere gestiti:
 
 a)
 
-in via prioritaria, tramite rigenerazione tesa alla produzione di basi lubrificanti;
+in via prioritaria, tramite rigenerazione tesa alla produzione di basi lubrificanti ((o, in alternativa, tramite altre operazioni di riciclaggio che comportino un risultato ambientale complessivo equivalente o migliore rispetto alla rigenerazione));
 
 b)
 
-in via sussidiaria e, comunque, nel rispetto dell´ordine di priorita' di cui all'articolo 179, comma 1, qualora la rigenerazione sia tecnicamente non fattibile ed economicamente impraticabile, tramite combustione, nel rispetto delle disposizioni di cui al titolo III-bis della parte II del presente decreto e al decreto legislativo 11 maggio 2005, n. 133;
+in via sussidiaria e, comunque, nel rispetto dell´ordine di priorita' di cui all'articolo 179, comma 1, qualora la rigenerazione ((o il riciclaggio non siano tecnicamente fattibili ed economicamente praticabili)), tramite combustione, nel rispetto delle disposizioni di cui al titolo III-bis della parte II del presente decreto e al ((decreto legislativo 4 marzo 2014, n. 46));
 
 c)
 
