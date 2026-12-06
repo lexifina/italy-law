@@ -1,6 +1,6 @@
 Allegato II-septies
 
-1) Articoli da 114 a 127 del decreto legislativo 6 settembre 2005, n. 206, recante «Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229» in cui sono confluite le norme di cui al DPR 24 maggio 1988, n. 224, di recepimento della direttiva 85/374/CEE del Consiglio, del 25 luglio 1985, relativa al ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati membri in materia di responsabilita' per danno da prodotti difettosi.
+1) ((Articoli da 114 a 127 del decreto legislativo 6 settembre 2005, n. 206, recante "Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229", di recepimento della direttiva (UE) 2024/2853 del Parlamento europeo e del Consiglio, del 23 ottobre 2024, sulla responsabilita' per danno da prodotti difettosi, che abroga la direttiva 85/374/CEE del Consiglio)).
 
 2) Articoli da 33 a 38 del decreto legislativo 6 settembre 2005, n. 206, recante «Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229» in cui sono confluite le disposizioni di cui alla legge 6 febbraio 1996, n. 52, di recepimento della direttiva 93/13/CEE del Consiglio, del 5 aprile 1993, concernente le clausole abusive nei contratti stipulati con i consumatori.
 
@@ -136,7 +136,7 @@ Allegato II-septies
 
 68) Regolamento (UE) 2022/2065 del Parlamento europeo e del Consiglio, del 19 ottobre 2022, relativo a un mercato unico dei servizi digitali e che modifica la direttiva 2000/31/CE (regolamento sui servizi digitali).
 
-((69) Articoli da 127-bis a 127-undecies, 129, 133, 135-bis, 135-ter e 135 vicies-quater del decreto legislativo 6 settembre 2005, n. 206, recante "Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229", in attuazione della direttiva (UE) 2024/1799 del Parlamento europeo e del Consiglio, del 13 giugno 2024, recante norme comuni che promuovono la riparazione dei beni e che modifica il regolamento (UE) 2017/2394 e le direttive (UE) 2019/771 e (UE) 2020/1828.))
+69) Articoli da 127-bis a 127-undecies, 129, 133, 135-bis, 135-ter e 135 vicies-quater del decreto legislativo 6 settembre 2005, n. 206, recante "Codice del consumo, a norma dell'articolo 7 della legge 29 luglio 2003, n. 229", in attuazione della direttiva (UE) 2024/1799 del Parlamento europeo e del Consiglio, del 13 giugno 2024, recante norme comuni che promuovono la riparazione dei beni e che modifica il regolamento (UE) 2017/2394 e le direttive (UE) 2019/771 e (UE) 2020/1828.
 
 (47)
 
