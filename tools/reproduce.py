@@ -253,7 +253,7 @@ Changes no act explains (credited to none):
 
 ## What the AI did
 
-This repository was built by Claude Code with Claude Opus 5.5 (`claude-opus-5-5`), which found the API in the
+This repository was built by an AI model, which found the API in the
 portal's own documentation and JavaScript bundle, wrote build.py, reproduce.py, check_repo.py, test_repo.py and
 tools/vigente.py, and wrote the documentation. No AI wrote or changed any legal text, and no model runs at build time:
 the text, the dates and the authors all come from Normattiva's data by the rules above.
