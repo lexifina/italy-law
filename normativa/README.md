@@ -13,17 +13,17 @@ Gli atti normativi statali, una cartella per tipo di atto (`normativa/<tipo>/<an
 | --- | --- |
 | [`decreto/`](decreto/) | 2.093 |
 | [`decreto-legge/`](decreto-legge/) | 1.584 |
-| [`decreto-legislativo/`](decreto-legislativo/) | 2.334 |
+| [`decreto-legislativo/`](decreto-legislativo/) | 2.346 |
 | [`decreto-luogotenenziale/`](decreto-luogotenenziale/) | 6 |
 | [`deliberazione/`](deliberazione/) | 6 |
 | [`dlgslgt/`](dlgslgt/) | 1.215 |
 | [`dm/`](dm/) | 55 |
 | [`dpcm/`](dpcm/) | 355 |
-| [`dpr/`](dpr/) | 44.826 |
+| [`dpr/`](dpr/) | 44.830 |
 | [`legge/`](legge/) | 11.729 |
 | [`legge-costituzionale/`](legge-costituzionale/) | 51 |
 | [`ordinanza/`](ordinanza/) | 7 |
-| [`regio-decreto/`](regio-decreto/) | 9.856 |
+| [`regio-decreto/`](regio-decreto/) | 9.857 |
 | [`regio-decreto-legge/`](regio-decreto-legge/) | 1 |
 | [`regio-decreto-legislativo/`](regio-decreto-legislativo/) | 120 |
 
@@ -40,17 +40,17 @@ Italy's national legislation, one folder per kind of act (`normativa/<kind>/<yea
 | --- | --- |
 | [`decreto/`](decreto/) | 2,093 |
 | [`decreto-legge/`](decreto-legge/) | 1,584 |
-| [`decreto-legislativo/`](decreto-legislativo/) | 2,334 |
+| [`decreto-legislativo/`](decreto-legislativo/) | 2,346 |
 | [`decreto-luogotenenziale/`](decreto-luogotenenziale/) | 6 |
 | [`deliberazione/`](deliberazione/) | 6 |
 | [`dlgslgt/`](dlgslgt/) | 1,215 |
 | [`dm/`](dm/) | 55 |
 | [`dpcm/`](dpcm/) | 355 |
-| [`dpr/`](dpr/) | 44,826 |
+| [`dpr/`](dpr/) | 44,830 |
 | [`legge/`](legge/) | 11,729 |
 | [`legge-costituzionale/`](legge-costituzionale/) | 51 |
 | [`ordinanza/`](ordinanza/) | 7 |
-| [`regio-decreto/`](regio-decreto/) | 9,856 |
+| [`regio-decreto/`](regio-decreto/) | 9,857 |
 | [`regio-decreto-legge/`](regio-decreto-legge/) | 1 |
 | [`regio-decreto-legislativo/`](regio-decreto-legislativo/) | 120 |
 

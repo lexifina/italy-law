@@ -104,6 +104,23 @@ file name, sha256 and ELI address.
 | Legge costituzionale 2/2026 | `normativa/legge-costituzionale/2026/2/` | 1 | 2026-06-23 | 3 |
 | Legge 300/1970 | `normativa/legge/1970/300/` | 35 | 1970-06-11 | 45 |
 | Legge 241/1990 | `normativa/legge/1990/241/` | 61 | 1990-09-02 | 55 |
+| D.Lgs. 271/1989 | `normativa/decreto-legislativo/1989/271/` | 119 | 1989-10-24 | 329 |
+| D.Lgs. 285/1992 | `normativa/decreto-legislativo/1992/285/` | 259 | 1993-01-01 | 271 |
+| D.Lgs. 546/1992 | `normativa/decreto-legislativo/1992/546/` | 62 | 1993-01-15 | 97 |
+| D.Lgs. 446/1997 | `normativa/decreto-legislativo/1997/446/` | 88 | 1998-01-01 | 73 |
+| D.Lgs. 42/2004 | `normativa/decreto-legislativo/2004/42/` | 45 | 2004-05-01 | 200 |
+| D.Lgs. 206/2005 | `normativa/decreto-legislativo/2005/206/` | 56 | 2005-10-23 | 269 |
+| D.Lgs. 209/2005 | `normativa/decreto-legislativo/2005/209/` | 85 | 2006-01-01 | 617 |
+| D.Lgs. 152/2006 | `normativa/decreto-legislativo/2006/152/` | 232 | 2006-04-29 | 530 |
+| D.Lgs. 104/2010 | `normativa/decreto-legislativo/2010/104/` | 56 | 2010-09-16 | 171 |
+| D.Lgs. 50/2016 | `normativa/decreto-legislativo/2016/50/` | 47 | 2016-04-19 | 249 |
+| D.Lgs. 14/2019 | `normativa/decreto-legislativo/2019/14/` | 9 | 2022-07-15 | 419 |
+| D.Lgs. 36/2023 | `normativa/decreto-legislativo/2023/36/` | 21 | 2023-04-01 | 561 |
+| D.P.R. 633/1972 | `normativa/dpr/1972/633/` | 284 | 1973-01-01 | 179 |
+| D.P.R. 156/1973 | `normativa/dpr/1973/156/` | 39 | 1973-05-04 | 420 |
+| D.P.R. 917/1986 | `normativa/dpr/1986/917/` | 250 | 1988-01-01 | 239 |
+| D.P.R. 495/1992 | `normativa/dpr/1992/495/` | 74 | 1993-01-01 | 417 |
+| R.D. 318/1942 | `normativa/regio-decreto/1942/318/` | 53 | 1942-04-19 | 317 |
 
 ## Commands, in order
 
@@ -295,6 +312,58 @@ Changes no act explains (credited to none):
   - D.Lgs. 82/2005 2015-05-21: Art. 58
   - D.Lgs. 82/2005 2015-05-21: Art. 71
   - Legge costituzionale 3/1948 1983-01-01: Art. 12
+
+## Acts added later (back-fill of 13 December 2026)
+
+D.P.R. 633/1972 (IVA), D.P.R. 917/1986 (TUIR), D.Lgs. 446/1997 (IRAP) and the codes of Normattiva's "Codici" collection that were missing (D.Lgs. 271/1989, D.Lgs. 285/1992, D.Lgs. 546/1992, D.Lgs. 42/2004, D.Lgs. 206/2005, D.Lgs. 209/2005, D.Lgs. 152/2006, D.Lgs. 104/2010, D.Lgs. 50/2016, D.Lgs. 14/2019, D.Lgs. 36/2023, D.P.R. 156/1973, D.P.R. 495/1992, R.D. 318/1942) were not in the record. They were fetched with the method above (the async export with `richiestaExport: "M"`, one request at a time) and rendered and credited by `tools/build.py` unchanged; `tools/backfill/` holds the scripts. Their commits are on top of the history (base `3249e7d0724afd05d29c97e5b39654334b5facdf`), in the order the versions took effect, one per amending act per day as above, by the same authors, each with `Kind: correction`, `Corrects: <folder> <first day>..<last day>`, a `Reason:`, the `Source-SHA256:` of the export and, on each act's first commit, a `Found-Via:` naming a public repository that cites the act. No file that existed before is changed, so no restore of the tip is needed: today's text of every other act is the same as before.
+
+Two differences from `tools/build.py`, neither of which changes a word: (1) where Normattiva renames a unit's key but keeps its file (D.Lgs. 271/1989 and 152/2006, e.g. "64-bis" to "64 bis"), the old key's deletion and the new key's text can fall in different commits of one day, and build.py's writer would delete the new text; the back-fill never deletes a path the version still uses. (2) One member of the JSON export of D.P.R. 495/1992 (`..._VIGENZA_2019-06-29_V63.json`) is base64 text, not JSON; it is decoded (the JSON is used only for crediting, the text is the AKN). `tools/backfill/verify.py` checks every version of every new act, on the day before it and on its day, byte for byte with the rendered AKN and word for word with the XML: 1779 versions, 3558 day checks passed, 0 failed, 0 problems.
+
+| File | Retrieved | Bytes | sha256 |
+| --- | --- | ---: | --- |
+| `dpr-633-1972.zip` | 2026-12-13 | 41327024 | `60dbb4784b63a2b5c929fe0387df8381dc431f663dbd1a5f2541389dffa6f630` |
+| `dpr-633-1972-json.zip` | 2026-12-13 | 35352067 | `5fce79b40121a26dbda43aadf32121f27c4ca957fbc7b3bcefca185aa2a37aa8` |
+| `dpr-917-1986.zip` | 2026-12-13 | 50473231 | `375791979200128ef7da978670ebf9235dd5258188d06fbdd19fdd572a70e23e` |
+| `dpr-917-1986-json.zip` | 2026-12-13 | 38813813 | `3f94a49e217c759f31809f0af5fae87befc4be3441c31db3e1ac9122d5c5872c` |
+| `dlgs-446-1997.zip` | 2026-12-13 | 7977564 | `6ed6d4fa307d36d38046a85373867b4b3e0482ed9613dd5c8bab951ebb41e2b3` |
+| `dlgs-446-1997-json.zip` | 2026-12-13 | 7223801 | `0fd72f46dfd106c192914db9e01b1a080409377947e366200f3eb8565045dced` |
+| `dpr-156-1973.zip` | 2026-12-13 | 4169011 | `44296da2000b9eed13cd1c153cf4f7b2e89c32edbf338533b58a913fac92a1b7` |
+| `dpr-156-1973-json.zip` | 2026-12-13 | 3553395 | `92e9be01c1d0bd61ccf7d07637bbd1ca9449b5bd0222749bce3c22ba790f6a31` |
+| `dpr-495-1992.zip` | 2026-12-13 | 24210935 | `01ccd1c5b61b18f14a44a72495957b689cf71dd7720cd0284a77713d18d952ba` |
+| `dpr-495-1992-json.zip` | 2026-12-13 | 22139947 | `6c53d5a7b994d1033167898764117d339162e6c50be7c238e75c7416af9fc307` |
+| `dlgs-271-1989.zip` | 2026-12-13 | 11172877 | `fa873da32a0bd852f4f85fb71353bfe53eb9f59de6973a7e2a5bb3ceada0a94e` |
+| `dlgs-271-1989-json.zip` | 2026-12-13 | 9225942 | `5dfc895894d88b819cc8d24af3aa7e83e733c3355a224563e189bd6370a5f782` |
+| `dlgs-285-1992.zip` | 2026-12-13 | 71252684 | `f79d62678220cddfccf4a935ef749d8e8201df14f5964e5c7aa05c637b073c64` |
+| `dlgs-285-1992-json.zip` | 2026-12-13 | 64394646 | `a61e36eef958444a72d2f8f84af61389a6a9787ecafad6c13779ab11705c2157` |
+| `dlgs-546-1992.zip` | 2026-12-13 | 3021197 | `39b7160c7378c0e469ff53f6ad6caf6672a83ccdadf5711cf6d53b7722b83f16` |
+| `dlgs-546-1992-json.zip` | 2026-12-13 | 2844724 | `b07f95349a0773e5f82801292449e65a477f99460b98f3d7b4100bca7a8b511c` |
+| `dlgs-42-2004.zip` | 2026-12-13 | 5206057 | `4bf628e65f053075c067e28d164c7996145fc996aa3da36f19d8616f9937d994` |
+| `dlgs-42-2004-json.zip` | 2026-12-13 | 4417804 | `34d0e41f8a50a2d54253309b3a5e864dbd82f3b88fb8d3df780ea0b4b452c5f1` |
+| `dlgs-206-2005.zip` | 2026-12-13 | 9171333 | `393564001f4b72e107a1c99140cc616f9d5508df23e55e18c867953926009051` |
+| `dlgs-206-2005-json.zip` | 2026-12-13 | 6739661 | `3619a2aa3a7e42ee7fd88dc28914d85c283d57653b7e54b75546814f7c9b7a5f` |
+| `dlgs-209-2005.zip` | 2026-12-13 | 30797315 | `f262084121b332f892a4ec57c8c87985c1e7d0ca2ec87b42e81acacc16758e4d` |
+| `dlgs-209-2005-json.zip` | 2026-12-13 | 24678435 | `76757288db39017acfb14d70499fa3b6df293ad00110b74dcc61f6bb975e62a4` |
+| `dlgs-152-2006.zip` | 2026-12-13 | 203800889 | `d332f0572865306b47962a1c926796683ee2343568384768c948ff600ea4ac8d` |
+| `dlgs-152-2006-json.zip` | 2026-12-13 | 169970170 | `f0fa04e7f431a408ce2bf14d60af86983510d0062ce0379e7fd3f8f27676d7b4` |
+| `dlgs-104-2010.zip` | 2026-12-13 | 5534966 | `3e8bb912f6d598a323f2ae27daa5b37946b2113345ecefcae13fd34a9a061ce0` |
+| `dlgs-104-2010-json.zip` | 2026-12-13 | 6015239 | `44d7a57827f2db32c88b6381cf7485ce6d6380816ec8cd8dfb76eaeafac05106` |
+| `dlgs-50-2016.zip` | 2026-12-13 | 17720403 | `fbb839b3036852cdd29710d6b8c80f3035a3f59d2495dd7cd9ab728b73af90f2` |
+| `dlgs-50-2016-json.zip` | 2026-12-13 | 15941112 | `3416e17329c37dba07558fe7016dede2b2d9ad6f0a72848c4c617e903d2f000c` |
+| `dlgs-14-2019.zip` | 2026-12-13 | 3158782 | `1e7ad7fa03583748c465135bb77e72380c713a4ca3787a8e709c49c00611634c` |
+| `dlgs-14-2019-json.zip` | 2026-12-13 | 2542688 | `c7c8f7359b5c0e18f85877e73d560e4027ea33164673ce30b8f3150aefef7e64` |
+| `dlgs-36-2023.zip` | 2026-12-13 | 10988672 | `834efcc5a4b1fa51109e894263ceffde2351ab9d17aa861a7b3e0aba7ac36558` |
+| `dlgs-36-2023-json.zip` | 2026-12-13 | 9545693 | `cafacba884c143abb9a6717b27cac8df2c4f9a145203c501e16a48a8f06bd865` |
+| `rd-318-1942.zip` | 2026-12-13 | 3443774 | `09811c11f15e49323de0d03fdc3c1e31563d32c2ab2cc7aa279985447d183961` |
+| `rd-318-1942-json.zip` | 2026-12-13 | 2695147 | `5a067f6dd560bfd5939c6783825aea4787c12fca5a13053da72dfd9be4f5b4aa` |
+
+Commits: 1283 (91 candidates, 11 editorial, 1139 law, 10 start, 32 unexplained). Versions that start after the build day are left out: normativa/decreto-legislativo/1992/546: 2027-01-01; normativa/decreto-legislativo/1997/446: 2027-01-01; normativa/decreto-legislativo/2019/14: 2029-09-28; normativa/dpr/1972/633: 2027-01-01; normativa/dpr/1986/917: 2027-01-01.
+
+```sh
+python3 tools/backfill/fetch.py                     # the exports, into $BACKFILL_SOURCES
+python3 tools/backfill/backfill.py --repo . --base <base> --ref refs/heads/main --today 2026-12-13
+python3 tools/backfill/docs.py --repo . --ref refs/heads/main --today 2026-12-13
+python3 tools/backfill/verify.py --repo . --base <base> --ref main  # every version, the day before and the day of
+```
 
 ## Checks
 
