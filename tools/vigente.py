@@ -111,16 +111,22 @@ def main():
         path = f'{path}/{file_for(path, sys.argv[3])}'
     # 2026-11-17 layout move (data/paths.json): act-type folders moved into normativa/, parliament into parlamento/.
     # Old paths are accepted, and the history before the move is read under the old path.
-    moved = json.loads(git('show', 'main:data/paths.json')).get('paths', {}) if has('main:data/paths.json') else {}
+    # Later single moves ("moved": path then -> path now, e.g. a question filed under a year its source mistyped) are
+    # followed the same way, one after another.
+    doc = json.loads(git('show', 'main:data/paths.json')) if has('main:data/paths.json') else {}
+    moved, later = doc.get('paths', {}), doc.get('moved', {})
     head = path.split('/', 1)[0]
     if head in moved:
         path = moved[head] + path[len(head):]
-    old = next((k + path[len(v):] for k, v in moved.items() if path == v or path.startswith(v + '/')), path)
-    commit = commit_on(day, path, old)
+    path = later.get(path, path)
+    names = [path]
+    for m in (later, moved):
+        for n in list(names):
+            names += [k + n[len(v):] for k, v in m.items() if (n == v or n.startswith(v + '/')) and k + n[len(v):] not in names]
+    commit = commit_on(day, *names)
     if not commit:
         sys.exit(f'{path} is not in the record on {day}.')
-    if not has(f'{commit}:{path}'):
-        path = old
+    path = next((n for n in names if has(f'{commit}:{n}')), path)
     try:
         kind = git('cat-file', '-t', f'{commit}:{path}').strip()
     except subprocess.CalledProcessError:
